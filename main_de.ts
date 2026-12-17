@@ -756,6 +756,30 @@ Jetzt auf epilogue.co</translation>
     </message>
 </context>
 <context>
+    <name>DialogCatalog</name>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="10"/>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="84"/>
+        <source>Cancel</source>
+        <translation>Abbrechen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="81"/>
+        <source>Delete all photos?</source>
+        <translation>Alle Fotos löschen?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="82"/>
+        <source>This resets the entire Game Boy Camera save, including all photos and settings. You can’t undo this.</source>
+        <translation>Der gesamte Speicherstand der Game Boy Camera wird zurückgesetzt, einschließlich aller Fotos und Einstellungen. Das kann nicht rückgängig gemacht werden.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="85"/>
+        <source>Delete all photos</source>
+        <translation>Alle Fotos löschen</translation>
+    </message>
+</context>
+<context>
     <name>Emulator</name>
     <message>
         <source>Graphics Hardware Not Supported</source>
@@ -1744,6 +1768,50 @@ Sie können versuchen, das Modul zu reinigen und erneut in das Gerät einzusetze
     </message>
 </context>
 <context>
+    <name>PhotoGrid</name>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="72"/>
+        <source>Hold %1 to select multiple photos</source>
+        <translation>%1 gedrückt halten, um mehrere Fotos auszuwählen</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="135"/>
+        <source>Photo %1</source>
+        <translation>Foto %1</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoPreview</name>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="247"/>
+        <source>Photo %1</source>
+        <translation>Foto %1</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="254"/>
+        <source>%1 × %2 px</source>
+        <translation>%1 × %2 px</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoScalePicker</name>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="22"/>
+        <source>Export size</source>
+        <translation>Exportgröße</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="23"/>
+        <source>Applies to exported photos and photos dragged to a folder.</source>
+        <translation>Gilt für exportierte und in einen Ordner gezogene Fotos.</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="181"/>
+        <source>%1 × %2 px</source>
+        <translation>%1 × %2 px</translation>
+    </message>
+</context>
+<context>
     <name>PhotosPage</name>
     <message>
         <source>Scaling factor:</source>
@@ -1820,6 +1888,96 @@ Wenn Sie alle Bilder von Ihrer Kamera entfernen möchten, ohne diese einzeln in 
     <message>
         <source>DELETE ALL</source>
         <translation type="vanished">ALLE LÖSCHEN</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="66"/>
+        <source>Couldn’t export photo</source>
+        <translation>Foto konnte nicht exportiert werden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="66"/>
+        <source>Couldn’t create a temporary PNG file.</source>
+        <translation>Temporäre PNG-Datei konnte nicht erstellt werden.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="126"/>
+        <source>EXPORT ALL</source>
+        <translation>ALLE EXPORTIEREN</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="126"/>
+        <source>EXPORT</source>
+        <translation>EXPORTIEREN</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="132"/>
+        <source>Loading photos…</source>
+        <translation>Fotos werden geladen…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="136"/>
+        <source>Deleting photos…</source>
+        <translation>Fotos werden gelöscht…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="139"/>
+        <source>Couldn’t load photos</source>
+        <translation>Fotos konnten nicht geladen werden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="142"/>
+        <source>Couldn’t verify deletion</source>
+        <translation>Löschen konnte nicht überprüft werden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="146"/>
+        <source>%1 selected</source>
+        <translation>%1 ausgewählt</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="148"/>
+        <source>1 photo</source>
+        <translation>1 Foto</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="148"/>
+        <source>%1 photos</source>
+        <translation>%1 Fotos</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="151"/>
+        <source>No photos on this camera</source>
+        <translation>Keine Fotos auf dieser Kamera</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="163"/>
+        <source>Choose a folder for exported photos</source>
+        <translation>Ordner für exportierte Fotos auswählen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="167"/>
+        <source>Export</source>
+        <translation>Exportieren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="176"/>
+        <source>Couldn’t export photos</source>
+        <translation>Fotos konnten nicht exportiert werden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="177"/>
+        <source>Check the destination folder and try again. Existing files won’t be overwritten.</source>
+        <translation>Zielordner prüfen und erneut versuchen. Vorhandene Dateien werden nicht überschrieben.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="185"/>
+        <source>Delete all photos…</source>
+        <translation>Alle Fotos löschen…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="187"/>
+        <source>Retry loading photos</source>
+        <translation>Fotos erneut laden</translation>
     </message>
 </context>
 <context>
