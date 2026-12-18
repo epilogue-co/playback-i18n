@@ -1143,7 +1143,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
         <source>Failed to load game! Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation>Det gick inte att läsa in spelet! Spelet kunde inte startas – kontrollera att kassetten är ren.</translation>
+        <translation>Det gick inte att starta spelet. Kontrollera att kassettens kontakter är rena.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>

@@ -1236,7 +1236,7 @@ Bitte prüfen Sie ob Ihre Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>Speicherdaten konnten nicht geladen werden! Der Core konnte die Speicherdaten nicht laden.</translation>
+        <translation>Der Core konnte den Spielstand nicht laden.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
@@ -2070,7 +2070,7 @@ Reinige die Kontakte des Moduls und stecke es erneut ein.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="249"/>
         <source>Failed to read save data from the cartridge.</source>
-        <translation>Fehler beim Lesen der Speicherdaten vom Modul.</translation>
+        <translation>Der Spielstand konnte nicht vom Modul gelesen werden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="252"/>
@@ -2080,7 +2080,7 @@ Reinige die Kontakte des Moduls und stecke es erneut ein.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="253"/>
         <source>Failed to write save data to the cartridge.</source>
-        <translation>Fehler beim Schreiben der Speicherdaten auf das Modul.</translation>
+        <translation>Der Spielstand konnte nicht auf das Modul geschrieben werden.</translation>
     </message>
 </context>
 <context>
@@ -6632,7 +6632,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="34"/>
         <source>Reading and verifying save data…</source>
-        <translation>Speicherdaten werden gelesen und überprüft…</translation>
+        <translation>Spielstand wird gelesen und geprüft…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="35"/>
@@ -6657,7 +6657,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="43"/>
         <source>%1 KB save</source>
-        <translation>%1 KB Speicherdaten</translation>
+        <translation>Spielstand mit %1 KB</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="255"/>
@@ -6672,7 +6672,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="255"/>
         <source>Save data</source>
-        <translation>Speicherdaten</translation>
+        <translation>Spielstand</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="255"/>

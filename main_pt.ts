@@ -1231,12 +1231,12 @@ Por favor, certifique-se de que seus drivers gráficos estão atualizados.</tran
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
         <source>Failed to load game! Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation>Falha ao carregar o jogo! Não foi possível iniciar o jogo; verifique se o cartucho está limpo.</translation>
+        <translation>Não foi possível iniciar o jogo. Confira se os contatos do cartucho estão limpos.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>Falha ao carregar os dados salvos! O core não conseguiu carregar os dados salvos.</translation>
+        <translation>O core não conseguiu carregar os dados salvos.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
@@ -1845,7 +1845,7 @@ por favor, não desconecte o dispositivo.</translation>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="268"/>
         <source>Disables cheats, rewind, save states and slow-motion. Achievements earned in hardcore mode are uniquely marked so that you can show others what you&apos;ve achieved without emulator assistance features.</source>
-        <translation>Desabilita trapaças, retroceder, save states e câmera lenta. Conquistas ganhas no modo hardcore são marcadas unicamente para que você possa mostrar aos outros o que conquistou sem recursos de assistência do emulador.</translation>
+        <translation>Desativa as trapaças, o retrocesso, os estados salvos e a câmera lenta. As conquistas do modo Hardcore recebem uma marca especial para mostrar o que você conseguiu sem a ajuda do emulador.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="271"/>
@@ -2153,7 +2153,7 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="240"/>
         <source>Writing save...</source>
-        <translation>Gravando salvamento…</translation>
+        <translation>Gravando save…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="242"/>
@@ -2609,7 +2609,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="118"/>
         <source>Enable Save States</source>
-        <translation>Habilitar Save States</translation>
+        <translation>Ativar estados salvos</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="119"/>
@@ -2723,7 +2723,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="180"/>
         <source>Enables save states, allowing you to save and load your game progress at any point. This is useful for preserving your progress or quickly retrying difficult sections.</source>
-        <translation>Habilita save states, permitindo salvar e carregar seu progresso no jogo a qualquer momento. Isso é útil para preservar seu progresso ou tentar rapidamente seções difíceis novamente.</translation>
+        <translation>Permite salvar e carregar o estado do jogo a qualquer momento. Assim, você pode retomar a partida de onde parou ou tentar de novo uma parte difícil.</translation>
     </message>
     <message>
         <source>When enabled, the emulation control bar remains visible at all times during gameplay. When disabled, the controls will automatically hide after a few seconds of inactivity.</source>
@@ -3316,7 +3316,7 @@ O modo Hardcore está ativo - trapaças, rewind e câmera lenta estão desativad
         <source>
 Hardcore mode is active - cheats, rewind, save states and slow motion are disabled.</source>
         <translation>
-Modo hardcore está ativo - trapaças, retroceder, save states e câmera lenta estão desabilitados.</translation>
+O modo Hardcore está ativo. As trapaças, o retrocesso, os estados salvos e a câmera lenta estão desativados.</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="373"/>
@@ -8679,12 +8679,12 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
         <source>Backing up save</source>
-        <translation>Copiando salvamento</translation>
+        <translation>Copiando save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
         <source>Loading save</source>
-        <translation>Lendo salvamento</translation>
+        <translation>Carregando save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="128"/>
@@ -8694,12 +8694,12 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
         <source>Uploading save</source>
-        <translation>Enviando salvamento</translation>
+        <translation>Restaurando save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
         <source>Writing save</source>
-        <translation>Gravando salvamento</translation>
+        <translation>Gravando save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="133"/>

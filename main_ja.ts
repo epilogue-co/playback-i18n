@@ -659,7 +659,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="298"/>
         <source>Save data integrity check failed!</source>
-        <translation>保存データの整合性チェックに失敗しました！</translation>
+        <translation>セーブデータの整合性チェックに失敗しました！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="299"/>
@@ -775,7 +775,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="416"/>
         <source>Save Data Integrity Check Failed!</source>
-        <translation>保存データの整合性チェックに失敗しました！</translation>
+        <translation>セーブデータの整合性チェックに失敗しました！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="417"/>
@@ -862,7 +862,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="409"/>
         <source>Save Data Integrity Check Failed!</source>
-        <translation>保存データの整合性チェックに失敗しました！</translation>
+        <translation>セーブデータの整合性チェックに失敗しました！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="410"/>
@@ -1231,12 +1231,12 @@ OpenGL詳細:
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
         <source>Failed to load game! Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation>ゲームの読み込みに失敗しました！起動できません。カートリッジが汚れていないか確認してください。</translation>
+        <translation>ゲームを起動できませんでした。カートリッジの端子が汚れていないか確認してください。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>セーブデータの読み込みに失敗しました！Coreがセーブデータを読み込めませんでした。</translation>
+        <translation>Coreがセーブデータを読み込めませんでした。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>

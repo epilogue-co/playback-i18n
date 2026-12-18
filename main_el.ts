@@ -1147,7 +1147,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
         <source>Failed to load game! Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation>Αποτυχία φόρτωσης παιχνιδιού! Δεν ήταν δυνατή η εκκίνηση του παιχνιδιού. Παρακαλούμε βεβαιωθείτε ότι η κασέτα είναι καθαρή.</translation>
+        <translation>Δεν ήταν δυνατή η εκκίνηση του παιχνιδιού. Ελέγξτε αν οι επαφές της κασέτας είναι καθαρές.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
@@ -1209,7 +1209,7 @@ Renderer: %3
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
         <source>State Saved</source>
-        <translation>Το save state αποθηκεύτηκε</translation>
+        <translation>Η κατάσταση αποθηκεύτηκε</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
@@ -1221,12 +1221,12 @@ Renderer: %3
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
         <source>State Loaded</source>
-        <translation>Το save state φορτώθηκε</translation>
+        <translation>Η κατάσταση φορτώθηκε</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="387"/>
         <source>State Deleted</source>
-        <translation>Το save state διαγράφηκε</translation>
+        <translation>Η κατάσταση διαγράφηκε</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
@@ -2049,7 +2049,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="240"/>
         <source>Writing save...</source>
-        <translation>Εγγραφή αποθήκευσης…</translation>
+        <translation>Εγγραφή save…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="242"/>
@@ -2485,7 +2485,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="118"/>
         <source>Enable Save States</source>
-        <translation>Ενεργοποίηση Save States</translation>
+        <translation>Ενεργοποίηση αποθήκευσης κατάστασης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="119"/>
@@ -2599,7 +2599,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="180"/>
         <source>Enables save states, allowing you to save and load your game progress at any point. This is useful for preserving your progress or quickly retrying difficult sections.</source>
-        <translation>Ενεργοποιεί τα save states, επιτρέποντάς σας να αποθηκεύετε και να φορτώνετε την πρόοδό σας σε οποιοδήποτε σημείο του παιχνιδιού. Χρήσιμο για να διατηρείτε την πρόοδό σας ή να δοκιμάζετε ξανά δύσκολα σημεία.</translation>
+        <translation>Μπορείτε να αποθηκεύσετε και να φορτώσετε την κατάσταση του παιχνιδιού ανά πάσα στιγμή. Έτσι μπορείτε να συνεχίσετε από εκεί που σταματήσατε ή να ξαναδοκιμάσετε ένα δύσκολο σημείο.</translation>
     </message>
     <message>
         <source>When enabled, the emulation control bar remains visible at all times during gameplay. When disabled, the controls will automatically hide after a few seconds of inactivity.</source>
@@ -8355,12 +8355,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
         <source>Backing up save</source>
-        <translation>Αντιγραφή προόδου</translation>
+        <translation>Αντιγραφή save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
         <source>Loading save</source>
-        <translation>Φόρτωση προόδου</translation>
+        <translation>Φόρτωση save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="128"/>
@@ -8370,12 +8370,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
         <source>Uploading save</source>
-        <translation>Μεταφορά προόδου</translation>
+        <translation>Επαναφορά save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
         <source>Writing save</source>
-        <translation>Εγγραφή προόδου</translation>
+        <translation>Εγγραφή save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="133"/>

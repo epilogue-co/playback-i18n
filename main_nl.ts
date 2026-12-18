@@ -1231,7 +1231,7 @@ Zorg ervoor dat uw grafische stuurprogramma&apos;s up-to-date zijn.</translation
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
         <source>Failed to load game! Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation>Spel laden mislukt! Kan het spel niet starten; zorg dat de cartridge schoon is.</translation>
+        <translation>Het spel kon niet starten. Controleer of de contacten van de cartridge schoon zijn.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
@@ -6801,12 +6801,12 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="57"/>
         <source>The game will start again. Progress since your last save will be lost.</source>
-        <translation>Het spel wordt opnieuw gestart. Voortgang sinds je laatste opslag gaat verloren.</translation>
+        <translation>Het spel begint opnieuw. Je verliest alle voortgang sinds je voor het laatst hebt opgeslagen.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="58"/>
         <source>Progress since your last in-game save or save state will be lost.</source>
-        <translation>De voortgang sinds je laatste opslag in het spel of je laatste savestate gaat verloren.</translation>
+        <translation>Je verliest alle voortgang sinds je voor het laatst in het spel hebt opgeslagen of een savestate hebt gemaakt.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="68"/>

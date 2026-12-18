@@ -1231,17 +1231,17 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
         <source>Failed to load game! Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation>게임을 로드하지 못했습니다! 게임을 실행할 수 없습니다. 카트리지가 깨끗한지 확인하세요.</translation>
+        <translation>게임을 시작할 수 없습니다. 카트리지 접점이 깨끗한지 확인하세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>세이브 데이터를 로드하지 못했습니다! Core가 세이브 데이터를 로드하지 못했습니다.</translation>
+        <translation>Core가 저장 데이터를 불러오지 못했습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
         <source>Save size mismatch detected. Do you want to continue loading?</source>
-        <translation>세이브 크기 불일치가 감지되었습니다. 계속 로드할까요?</translation>
+        <translation>저장 데이터의 크기가 일치하지 않습니다. 계속 불러올까요?</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="853"/>
@@ -2068,7 +2068,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="249"/>
         <source>Failed to read save data from the cartridge.</source>
-        <translation>카트리지에서 세이브 데이터를 읽지 못했습니다.</translation>
+        <translation>카트리지에서 저장 데이터를 읽지 못했습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="252"/>
@@ -2078,7 +2078,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="253"/>
         <source>Failed to write save data to the cartridge.</source>
-        <translation>카트리지에 세이브 데이터를 쓰지 못했습니다.</translation>
+        <translation>카트리지에 저장 데이터를 쓰지 못했습니다.</translation>
     </message>
 </context>
 <context>
@@ -3485,9 +3485,9 @@ Backups of the original save on the cartridge is made to the vault, however proc
 
 Would you like to proceed?
 </source>
-        <translation>에뮬레이터 Core가 보고하는 세이브 크기가 카트리지에서 감지된 값과 다릅니다.
+        <translation>Core가 보고한 저장 데이터 크기가 카트리지에서 확인한 크기와 다릅니다.
 
-카트리지의 원본 세이브는 Vault에 백업되지만, 계속 진행하면 사용할 수 없는 세이브가 생성될 수 있습니다.
+카트리지의 원본 저장 데이터는 Vault에 백업됩니다. 계속 진행하면 새로 저장한 데이터를 사용하지 못할 수 있습니다.
 
 계속 진행할까요?
 </translation>

@@ -1231,12 +1231,12 @@ OpenGL 详情:
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
         <source>Failed to load game! Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation>游戏加载失败！无法启动游戏，请确保卡带干净。</translation>
+        <translation>游戏无法启动。请检查卡带的触点是否干净。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>存档加载失败！Core 无法加载存档数据。</translation>
+        <translation>Core 无法加载存档。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>

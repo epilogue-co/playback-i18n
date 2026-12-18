@@ -1231,12 +1231,12 @@ Assicurati che i tuoi driver grafici siano aggiornati.</translation>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
         <source>Failed to load game! Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation>Caricamento del gioco non riuscito! Impossibile avviare il gioco; assicurati che la cartuccia sia pulita.</translation>
+        <translation>Impossibile avviare il gioco. Controlla che i contatti della cartuccia siano puliti.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>Caricamento dei dati di salvataggio non riuscito! Il core non è riuscito a caricare i dati di salvataggio.</translation>
+        <translation>Il core non è riuscito a caricare il salvataggio.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
