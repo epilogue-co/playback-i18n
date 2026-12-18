@@ -7389,6 +7389,7 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="121"/>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="149"/>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="178"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="535"/>
         <source>On</source>
         <translation>켜짐</translation>
     </message>
@@ -7398,6 +7399,9 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="124"/>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="153"/>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="179"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="383"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="536"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="672"/>
         <source>Off</source>
         <translation>꺼짐</translation>
     </message>
@@ -7423,7 +7427,7 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="27"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="211"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="214"/>
         <source>Video</source>
         <translation>비디오</translation>
     </message>
@@ -7434,7 +7438,7 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="30"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="220"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="223"/>
         <source>Audio</source>
         <translation>오디오</translation>
     </message>
@@ -7699,338 +7703,699 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
         <translation>느린 컴퓨터에서도 게임 속도를 유지하도록 그리는 프레임 수를 줄입니다. 0이면 모든 프레임을 그립니다. 값이 높을수록 움직임이 끊겨 보입니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="213"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="207"/>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="208"/>
+        <source>%1% (Default)</source>
+        <translation>%1%(기본값)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="216"/>
         <source>Picture shape, television effects and color.</source>
         <translation>화면 비율, TV 효과 및 색상을 설정합니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="215"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="218"/>
         <source>HD Mode 7</source>
         <translation>HD Mode 7</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="216"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="219"/>
         <source>Sharper rotating and scaling backgrounds, as seen in racing and flying games.</source>
         <translation>레이싱이나 비행 게임 등에서 회전하거나 확대·축소되는 배경을 더 선명하게 표시합니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="221"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="224"/>
         <source>How the console&apos;s sound is reproduced.</source>
         <translation>콘솔의 소리를 재현하는 방식을 설정합니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="230"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="233"/>
         <source>Aspect ratio</source>
         <translation>화면 비율</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="231"/>
-        <source>Shape of the picture. Televisions of the time stretched the console&apos;s image to 4:3; 8:7 keeps every pixel square.</source>
-        <translation>화면의 가로세로 비율입니다. 당시 TV는 콘솔 영상을 4:3으로 늘려 표시했습니다. 8:7에서는 픽셀이 정사각형으로 유지됩니다.</translation>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="235"/>
+        <source>Choose 4:3 for the shape of a traditional TV screen. Choose 1:1 to keep each pixel square.</source>
+        <translation>옛날 TV와 같은 화면 비율로 보려면 4:3을, 픽셀을 정사각형으로 표시하려면 1:1을 선택하세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="237"/>
+        <source>Auto</source>
+        <translation>자동</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="239"/>
+        <source>1:1 PAR (Pixel Perfect)</source>
+        <translation>1:1(정사각형 픽셀)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="243"/>
         <source>NTSC filter</source>
         <translation>NTSC 필터</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="238"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="244"/>
         <source>Imitates an old television connection, from sharp RGB to fuzzy RF. None shows clean pixels.</source>
-        <translation>선명한 RGB부터 흐릿한 RF까지 예전 TV 연결 방식을 재현합니다. ‘None’은 필터 없이 픽셀을 그대로 표시합니다.</translation>
+        <translation>선명한 RGB부터 흐릿한 RF까지 예전 TV의 연결 방식을 재현합니다. ‘없음’을 선택하면 필터 없이 픽셀을 그대로 표시합니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="244"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="247"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="458"/>
+        <source>None</source>
+        <translation>없음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="249"/>
+        <source>NTSC (Composite)</source>
+        <translation>NTSC(컴포지트)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="253"/>
         <source>CRT blur</source>
         <translation>CRT 흐림 효과</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="245"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="254"/>
         <source>Blends neighboring pixels the way a CRT television did, so the transparency tricks some games rely on look right.</source>
         <translation>브라운관 TV처럼 인접한 픽셀을 섞어 일부 게임의 투명 효과가 제대로 보이게 합니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="252"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="261"/>
         <source>Crop overscan</source>
         <translation>오버스캔 영역 자르기</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="253"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="262"/>
         <source>Trims the rows at the top and bottom edges of the picture, which old televisions hid.</source>
         <translation>예전 TV에서 보이지 않던 화면 위아래 가장자리의 줄을 잘라냅니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="260"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="266"/>
+        <source>0 Lines</source>
+        <translation>0줄</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="267"/>
+        <source>8 Lines</source>
+        <translation>8줄</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="268"/>
+        <source>12 Lines</source>
+        <translation>12줄</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="269"/>
+        <source>16 Lines</source>
+        <translation>16줄</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="273"/>
         <source>Brightness</source>
         <translation>밝기</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="261"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="274"/>
         <source>Overall brightness of the picture.</source>
         <translation>화면 전체의 밝기입니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="266"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="280"/>
         <source>Saturation</source>
         <translation>채도</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="267"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="281"/>
         <source>How vivid the colors are.</source>
         <translation>색상의 선명한 정도입니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="272"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="287"/>
         <source>Gamma</source>
         <translation>감마</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="273"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="288"/>
         <source>Brightness of the mid-tones. Adjust it to imitate the darker picture of a CRT television.</source>
         <translation>중간 톤의 밝기입니다. 브라운관 TV의 어두운 화면을 재현하려면 이 값을 조절하세요.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="280"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="296"/>
         <source>Deinterlace</source>
         <translation>디인터레이싱</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="281"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="297"/>
         <source>Steadies the few games that use the console&apos;s high-resolution interlaced mode, which otherwise flickers.</source>
         <translation>콘솔의 고해상도 인터레이스 모드를 사용하는 일부 게임에서 화면 깜박임을 줄입니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="288"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="300"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="310"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="304"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="316"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="326"/>
         <source>Needs Fast video emulation.</source>
         <translation>‘고속 비디오 에뮬레이션’을 켜야 합니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="292"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="308"/>
         <source>Remove sprite limit</source>
         <translation>스프라이트 제한 해제</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="293"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="309"/>
         <source>Lifts the console&apos;s cap on sprites per line, which removes flicker in busy scenes. A few games rely on the limit.</source>
         <translation>한 줄에 표시할 수 있는 스프라이트 수의 제한을 없애 복잡한 장면에서 깜박임을 줄입니다. 일부 게임은 이 제한이 있어야 정상적으로 작동합니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="304"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="320"/>
         <source>Resolution scale</source>
         <translation>해상도 배율</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="305"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="321"/>
         <source>Renders Mode 7 scenes, such as racing tracks and world maps, at a higher resolution. 1x is the original.</source>
         <translation>레이싱 트랙이나 월드맵 같은 Mode 7 장면을 더 높은 해상도로 그립니다. 1배가 원래 해상도입니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="314"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="330"/>
         <source>Perspective correction</source>
         <translation>원근 보정</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="315"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="331"/>
         <source>Corrects the slight distortion Mode 7 scenes show at higher resolutions.</source>
         <translation>Mode 7 장면을 높은 해상도로 표시할 때 나타나는 미세한 왜곡을 바로잡습니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="321"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="333"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="345"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="337"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="350"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="363"/>
         <source>Needs a resolution scale above 1x.</source>
         <translation>해상도 배율이 1배보다 높아야 합니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="325"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="341"/>
         <source>Supersampling</source>
         <translation>슈퍼샘플링</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="326"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="343"/>
         <source>Smooths shimmering in Mode 7 scenes by rendering them larger and scaling down. Demanding on the computer.</source>
         <translation>Mode 7 장면을 크게 그린 뒤 축소해 반짝임을 줄입니다. 컴퓨터의 처리 부담이 큽니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="337"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="354"/>
         <source>Keep mosaic effect</source>
         <translation>모자이크 효과 유지</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="339"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="356"/>
         <source>Keeps the pixelated mosaic transitions in HD Mode 7 scenes as the games intended.</source>
         <translation>HD Mode 7 장면에서도 원래 게임의 픽셀 모자이크 전환 효과를 유지합니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="349"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="367"/>
         <source>Sharper audio (cubic interpolation)</source>
         <translation>선명한 오디오(3차 보간)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="351"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="369"/>
         <source>Brighter, clearer sound than the original hardware produced. Off is authentic.</source>
         <translation>실제 하드웨어보다 밝고 선명한 소리를 냅니다. 원래 소리를 들으려면 끄세요.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="358"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="376"/>
         <source>Run-ahead</source>
         <translation>선행 실행(Run-Ahead)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="360"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="378"/>
         <source>Reduces input lag by running the game ahead and showing a later frame. Each frame costs more CPU, and too many makes the picture jump.</source>
         <translation>게임을 미리 실행하고 이후 프레임을 표시해 입력 지연을 줄입니다. 프레임을 늘릴수록 CPU 부하가 커지며 너무 많으면 화면이 튑니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="368"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="384"/>
+        <source>1 frame</source>
+        <translation>1프레임</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="385"/>
+        <source>2 frames</source>
+        <translation>2프레임</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="386"/>
+        <source>3 frames</source>
+        <translation>3프레임</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="387"/>
+        <source>4 frames</source>
+        <translation>4프레임</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="391"/>
         <source>Fast video emulation</source>
         <translation>고속 비디오 에뮬레이션</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="370"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="393"/>
         <source>Draws the picture a line at a time instead of dot by dot. Much faster, and required for HD Mode 7; a handful of games need it off.</source>
         <translation>화면을 점 단위 대신 한 줄씩 그립니다. 훨씬 빠르며 HD Mode 7에 필요합니다. 일부 게임에서는 꺼야 합니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="378"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="401"/>
         <source>Fast audio emulation</source>
         <translation>고속 오디오 에뮬레이션</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="380"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="403"/>
         <source>Uses a quicker emulation of the sound chip. Inaudible in almost every game.</source>
         <translation>사운드 칩을 더 빠르게 에뮬레이션합니다. 거의 모든 게임에서 소리 차이를 느끼기 어렵습니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="388"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="411"/>
         <source>Fast coprocessor emulation</source>
         <translation>고속 보조 프로세서 에뮬레이션</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="390"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="413"/>
         <source>Synchronizes cartridge chips such as SuperFX less strictly. Faster, and rarely affects a game.</source>
         <translation>SuperFX 같은 카트리지 칩의 동기화 정밀도를 조금 낮춥니다. 속도가 빨라지고 게임에는 거의 영향을 주지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="398"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="421"/>
         <source>High-level coprocessor emulation (HLE)</source>
         <translation>보조 프로세서 고수준 에뮬레이션(HLE)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="399"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="422"/>
         <source>Emulates cartridge chips such as the DSP-1 by imitating them instead of running their firmware, so no firmware files are needed.</source>
         <translation>DSP-1 같은 카트리지 칩의 동작을 펌웨어 실행 없이 재현하므로 펌웨어 파일이 필요하지 않습니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="407"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="430"/>
         <source>CPU fast math</source>
         <translation>CPU 고속 연산</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="409"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="432"/>
         <source>Returns multiplication and division results instantly instead of after the real delay. Slightly faster; can break games that depend on the timing.</source>
         <translation>실제 하드웨어의 지연 없이 곱셈과 나눗셈 결과를 즉시 반환합니다. 조금 더 빠르지만 처리 시점에 민감한 게임에 문제가 생길 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="417"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
         <source>Game hotfixes</source>
         <translation>게임 오류 수정</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="418"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
         <source>Applies fixes for games that shipped with bugs, including a few that misbehaved on real hardware.</source>
         <translation>실제 하드웨어에서도 발생하던 문제를 포함해 게임 출시 당시부터 있던 오류를 수정합니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="426"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
         <source>Power-on memory randomization</source>
         <translation>전원을 켤 때 메모리 무작위화</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="428"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="451"/>
         <source>How random memory is when the console powers on. Low matches real hardware; None helps the few games and homebrew that expect clean memory.</source>
-        <translation>콘솔을 켤 때 메모리 내용이 얼마나 무작위인지 정합니다. ‘Low’는 실제 하드웨어와 비슷합니다. ‘None’은 초기 메모리가 비어 있어야 하는 일부 게임과 홈브루에 유용합니다.</translation>
+        <translation>전원을 켤 때 메모리의 내용이 얼마나 달라질지 설정합니다. ‘낮음’이 실제 게임기와 가장 비슷합니다. ‘없음’은 항상 같은 값으로 메모리를 초기화하므로 고정된 초기값이 필요한 일부 게임과 홈브루에 적합합니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="436"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="456"/>
+        <source>Low</source>
+        <translation>낮음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="457"/>
+        <source>High</source>
+        <translation>높음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="462"/>
         <source>CPU overclock (%)</source>
         <translation>CPU 오버클럭(%)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="438"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="464"/>
         <source>Speeds up the console&apos;s processor to remove slowdown in demanding games. 100% is the original speed; higher values can break timing.</source>
         <translation>콘솔 프로세서의 속도를 높여 부하가 큰 게임의 느려짐을 줄입니다. 100%가 원래 속도입니다. 더 높이면 타이밍이 어긋날 수 있습니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="445"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="472"/>
         <source>SA-1 overclock (%)</source>
         <translation>SA-1 오버클럭(%)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="447"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="474"/>
         <source>Speeds up the SA-1 chip in cartridges that have one, such as Super Mario RPG. 100% is the original speed.</source>
         <translation>Super Mario RPG 등 SA-1 칩이 들어 있는 카트리지에서 칩의 속도를 높입니다. 100%가 원래 속도입니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="454"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="482"/>
         <source>SuperFX overclock (%)</source>
         <translation>SuperFX 오버클럭(%)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="456"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="484"/>
         <source>Speeds up the SuperFX chip for smoother 3D in games such as Star Fox. 100% is the original speed.</source>
         <translation>SuperFX 칩의 속도를 높여 Star Fox 같은 게임에서 3D 화면을 더 부드럽게 표시합니다. 100%가 원래 속도입니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="464"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="551"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="492"/>
+        <source>Allow VRAM access during rendering</source>
+        <translation>화면을 그리는 동안 VRAM 접근 허용</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
+        <source>Some older ROM hacks need this to display graphics correctly. Leave it off for normal games. It makes video emulation slower and less accurate.</source>
+        <translation>일부 오래된 개조 ROM은 이 옵션을 켜야 그래픽이 제대로 표시됩니다. 그래픽 에뮬레이션이 느려지고 정확도가 떨어지므로 일반 게임에서는 꺼 두세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
+        <source>Separate echo memory</source>
+        <translation>에코용 메모리 분리</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
+        <source>Some older Super Mario World ROM hacks need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>일부 오래된 Super Mario World 개조 ROM은 에코 효과에 별도 메모리가 필요합니다. 이 옵션을 껐을 때 게임이 비정상적으로 종료되는 경우에만 켜세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="721"/>
         <source>Accuracy</source>
         <translation>정확도 우선</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="466"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="514"/>
         <source>Emulates video, audio and cartridge chips cycle by cycle. Uses the most CPU and battery.</source>
         <translation>비디오, 오디오 및 카트리지 칩을 한 사이클씩 에뮬레이션합니다. CPU와 배터리를 가장 많이 사용합니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="475"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="558"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="523"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="619"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="730"/>
         <source>Balanced</source>
         <translation>균형</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="476"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="524"/>
         <source>Uses the fast video, audio and coprocessor emulation. Recommended.</source>
         <translation>비디오, 오디오 및 보조 프로세서에 고속 에뮬레이션을 사용합니다. 권장 설정입니다.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="533"/>
-        <source>Needs Reduce Slowdown set to Automatic.</source>
-        <translation>‘Reduce Slowdown’을 ‘Automatic’으로 설정해야 합니다.</translation>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="543"/>
+        <source>Picture</source>
+        <translation>화면</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="541"/>
-        <source>Only applies to PAL games.</source>
-        <translation>PAL 게임에만 적용됩니다.</translation>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="544"/>
+        <source>How the game looks</source>
+        <translation>게임 화면 표시 방식</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="552"/>
-        <source>Follows the console&apos;s timing in full, with the most responsive controls. Needs the fastest computer. Recommended.</source>
-        <translation>콘솔의 타이밍을 충실하게 재현해 조작에 가장 빠르게 반응합니다. 가장 높은 컴퓨터 성능이 필요합니다. 권장 설정입니다.</translation>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="547"/>
+        <source>Console</source>
+        <translation>게임기</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="560"/>
-        <source>Simplifies some of the console&apos;s timing to run faster.</source>
-        <translation>콘솔 타이밍의 일부를 단순화해 속도를 높입니다.</translation>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="548"/>
+        <source>Hardware and region</source>
+        <translation>하드웨어 및 지역</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="556"/>
+        <source>Resolution</source>
+        <translation>해상도</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="558"/>
+        <source>Renders the game at a higher resolution for a sharper picture. Higher resolutions need a faster GPU.</source>
+        <translation>해상도를 높이면 화면이 더 선명해집니다. 해상도가 높을수록 더 빠른 GPU가 필요합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="561"/>
+        <source>Original (240p)</source>
+        <translation>원본(240p)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="562"/>
+        <source>Sharper (480p)</source>
+        <translation>선명하게(480p)</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="564"/>
+        <source>Sharpest (960p)</source>
+        <translation>가장 선명하게(960p)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="568"/>
+        <source>Pixel Sharpness</source>
+        <translation>픽셀 선명도</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="569"/>
+        <source>Turn this on for crisp pixels. Leave it off for the softer picture of an original N64 on a TV.</source>
+        <translation>픽셀을 또렷하게 보려면 켜세요. 끄면 N64를 TV에 연결했을 때처럼 화면이 부드러워집니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="573"/>
+        <source>Soft (original)</source>
+        <translation>부드럽게(원본)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="574"/>
+        <source>Sharp</source>
+        <translation>선명하게</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="578"/>
+        <source>Color Smoothing</source>
+        <translation>색상 부드럽게 처리</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="579"/>
+        <source>Blends the speckled colors of the original console into smooth gradients.</source>
+        <translation>원래 게임기 화면의 작은 색 점들을 섞어 색이 부드럽게 이어지도록 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="585"/>
+        <source>Graphics Mode</source>
+        <translation>그래픽 모드</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="587"/>
+        <source>Steady avoids stutter. Fast runs quicker but can pause briefly the first time a new effect appears.</source>
+        <translation>‘안정’ 모드에서는 화면 끊김을 방지합니다. ‘고속’ 모드에서는 게임이 더 빠르게 실행되지만 새 효과를 처음 표시할 때 잠시 멈출 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="590"/>
+        <source>Steady</source>
+        <translation>안정</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="591"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="631"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="704"/>
+        <source>Fast</source>
+        <translation>고속</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="595"/>
+        <source>Performance Boost</source>
+        <translation>성능 향상</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="597"/>
+        <source>Runs games faster at the cost of a little input lag. Leave this off for the most responsive controls.</source>
+        <translation>게임이 더 빠르게 실행되지만 버튼을 누른 뒤 반응이 조금 늦어집니다. 빠른 입력 반응을 원하면 꺼 두세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="603"/>
+        <source>Power Saver</source>
+        <translation>절전 모드</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="604"/>
+        <source>Saves power by skipping duplicate frames. With color smoothing on, the faint grain stays still while a frame repeats.</source>
+        <translation>같은 프레임을 다시 그리지 않아 전력을 절약합니다. 색상을 부드럽게 처리할 때 같은 프레임이 반복되면 화면의 미세한 입자도 움직이지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="611"/>
+        <source>Emulation Mode</source>
+        <translation>에뮬레이션 모드</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="612"/>
+        <source>Accurate reproduces the original timing. Balanced trades a little accuracy for speed. Performance is fastest but can change how some games behave. Everyone must use the same mode for online play.</source>
+        <translation>‘정확도 우선’ 모드는 실제 게임기의 타이밍을 재현합니다. ‘균형’ 모드는 정확도를 조금 낮춰 속도를 높입니다. ‘성능 우선’ 모드가 가장 빠르지만 일부 게임의 동작이 달라질 수 있습니다. 온라인에서는 모두 같은 모드를 사용해야 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="618"/>
+        <source>Accurate</source>
+        <translation>정확도 우선</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="621"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="736"/>
         <source>Performance</source>
         <translation>성능 우선</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="565"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="625"/>
+        <source>Processor Mode</source>
+        <translation>프로세서 모드</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="627"/>
+        <source>Leave this on for faster emulation. Turn it off to try the slower compatibility mode if a game has problems.</source>
+        <translation>빠른 에뮬레이션을 위해 켜 두세요. 게임에 문제가 있다면 이 옵션을 끄고 속도가 느린 호환성 모드를 사용해 보세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="633"/>
+        <source>Compatibility</source>
+        <translation>호환성 우선</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="637"/>
+        <source>Idle Skip</source>
+        <translation>대기 루프 건너뛰기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="638"/>
+        <source>Skips empty loops while the game waits, without changing the result.</source>
+        <translation>게임이 대기하는 동안 아무 작업도 하지 않는 루프를 건너뜁니다. 결과는 달라지지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="646"/>
+        <source>Region</source>
+        <translation>지역</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="648"/>
+        <source>Uses the cartridge region automatically. If you choose a different region, some games may not start.</source>
+        <translation>카트리지의 지역을 자동으로 감지합니다. 다른 지역을 선택하면 일부 게임이 실행되지 않을 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="651"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="673"/>
+        <source>Automatic</source>
+        <translation>자동</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="655"/>
+        <source>Expansion Pak</source>
+        <translation>Expansion Pak</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="657"/>
+        <source>Adds the extra memory required by games such as Donkey Kong 64. Leave this on for most games.</source>
+        <translation>Donkey Kong 64 같은 게임에 필요한 메모리를 추가합니다. 대부분의 게임에서는 켜 두세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="664"/>
+        <source>Reduce Slowdown</source>
+        <translation>게임 속도 저하 완화</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="666"/>
+        <source>Reduces slowdown in busy scenes. Automatic adds only as much speed as each scene needs. Some games keep their own pace. Leave this off for online play.</source>
+        <translation>복잡한 장면에서 속도 저하를 줄입니다. ‘자동’ 모드는 장면마다 필요한 만큼만 속도를 높입니다. 일부 게임은 원래 속도로 실행됩니다. 온라인 플레이 시에는 꺼 두세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="674"/>
+        <source>Some (+25%)</source>
+        <translation>약하게(+25%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="675"/>
+        <source>More (+50%)</source>
+        <translation>보통(+50%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="676"/>
+        <source>Even More (+100%)</source>
+        <translation>강하게(+100%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="677"/>
+        <source>Maximum (+300%)</source>
+        <translation>최대(+300%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="681"/>
+        <source>Overclock Ceiling</source>
+        <translation>오버클럭 상한</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="682"/>
+        <source>Limits Automatic to the speed this device can sustain. With No Limit, only the game determines how far to overclock.</source>
+        <translation>‘자동’ 모드의 속도를 이 기기에서 유지할 수 있는 수준으로 제한합니다. ‘제한 없음’을 선택하면 게임에 필요한 만큼 클럭을 높입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="686"/>
+        <source>This Device</source>
+        <translation>이 기기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="687"/>
+        <source>No Limit</source>
+        <translation>제한 없음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="690"/>
+        <source>Needs Reduce Slowdown set to Automatic.</source>
+        <translation>‘게임 속도 저하 완화’ 설정에서 ‘자동’을 선택해야 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="695"/>
+        <source>PAL Bus Phase</source>
+        <translation>PAL 버스 위상</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="697"/>
+        <source>PAL consoles start with one of two timings between the CPU and the RCP. Fast shortens RCP register reads by about one RCP cycle. This has no effect on NTSC games.</source>
+        <translation>PAL 게임기는 켜질 때 CPU와 RCP의 클럭이 두 가지 방식 중 하나로 맞춰집니다. ‘고속’으로 설정하면 RCP 레지스터를 읽는 시간이 RCP 한 주기 정도 줄어듭니다. NTSC 게임에는 영향을 주지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="703"/>
+        <source>Slow</source>
+        <translation>저속</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="707"/>
+        <source>Only applies to PAL games.</source>
+        <translation>PAL 게임에만 적용됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="711"/>
+        <source>Homebrew Mode</source>
+        <translation>홈브루 모드</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="712"/>
+        <source>Lets you run homebrew games. Leave this off for retail cartridges.</source>
+        <translation>홈브루 게임을 실행할 수 있습니다. 시판 카트리지에서는 꺼 두세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="723"/>
+        <source>Follows the console&apos;s timing in full, with the most responsive controls. Needs the fastest computer. Recommended.</source>
+        <translation>콘솔의 타이밍을 충실하게 재현해 조작에 가장 빠르게 반응합니다. 가장 높은 컴퓨터 성능이 필요합니다. 권장 설정입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="732"/>
+        <source>Simplifies some of the console&apos;s timing to run faster.</source>
+        <translation>콘솔 타이밍의 일부를 단순화해 속도를 높입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="738"/>
         <source>The fastest: simplifies the timing much more and adds a little button delay. A few games may act a little differently.</source>
         <translation>가장 빠른 설정입니다. 타이밍을 훨씬 더 단순화하며 버튼 입력이 약간 지연됩니다. 일부 게임은 동작이 조금 달라질 수 있습니다.</translation>
     </message>

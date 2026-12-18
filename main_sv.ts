@@ -7046,6 +7046,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="121"/>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="149"/>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="178"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="535"/>
         <source>On</source>
         <translation>På</translation>
     </message>
@@ -7055,6 +7056,9 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="124"/>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="153"/>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="179"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="383"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="536"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="672"/>
         <source>Off</source>
         <translation>Av</translation>
     </message>
@@ -7080,7 +7084,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="27"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="211"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="214"/>
         <source>Video</source>
         <translation>Bild</translation>
     </message>
@@ -7091,7 +7095,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="30"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="220"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="223"/>
         <source>Audio</source>
         <translation>Ljud</translation>
     </message>
@@ -7356,338 +7360,699 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
         <translation>Ritar färre bildrutor så att spelet håller full hastighet på en långsam dator. 0 visar alla bildrutor. Högre värden ger en hackigare bild.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="213"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="207"/>
+        <source>%1%</source>
+        <translation>%1 %</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="208"/>
+        <source>%1% (Default)</source>
+        <translation>%1 % (standard)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="216"/>
         <source>Picture shape, television effects and color.</source>
         <translation>Bildformat, tv-effekter och färg.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="215"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="218"/>
         <source>HD Mode 7</source>
         <translation>HD Mode 7</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="216"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="219"/>
         <source>Sharper rotating and scaling backgrounds, as seen in racing and flying games.</source>
         <translation>Skarpare bakgrunder som roteras och skalas, till exempel i bil- och flygspel.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="221"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="224"/>
         <source>How the console&apos;s sound is reproduced.</source>
         <translation>Hur konsolens ljud återges.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="230"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="233"/>
         <source>Aspect ratio</source>
         <translation>Bildförhållande</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="231"/>
-        <source>Shape of the picture. Televisions of the time stretched the console&apos;s image to 4:3; 8:7 keeps every pixel square.</source>
-        <translation>Bildens form. Dåtidens tv-apparater sträckte ut konsolens bild till 4:3. Med 8:7 förblir pixlarna kvadratiska.</translation>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="235"/>
+        <source>Choose 4:3 for the shape of a traditional TV screen. Choose 1:1 to keep each pixel square.</source>
+        <translation>Välj 4:3 för samma bildformat som på en äldre tv eller 1:1 för kvadratiska pixlar.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="237"/>
+        <source>Auto</source>
+        <translation>Automatiskt</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="239"/>
+        <source>1:1 PAR (Pixel Perfect)</source>
+        <translation>1:1 (kvadratiska pixlar)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="243"/>
         <source>NTSC filter</source>
         <translation>NTSC-filter</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="238"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="244"/>
         <source>Imitates an old television connection, from sharp RGB to fuzzy RF. None shows clean pixels.</source>
-        <translation>Efterliknar en äldre tv-anslutning, från skarp RGB till suddig RF. ”None” visar pixlarna utan filter.</translation>
+        <translation>Efterliknar en äldre tv-anslutning, från skarp RGB till suddig RF. ”Av” visar pixlarna utan filter.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="244"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="247"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="458"/>
+        <source>None</source>
+        <translation>Av</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="249"/>
+        <source>NTSC (Composite)</source>
+        <translation>NTSC (komposit)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="253"/>
         <source>CRT blur</source>
         <translation>CRT-oskärpa</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="245"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="254"/>
         <source>Blends neighboring pixels the way a CRT television did, so the transparency tricks some games rely on look right.</source>
         <translation>Blandar intilliggande pixlar som en bildrörs-tv så att genomskinlighetseffekter i vissa spel ser rätt ut.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="252"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="261"/>
         <source>Crop overscan</source>
         <translation>Beskär överskanning</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="253"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="262"/>
         <source>Trims the rows at the top and bottom edges of the picture, which old televisions hid.</source>
         <translation>Tar bort raderna längst upp och längst ned i bilden som äldre tv-apparater dolde.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="260"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="266"/>
+        <source>0 Lines</source>
+        <translation>0 linjer</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="267"/>
+        <source>8 Lines</source>
+        <translation>8 linjer</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="268"/>
+        <source>12 Lines</source>
+        <translation>12 linjer</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="269"/>
+        <source>16 Lines</source>
+        <translation>16 linjer</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="273"/>
         <source>Brightness</source>
         <translation>Ljusstyrka</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="261"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="274"/>
         <source>Overall brightness of the picture.</source>
         <translation>Bildens totala ljusstyrka.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="266"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="280"/>
         <source>Saturation</source>
         <translation>Mättnad</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="267"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="281"/>
         <source>How vivid the colors are.</source>
         <translation>Hur intensiva färgerna är.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="272"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="287"/>
         <source>Gamma</source>
         <translation>Gamma</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="273"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="288"/>
         <source>Brightness of the mid-tones. Adjust it to imitate the darker picture of a CRT television.</source>
         <translation>Mellantonsljusstyrka. Justera den för att efterlikna den mörkare bilden på en bildrörs-tv.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="280"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="296"/>
         <source>Deinterlace</source>
         <translation>Avflätning</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="281"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="297"/>
         <source>Steadies the few games that use the console&apos;s high-resolution interlaced mode, which otherwise flickers.</source>
         <translation>Stabiliserar bilden i de få spel som använder konsolens högupplösta läge med sammanflätad bild, som annars flimrar.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="288"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="300"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="310"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="304"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="316"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="326"/>
         <source>Needs Fast video emulation.</source>
         <translation>Kräver ”Snabb videoemulering”.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="292"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="308"/>
         <source>Remove sprite limit</source>
         <translation>Ta bort spritegränsen</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="293"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="309"/>
         <source>Lifts the console&apos;s cap on sprites per line, which removes flicker in busy scenes. A few games rely on the limit.</source>
         <translation>Tar bort konsolens gräns för antal sprites per rad för att minska flimmer i intensiva scener. Några spel behöver gränsen.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="304"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="320"/>
         <source>Resolution scale</source>
         <translation>Upplösningsskala</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="305"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="321"/>
         <source>Renders Mode 7 scenes, such as racing tracks and world maps, at a higher resolution. 1x is the original.</source>
         <translation>Visar Mode 7-scener som tävlingsbanor och världskartor i högre upplösning. 1× är originalupplösningen.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="314"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="330"/>
         <source>Perspective correction</source>
         <translation>Perspektivkorrigering</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="315"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="331"/>
         <source>Corrects the slight distortion Mode 7 scenes show at higher resolutions.</source>
         <translation>Korrigerar den lätta förvrängningen i Mode 7-scener vid högre upplösning.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="321"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="333"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="345"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="337"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="350"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="363"/>
         <source>Needs a resolution scale above 1x.</source>
         <translation>Kräver en upplösningsskala över 1×.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="325"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="341"/>
         <source>Supersampling</source>
         <translation>Supersampling</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="326"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="343"/>
         <source>Smooths shimmering in Mode 7 scenes by rendering them larger and scaling down. Demanding on the computer.</source>
         <translation>Minskar flimret i Mode 7-scener genom att rendera bilden i högre upplösning och sedan skala ned den. Kräver mycket av datorn.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="337"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="354"/>
         <source>Keep mosaic effect</source>
         <translation>Behåll mosaikeffekten</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="339"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="356"/>
         <source>Keeps the pixelated mosaic transitions in HD Mode 7 scenes as the games intended.</source>
         <translation>Behåller spelens pixliga mosaikövergångar i HD Mode 7-scener.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="349"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="367"/>
         <source>Sharper audio (cubic interpolation)</source>
         <translation>Klarare ljud (kubisk interpolering)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="351"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="369"/>
         <source>Brighter, clearer sound than the original hardware produced. Off is authentic.</source>
         <translation>Ljusare och klarare ljud än på originalkonsolen. Stäng av för autentiskt ljud.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="358"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="376"/>
         <source>Run-ahead</source>
         <translation>Run-Ahead</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="360"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="378"/>
         <source>Reduces input lag by running the game ahead and showing a later frame. Each frame costs more CPU, and too many makes the picture jump.</source>
         <translation>Minskar fördröjningen genom att köra spelet i förväg och visa en senare bildruta. Varje bildruta kräver mer processorkraft och för många gör att bilden hoppar.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="368"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="384"/>
+        <source>1 frame</source>
+        <translation>1 bildruta</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="385"/>
+        <source>2 frames</source>
+        <translation>2 bildrutor</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="386"/>
+        <source>3 frames</source>
+        <translation>3 bildrutor</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="387"/>
+        <source>4 frames</source>
+        <translation>4 bildrutor</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="391"/>
         <source>Fast video emulation</source>
         <translation>Snabb videoemulering</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="370"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="393"/>
         <source>Draws the picture a line at a time instead of dot by dot. Much faster, and required for HD Mode 7; a handful of games need it off.</source>
         <translation>Ritar bilden rad för rad i stället för punkt för punkt. Mycket snabbare och krävs för HD Mode 7. Några spel behöver att funktionen är avstängd.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="378"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="401"/>
         <source>Fast audio emulation</source>
         <translation>Snabb ljudemulering</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="380"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="403"/>
         <source>Uses a quicker emulation of the sound chip. Inaudible in almost every game.</source>
         <translation>Använder en snabbare emulering av ljudkretsen. Skillnaden är ohörbar i nästan alla spel.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="388"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="411"/>
         <source>Fast coprocessor emulation</source>
         <translation>Snabb emulering av hjälpprocessorer</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="390"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="413"/>
         <source>Synchronizes cartridge chips such as SuperFX less strictly. Faster, and rarely affects a game.</source>
         <translation>Synkroniserar kretsar i kassetten som SuperFX mindre strikt. Det går snabbare och påverkar sällan spelet.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="398"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="421"/>
         <source>High-level coprocessor emulation (HLE)</source>
         <translation>Högnivåemulering av hjälpprocessorer (HLE)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="399"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="422"/>
         <source>Emulates cartridge chips such as the DSP-1 by imitating them instead of running their firmware, so no firmware files are needed.</source>
         <translation>Efterliknar kretsar på kassetten, som DSP-1, utan att köra deras firmware. Inga firmwarefiler behövs.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="407"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="430"/>
         <source>CPU fast math</source>
         <translation>Snabb CPU-matematik</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="409"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="432"/>
         <source>Returns multiplication and division results instantly instead of after the real delay. Slightly faster; can break games that depend on the timing.</source>
         <translation>Ger resultatet av multiplikation och division direkt utan den verkliga fördröjningen. Något snabbare, men kan störa spel som är beroende av exakt timing.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="417"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
         <source>Game hotfixes</source>
         <translation>Spelkorrigeringar</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="418"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
         <source>Applies fixes for games that shipped with bugs, including a few that misbehaved on real hardware.</source>
         <translation>Rättar fel som fanns när spelen släpptes, även i några spel som fungerade fel på originalkonsolen.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="426"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
         <source>Power-on memory randomization</source>
-        <translation>Slumpmässigt minnesinnehåll vid start</translation>
+        <translation>Slumpnivå för minnet vid start</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="428"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="451"/>
         <source>How random memory is when the console powers on. Low matches real hardware; None helps the few games and homebrew that expect clean memory.</source>
-        <translation>Hur slumpmässigt minnets innehåll är vid start. ”Low” motsvarar originalkonsolen. ”None” hjälper de få spel och homebrew-program som förväntar sig tomt minne.</translation>
+        <translation>Styr hur mycket minnets innehåll varierar vid start. ”Låg” ligger närmast originalkonsolen. Med ”Av” får minnet alltid samma startvärden, vilket vissa spel och homebrewprogram behöver.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="436"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="456"/>
+        <source>Low</source>
+        <translation>Låg</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="457"/>
+        <source>High</source>
+        <translation>Hög</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="462"/>
         <source>CPU overclock (%)</source>
         <translation>Överklockning av CPU (%)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="438"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="464"/>
         <source>Speeds up the console&apos;s processor to remove slowdown in demanding games. 100% is the original speed; higher values can break timing.</source>
         <translation>Gör konsolens processor snabbare för att minska avmattningar i krävande spel. 100 % är originalhastigheten. Högre värden kan störa timingen.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="445"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="472"/>
         <source>SA-1 overclock (%)</source>
         <translation>Överklockning av SA-1 (%)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="447"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="474"/>
         <source>Speeds up the SA-1 chip in cartridges that have one, such as Super Mario RPG. 100% is the original speed.</source>
         <translation>Ökar hastigheten på SA-1-kretsen i kassetter som har en, till exempel Super Mario RPG. 100 % är originalhastigheten.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="454"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="482"/>
         <source>SuperFX overclock (%)</source>
         <translation>Överklockning av SuperFX (%)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="456"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="484"/>
         <source>Speeds up the SuperFX chip for smoother 3D in games such as Star Fox. 100% is the original speed.</source>
         <translation>Ökar hastigheten på SuperFX-kretsen för mjukare 3D i spel som Star Fox. 100 % är originalhastigheten.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="464"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="551"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="492"/>
+        <source>Allow VRAM access during rendering</source>
+        <translation>Tillåt åtkomst till VRAM under rendering</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
+        <source>Some older ROM hacks need this to display graphics correctly. Leave it off for normal games. It makes video emulation slower and less accurate.</source>
+        <translation>Vissa äldre ROM-hack behöver den här inställningen för att grafiken ska visas rätt. Låt den vara avstängd för vanliga spel. Den gör grafikemuleringen långsammare och mindre exakt.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
+        <source>Separate echo memory</source>
+        <translation>Separat minne för eko</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
+        <source>Some older Super Mario World ROM hacks need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>Vissa äldre ROM-hack av Super Mario World behöver separat minne för ekoeffekten. Slå bara på det här om spelet annars kraschar.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="721"/>
         <source>Accuracy</source>
         <translation>Noggrannhet</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="466"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="514"/>
         <source>Emulates video, audio and cartridge chips cycle by cycle. Uses the most CPU and battery.</source>
         <translation>Emulerar bild, ljud och kassettkretsar cykel för cykel. Kräver mest processorkraft och batteri.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="475"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="558"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="523"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="619"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="730"/>
         <source>Balanced</source>
         <translation>Balanserad</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="476"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="524"/>
         <source>Uses the fast video, audio and coprocessor emulation. Recommended.</source>
         <translation>Använder snabb emulering av bild, ljud och hjälpprocessorer. Rekommenderas.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="533"/>
-        <source>Needs Reduce Slowdown set to Automatic.</source>
-        <translation>Kräver att ”Reduce Slowdown” är inställt på ”Automatic”.</translation>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="543"/>
+        <source>Picture</source>
+        <translation>Bild</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="541"/>
-        <source>Only applies to PAL games.</source>
-        <translation>Gäller bara PAL-spel.</translation>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="544"/>
+        <source>How the game looks</source>
+        <translation>Så ser spelet ut</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="552"/>
-        <source>Follows the console&apos;s timing in full, with the most responsive controls. Needs the fastest computer. Recommended.</source>
-        <translation>Följer konsolens timing exakt och ger snabbast respons på knapptryckningar. Kräver den snabbaste datorn. Rekommenderas.</translation>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="547"/>
+        <source>Console</source>
+        <translation>Konsol</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="560"/>
-        <source>Simplifies some of the console&apos;s timing to run faster.</source>
-        <translation>Förenklar delar av konsolens timing för högre hastighet.</translation>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="548"/>
+        <source>Hardware and region</source>
+        <translation>Hårdvara och region</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="556"/>
+        <source>Resolution</source>
+        <translation>Upplösning</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="558"/>
+        <source>Renders the game at a higher resolution for a sharper picture. Higher resolutions need a faster GPU.</source>
+        <translation>Högre upplösning ger en skarpare bild men kräver en snabbare grafikprocessor (GPU).</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="561"/>
+        <source>Original (240p)</source>
+        <translation>Original (240p)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="562"/>
+        <source>Sharper (480p)</source>
+        <translation>Skarpare (480p)</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="564"/>
+        <source>Sharpest (960p)</source>
+        <translation>Skarpast (960p)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="568"/>
+        <source>Pixel Sharpness</source>
+        <translation>Pixelskärpa</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="569"/>
+        <source>Turn this on for crisp pixels. Leave it off for the softer picture of an original N64 on a TV.</source>
+        <translation>Slå på för att få skarpa pixlar. Låt inställningen vara avstängd om du föredrar den mjukare bilden från en N64 ansluten till en tv.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="573"/>
+        <source>Soft (original)</source>
+        <translation>Mjuk (original)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="574"/>
+        <source>Sharp</source>
+        <translation>Skarp</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="578"/>
+        <source>Color Smoothing</source>
+        <translation>Färgutjämning</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="579"/>
+        <source>Blends the speckled colors of the original console into smooth gradients.</source>
+        <translation>Blandar färgprickarna från originalkonsolen så att övergångarna mellan färgerna blir mjukare.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="585"/>
+        <source>Graphics Mode</source>
+        <translation>Grafikläge</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="587"/>
+        <source>Steady avoids stutter. Fast runs quicker but can pause briefly the first time a new effect appears.</source>
+        <translation>Med ”Stabilt” slipper du hack i bilden. Med ”Snabbt” går spelet snabbare men kan stanna till första gången en ny effekt visas.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="590"/>
+        <source>Steady</source>
+        <translation>Stabilt</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="591"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="631"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="704"/>
+        <source>Fast</source>
+        <translation>Snabbt</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="595"/>
+        <source>Performance Boost</source>
+        <translation>Högre prestanda</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="597"/>
+        <source>Runs games faster at the cost of a little input lag. Leave this off for the most responsive controls.</source>
+        <translation>Spelet går snabbare men reagerar lite senare på knapptryckningar. Låt inställningen vara avstängd för snabbast möjliga respons.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="603"/>
+        <source>Power Saver</source>
+        <translation>Energisparläge</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="604"/>
+        <source>Saves power by skipping duplicate frames. With color smoothing on, the faint grain stays still while a frame repeats.</source>
+        <translation>Sparar ström genom att inte rita om identiska bildrutor. Med färgutjämning på ligger det fina bildbruset stilla så länge samma bildruta upprepas.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="611"/>
+        <source>Emulation Mode</source>
+        <translation>Emuleringsläge</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="612"/>
+        <source>Accurate reproduces the original timing. Balanced trades a little accuracy for speed. Performance is fastest but can change how some games behave. Everyone must use the same mode for online play.</source>
+        <translation>”Exakt” återskapar konsolens timing. ”Balanserad” ger lite högre hastighet på bekostnad av precisionen. ”Prestanda” är snabbast men kan ändra hur vissa spel fungerar. När ni spelar online måste alla använda samma läge.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="618"/>
+        <source>Accurate</source>
+        <translation>Exakt</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="621"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="736"/>
         <source>Performance</source>
         <translation>Prestanda</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="565"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="625"/>
+        <source>Processor Mode</source>
+        <translation>Processorläge</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="627"/>
+        <source>Leave this on for faster emulation. Turn it off to try the slower compatibility mode if a game has problems.</source>
+        <translation>Låt inställningen vara på för snabbare emulering. Om ett spel krånglar kan du stänga av den för att prova det långsammare kompatibilitetsläget.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="633"/>
+        <source>Compatibility</source>
+        <translation>Kompatibilitet</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="637"/>
+        <source>Idle Skip</source>
+        <translation>Hoppa över vänteloopar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="638"/>
+        <source>Skips empty loops while the game waits, without changing the result.</source>
+        <translation>Hoppar över tomma loopar medan spelet väntar. Resultatet blir detsamma.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="646"/>
+        <source>Region</source>
+        <translation>Region</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="648"/>
+        <source>Uses the cartridge region automatically. If you choose a different region, some games may not start.</source>
+        <translation>Använder kassettens region automatiskt. Om du väljer en annan region kanske vissa spel inte startar.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="651"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="673"/>
+        <source>Automatic</source>
+        <translation>Automatiskt</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="655"/>
+        <source>Expansion Pak</source>
+        <translation>Expansion Pak</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="657"/>
+        <source>Adds the extra memory required by games such as Donkey Kong 64. Leave this on for most games.</source>
+        <translation>Ger extra minne som behövs i bland annat Donkey Kong 64. Låt inställningen vara på för de flesta spel.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="664"/>
+        <source>Reduce Slowdown</source>
+        <translation>Minska farttapp</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="666"/>
+        <source>Reduces slowdown in busy scenes. Automatic adds only as much speed as each scene needs. Some games keep their own pace. Leave this off for online play.</source>
+        <translation>Motverkar att spelet går långsammare i intensiva scener. ”Automatiskt” ökar hastigheten så mycket som behövs för varje scen. Vissa spel håller sitt eget tempo. Stäng av när du spelar online.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="674"/>
+        <source>Some (+25%)</source>
+        <translation>Lite (+25 %)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="675"/>
+        <source>More (+50%)</source>
+        <translation>Mer (+50 %)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="676"/>
+        <source>Even More (+100%)</source>
+        <translation>Ännu mer (+100 %)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="677"/>
+        <source>Maximum (+300%)</source>
+        <translation>Maximalt (+300 %)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="681"/>
+        <source>Overclock Ceiling</source>
+        <translation>Gräns för överklockning</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="682"/>
+        <source>Limits Automatic to the speed this device can sustain. With No Limit, only the game determines how far to overclock.</source>
+        <translation>Begränsar ”Automatiskt” till den hastighet som enheten klarar att hålla. Med ”Utan gräns” avgör bara spelet hur mycket klockfrekvensen höjs.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="686"/>
+        <source>This Device</source>
+        <translation>Den här enheten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="687"/>
+        <source>No Limit</source>
+        <translation>Utan gräns</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="690"/>
+        <source>Needs Reduce Slowdown set to Automatic.</source>
+        <translation>Kräver att ”Minska farttapp” är inställt på ”Automatiskt”.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="695"/>
+        <source>PAL Bus Phase</source>
+        <translation>Bussfas för PAL</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="697"/>
+        <source>PAL consoles start with one of two timings between the CPU and the RCP. Fast shortens RCP register reads by about one RCP cycle. This has no effect on NTSC games.</source>
+        <translation>När en PAL-konsol startar kan klockorna för CPU och RCP ligga i två olika faslägen. Med ”Snabbt” tar det ungefär en RCP-cykel mindre att läsa RCP-registren. Inställningen påverkar inte NTSC-spel.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="703"/>
+        <source>Slow</source>
+        <translation>Långsamt</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="707"/>
+        <source>Only applies to PAL games.</source>
+        <translation>Gäller bara PAL-spel.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="711"/>
+        <source>Homebrew Mode</source>
+        <translation>Homebrewläge</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="712"/>
+        <source>Lets you run homebrew games. Leave this off for retail cartridges.</source>
+        <translation>Låter dig köra homebrewspel. Låt inställningen vara avstängd för spel på vanliga butikskassetter.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="723"/>
+        <source>Follows the console&apos;s timing in full, with the most responsive controls. Needs the fastest computer. Recommended.</source>
+        <translation>Följer konsolens timing exakt och ger snabbast respons på knapptryckningar. Kräver den snabbaste datorn. Rekommenderas.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="732"/>
+        <source>Simplifies some of the console&apos;s timing to run faster.</source>
+        <translation>Förenklar delar av konsolens timing för högre hastighet.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="738"/>
         <source>The fastest: simplifies the timing much more and adds a little button delay. A few games may act a little differently.</source>
         <translation>Snabbast. Förenklar timingen betydligt mer och ger en liten fördröjning vid knapptryckningar. Några spel kan bete sig lite annorlunda.</translation>
     </message>
