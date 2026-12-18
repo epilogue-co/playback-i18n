@@ -334,12 +334,12 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="114"/>
         <source>GBA Wireless Adapter</source>
-        <translation>Adaptador sem fio do GBA</translation>
+        <translation>GBA Wireless Adapter</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="112"/>
         <source>Link Cable</source>
-        <translation>Cabo Link</translation>
+        <translation>Link Cable</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
@@ -3201,12 +3201,12 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="687"/>
         <source>Save Vault</source>
-        <translation>Vault de Salvamentos</translation>
+        <translation>Save Vault</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="688"/>
         <source>Access and manage saves created automatically in the &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</source>
-        <translation>Acesse e gerencie salvamentos criados automaticamente no &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Vault de Salvamentos&lt;/a&gt;.</translation>
+        <translation>Acesse e gerencie os salvamentos automáticos no &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="697"/>
@@ -5653,7 +5653,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1294"/>
         <source>the loaded core does not support Wireless Adapter trading</source>
-        <translation>O núcleo carregado não oferece suporte a trocas pelo adaptador sem fio</translation>
+        <translation>O núcleo carregado não oferece suporte a trocas via Wireless Adapter</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="56"/>

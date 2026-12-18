@@ -322,12 +322,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="114"/>
         <source>GBA Wireless Adapter</source>
-        <translation>Ασύρματος προσαρμογέας GBA</translation>
+        <translation>GBA Wireless Adapter</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="112"/>
         <source>Link Cable</source>
-        <translation>Καλώδιο διασύνδεσης</translation>
+        <translation>Link Cable</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
@@ -5329,7 +5329,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1294"/>
         <source>the loaded core does not support Wireless Adapter trading</source>
-        <translation>Το φορτωμένο core δεν υποστηρίζει ανταλλαγή μέσω ασύρματου προσαρμογέα</translation>
+        <translation>Το φορτωμένο core δεν υποστηρίζει ανταλλαγές μέσω Wireless Adapter</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="56"/>

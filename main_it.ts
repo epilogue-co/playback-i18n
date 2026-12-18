@@ -334,12 +334,12 @@ Non rimuovere la cartuccia mentre è in corso un&apos;operazione.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="114"/>
         <source>GBA Wireless Adapter</source>
-        <translation>Adattatore wireless GBA</translation>
+        <translation>GBA Wireless Adapter</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="112"/>
         <source>Link Cable</source>
-        <translation>Cavo Link</translation>
+        <translation>Link Cable</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
@@ -3201,12 +3201,12 @@ Assicurati che i driver grafici siano aggiornati.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="687"/>
         <source>Save Vault</source>
-        <translation>Vault dei salvataggi</translation>
+        <translation>Save Vault</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="688"/>
         <source>Access and manage saves created automatically in the &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</source>
-        <translation>Accedi e gestisci i salvataggi creati automaticamente nel &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Vault dei salvataggi&lt;/a&gt;.</translation>
+        <translation>Accedi ai salvataggi automatici in &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt; e gestiscili.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="697"/>
@@ -5653,7 +5653,7 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1294"/>
         <source>the loaded core does not support Wireless Adapter trading</source>
-        <translation>Il core caricato non supporta gli scambi tramite adattatore wireless</translation>
+        <translation>Il core caricato non supporta gli scambi tramite Wireless Adapter</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="56"/>

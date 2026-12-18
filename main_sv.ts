@@ -323,7 +323,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="112"/>
         <source>Link Cable</source>
-        <translation>Länkkabel</translation>
+        <translation>Link Cable</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
@@ -2854,12 +2854,12 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="687"/>
         <source>Save Vault</source>
-        <translation>Sparfils Vault</translation>
+        <translation>Save Vault</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="688"/>
         <source>Access and manage saves created automatically in the &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</source>
-        <translation>Kom åt och hantera sparfiler som skapats automatiskt i &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Sparfils Vault&lt;/a&gt;.</translation>
+        <translation>Visa och hantera automatiska sparfiler i &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="697"/>

@@ -339,7 +339,7 @@ Entfernen Sie das Modul nicht, während ein Vorgang ausgeführt wird.</translati
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="112"/>
         <source>Link Cable</source>
-        <translation>Link-Kabel</translation>
+        <translation>Link Cable</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
@@ -2841,8 +2841,8 @@ Möchten Sie fortfahren?
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="70"/>
         <source>Looking for your Operator device.
 Please make sure it&apos;s connected.</source>
-        <translation>Ihr GB Operator wird gesucht.
-Bitte stellen Sie sicher, dass es angeschlossen ist.</translation>
+        <translation>Dein Operator wird gesucht.
+Prüfe, ob er angeschlossen ist.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="72"/>

@@ -334,12 +334,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="114"/>
         <source>GBA Wireless Adapter</source>
-        <translation>GBAワイヤレスアダプター</translation>
+        <translation>GBA Wireless Adapter</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="112"/>
         <source>Link Cable</source>
-        <translation>通信ケーブル</translation>
+        <translation>Link Cable</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
@@ -403,22 +403,22 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="98"/>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="100"/>
         <source>Game Boy</source>
-        <translation>ゲームボーイ</translation>
+        <translation>Game Boy</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="101"/>
         <source>Game Boy Color</source>
-        <translation>ゲームボーイカラー</translation>
+        <translation>Game Boy Color</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="102"/>
         <source>Game Boy Advance</source>
-        <translation>ゲームボーイアドバンス</translation>
+        <translation>Game Boy Advance</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="103"/>
         <source>Super Nintendo</source>
-        <translation>スーパーファミコン</translation>
+        <translation>Super Nintendo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="104"/>
@@ -5652,7 +5652,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1294"/>
         <source>the loaded core does not support Wireless Adapter trading</source>
-        <translation>読み込んだコアはワイヤレスアダプターでの交換に対応していません</translation>
+        <translation>読み込んだコアは Wireless Adapter での交換に対応していません</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="56"/>
