@@ -188,7 +188,7 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
         <source>You have the option to use default or custom cheats to transform the way you experience the game. But cheats modify the game&apos;s RAM, so they can sometimes cause crashes or other forms of instability. Our cheats database draws information from multiple sources, but it is not completed with every existing cheat code. If anything is missing, please use the custom cheat code option. Disable Autosave so that the save on your cartridge is not corrupted while cheats are running.</source>
-       <translation>Sie haben die Möglichkeit, vordefinierte oder benutzerdefinierte Cheats zu verwenden, um Ihr Spielerlebnis zu verändern. Cheats verändern jedoch den RAM des Spiels und können daher manchmal Abstürze oder andere Formen von Instabilität verursachen. Unsere Cheat-Datenbank bezieht Informationen aus mehreren Quellen, enthält aber nicht jeden existierenden Cheat-Code. Falls etwas fehlt, verwenden Sie bitte diese Option für benutzerdefinierte Cheat-Codes. Deaktivieren Sie die automatische Speicherung, damit der Speicherstand auf Ihrem Modul beim Ausführen von Cheats nicht beschädigt wird.</translation>
+       <translation>Mit vorgegebenen oder eigenen Cheats kannst du das Spiel verändern. Cheats greifen in den Arbeitsspeicher des Spiels ein und können Abstürze oder andere Probleme verursachen. Unsere Datenbank vereint Codes aus mehreren Quellen. Fehlt ein Code, kannst du ihn selbst hinzufügen. Deaktiviere das automatische Speichern, damit Cheats den Spielstand auf deinem Modul nicht beschädigen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
@@ -514,7 +514,7 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsDescriptions.qml" line="6"/>
         <source>You can change the emulation core for your Operator device.</source>
-        <translation>Sie können den Emulations-Core für Ihren Operator ändern.</translation>
+        <translation>Du kannst den Emulations-Core für deinen Operator wechseln.</translation>
     </message>
 </context>
 <context>
@@ -561,7 +561,7 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>Fügen Sie eigene Cheats hinzu...</translation>
+        <translation>Eigene Cheats hinzufügen...</translation>
     </message>
     <message>
         <source>Description</source>
@@ -880,7 +880,7 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="78"/>
         <source>Choose one of the options below to set the status of your device’s LED light. Select ‘Static’ to keep the light on or ‘Dark’ to shut it off. Pulse and Strobe coming soon.</source>
-        <translation>Wählen Sie eine der folgenden Optionen, um die LED-Beleuchtung Ihres Geräts einzustellen. Wählen Sie &quot;Statisch&quot;, um das Licht einzuschalten, oder &quot;Dunkel&quot;, um es auszuschalten. &quot;Pulsierend&quot; und &quot;Stroboskop&quot; kommen bald.</translation>
+        <translation>Wähle einen LED-Effekt für dein Gerät. Bei „Statisch“ leuchtet die LED dauerhaft, bei „Dunkel“ bleibt sie aus. „Pulsierend“ und „Stroboskop“ folgen in Kürze.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="18"/>
@@ -1252,13 +1252,13 @@ OpenGL Details:
 Version: %2
 Renderer: %3
 Vendor: %4</source>
-        <translation>Ihre Grafikhardware erfüllt nicht die Mindestanforderungen:
+        <translation>Deine Grafikhardware erfüllt die Mindestanforderungen nicht.
 
 %1
-OpenGL Details:
+OpenGL-Details
 Version: %2
 Renderer: %3
-Vendor: %4</translation>
+Hersteller: %4</translation>
     </message>
 </context>
 <context>
@@ -1371,7 +1371,7 @@ Vendor: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="281"/>
         <source>A fast-forward speed higher than 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature. You will need to disable and enable it by clicking the fast-forward button.</source>
-        <translation>Eine Schnellvorlaufgeschwindigkeit von mehr als 2x kann in Verbindung mit der Funktion &quot;Automatisch auf Modul speichern&quot; zu unerwarteten Fehlern führen. Sie müssen diese Funktion deaktivieren und aktivieren, indem Sie auf die Schaltfläche &quot;Schnellvorlauf&quot; klicken.</translation>
+        <translation>Bei mehr als 2x können in Verbindung mit „Automatisch auf Modul speichern“ Fehler auftreten. Schalte den Schnellvorlauf über die Taste aus und wieder ein.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="272"/>
@@ -1446,7 +1446,7 @@ Vendor: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="293"/>
         <source>Enables high-fidelity mode, making audio and video run at rates close to what you would encounter on the original hardware. This will increase CPU usage, disable it if you notice low framerates.</source>
-        <translation>Aktiviert den High-Fidelity-Modus, sodass Audio und Video mit Raten laufen, die denen der Originalhardware nahe kommen. Dies erhöht die CPU-Auslastung. Deaktivieren Sie diese Funktion, wenn Sie niedrige Frameraten feststellen.</translation>
+        <translation>Im High-Fidelity-Modus laufen Bild und Ton mit ähnlichen Frequenzen wie auf der Originalhardware. Das belastet die CPU stärker. Schalte den Modus aus, wenn die Bildrate sinkt.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="313"/>
@@ -1481,12 +1481,12 @@ Vendor: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="298"/>
         <source>With this setting Enabled, the in-app emulator will match the state of your cartridge’s battery (dry/not dry). Leave the option Disabled if your cartridge battery is dry, but you still want the emulated game to offer in-game time-based events.</source>
-        <translation>Wenn diese Einstellung aktiviert ist, passt sich der In-App Emulator dem Zustand der internen Batterie Ihres Moduls an (leer / voll). Lassen Sie die Option deaktiviert, wenn Ihre Modul-Batterie leer ist, Sie aber dennoch möchten, dass das emulierte Spiel zeitbasierte Ereignisse im Spiel bietet.</translation>
+        <translation>Der Emulator übernimmt den Batteriestatus deines Moduls. Lass diese Option ausgeschaltet, wenn die Batterie leer ist und zeitabhängige Ereignisse im Spiel weiterhin funktionieren sollen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="303"/>
         <source>Enable rumble support for games that support it, for more compatibility make sure you also enable Game Boy Player Rumble.</source>
-        <translation>Aktiviert die Vibrations-Unterstützung für Spiele, die dies unterstützen. Um die Kompatibilität zu erhöhen, stellen Sie sicher, dass Game Boy Player Rumble aktiviert ist.</translation>
+        <translation>Aktiviert die Vibration in Spielen, die sie unterstützen. Schalte für eine bessere Kompatibilität auch die Vibration für den Game Boy Player ein.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="275"/>
@@ -1501,7 +1501,7 @@ Vendor: %4</translation>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="31"/>
         <source>Controls fast-forward and rewind speed. Speeds above 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature; toggle fast-forward off and on after changing it.</source>
-        <translation>Steuert die Geschwindigkeit von Vorspulen und Zurückspulen. Geschwindigkeiten über 2x können zusammen mit „Automatisch auf Modul speichern“ unerwartete Fehler verursachen; schalten Sie nach Änderungen das Vorspulen aus und wieder ein.</translation>
+        <translation>Legt die Geschwindigkeit beim Vor- und Zurückspulen fest. Bei mehr als 2x können in Verbindung mit „Automatisch auf Modul speichern“ Fehler auftreten. Schalte den Schnellvorlauf nach der Änderung aus und wieder ein.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="22"/>
@@ -1916,9 +1916,9 @@ Lass das Gerät währenddessen angeschlossen.</translation>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>Wir konnten die Integrität dieses Moduls nicht bestätigen. Möchten Sie trotzdem fortfahren? Das Spiel könnte möglicherweise nicht richtig wiedergegeben oder abgespeichert werden.
+        <translation>Wir konnten die Integrität des Moduls nicht bestätigen. Möchtest du trotzdem fortfahren? Das Spiel läuft oder speichert möglicherweise nicht richtig.
 
-Sie können versuchen, das Modul zu reinigen und erneut in das Gerät einzusetzen.
+Reinige die Kontakte des Moduls und stecke es erneut ein.
 </translation>
     </message>
 </context>
@@ -1932,12 +1932,12 @@ Sie können versuchen, das Modul zu reinigen und erneut in das Gerät einzusetze
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="164"/>
         <source>Please make sure you configure your Linux system to allow unprivileged access to serial ports.</source>
-        <translation>Bitte stellen Sie sicher, dass Sie Ihr Linux-System so konfigurieren, dass unprivilegierter Zugriff auf serielle Schnittstellen möglich ist.</translation>
+        <translation>Richte dein Linux-System so ein, dass du ohne Administratorrechte auf serielle Anschlüsse zugreifen kannst.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
         <source>Follow this</source>
-        <translation>Folgen Sie dieser</translation>
+        <translation>Hier findest du eine</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
@@ -1947,7 +1947,7 @@ Sie können versuchen, das Modul zu reinigen und erneut in das Gerät einzusetze
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>um Ihren GB Operator zu konfigurieren.</translation>
+        <translation>zur Einrichtung deines Operator-Geräts.</translation>
     </message>
 </context>
 <context>
@@ -1960,7 +1960,7 @@ Sie können versuchen, das Modul zu reinigen und erneut in das Gerät einzusetze
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="133"/>
         <source>Your Operator device did not manage to read your cartridge properly. Please make sure that the cartridge is clean and try again.</source>
-        <translation>Ihr GB Operator konnte Ihr Modul nicht richtig lesen. Bitte stellen Sie sicher, dass das Modul sauber ist, und versuchen Sie es erneut.</translation>
+        <translation>Dein Operator konnte das Modul nicht richtig lesen. Reinige die Kontakte und versuche es erneut.</translation>
     </message>
 </context>
 <context>
@@ -2342,23 +2342,23 @@ Sie können versuchen, das Modul zu reinigen und erneut in das Gerät einzusetze
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="198"/>
         <source>This will permanently delete all the pictures on your Game Boy Camera. Are you sure?</source>
-        <translation>Dadurch werden alle Bilder auf Ihrer Game Boy Camera unwiderruflich gelöscht. Sind Sie sicher?</translation>
+        <translation>Damit löschst du alle Fotos auf deiner Game Boy Camera unwiderruflich. Möchtest du fortfahren?</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="327"/>
         <source>Found %1 photos on your Game Boy Camera.</source>
-        <translation>%1 Fotos wurden auf Ihrer Game Boy Camera gefunden.</translation>
+        <translation>Auf deiner Game Boy Camera wurden %1 Fotos gefunden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="330"/>
         <source>Found 1 photo on your Game Boy Camera.</source>
-        <translation>1 Foto wurde auf Ihrer Game Boy Camera gefunden.</translation>
+        <translation>Auf deiner Game Boy Camera wurde 1 Foto gefunden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="334"/>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="363"/>
         <source>Found no photos on your Game Boy Camera.</source>
-        <translation>Es wurden keine Fotos auf Ihrer Game Boy Camera gefunden.</translation>
+        <translation>Auf deiner Game Boy Camera wurden keine Fotos gefunden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="360"/>
@@ -2380,9 +2380,9 @@ Sie können versuchen, das Modul zu reinigen und erneut in das Gerät einzusetze
         <source>Transfer your pics from your Game Boy Camera to your PC in just two clicks. The images are stored as PNGs of 128x112 pixels. You can scale this using the scaling function.
 
 If you&apos;d like to easily remove all the pictures from your camera, without having to manually delete them one by one in the camera software, you can use the delete button below.</source>
-        <translation>Übertragen Sie Ihre Bilder von Ihrer Game Boy Camera mit nur zwei Klicks auf Ihren PC. Die Bilder werden als PNGs mit 128x112 Pixeln gespeichert. Sie können diese mit der Skalierungsfunktion vergrößern.
+        <translation>Übertrage die Fotos von deiner Game Boy Camera mit zwei Klicks auf deinen PC. Die Fotos werden als PNG-Dateien mit 128 × 112 Pixeln gespeichert. Über die Skalierung kannst du die Größe ändern.
 
-Wenn Sie alle Bilder von Ihrer Kamera entfernen möchten, ohne diese einzeln in der Kamerasoftware löschen zu müssen, können Sie den Löschknopf unten verwenden.</translation>
+Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du sie nicht einzeln in der Kamerasoftware löschen.</translation>
     </message>
     <message>
         <source>SAVE ALL</source>
@@ -2509,12 +2509,12 @@ Wenn Sie alle Bilder von Ihrer Kamera entfernen möchten, ohne diese einzeln in 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="129"/>
         <source>Allows you to change the language in which the Playback software is presented. It requires an application restart in order to update the language accross the entire application.</source>
-        <translation>Hiermit können Sie die Sprache ändern, in der die Playback-Software angezeigt wird. Um die Sprache in der gesamten Anwendung zu aktualisieren, ist ein Neustart der Anwendung erforderlich.</translation>
+        <translation>Wähle die Sprache für Playback. Starte die App neu, damit die Änderung überall wirksam wird.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="136"/>
         <source>Once you save in-game, or the game modifies the save internally, your Operator device will automatically write the save to the cartridge. This feature is still in development.</source>
-        <translation>Sobald Sie im Spiel speichern oder sich der Speicherstand ändert, schreibt Ihr GB Operator den Speicherstand automatisch auf das Modul. Diese Funktion befindet sich noch in der Entwicklung.</translation>
+        <translation>Sobald du im Spiel speicherst oder das Spiel den Spielstand ändert, schreibt dein Operator den Spielstand automatisch auf das Modul. Diese Funktion ist noch in Entwicklung.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="103"/>
@@ -2608,32 +2608,32 @@ Wenn Sie alle Bilder von Ihrer Kamera entfernen möchten, ohne diese einzeln in 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="151"/>
         <source>When enabled and supported by the game, Playback adds real-time clock (RTC) data to the save file. This ensures accurate preservation of time-based events. Note that this will increase the file size and might make it incompatible with other software.</source>
-        <translation>Wenn diese Option aktiviert ist und vom Spiel unterstützt wird, fügt die Playback-Software den Speicherstand Echtzeitdaten (RTC) hinzu. Dadurch wird eine genaue Speicherung zeitbasierter Events sicher gestellt. Beachten Sie, dass dadurch die Dateigröße zunimmt und die Datei möglicherweise nicht mit anderer Software kompatibel ist.</translation>
+        <translation>Wenn dein Spiel es unterstützt, speichert Playback auch die Daten der Echtzeituhr (RTC). So bleiben zeitabhängige Ereignisse erhalten. Die Speicherdatei wird dadurch größer und lässt sich mit anderer Software möglicherweise nicht mehr öffnen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="167"/>
         <source>Enables the rewind feature, allowing you to go back in time during gameplay. This is useful for correcting mistakes or exploring different game paths without starting over.</source>
-        <translation>Aktiviert die Zurückspulfunktion, mit der Sie während des Spielens in der Zeit zurückgehen können. Nützlich, um Fehler zu korrigieren oder alternative Wege auszuprobieren, ohne neu zu starten.</translation>
+        <translation>Mit der Rückspulfunktion kannst du Fehler rückgängig machen oder einen anderen Weg ausprobieren, ohne das Spiel neu zu starten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="170"/>
         <source>When enabled, this feature allows you to speed up the game playback, making it easier to skip through slower sections or quickly navigate through menus.</source>
-        <translation>Wenn aktiviert, können Sie die Spielwiedergabe beschleunigen, um langsame Abschnitte zu überspringen oder schnell durch Menüs zu navigieren.</translation>
+        <translation>Mit dem Schnellvorlauf kannst du langsame Spielabschnitte überspringen oder schneller durch Menüs blättern.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="173"/>
         <source>Enables the soft reset feature, allowing you to quickly reset the game without turning off the emulation. This is useful for quickly restarting a game or returning to the main menu.</source>
-        <translation>Aktiviert Soft-Reset, damit Sie das Spiel schnell zurücksetzen können, ohne die Emulation auszuschalten. Nützlich, um ein Spiel schnell neu zu starten oder ins Hauptmenü zurückzukehren.</translation>
+        <translation>Mit einem Soft-Reset kannst du das Spiel neu starten oder zum Hauptmenü zurückkehren, ohne die Emulation zu beenden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="177"/>
         <source>Enables the Picture-in-Picture (PiP) mode, allowing you to view the game in a small window. This is useful for multitasking.</source>
-        <translation>Aktiviert den Bild-in-Bild-Modus (PiP), sodass Sie das Spiel in einem kleinen Fenster sehen können. Praktisch fürs Multitasking.</translation>
+        <translation>Im Bild-in-Bild-Modus (PiP) bleibt das Spiel in einem kleinen Fenster sichtbar, während du andere Dinge erledigst.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="180"/>
         <source>Enables save states, allowing you to save and load your game progress at any point. This is useful for preserving your progress or quickly retrying difficult sections.</source>
-        <translation>Aktiviert Speicherzustände, mit denen Sie Ihren Spielfortschritt jederzeit speichern und laden können. Nützlich, um Fortschritte zu sichern oder schwierige Abschnitte schnell erneut zu versuchen.</translation>
+        <translation>Mit Speicherzuständen kannst du das Spiel jederzeit speichern und laden. So sicherst du deinen Fortschritt und kannst schwierige Stellen schnell wiederholen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="183"/>
@@ -2682,7 +2682,7 @@ Wenn Sie alle Bilder von Ihrer Kamera entfernen möchten, ohne diese einzeln in 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="155"/>
         <source>Activating this setting prompts Playback to check that the save file remains uncorrupted after being written to the cartridge. It ensures your game progress has been safely stored.</source>
-        <translation>Wenn Sie diese Einstellung aktivieren, prüft die Playback-Software, ob der Spielstand nach dem Schreiben des Modul unbeschädigt ist. So wird sichergestellt, dass Ihr Spielfortschritt sicher gespeichert wurde.</translation>
+        <translation>Playback prüft nach dem Schreiben auf das Modul, ob dein Spielstand unversehrt ist.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="109"/>
@@ -2702,7 +2702,7 @@ Wenn Sie alle Bilder von Ihrer Kamera entfernen möchten, ohne diese einzeln in 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="161"/>
         <source>This setting enables Playback to confirm the integrity of a homebrew game after transferring it to the cartridge, making sure there are no issues affecting your work.</source>
-        <translation>Mit dieser Einstellung kann die Playback-Software die Integrität eines Homebrew-Spiels nach der Übertragung auf ein Modul bestätigen und sicherstellen, dass Ihre Arbeit durch keine Probleme beeinträchtigt wird.</translation>
+        <translation>Playback prüft nach der Übertragung, ob dein Homebrew-Spiel vollständig und fehlerfrei auf dem Modul angekommen ist.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="113"/>
@@ -2722,7 +2722,7 @@ Wenn Sie alle Bilder von Ihrer Kamera entfernen möchten, ohne diese einzeln in 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="93"/>
         <source>Customize general settings to offer a personalized experience.</source>
-        <translation>Personalisierien Sie Ihr Spielerlebnis, indem Sie allgemeine Einstellungen anpassen.</translation>
+        <translation>Passe die allgemeinen Einstellungen an deine Wünsche an.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="88"/>
@@ -2732,12 +2732,12 @@ Wenn Sie alle Bilder von Ihrer Kamera entfernen möchten, ohne diese einzeln in 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="95"/>
         <source>Configure how transfers are handled in the Data section of Playback.</source>
-        <translation>Konfigurieren Sie, wie Übertragungen im Datenbereich von Playback gehandhabt werden sollen.</translation>
+        <translation>Lege fest, wie Playback Übertragungen im Bereich „Daten“ ausführt.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
         <source>Allows you to change the language in which the Playback software is presented.</source>
-        <translation>Ermöglicht es Ihnen, die Anzeigesprache der Playback-Software zu ändern.</translation>
+        <translation>Wähle die Sprache für Playback.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="104"/>
@@ -3072,7 +3072,7 @@ Wenn Sie alle Bilder von Ihrer Kamera entfernen möchten, ohne diese einzeln in 
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="103"/>
         <source>Couldn&apos;t load the game state from your peer. You may be running different Playback versions — update both sides and try again.</source>
-        <translation>Der Spielzustand des Mitspielers konnte nicht geladen werden. Möglicherweise verwenden Sie unterschiedliche Playback-Versionen — aktualisieren Sie beide und versuchen Sie es erneut.</translation>
+        <translation>Der Spielzustand deines Mitspielers konnte nicht geladen werden. Vielleicht nutzt ihr unterschiedliche Versionen von Playback. Aktualisiert Playback auf beiden Geräten und versucht es erneut.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="83"/>
@@ -3215,12 +3215,12 @@ Wenn Sie alle Bilder von Ihrer Kamera entfernen möchten, ohne diese einzeln in 
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>Sie sind dabei die Emulation zu beenden.</translation>
+        <translation>Du bist dabei, die Emulation zu beenden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
         <source>Are you sure you want to exit?</source>
-        <translation>Sind Sie sicher, dass Sie aufhören wollen?</translation>
+        <translation>Möchtest du wirklich beenden?</translation>
     </message>
 </context>
 <context>
@@ -3312,7 +3312,7 @@ Der Hardcore-Modus ist aktiv. Cheats, Zurückspulen, Speicherzustände und Zeitl
     <message>
         <location filename="../src/core/RAController.cpp" line="373"/>
         <source>You have mastered %1 achievements and earned %2 points.</source>
-        <translation>Sie haben %1 Achievements gemeistert und %2 Punkte erreicht.</translation>
+        <translation>Du hast %1 Erfolge freigeschaltet und %2 Punkte gesammelt.</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="400"/>
@@ -3869,13 +3869,13 @@ Prüfe, ob er angeschlossen ist.</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>Sie sind dabei die Emulation zu beenden.</translation>
+        <translation>Du bist dabei, die Emulation zu beenden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
         <source>Do you want to overwrite the current save to your cartridge?
 </source>
-        <translation>Möchten Sie den aktuellen Spielstand auf Ihrem Modul überschreiben?
+        <translation>Möchtest du den Spielstand auf deinem Modul überschreiben?
 </translation>
     </message>
 </context>
@@ -4174,7 +4174,7 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="96"/>
         <source>Log in to view your achievements and track your progress.</source>
-        <translation>Melden Sie sich an, um Ihre Erfolge anzuzeigen und Ihren Fortschritt zu verfolgen.</translation>
+        <translation>Melde dich an, um deine Erfolge und deinen Fortschritt zu sehen.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementList.qml" line="15"/>
@@ -4199,7 +4199,7 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="115"/>
         <source>Please choose a compatible emulation core</source>
-        <translation>Bitte wählen Sie einen kompatiblen Emulations-Core</translation>
+        <translation>Wähle einen kompatiblen Emulations-Core</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="76"/>
@@ -4242,12 +4242,12 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="178"/>
         <source>You gained</source>
-        <translation>Sie erhielten</translation>
+        <translation>Du bekommst</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="275"/>
         <source>You&apos;re part of %1 players who unlocked this!</source>
-        <translation>Sie gehören zu den %1 der Spieler, die dies freigeschaltet haben!</translation>
+        <translation>Du gehörst zu den %1, die diesen Erfolg freigeschaltet haben!</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="194"/>
@@ -4333,7 +4333,7 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="27"/>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="142"/>
         <source>You&apos;ve unlocked %1/%2 achievements</source>
-        <translation>Sie haben %1/%2 Erfolge freigeschaltet</translation>
+        <translation>Du hast %1 von %2 Erfolgen freigeschaltet</translation>
     </message>
 </context>
 <context>
@@ -4549,8 +4549,8 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
         <location filename="../src/qml/views/components/games/GameArtwork.qml" line="149"/>
         <source>Unable to start game.
 Please check core settings.</source>
-        <translation>Spiel kann nicht gestartet werden.
-Bitte prüfen Sie die Core-Einstellungen.</translation>
+        <translation>Das Spiel konnte nicht gestartet werden.
+Prüfe die Core-Einstellungen.</translation>
     </message>
 </context>
 <context>
@@ -4601,7 +4601,7 @@ Bitte prüfen Sie die Core-Einstellungen.</translation>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
         <source>Navigate your whole game collection.</source>
-        <translation>Durchsuchen Sie Ihre gesamte Spielesammlung.</translation>
+        <translation>Durchsuche deine gesamte Spielesammlung.</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -4616,12 +4616,12 @@ Bitte prüfen Sie die Core-Einstellungen.</translation>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="53"/>
         <source>A place for your first cartridge.</source>
-        <translation>Ein Platz für Ihr erstes Modul.</translation>
+        <translation>Hier ist Platz für dein erstes Modul.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="56"/>
         <source>Insert a cartridge to begin.</source>
-        <translation>Setzen Sie ein Modul ein, um zu beginnen.</translation>
+        <translation>Stecke ein Modul ein, um loszulegen.</translation>
     </message>
 </context>
 <context>
@@ -4727,7 +4727,7 @@ Bitte prüfen Sie die Core-Einstellungen.</translation>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
         <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>Keine Spiele entsprechen diesem Filter. Wählen Sie „Alle“, um Ihre Sammlung anzuzeigen.</translation>
+        <translation>Keine Spiele für diesen Filter. Wähle „Alle“, um deine gesamte Sammlung zu sehen.</translation>
     </message>
 </context>
 <context>
@@ -4758,7 +4758,7 @@ Bitte prüfen Sie die Core-Einstellungen.</translation>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="75"/>
         <source>%1 does not support RetroAchievements. Please choose another core in Settings.</source>
-        <translation>%1 unterstützt RetroAchievements nicht. Wählen Sie bitte in den Einstellungen einen anderen Core.</translation>
+        <translation>%1 unterstützt RetroAchievements nicht. Wähle in den Einstellungen einen anderen Core.</translation>
     </message>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="74"/>
@@ -5017,7 +5017,7 @@ Bitte prüfen Sie die Core-Einstellungen.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="48"/>
         <source>Could not check for updates. Please try again.</source>
-        <translation>Die Suche nach Updates ist fehlgeschlagen. Bitte versuchen Sie es erneut.</translation>
+        <translation>Die Suche nach Updates ist fehlgeschlagen. Versuche es erneut.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="122"/>
@@ -5037,7 +5037,7 @@ Bitte prüfen Sie die Core-Einstellungen.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="190"/>
         <source>Updated %1 core(s); %2 failed. Check for updates to retry.</source>
-        <translation>%1 Core(s) aktualisiert; %2 fehlgeschlagen. Suchen Sie erneut nach Updates, um es noch einmal zu versuchen.</translation>
+        <translation>Cores aktualisiert: %1. Fehlgeschlagen: %2. Suche erneut nach Updates, um es noch einmal zu versuchen.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="123"/>
@@ -5055,17 +5055,17 @@ Bitte prüfen Sie die Core-Einstellungen.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSDeviceSettings.cpp" line="83"/>
         <source>Connect an Operator to customize its LED light.</source>
-        <translation>Schließen Sie einen Operator an, um dessen LED-Licht anzupassen.</translation>
+        <translation>Schließe einen Operator an, um seine LED einzustellen.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSDeviceSettings.cpp" line="91"/>
         <source>Could not apply the effect. Select an effect to try again.</source>
-        <translation>Der Effekt konnte nicht angewendet werden. Wählen Sie einen Effekt, um es erneut zu versuchen.</translation>
+        <translation>Der Effekt konnte nicht angewendet werden. Wähle erneut einen Effekt aus.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSDeviceSettings.cpp" line="90"/>
         <source>Stop the current game to change this Operator’s LED effect.</source>
-        <translation>Stoppen Sie das aktuelle Spiel, um den LED-Effekt dieses Operators zu ändern.</translation>
+        <translation>Beende das Spiel, um den LED-Effekt am Operator zu ändern.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSDeviceSettings.cpp" line="86"/>
@@ -5075,7 +5075,7 @@ Bitte prüfen Sie die Core-Einstellungen.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSDeviceSettings.cpp" line="88"/>
         <source>Wait for the current device operation to finish before changing the LED effect.</source>
-        <translation>Warten Sie, bis der aktuelle Gerätevorgang abgeschlossen ist, bevor Sie den LED-Effekt ändern.</translation>
+        <translation>Warte, bis der aktuelle Vorgang abgeschlossen ist, bevor du den LED-Effekt änderst.</translation>
     </message>
 </context>
 <context>
@@ -5085,7 +5085,7 @@ Bitte prüfen Sie die Core-Einstellungen.</translation>
         <source>Couldn&apos;t read the cartridge.
 Check the pins are clean and it&apos;s seated securely.</source>
         <translation>Das Modul konnte nicht gelesen werden.
-Prüfen Sie, ob die Kontakte sauber sind und das Modul fest sitzt.</translation>
+Prüfe, ob die Kontakte sauber sind und das Modul richtig sitzt.</translation>
     </message>
 </context>
 <context>
@@ -5093,17 +5093,17 @@ Prüfen Sie, ob die Kontakte sauber sind und das Modul fest sitzt.</translation>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSFeedbackContent.qml" line="118"/>
         <source>Scan the QR code with your phone to share your thoughts and ideas.</source>
-        <translation>Scannen Sie den QR-Code mit Ihrem Smartphone, um Ihre Gedanken und Ideen mitzuteilen.</translation>
+        <translation>Scanne den QR-Code mit deinem Smartphone und teile uns deine Ideen und Anregungen mit.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSFeedbackContent.qml" line="19"/>
         <source>Share your feedback</source>
-        <translation>Teilen Sie Ihr Feedback</translation>
+        <translation>Gib uns Feedback</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSFeedbackContent.qml" line="100"/>
         <source>Thank you for trying the alpha version!</source>
-        <translation>Vielen Dank, dass Sie die Alpha-Version ausprobieren!</translation>
+        <translation>Danke, dass du die Alpha-Version ausprobierst!</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSFeedbackContent.qml" line="109"/>
@@ -5170,17 +5170,17 @@ Prüfen Sie, ob die Kontakte sauber sind und das Modul fest sitzt.</translation>
     <message>
         <location filename="../src/runtime/PlaybackOSRetroAchievements.cpp" line="76"/>
         <source>Enter both your username and password.</source>
-        <translation>Geben Sie Ihren Benutzernamen und Ihr Passwort ein.</translation>
+        <translation>Gib deinen Benutzernamen und dein Passwort ein.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSRetroAchievements.cpp" line="19"/>
         <source>Could not sign in to RetroAchievements. The service may be unavailable. Check your connection and try again later.</source>
-        <translation>Die Anmeldung bei RetroAchievements ist fehlgeschlagen. Der Dienst ist möglicherweise nicht verfügbar. Überprüfen Sie Ihre Verbindung und versuchen Sie es später erneut.</translation>
+        <translation>Die Anmeldung bei RetroAchievements ist fehlgeschlagen. Der Dienst ist möglicherweise nicht verfügbar. Prüfe deine Verbindung und versuche es später erneut.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSRetroAchievements.cpp" line="22"/>
         <source>Could not sign in to RetroAchievements. Please try again.</source>
-        <translation>Die Anmeldung bei RetroAchievements ist fehlgeschlagen. Bitte versuchen Sie es erneut.</translation>
+        <translation>Die Anmeldung bei RetroAchievements ist fehlgeschlagen. Versuche es erneut.</translation>
     </message>
 </context>
 <context>
@@ -5188,32 +5188,32 @@ Prüfen Sie, ob die Kontakte sauber sind und das Modul fest sitzt.</translation>
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="67"/>
         <source>Checking cartridge save. Keep the cartridge connected.</source>
-        <translation>Modulspielstand wird geprüft. Lassen Sie das Modul angeschlossen.</translation>
+        <translation>Der Spielstand auf dem Modul wird geprüft. Lass das Modul eingesteckt.</translation>
     </message>
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="92"/>
         <source>Couldn&apos;t check the cartridge save. Keep the cartridge connected and try stopping again.</source>
-        <translation>Der Modulspielstand konnte nicht geprüft werden. Lassen Sie das Modul angeschlossen und versuchen Sie erneut, das Spiel zu stoppen.</translation>
+        <translation>Der Spielstand auf dem Modul konnte nicht geprüft werden. Lass das Modul eingesteckt und versuche erneut, das Spiel zu beenden.</translation>
     </message>
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="115"/>
         <source>Couldn&apos;t save to the cartridge. Keep the cartridge connected and try stopping again.</source>
-        <translation>Der Spielstand konnte nicht auf dem Modul gespeichert werden. Lassen Sie das Modul angeschlossen und versuchen Sie erneut, das Spiel zu stoppen.</translation>
+        <translation>Der Spielstand konnte nicht auf das Modul geschrieben werden. Lass das Modul eingesteckt und versuche erneut, das Spiel zu beenden.</translation>
     </message>
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="100"/>
         <source>Saving to cartridge timed out. Keep the cartridge connected and try stopping again.</source>
-        <translation>Zeitüberschreitung beim Speichern auf dem Modul. Lassen Sie das Modul angeschlossen und versuchen Sie erneut, das Spiel zu stoppen.</translation>
+        <translation>Zeitüberschreitung beim Speichern auf dem Modul. Lass das Modul eingesteckt und versuche erneut, das Spiel zu beenden.</translation>
     </message>
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="60"/>
         <source>Saving to cartridge. Keep the cartridge connected.</source>
-        <translation>Spielstand wird auf das Modul geschrieben. Lassen Sie das Modul angeschlossen.</translation>
+        <translation>Der Spielstand wird auf das Modul geschrieben. Lass das Modul eingesteckt.</translation>
     </message>
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="50"/>
         <source>The Operator is busy. Keep the cartridge connected and try stopping again.</source>
-        <translation>Der Operator ist beschäftigt. Lassen Sie das Modul angeschlossen und versuchen Sie erneut, das Spiel zu stoppen.</translation>
+        <translation>Der Operator ist beschäftigt. Lass das Modul eingesteckt und versuche erneut, das Spiel zu beenden.</translation>
     </message>
 </context>
 <context>
@@ -5306,7 +5306,7 @@ Prüfen Sie, ob die Kontakte sauber sind und das Modul fest sitzt.</translation>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="140"/>
         <source>Loading a state also reverts your game save. Your latest save is kept in the Vault.</source>
-        <translation>Das Laden eines Speicherzustands setzt auch Ihren Spielstand zurück. Ihr neuester Spielstand wird im Vault aufbewahrt.</translation>
+        <translation>Wenn du einen Speicherzustand lädst, wird auch dein Spielstand zurückgesetzt. Dein letzter Spielstand bleibt im Vault erhalten.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="86"/>
@@ -5346,12 +5346,12 @@ Prüfen Sie, ob die Kontakte sauber sind und das Modul fest sitzt.</translation>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="128"/>
         <source>Browse your saved moments. Start the game to load or manage save states from the pause menu.</source>
-        <translation>Sehen Sie sich Ihre gespeicherten Momente an. Starten Sie das Spiel, um Speicherzustände im Pausenmenü zu laden oder zu verwalten.</translation>
+        <translation>Sieh dir deine gespeicherten Spielmomente an. Starte das Spiel, um Speicherzustände im Pausenmenü zu laden oder zu verwalten.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="249"/>
         <source>Start playing to create your first save state.</source>
-        <translation>Beginnen Sie zu spielen, um Ihren ersten Speicherzustand zu erstellen.</translation>
+        <translation>Starte ein Spiel, um deinen ersten Speicherzustand anzulegen.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="278"/>
@@ -5370,7 +5370,7 @@ Prüfen Sie, ob die Kontakte sauber sind und das Modul fest sitzt.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreSettings.cpp" line="407"/>
         <source>Could not download %1. Select it again to retry.</source>
-        <translation>%1 konnte nicht heruntergeladen werden. Wählen Sie es erneut aus, um es noch einmal zu versuchen.</translation>
+        <translation>%1 konnte nicht heruntergeladen werden. Wähle den Eintrag erneut aus, um es noch einmal zu versuchen.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCheatSettings.cpp" line="172"/>
@@ -5419,7 +5419,7 @@ Prüfen Sie, ob die Kontakte sauber sind und das Modul fest sitzt.</translation>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSShaderPicker.qml" line="87"/>
         <source>The shader list is limited because Vulkan rendering is unavailable. Please check your GPU&apos;s Vulkan support.</source>
-        <translation>Die Shader-Liste ist eingeschränkt, da Vulkan-Rendering nicht verfügbar ist. Prüfen Sie bitte, ob Ihre GPU Vulkan unterstützt.</translation>
+        <translation>Da Vulkan nicht verfügbar ist, siehst du nur einen Teil der Shader. Prüfe, ob deine Grafikkarte Vulkan unterstützt.</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShaderNavigation.qml" line="25"/>
@@ -5475,9 +5475,9 @@ Prüfen Sie, ob die Kontakte sauber sind und das Modul fest sitzt.</translation>
         <source>You can still play and save to your cartridge. Play time and cheats will use local data on this device, separate from your Steam data, and won&apos;t sync to other devices.
 
 We recommend restarting Playback OS from your Steam Library to use Steam Cloud.</source>
-        <translation>Sie können weiterhin spielen und Spielstände auf Ihrem Modul speichern. Spielzeit und Cheats verwenden lokale Daten auf diesem Gerät, getrennt von Ihren Steam-Daten, und werden nicht mit anderen Geräten synchronisiert.
+        <translation>Du kannst weiterhin spielen und auf deinem Modul speichern. Spielzeit und Cheats werden auf diesem Gerät getrennt von deinen Steam-Daten gespeichert und nicht mit anderen Geräten synchronisiert.
 
-Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam Cloud zu verwenden.</translation>
+Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu nutzen.</translation>
     </message>
 </context>
 <context>
@@ -5491,7 +5491,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
         <location filename="../src/steam/PlaybackOSSteamSession.cpp" line="96"/>
         <location filename="../src/steam/PlaybackOSSteamSession.cpp" line="101"/>
         <source>Playback OS couldn&apos;t identify your Steam account.</source>
-        <translation>Playback OS konnte Ihr Steam-Konto nicht identifizieren.</translation>
+        <translation>Playback OS konnte dein Steam-Konto nicht erkennen.</translation>
     </message>
     <message>
         <location filename="../src/steam/PlaybackOSSteamSession.cpp" line="56"/>
@@ -5509,7 +5509,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="56"/>
         <source>Access is needed for reading your cartridges.</source>
-        <translation>Zum Lesen Ihrer Module ist Zugriff erforderlich.</translation>
+        <translation>Zum Lesen deiner Module ist eine Zugriffsberechtigung erforderlich.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="44"/>
@@ -5524,7 +5524,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="55"/>
         <source>Update Steam and SteamOS (or your Linux system), restart, then reconnect your Operator.</source>
-        <translation>Aktualisieren Sie Steam und SteamOS (oder Ihr Linux-System), starten Sie neu und verbinden Sie Ihren Operator anschließend erneut.</translation>
+        <translation>Aktualisiere Steam und SteamOS (oder dein Linux-System). Starte das Gerät neu und schließe deinen Operator wieder an.</translation>
     </message>
 </context>
 <context>
@@ -5532,7 +5532,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="53"/>
         <source>&lt;b&gt;B. If setup still fails, use a terminal&lt;/b&gt;&lt;br&gt;This runs the same one time setup directly in Linux. It can help if Playback cannot start setup, and shows any errors in the terminal.&lt;br&gt;&lt;br&gt;In Desktop Mode, return to this screen and select &lt;b&gt;Open setup folder&lt;/b&gt;. Right click an empty area, choose &lt;b&gt;Open in Terminal&lt;/b&gt;, then run:</source>
-        <translation>&lt;b&gt;B. Falls die Einrichtung weiterhin fehlschlägt, verwenden Sie ein Terminal&lt;/b&gt;&lt;br&gt;Dies führt dieselbe einmalige Einrichtung direkt unter Linux aus. Es kann helfen, wenn Playback die Einrichtung nicht starten kann, und zeigt Fehler im Terminal an.&lt;br&gt;&lt;br&gt;Kehren Sie im Desktop-Modus zu diesem Bildschirm zurück und wählen Sie &lt;b&gt;Einrichtungsordner öffnen&lt;/b&gt;. Klicken Sie mit der rechten Maustaste auf einen freien Bereich, wählen Sie &lt;b&gt;Im Terminal öffnen&lt;/b&gt; und führen Sie dann Folgendes aus:</translation>
+        <translation>&lt;b&gt;B. Falls die Einrichtung weiter fehlschlägt, nutze ein Terminal&lt;/b&gt;&lt;br&gt;So kannst du die einmalige Einrichtung direkt unter Linux ausführen, falls Playback sie nicht starten kann. Fehlermeldungen siehst du im Terminal.&lt;br&gt;&lt;br&gt;Kehre im Desktop-Modus hierher zurück und wähle &lt;b&gt;Einrichtungsordner öffnen&lt;/b&gt;. Klicke mit der rechten Maustaste auf eine freie Stelle und wähle &lt;b&gt;Im Terminal öffnen&lt;/b&gt;. Führe dann diesen Befehl aus:</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="19"/>
@@ -5567,12 +5567,12 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="72"/>
         <source>Enter your &lt;b&gt;Linux password&lt;/b&gt; if asked. After setup completes, &lt;b&gt;please restart your device&lt;/b&gt;.</source>
-        <translation>Geben Sie Ihr &lt;b&gt;Linux-Passwort&lt;/b&gt; ein, falls Sie dazu aufgefordert werden. &lt;b&gt;Starten Sie Ihr Gerät nach Abschluss der Einrichtung bitte neu&lt;/b&gt;.</translation>
+        <translation>Gib dein &lt;b&gt;Linux-Passwort&lt;/b&gt; ein, wenn du dazu aufgefordert wirst. &lt;b&gt;Starte dein Gerät nach der Einrichtung neu&lt;/b&gt;.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="10"/>
         <source>If setup could not finish in Gaming Mode, try it from your Desktop.</source>
-        <translation>Falls die Einrichtung im Gaming-Modus nicht abgeschlossen werden konnte, versuchen Sie es im Desktop-Modus.</translation>
+        <translation>Falls du die Einrichtung im Gaming-Modus nicht abschließen konntest, versuche es im Desktop-Modus.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="36"/>
@@ -5583,12 +5583,12 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="40"/>
         <source>On Steam Deck: &lt;b&gt;Steam menu → Power → Switch to Desktop&lt;/b&gt;.&lt;br&gt;Open Playback from Steam and select &lt;b&gt;Enable access&lt;/b&gt; again.</source>
-        <translation>Auf Steam Deck: &lt;b&gt;Steam-Menü → Ein/Aus → Zum Desktop wechseln&lt;/b&gt;.&lt;br&gt;Öffnen Sie Playback über Steam und wählen Sie erneut &lt;b&gt;Zugriff aktivieren&lt;/b&gt;.</translation>
+        <translation>Wähle auf dem Steam Deck &lt;b&gt;Steam-Menü → Ein/Aus → Zum Desktop wechseln&lt;/b&gt;.&lt;br&gt;Öffne Playback über Steam und wähle erneut &lt;b&gt;Zugriff aktivieren&lt;/b&gt;.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="49"/>
         <source>Secure password input is unavailable. Try setup from Desktop Mode.</source>
-        <translation>Sichere Passworteingabe nicht verfügbar. Versuchen Sie die Einrichtung im Desktop-Modus.</translation>
+        <translation>Die sichere Passworteingabe ist nicht verfügbar. Versuche die Einrichtung im Desktop-Modus.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="50"/>
@@ -5598,17 +5598,17 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="102"/>
         <source>TIP: No Linux password but you&apos;ve been requested one? Set one in your system&apos;s account settings, or ask the person who set up this device.</source>
-        <translation>TIPP: Sie werden nach einem Linux-Passwort gefragt, haben aber keines? Legen Sie eines in den Kontoeinstellungen Ihres Systems fest oder fragen Sie die Person, die dieses Gerät eingerichtet hat.</translation>
+        <translation>Tipp: Du wirst nach einem Linux-Passwort gefragt, hast aber keines? Lege in den Kontoeinstellungen deines Systems eines fest oder frage die Person, die das Gerät eingerichtet hat.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="82"/>
         <source>The folder could not open. Please contact Epilogue support for help.</source>
-        <translation>Der Ordner konnte nicht geöffnet werden. Wenden Sie sich bitte an den Epilogue-Support.</translation>
+        <translation>Der Ordner konnte nicht geöffnet werden. Wende dich an den Support von Epilogue.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="60"/>
         <source>This one time setup allows Playback to access Epilogue Operators on this device.&lt;br&gt;&lt;br&gt;1. Press &lt;b&gt;A&lt;/b&gt; and follow the system authentication prompt. If the prompt is unavailable, enter your Linux password with the controller.&lt;br&gt;2. &lt;b&gt;Reconnect your Operator&lt;/b&gt; if it is still blocked.</source>
-        <translation>Diese einmalige Einrichtung erlaubt Playback den Zugriff auf Epilogue Operators an diesem Gerät.&lt;br&gt;&lt;br&gt;1. Drücken Sie &lt;b&gt;A&lt;/b&gt; und folgen Sie der Authentifizierungsabfrage des Systems. Falls keine Abfrage erscheint, geben Sie Ihr Linux-Passwort mit dem Controller ein.&lt;br&gt;2. &lt;b&gt;Verbinden Sie Ihren Operator erneut&lt;/b&gt;, falls er weiterhin blockiert ist.</translation>
+        <translation>Mit dieser einmaligen Einrichtung kann Playback auf diesem Gerät auf Epilogue Operators zugreifen.&lt;br&gt;&lt;br&gt;1. Drücke &lt;b&gt;A&lt;/b&gt; und bestätige die Sicherheitsabfrage des Systems. Falls keine Abfrage erscheint, gib dein Linux-Passwort mit dem Controller ein.&lt;br&gt;2. &lt;b&gt;Schließe deinen Operator erneut an&lt;/b&gt;, falls der Zugriff noch gesperrt ist.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="49"/>
@@ -5618,7 +5618,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="105"/>
         <source>Use the password for installing apps, not your Steam password.</source>
-        <translation>Verwenden Sie das Passwort zum Installieren von Apps, nicht Ihr Steam-Passwort.</translation>
+        <translation>Gib das Passwort ein, das du zum Installieren von Apps verwendest. Dein Steam-Passwort brauchst du hier nicht.</translation>
     </message>
 </context>
 <context>
@@ -5670,7 +5670,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="178"/>
         <source>Complete the system authentication prompt to enable Operator access…</source>
-        <translation>Bestätigen Sie die Authentifizierungsabfrage des Systems, um den Operator-Zugriff zu aktivieren…</translation>
+        <translation>Bestätige die Sicherheitsabfrage des Systems, um den Zugriff auf den Operator zu erlauben…</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="100"/>
@@ -5680,7 +5680,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="221"/>
         <source>Enter your Linux password.</source>
-        <translation>Geben Sie Ihr Linux-Passwort ein.</translation>
+        <translation>Gib dein Linux-Passwort ein.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="238"/>
@@ -5699,7 +5699,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="155"/>
         <source>Please wait a few seconds before trying setup again.</source>
-        <translation>Bitte warten Sie einige Sekunden, bevor Sie die Einrichtung erneut versuchen.</translation>
+        <translation>Warte ein paar Sekunden, bevor du die Einrichtung erneut versuchst.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="179"/>
@@ -5709,7 +5709,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="174"/>
         <source>Secure password input is unavailable. Try setup from Desktop Mode.</source>
-        <translation>Sichere Passworteingabe nicht verfügbar. Versuchen Sie die Einrichtung im Desktop-Modus.</translation>
+        <translation>Die sichere Passworteingabe ist nicht verfügbar. Versuche die Einrichtung im Desktop-Modus.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="360"/>
@@ -5719,27 +5719,27 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="332"/>
         <source>Setup complete. Reconnect your Operator if it is still blocked.</source>
-        <translation>Einrichtung abgeschlossen. Verbinden Sie Ihren Operator erneut, falls er weiterhin blockiert ist.</translation>
+        <translation>Einrichtung abgeschlossen. Falls der Zugriff noch gesperrt ist, schließe deinen Operator erneut an.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="366"/>
         <source>Setup timed out. Reconnect the Operator to check access, or try again.</source>
-        <translation>Zeitüberschreitung bei der Einrichtung. Verbinden Sie den Operator erneut, um den Zugriff zu prüfen, oder versuchen Sie es noch einmal.</translation>
+        <translation>Zeitüberschreitung bei der Einrichtung. Schließe den Operator erneut an, um den Zugriff zu prüfen, oder versuche es noch einmal.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="207"/>
         <source>The Operator setup installer could not be sent. Please try again.</source>
-        <translation>Das Operator-Einrichtungsprogramm konnte nicht übermittelt werden. Bitte versuchen Sie es erneut.</translation>
+        <translation>Das Installationsprogramm für den Operator konnte nicht übertragen werden. Versuche es erneut.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="163"/>
         <source>The Operator setup installer is missing. Verify Playback&apos;s installed files in Steam.</source>
-        <translation>Das Operator-Einrichtungsprogramm fehlt. Überprüfen Sie die installierten Dateien von Playback in Steam.</translation>
+        <translation>Das Installationsprogramm für den Operator fehlt. Überprüfe die Spieldateien von Playback in Steam.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="230"/>
         <source>The password could not be sent. Please try again.</source>
-        <translation>Das Passwort konnte nicht übermittelt werden. Bitte versuchen Sie es erneut.</translation>
+        <translation>Das Passwort konnte nicht gesendet werden. Versuche es erneut.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="346"/>
@@ -5817,7 +5817,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="302"/>
         <source>Could not load all account totals. You can retry from the account controls.</source>
-        <translation>Nicht alle Kontogesamtwerte konnten geladen werden. Sie können es über die Kontosteuerung erneut versuchen.</translation>
+        <translation>Einige Gesamtwerte deines Kontos konnten nicht geladen werden. Versuche es über die Kontoeinstellungen erneut.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="190"/>
@@ -5847,7 +5847,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="153"/>
         <source>Not you?</source>
-        <translation>Nicht Sie?</translation>
+        <translation>Das bist nicht du?</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="190"/>
@@ -5857,12 +5857,12 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="136"/>
         <source>Your latest achievement</source>
-        <translation>Ihr neuester Erfolg</translation>
+        <translation>Dein neuester Erfolg</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="145"/>
         <source>Your rarest achievement</source>
-        <translation>Ihr seltenster Erfolg</translation>
+        <translation>Dein seltenster Erfolg</translation>
     </message>
 </context>
 <context>
@@ -5929,12 +5929,12 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="31"/>
         <source>Configure how games are emulated, including system, video, audio and performance options.</source>
-        <translation>Konfigurieren Sie die Emulation von Spielen, einschließlich System-, Video-, Audio- und Leistungsoptionen.</translation>
+        <translation>Passe die Einstellungen für System, Bild, Ton und Leistung der Emulation an.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="58"/>
         <source>Insert a cartridge into your Operator to see its cheat codes.</source>
-        <translation>Stecken Sie ein Modul in Ihren Operator, um die zugehörigen Cheat-Codes anzuzeigen.</translation>
+        <translation>Stecke ein Modul in deinen Operator, um die Cheat-Codes für das Spiel zu sehen.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="54"/>
@@ -5964,7 +5964,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="120"/>
         <source>Plug in your Operator to make these settings available.</source>
-        <translation>Schließen Sie Ihren Operator an, um diese Einstellungen verfügbar zu machen.</translation>
+        <translation>Schließe deinen Operator an, um diese Einstellungen zu nutzen.</translation>
     </message>
 </context>
 <context>
@@ -6566,7 +6566,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSExitDrawer.qml" line="35"/>
         <source>Are you sure you want to exit?</source>
-        <translation>Sind Sie sicher, dass Sie aufhören wollen?</translation>
+        <translation>Möchtest du wirklich beenden?</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSExitDrawer.qml" line="63"/>
@@ -7039,12 +7039,12 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="37"/>
         <source>Another Playback OS diagnostic setup is running. Close it and try again.</source>
-        <translation>Eine andere Einrichtung der Playback OS-Diagnose läuft bereits. Schließen Sie sie und versuchen Sie es erneut.</translation>
+        <translation>Die Einrichtung der Diagnose für Playback OS läuft bereits. Schließe sie und versuche es erneut.</translation>
     </message>
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="50"/>
         <source>Playback OS started, but ProcDump monitoring failed. See the diagnostic folder.</source>
-        <translation>Playback OS wurde gestartet, aber die ProcDump-Überwachung ist fehlgeschlagen. Sehen Sie im Diagnoseordner nach.</translation>
+        <translation>Playback OS wurde gestartet, aber die Überwachung mit ProcDump ist fehlgeschlagen. Sieh im Diagnoseordner nach.</translation>
     </message>
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="64"/>
@@ -7054,12 +7054,12 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="69"/>
         <source>ProcDump diagnostics need at least 4 GB of free disk space. Free some space and try again.</source>
-        <translation>Die ProcDump-Diagnose benötigt mindestens 4 GB freien Speicherplatz. Geben Sie Speicherplatz frei und versuchen Sie es erneut.</translation>
+        <translation>Die Diagnose mit ProcDump benötigt mindestens 4 GB freien Speicherplatz. Gib Speicherplatz frei und versuche es erneut.</translation>
     </message>
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="78"/>
         <source>ProcDump could not be downloaded or verified. See setup.log in the diagnostic folder.</source>
-        <translation>ProcDump konnte nicht heruntergeladen oder überprüft werden. Sehen Sie in setup.log im Diagnoseordner nach.</translation>
+        <translation>ProcDump konnte nicht heruntergeladen oder überprüft werden. Sieh in der Datei setup.log im Diagnoseordner nach.</translation>
     </message>
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="88"/>
@@ -7079,7 +7079,7 @@ Wir empfehlen, Playback OS über Ihre Steam-Bibliothek neu zu starten, um Steam 
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="130"/>
         <source>ProcDump stopped with an error. Check procdump.log in the diagnostic folder after Playback OS exits.</source>
-        <translation>ProcDump wurde mit einem Fehler beendet. Prüfen Sie procdump.log im Diagnoseordner, nachdem Playback OS beendet wurde.</translation>
+        <translation>ProcDump wurde mit einem Fehler beendet. Prüfe die Datei procdump.log im Diagnoseordner, nachdem Playback OS beendet wurde.</translation>
     </message>
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="162"/>

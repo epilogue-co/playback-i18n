@@ -574,7 +574,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/DatabaseCheatCodesWidget.cpp" line="119"/>
         <source> Default</source>
-        <translation>Standard</translation>
+        <translation> Standard</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DatabaseCheatCodesWidget.cpp" line="120"/>
@@ -1262,7 +1262,7 @@ Tillverkare: %4</translation>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="171"/>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="194"/>
         <source>  Install shaders...</source>
-        <translation>Installera shaders ...</translation>
+        <translation>  Installera shaders ...</translation>
     </message>
 </context>
 <context>

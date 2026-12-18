@@ -1916,9 +1916,9 @@ No desconectes el dispositivo.</translation>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>No hemos podido confirmar la integridad de este cartucho, ¿desea continuar? Es posible que el juego no se reproduzca o guarde correctamente.
+        <translation>No hemos podido verificar la integridad del cartucho. ¿Quieres continuar? Es posible que el juego no funcione o no guarde la partida correctamente.
 
-Puedes intentar limpiar el cartucho y volver a insertarlo en el dispositivo.
+Prueba a limpiar los contactos del cartucho y vuelve a insertarlo en el dispositivo.
 </translation>
     </message>
 </context>
@@ -1932,12 +1932,12 @@ Puedes intentar limpiar el cartucho y volver a insertarlo en el dispositivo.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="164"/>
         <source>Please make sure you configure your Linux system to allow unprivileged access to serial ports.</source>
-        <translation>Asegúrese de configurar su sistema Linux para permitir el acceso sin privilegios a los puertos serie.</translation>
+        <translation>Configura Linux para poder acceder a los puertos serie sin permisos de administrador.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
         <source>Follow this</source>
-        <translation>Sigue esto</translation>
+        <translation>Sigue este</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
@@ -1947,7 +1947,7 @@ Puedes intentar limpiar el cartucho y volver a insertarlo en el dispositivo.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>para configurar su dispositivo Operator.</translation>
+        <translation>para configurar tu Operator.</translation>
     </message>
 </context>
 <context>
@@ -1960,7 +1960,7 @@ Puedes intentar limpiar el cartucho y volver a insertarlo en el dispositivo.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="133"/>
         <source>Your Operator device did not manage to read your cartridge properly. Please make sure that the cartridge is clean and try again.</source>
-        <translation>Su dispositivo Operator no ha conseguido leer correctamente su cartucho. Asegúrese de que los contactos del cartucho están limpios e inténtelo de nuevo.</translation>
+        <translation>Tu Operator no ha podido leer el cartucho correctamente. Comprueba que los contactos estén limpios y vuelve a intentarlo.</translation>
     </message>
 </context>
 <context>
@@ -2119,7 +2119,7 @@ Puedes intentar limpiar el cartucho y volver a insertarlo en el dispositivo.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>Parece que hay otra instancia del software ejecutándose en este ordenador. Cierre esta instancia.</translation>
+        <translation>Ya hay otra instancia de la aplicación abierta en este equipo. Esta se cerrará.</translation>
     </message>
 </context>
 <context>
@@ -2128,7 +2128,7 @@ Puedes intentar limpiar el cartucho y volver a insertarlo en el dispositivo.
         <location filename="../src/platform/desktop/Navbar.cpp" line="232"/>
         <location filename="../src/platform/desktop/Navbar.cpp" line="276"/>
         <source>Press ESC to exit emulation</source>
-        <translation>Pulse ESC para salir de la emulación</translation>
+        <translation>Pulsa ESC para salir de la emulación</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="242"/>
@@ -2155,7 +2155,7 @@ Puedes intentar limpiar el cartucho y volver a insertarlo en el dispositivo.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="275"/>
         <source>Press TAB to exit mouse capture mode</source>
-        <translation>Pulse TAB para salir del modo de captura del mouse</translation>
+        <translation>Pulsa TAB para dejar de capturar el ratón</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="234"/>

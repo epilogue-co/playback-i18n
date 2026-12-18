@@ -1252,13 +1252,13 @@ OpenGL Details:
 Version: %2
 Renderer: %3
 Vendor: %4</source>
-        <translation>Uw grafische hardware voldoet niet aan de minimale vereisten:
+        <translation>Je grafische hardware voldoet niet aan de minimumeisen.
 
 %1
-OpenGL details:
+OpenGL-gegevens
 Versie: %2
 Renderer: %3
-Leverancier: %4</translation>
+Fabrikant: %4</translation>
     </message>
 </context>
 <context>
@@ -2509,7 +2509,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="129"/>
         <source>Allows you to change the language in which the Playback software is presented. It requires an application restart in order to update the language accross the entire application.</source>
-        <translation>Hiermee kunt u de taal wijzigen waarin de Playback-software wordt weergegeven. De toepassing moet opnieuw worden opgestart om de taal in de hele toepassing bij te werken.</translation>
+        <translation>Kies de taal van Playback. Start de app opnieuw om de nieuwe taal overal te gebruiken.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="136"/>
