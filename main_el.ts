@@ -7066,34 +7066,34 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
 <context>
     <name>CoreOptionProfiles</name>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="11"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="97"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="124"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="148"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="9"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="121"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="149"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="178"/>
         <source>On</source>
         <translation>Ενεργό</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="12"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="98"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="100"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="128"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="149"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="10"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="122"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="124"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="153"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="179"/>
         <source>Off</source>
         <translation>Ανενεργό</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="15"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="14"/>
         <source>System</source>
         <translation>Σύστημα</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="16"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="15"/>
         <source>Speed controls and the console hardware to emulate.</source>
         <translation>Ρυθμίσεις ταχύτητας και υλικό της κονσόλας προς εξομοίωση.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="18"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="17"/>
         <source>Controls</source>
         <translation>Χειρισμός</translation>
     </message>
@@ -7103,36 +7103,41 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <translation>Δόνηση και τρόπος με τον οποίο το παιχνίδι λαμβάνει τις εντολές των πλήκτρων.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="28"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="173"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="27"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="211"/>
         <source>Video</source>
         <translation>Βίντεο</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="29"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="28"/>
         <source>Colors and borders for Game Boy games.</source>
         <translation>Χρώματα και περιγράμματα για παιχνίδια Game Boy.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="31"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="180"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="30"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="220"/>
         <source>Audio</source>
         <translation>Ήχος</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="32"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="31"/>
         <source>How the handheld&apos;s sound is reproduced.</source>
         <translation>Πώς αναπαράγεται ο ήχος της φορητής κονσόλας.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="41"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="40"/>
         <source>Game Boy model</source>
         <translation>Μοντέλο Game Boy</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="43"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="41"/>
         <source>Which Game Boy to emulate for Game Boy and Game Boy Color games. Autodetect picks the best match for each game.</source>
         <translation>Το μοντέλο Game Boy που εξομοιώνεται για τα παιχνίδια Game Boy και Game Boy Color. Η αυτόματη ανίχνευση επιλέγει το καταλληλότερο μοντέλο για κάθε παιχνίδι.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="45"/>
+        <source>Autodetect</source>
+        <translation>Αυτόματη ανίχνευση</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="49"/>
@@ -7140,7 +7145,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <translation>Χρήση αρχείου BIOS</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="51"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
         <source>Boot with the console&apos;s real BIOS when one is in Playback&apos;s system folder. Games run the same without it.</source>
         <translation>Εκκίνηση με το αυθεντικό BIOS της κονσόλας, αν υπάρχει στον φάκελο συστήματος του Playback. Τα παιχνίδια λειτουργούν το ίδιο και χωρίς αυτό.</translation>
     </message>
@@ -7150,7 +7155,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <translation>Παράλειψη εισαγωγής BIOS</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="61"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="60"/>
         <source>Go straight to the game instead of playing the console&apos;s startup animation. Only matters when a BIOS file is in use.</source>
         <translation>Μετάβαση κατευθείαν στο παιχνίδι, χωρίς την κινούμενη εικόνα εκκίνησης της κονσόλας. Ισχύει μόνο αν χρησιμοποιείται αρχείο BIOS.</translation>
     </message>
@@ -7170,433 +7175,543 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <translation>Χρώματα για τα παιχνίδια του αρχικού Game Boy, που σχεδιάστηκαν για οθόνη με τέσσερις αποχρώσεις του πράσινου.</translation>
     </message>
     <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="77"/>
+        <source>Grayscale</source>
+        <translation>Κλίμακα του γκρι</translation>
+    </message>
+    <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="78"/>
+        <source>DMG Green</source>
+        <translation>Πράσινο DMG</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="79"/>
+        <source>GBC Brown ↑</source>
+        <translation>GBC Καφέ ↑</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="80"/>
+        <source>GBC Red ↑A</source>
+        <translation>GBC Κόκκινο ↑A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="81"/>
+        <source>GBC Dark Brown ↑B</source>
+        <translation>GBC Σκούρο καφέ ↑B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="82"/>
+        <source>GBC Pale Yellow ↓</source>
+        <translation>GBC Απαλό κίτρινο ↓</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="83"/>
+        <source>GBC Orange ↓A</source>
+        <translation>GBC Πορτοκαλί ↓A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="84"/>
+        <source>GBC Yellow ↓B</source>
+        <translation>GBC Κίτρινο ↓B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="85"/>
+        <source>GBC Blue ←</source>
+        <translation>GBC Μπλε ←</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="86"/>
+        <source>GBC Dark Blue ←A</source>
+        <translation>GBC Σκούρο μπλε ←A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="87"/>
+        <source>GBC Gray ←B</source>
+        <translation>GBC Γκρι ←B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="88"/>
+        <source>GBC Green →</source>
+        <translation>GBC Πράσινο →</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="89"/>
+        <source>GBC Dark Green →A</source>
+        <translation>GBC Σκούρο πράσινο →A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="90"/>
+        <source>GBC Reverse →B</source>
+        <translation>GBC Αρνητικό →B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="94"/>
         <source>Super Game Boy borders</source>
         <translation>Περιγράμματα Super Game Boy</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="79"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="95"/>
         <source>Show the decorative frame that Super Game Boy enhanced games draw around the picture.</source>
         <translation>Εμφανίζει το διακοσμητικό πλαίσιο που σχεδιάζουν γύρω από την εικόνα τα παιχνίδια με υποστήριξη Super Game Boy.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="86"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="103"/>
         <source>Automatic palettes</source>
         <translation>Αυτόματες παλέτες</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="87"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="104"/>
         <source>Use the colors a Game Boy Color or Super Game Boy would choose for an original Game Boy game, when it has them.</source>
         <translation>Χρησιμοποιεί, όταν υπάρχουν, τα χρώματα που θα επέλεγε ένα Game Boy Color ή Super Game Boy για ένα παιχνίδι του αρχικού Game Boy.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="94"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="110"/>
+        <source>Default Game Boy preset</source>
+        <translation>Προεπιλογή Game Boy</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
+        <source>Game Boy Color presets only</source>
+        <translation>Μόνο Game Boy Color</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="112"/>
+        <source>Super Game Boy presets only</source>
+        <translation>Μόνο Super Game Boy</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="113"/>
+        <source>Any available presets</source>
+        <translation>Όλες οι διαθέσιμες παλέτες</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="117"/>
         <source>Low-pass filter</source>
         <translation>Βαθυπερατό φίλτρο</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="95"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="118"/>
         <source>Softens harsh, high-pitched sound, closer to how the handheld&apos;s small speaker sounded. Stronger settings remove more treble.</source>
         <translation>Απαλύνει τους διαπεραστικούς οξείς ήχους ώστε να μοιάζουν με τον ήχο από το μικρό ηχείο της κονσόλας. Όσο αυξάνεται η ένταση του φίλτρου, μειώνονται τα πρίμα.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="103"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="127"/>
         <source>Light</source>
         <translation>Ήπιο</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="107"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="131"/>
         <source>Medium</source>
         <translation>Μέτριο</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="135"/>
         <source>Strong</source>
         <translation>Ισχυρό</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="118"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="142"/>
         <source>Rumble</source>
         <translation>Δόνηση</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="119"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="143"/>
         <source>Vibrates your controller in games that support rumble, including games that only rumble on a Game Boy Player.</source>
         <translation>Ενεργοποιεί τη δόνηση του χειριστηρίου στα συμβατά παιχνίδια, ακόμη και σε όσα υποστηρίζουν δόνηση μόνο στο Game Boy Player.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="136"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="161"/>
         <source>Solar sensor level</source>
         <translation>Επίπεδο αισθητήρα φωτός</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="138"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="163"/>
         <source>Simulated sunlight for games with a light sensor in the cartridge, such as Boktai. 0 is darkness, 10 is full sun.</source>
         <translation>Προσομοιώνει το φως του ήλιου για παιχνίδια με αισθητήρα στην κασέτα, όπως το Boktai. Το 0 αντιστοιχεί στο σκοτάδι και το 10 σε πλήρη ηλιοφάνεια.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="143"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="167"/>
+        <source>Use device sensor if available</source>
+        <translation>Αισθητήρας συσκευής, αν υπάρχει</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="171"/>
         <source>Allow opposing directions</source>
         <translation>Ταυτόχρονες αντίθετες κατευθύνσεις</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="145"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="173"/>
         <source>Lets Left and Right, or Up and Down, register at the same time. A real D-pad cannot do this, and some games glitch when it happens.</source>
         <translation>Επιτρέπει το ταυτόχρονο πάτημα αριστερά και δεξιά ή πάνω και κάτω. Αυτό δεν γίνεται με πραγματικό σταυρό κατεύθυνσης και μπορεί να προκαλέσει προβλήματα σε ορισμένα παιχνίδια.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="153"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="183"/>
         <source>Idle loop skipping</source>
         <translation>Παράλειψη βρόχων αναμονής</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="155"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="185"/>
         <source>Skips the moments where a game only waits for the next frame, which lowers CPU and battery use. Remove Known does this only in games where it is known to be safe.</source>
-        <translation>Παραλείπει τα διαστήματα που το παιχνίδι απλώς περιμένει το επόμενο καρέ, για οικονομία σε επεξεργαστική ισχύ και μπαταρία. Η ρύθμιση «Remove Known» ισχύει μόνο για παιχνίδια όπου αυτό είναι γνωστό ότι είναι ασφαλές.</translation>
+        <translation>Η παράλειψη βρόχων όσο το παιχνίδι περιμένει το επόμενο καρέ μειώνει τον φόρτο του επεξεργαστή και την κατανάλωση ενέργειας. Με την επιλογή «Μόνο γνωστοί», παραλείπονται μόνο οι βρόχοι που είναι ασφαλές να παραλειφθούν.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="161"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="191"/>
+        <source>Remove Known</source>
+        <translation>Μόνο γνωστοί</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="192"/>
+        <source>Detect and Remove</source>
+        <translation>Αυτόματη ανίχνευση</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="193"/>
+        <source>Don&apos;t Remove</source>
+        <translation>Ανενεργή</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="197"/>
         <source>Frame skip</source>
         <translation>Παράλειψη καρέ</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="163"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="199"/>
         <source>Draws fewer frames so the game keeps full speed on a slow computer. 0 draws every frame; higher values look choppier.</source>
         <translation>Σχεδιάζει λιγότερα καρέ ώστε το παιχνίδι να διατηρεί την κανονική ταχύτητα σε αργό υπολογιστή. Στο 0 σχεδιάζονται όλα τα καρέ. Οι μεγαλύτερες τιμές κάνουν την κίνηση λιγότερο ομαλή.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="174"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="213"/>
         <source>Picture shape, television effects and color.</source>
         <translation>Σχήμα εικόνας, εφέ τηλεόρασης και χρώμα.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="176"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="215"/>
         <source>HD Mode 7</source>
         <translation>HD Mode 7</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="178"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="216"/>
         <source>Sharper rotating and scaling backgrounds, as seen in racing and flying games.</source>
         <translation>Πιο καθαρό φόντο στην περιστροφή και στη μεγέθυνση, όπως σε παιχνίδια αγώνων και πτήσης.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="181"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="221"/>
         <source>How the console&apos;s sound is reproduced.</source>
         <translation>Πώς αναπαράγεται ο ήχος της κονσόλας.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="190"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="230"/>
         <source>Aspect ratio</source>
         <translation>Αναλογία διαστάσεων</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="191"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="231"/>
         <source>Shape of the picture. Televisions of the time stretched the console&apos;s image to 4:3; 8:7 keeps every pixel square.</source>
         <translation>Το σχήμα της εικόνας. Οι τηλεοράσεις της εποχής τέντωναν την εικόνα της κονσόλας σε 4:3. Η αναλογία 8:7 διατηρεί τα εικονοστοιχεία τετράγωνα.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="196"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="237"/>
         <source>NTSC filter</source>
         <translation>Φίλτρο NTSC</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="197"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="238"/>
         <source>Imitates an old television connection, from sharp RGB to fuzzy RF. None shows clean pixels.</source>
         <translation>Μιμείται παλιές συνδέσεις τηλεόρασης, από το ευκρινές RGB έως το θολό σήμα RF. Η επιλογή «None» εμφανίζει καθαρά εικονοστοιχεία.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="202"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="244"/>
         <source>CRT blur</source>
         <translation>Θόλωση CRT</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="203"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="245"/>
         <source>Blends neighboring pixels the way a CRT television did, so the transparency tricks some games rely on look right.</source>
         <translation>Αναμειγνύει γειτονικά εικονοστοιχεία όπως μια τηλεόραση καθοδικού σωλήνα, ώστε τα εφέ διαφάνειας ορισμένων παιχνιδιών να φαίνονται σωστά.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="209"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="252"/>
         <source>Crop overscan</source>
         <translation>Περικοπή overscan</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="211"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="253"/>
         <source>Trims the rows at the top and bottom edges of the picture, which old televisions hid.</source>
         <translation>Αφαιρεί τις γραμμές στο πάνω και στο κάτω άκρο της εικόνας που έκρυβαν οι παλιές τηλεοράσεις.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="216"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="260"/>
         <source>Brightness</source>
         <translation>Φωτεινότητα</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="217"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="261"/>
         <source>Overall brightness of the picture.</source>
         <translation>Συνολική φωτεινότητα της εικόνας.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="222"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="266"/>
         <source>Saturation</source>
         <translation>Κορεσμός</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="223"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="267"/>
         <source>How vivid the colors are.</source>
         <translation>Πόσο ζωηρά είναι τα χρώματα.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="228"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="272"/>
         <source>Gamma</source>
         <translation>Γάμμα</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="229"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="273"/>
         <source>Brightness of the mid-tones. Adjust it to imitate the darker picture of a CRT television.</source>
         <translation>Φωτεινότητα των μεσαίων τόνων. Ρυθμίστε την για να μιμηθείτε τη σκοτεινότερη εικόνα μιας τηλεόρασης καθοδικού σωλήνα.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="235"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="280"/>
         <source>Deinterlace</source>
         <translation>Αποδιαπλοκή</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="236"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="281"/>
         <source>Steadies the few games that use the console&apos;s high-resolution interlaced mode, which otherwise flickers.</source>
         <translation>Σταθεροποιεί την εικόνα στα λίγα παιχνίδια που χρησιμοποιούν πεπλεγμένη σάρωση υψηλής ανάλυσης και διαφορετικά τρεμοπαίζουν.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="242"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="253"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="262"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="288"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="300"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="310"/>
         <source>Needs Fast video emulation.</source>
         <translation>Απαιτεί την επιλογή «Γρήγορη εξομοίωση βίντεο».</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="246"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="292"/>
         <source>Remove sprite limit</source>
         <translation>Κατάργηση ορίου sprite</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="247"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="293"/>
         <source>Lifts the console&apos;s cap on sprites per line, which removes flicker in busy scenes. A few games rely on the limit.</source>
         <translation>Καταργεί το όριο των sprite ανά γραμμή, ώστε να μην τρεμοπαίζουν στις πολυσύνθετες σκηνές. Ορισμένα παιχνίδια βασίζονται σε αυτό το όριο.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="257"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="304"/>
         <source>Resolution scale</source>
         <translation>Κλίμακα ανάλυσης</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="258"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="305"/>
         <source>Renders Mode 7 scenes, such as racing tracks and world maps, at a higher resolution. 1x is the original.</source>
         <translation>Αποδίδει σκηνές Mode 7, όπως πίστες αγώνων και παγκόσμιους χάρτες, σε μεγαλύτερη ανάλυση. Το 1× είναι η αρχική ανάλυση.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="266"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="314"/>
         <source>Perspective correction</source>
         <translation>Διόρθωση προοπτικής</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="267"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="315"/>
         <source>Corrects the slight distortion Mode 7 scenes show at higher resolutions.</source>
         <translation>Διορθώνει τη μικρή παραμόρφωση στις σκηνές Mode 7 σε υψηλότερες αναλύσεις.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="272"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="283"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="294"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="321"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="333"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="345"/>
         <source>Needs a resolution scale above 1x.</source>
         <translation>Απαιτεί κλίμακα ανάλυσης πάνω από 1×.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="276"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="325"/>
         <source>Supersampling</source>
         <translation>Υπερδειγματοληψία</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="277"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="326"/>
         <source>Smooths shimmering in Mode 7 scenes by rendering them larger and scaling down. Demanding on the computer.</source>
         <translation>Περιορίζει το τρεμόπαιγμα στις σκηνές Mode 7 αποδίδοντάς τες σε μεγαλύτερο μέγεθος και έπειτα σμικρύνοντάς τες. Απαιτεί ισχυρό υπολογιστή.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="287"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="337"/>
         <source>Keep mosaic effect</source>
         <translation>Διατήρηση εφέ μωσαϊκού</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="289"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="339"/>
         <source>Keeps the pixelated mosaic transitions in HD Mode 7 scenes as the games intended.</source>
         <translation>Διατηρεί τις ψηφιδωτές μεταβάσεις στις σκηνές HD Mode 7 όπως τις σχεδίασαν οι δημιουργοί.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="298"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="349"/>
         <source>Sharper audio (cubic interpolation)</source>
         <translation>Καθαρότερος ήχος (κυβική παρεμβολή)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="300"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="351"/>
         <source>Brighter, clearer sound than the original hardware produced. Off is authentic.</source>
         <translation>Παράγει πιο φωτεινό και καθαρό ήχο από το αρχικό υλικό. Απενεργοποιήστε την επιλογή για τον αυθεντικό ήχο.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="305"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="358"/>
         <source>Run-ahead</source>
         <translation>Run-Ahead</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="306"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="360"/>
         <source>Reduces input lag by running the game ahead and showing a later frame. Each frame costs more CPU, and too many makes the picture jump.</source>
         <translation>Μειώνει την καθυστέρηση των εντολών εκτελώντας το παιχνίδι εκ των προτέρων και προβάλλοντας επόμενο καρέ. Κάθε καρέ επιβαρύνει τον επεξεργαστή και τα πολλά καρέ προκαλούν άλματα στην εικόνα.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="312"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="368"/>
         <source>Fast video emulation</source>
         <translation>Γρήγορη εξομοίωση βίντεο</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="313"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="370"/>
         <source>Draws the picture a line at a time instead of dot by dot. Much faster, and required for HD Mode 7; a handful of games need it off.</source>
         <translation>Σχεδιάζει την εικόνα ανά γραμμή αντί ανά κουκκίδα. Είναι πολύ ταχύτερη και απαραίτητη για το HD Mode 7. Σε λίγα παιχνίδια πρέπει να είναι απενεργοποιημένη.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="320"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="378"/>
         <source>Fast audio emulation</source>
         <translation>Γρήγορη εξομοίωση ήχου</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="321"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="380"/>
         <source>Uses a quicker emulation of the sound chip. Inaudible in almost every game.</source>
         <translation>Χρησιμοποιεί ταχύτερη εξομοίωση του τσιπ ήχου. Η διαφορά είναι ανεπαίσθητη σχεδόν σε όλα τα παιχνίδια.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="327"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="388"/>
         <source>Fast coprocessor emulation</source>
         <translation>Γρήγορη εξομοίωση συνεπεξεργαστών</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="329"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="390"/>
         <source>Synchronizes cartridge chips such as SuperFX less strictly. Faster, and rarely affects a game.</source>
         <translation>Συγχρονίζει λιγότερο αυστηρά τσιπ της κασέτας όπως το SuperFX. Είναι ταχύτερη και σπάνια επηρεάζει το παιχνίδι.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="336"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="398"/>
         <source>High-level coprocessor emulation (HLE)</source>
         <translation>Εξομοίωση συνεπεξεργαστών υψηλού επιπέδου (HLE)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="337"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="399"/>
         <source>Emulates cartridge chips such as the DSP-1 by imitating them instead of running their firmware, so no firmware files are needed.</source>
         <translation>Μιμείται τη λειτουργία τσιπ όπως το DSP-1 στην κασέτα χωρίς να εκτελεί το υλικολογισμικό τους. Δεν χρειάζονται αρχεία υλικολογισμικού.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="344"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="407"/>
         <source>CPU fast math</source>
         <translation>Γρήγορες πράξεις CPU</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="345"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="409"/>
         <source>Returns multiplication and division results instantly instead of after the real delay. Slightly faster; can break games that depend on the timing.</source>
         <translation>Δίνει αμέσως τα αποτελέσματα πολλαπλασιασμού και διαίρεσης χωρίς την πραγματική καθυστέρηση. Είναι λίγο ταχύτερη, αλλά μπορεί να δημιουργήσει προβλήματα σε παιχνίδια που εξαρτώνται από τον χρονισμό.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="352"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="417"/>
         <source>Game hotfixes</source>
         <translation>Διορθώσεις παιχνιδιών</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="353"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="418"/>
         <source>Applies fixes for games that shipped with bugs, including a few that misbehaved on real hardware.</source>
         <translation>Διορθώνει σφάλματα που υπήρχαν από την κυκλοφορία των παιχνιδιών, ακόμη και όσα εμφανίζονταν στην πραγματική κονσόλα.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="360"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="426"/>
         <source>Power-on memory randomization</source>
         <translation>Τυχαία αρχικοποίηση μνήμης</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="361"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="428"/>
         <source>How random memory is when the console powers on. Low matches real hardware; None helps the few games and homebrew that expect clean memory.</source>
         <translation>Πόσο τυχαίο είναι το περιεχόμενο της μνήμης κατά την εκκίνηση. Το «Low» αντιστοιχεί στην πραγματική κονσόλα. Το «None» βοηθά τα λίγα παιχνίδια και τις εφαρμογές homebrew που απαιτούν μηδενισμένη μνήμη.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="367"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="436"/>
         <source>CPU overclock (%)</source>
         <translation>Υπερχρονισμός CPU (%)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="368"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="438"/>
         <source>Speeds up the console&apos;s processor to remove slowdown in demanding games. 100% is the original speed; higher values can break timing.</source>
         <translation>Επιταχύνει τον επεξεργαστή για να μειώσει τις επιβραδύνσεις σε απαιτητικά παιχνίδια. Το 100% είναι η αρχική ταχύτητα. Μεγαλύτερες τιμές μπορεί να διαταράξουν τον χρονισμό.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="374"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="445"/>
         <source>SA-1 overclock (%)</source>
         <translation>Υπερχρονισμός SA-1 (%)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="375"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="447"/>
         <source>Speeds up the SA-1 chip in cartridges that have one, such as Super Mario RPG. 100% is the original speed.</source>
         <translation>Επιταχύνει το τσιπ SA-1 στις κασέτες που το διαθέτουν, όπως το Super Mario RPG. Το 100% είναι η αρχική ταχύτητα.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="381"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="454"/>
         <source>SuperFX overclock (%)</source>
         <translation>Υπερχρονισμός SuperFX (%)</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="382"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="456"/>
         <source>Speeds up the SuperFX chip for smoother 3D in games such as Star Fox. 100% is the original speed.</source>
         <translation>Επιταχύνει το τσιπ SuperFX για ομαλότερα τρισδιάστατα γραφικά σε παιχνίδια όπως το Star Fox. Το 100% είναι η αρχική ταχύτητα.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="389"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="485"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="464"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="551"/>
         <source>Accuracy</source>
         <translation>Ακρίβεια</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="391"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="466"/>
         <source>Emulates video, audio and cartridge chips cycle by cycle. Uses the most CPU and battery.</source>
         <translation>Εξομοιώνει βίντεο, ήχο και τσιπ της κασέτας σε κάθε κύκλο ρολογιού. Έχει τις μεγαλύτερες απαιτήσεις σε επεξεργαστή και μπαταρία.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="399"/>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="491"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="475"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="558"/>
         <source>Balanced</source>
         <translation>Ισορροπία</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="400"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="476"/>
         <source>Uses the fast video, audio and coprocessor emulation. Recommended.</source>
         <translation>Χρησιμοποιεί γρήγορη εξομοίωση βίντεο, ήχου και συνεπεξεργαστών. Συνιστάται.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="467"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="533"/>
         <source>Needs Reduce Slowdown set to Automatic.</source>
         <translation>Απαιτεί τη ρύθμιση «Reduce Slowdown» στο «Automatic».</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="475"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="541"/>
         <source>Only applies to PAL games.</source>
         <translation>Ισχύει μόνο για παιχνίδια PAL.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="486"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="552"/>
         <source>Follows the console&apos;s timing in full, with the most responsive controls. Needs the fastest computer. Recommended.</source>
         <translation>Τηρεί πλήρως τον χρονισμό της κονσόλας και προσφέρει την πιο άμεση απόκριση στον χειρισμό. Απαιτεί τον ταχύτερο υπολογιστή. Συνιστάται.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="492"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="560"/>
         <source>Simplifies some of the console&apos;s timing to run faster.</source>
         <translation>Απλοποιεί μέρος του χρονισμού της κονσόλας για μεγαλύτερη ταχύτητα.</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="496"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="564"/>
         <source>Performance</source>
         <translation>Απόδοση</translation>
     </message>
     <message>
-        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="497"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="565"/>
         <source>The fastest: simplifies the timing much more and adds a little button delay. A few games may act a little differently.</source>
         <translation>Η ταχύτερη επιλογή. Απλοποιεί πολύ περισσότερο τον χρονισμό και προσθέτει μικρή καθυστέρηση στα πλήκτρα. Ορισμένα παιχνίδια μπορεί να συμπεριφέρονται λίγο διαφορετικά.</translation>
     </message>
