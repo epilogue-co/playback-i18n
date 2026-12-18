@@ -64,16 +64,16 @@
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>欢迎体验Playback导览！</translation>
+        <translation>欢迎使用 Playback！</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
         <source>Let’s check out some of the app’s main features.
 
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
-        <translation>让我们来看看应用程序的一些主要功能。
+        <translation>一起来看看应用的主要功能吧。
 
-注意：如果你现在选择跳过导览，以后将不会再提示你进行导览。</translation>
+如果现在跳过，以后就不会再提示你查看应用介绍。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -83,7 +83,7 @@ P.S. If you choose to skip the tour now, you won’t be prompted to take it agai
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
         <source>Skip Tour</source>
-        <translation>跳过导览</translation>
+        <translation>跳过</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
@@ -93,7 +93,7 @@ P.S. If you choose to skip the tour now, you won’t be prompted to take it agai
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
         <source>End Tour</source>
-        <translation>结束导览</translation>
+        <translation>结束介绍</translation>
     </message>
 </context>
 <context>
@@ -469,7 +469,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
         <source>Online Multiplayer</source>
-        <translation>在线多人游戏</translation>
+        <translation>联机游戏</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="108"/>
@@ -1293,7 +1293,7 @@ OpenGL 详情:
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
         <source>State Saved</source>
-        <translation>状态已保存</translation>
+        <translation>已创建即时存档</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
@@ -1305,12 +1305,12 @@ OpenGL 详情:
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
         <source>State Loaded</source>
-        <translation>状态已加载</translation>
+        <translation>已加载即时存档</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="387"/>
         <source>State Deleted</source>
-        <translation>状态已删除</translation>
+        <translation>已删除即时存档</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
@@ -1919,9 +1919,9 @@ please do not disconnect the device.</source>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>我们无法确认该卡带的完整性，是否仍要继续？游戏可能无法正常运行或保存。
+        <translation>无法确认卡带数据是否完整。游戏可能无法正常运行或存档。仍要继续吗？
 
-你可以尝试清洁卡带，然后将其重新插入设备。
+请尝试清洁卡带触点，然后将卡带重新插入设备。
 </translation>
     </message>
 </context>
@@ -1940,7 +1940,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
         <source>Follow this</source>
-        <translation>请遵循此</translation>
+        <translation>请按照</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
@@ -1950,7 +1950,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>来配置你的Operator设备。</translation>
+        <translation>中的步骤设置你的 Operator。</translation>
     </message>
 </context>
 <context>
@@ -2117,12 +2117,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>检测到多个实例！</translation>
+        <translation>应用已在运行！</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>似乎该软件在此电脑上已有另一个实例正在运行。正在关闭此实例。</translation>
+        <translation>这台电脑上已打开此应用。当前窗口将自动关闭。</translation>
     </message>
 </context>
 <context>
@@ -2288,6 +2288,27 @@ You can try cleaning then re-inserting the cartridge into the device.
         <source>%1d ago</source>
         <translation>%1天前</translation>
     </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>%n分钟前</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>%n小时前</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>%n天前</numerusform>
+        </translation>
+    </message>
 </context>
 <context>
     <name>NavbarSubmenu</name>
@@ -2383,9 +2404,9 @@ You can try cleaning then re-inserting the cartridge into the device.
         <source>Transfer your pics from your Game Boy Camera to your PC in just two clicks. The images are stored as PNGs of 128x112 pixels. You can scale this using the scaling function.
 
 If you&apos;d like to easily remove all the pictures from your camera, without having to manually delete them one by one in the camera software, you can use the delete button below.</source>
-        <translation>双击将照片从Game Boy Camera中传输到电脑。图像会以128×112像素的PNG格式存储。你可以使用缩放功能对其进行缩放。
+        <translation>只需点击两次，就能将照片从 Game Boy Camera 传到电脑。照片会保存为 128 × 112 像素的 PNG 文件。你可以通过缩放功能调整导出尺寸。
 
-如果你想快速删除相机中的所有照片，而不是在软件中一张一张手动删除，可以使用下面的删除按钮。</translation>
+点击下方的删除按钮即可一次删除相机中的所有照片，无需在相机上逐张删除。</translation>
     </message>
     <message>
         <source>SAVE ALL</source>
@@ -2596,7 +2617,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="133"/>
         <source>When enabled, the app tour will be shown the next time you start the application. After the tour completes, this setting will be automatically disabled.</source>
-        <translation>下次打开应用时会再次显示使用指南。看完后，此选项会自动关闭。</translation>
+        <translation>下次打开应用时会再次显示应用介绍。介绍结束后，此选项会自动关闭。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="142"/>
@@ -3222,12 +3243,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>你即将退出。</translation>
+        <translation>你即将退出游戏。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
         <source>Are you sure you want to exit?</source>
-        <translation>确定退出吗？</translation>
+        <translation>确定要退出吗？</translation>
     </message>
 </context>
 <context>
@@ -3513,13 +3534,13 @@ Would you like to proceed?
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="135"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="293"/>
         <source>Save State</source>
-        <translation>即时存档</translation>
+        <translation>创建即时存档</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="147"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="294"/>
         <source>Load State</source>
-        <translation>读取即时存档</translation>
+        <translation>加载即时存档</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="160"/>
@@ -3876,7 +3897,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>你即将退出。</translation>
+        <translation>你即将退出游戏。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
@@ -4227,6 +4248,14 @@ Please ensure your graphics drivers are up to date.</source>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="28"/>
         <source>Yesterday</source>
         <translation>昨天</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n 积分</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -6851,7 +6880,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
         <source>No recorded state</source>
-        <translation>无已记录的状态</translation>
+        <translation>没有即时存档记录</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
@@ -6954,7 +6983,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="80"/>
         <source>Save state · Slot %1</source>
-        <translation>即时存档 · 存档位 %1</translation>
+        <translation>即时存档 · 存档槽 %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="80"/>
@@ -7451,7 +7480,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="182"/>
         <source>Online Multiplayer</source>
-        <translation>在线多人游戏</translation>
+        <translation>联机游戏</translation>
     </message>
 </context>
 <context>
@@ -8817,7 +8846,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
         <source>Netplay</source>
-        <translation>联机</translation>
+        <translation>联机游戏</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>

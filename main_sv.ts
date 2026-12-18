@@ -64,16 +64,16 @@
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>Välkommen till Playback-turen!</translation>
+        <translation>Välkommen till Playback!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
         <source>Let’s check out some of the app’s main features.
 
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
-        <translation>Låt oss titta på några av appens huvudfunktioner.
+        <translation>Vi går igenom några av appens viktigaste funktioner.
 
-P.S. Om du väljer att hoppa över turen nu kommer du inte att bli tillfrågad igen.</translation>
+Om du hoppar över introduktionen nu får du inte frågan igen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -83,7 +83,7 @@ P.S. Om du väljer att hoppa över turen nu kommer du inte att bli tillfrågad i
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
         <source>Skip Tour</source>
-        <translation>Hoppa över turen</translation>
+        <translation>Hoppa över</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
@@ -93,7 +93,7 @@ P.S. Om du väljer att hoppa över turen nu kommer du inte att bli tillfrågad i
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
         <source>End Tour</source>
-        <translation>Avsluta turen</translation>
+        <translation>Avsluta</translation>
     </message>
 </context>
 <context>
@@ -188,7 +188,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
         <source>You have the option to use default or custom cheats to transform the way you experience the game. But cheats modify the game&apos;s RAM, so they can sometimes cause crashes or other forms of instability. Our cheats database draws information from multiple sources, but it is not completed with every existing cheat code. If anything is missing, please use the custom cheat code option. Disable Autosave so that the save on your cartridge is not corrupted while cheats are running.</source>
-        <translation>Du kan använda antingen färdiga eller egna fusk för att förändra din spelupplevelse. Men fusk ändrar spelets RAM-minne, vilket ibland kan orsaka krascher eller annan instabilitet. Vår fuskdatabas hämtar information från flera källor, men den innehåller inte alla existerande fuskkoder. Om något saknas kan du använda alternativet för egna fuskkoder. Inaktivera Autospar så att sparfilen på din kassett inte skadas medan fusk är aktiverade.</translation>
+        <translation>Du kan använda färdiga eller egna fuskkoder för att ändra hur du spelar. Fuskkoder ändrar spelets RAM-minne och kan ibland göra att spelet blir instabilt eller kraschar. Vår databas samlar fuskkoder från flera källor men innehåller inte alla koder. Om en kod saknas kan du lägga till den under Egna fuskkoder. Stäng av automatiskt sparande när du använder fuskkoder så att sparfilen på kassetten inte skadas.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
@@ -283,7 +283,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="70"/>
         <source>+  Add cheat</source>
-        <translation>+  Lägg till fusk</translation>
+        <translation>+  Lägg till fuskkod</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="74"/>
@@ -453,7 +453,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
         <source>Online Multiplayer</source>
-        <translation>Flerspelarläge online</translation>
+        <translation>Nätspel</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="108"/>
@@ -545,7 +545,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>Lägg till dina egna fusk…</translation>
+        <translation>Lägg till egna fuskkoder…</translation>
     </message>
 </context>
 <context>
@@ -1205,7 +1205,7 @@ Tillverkare: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
         <source>State Saved</source>
-        <translation>Tillstånd sparat</translation>
+        <translation>Snabbsparning skapad</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
@@ -1217,12 +1217,12 @@ Tillverkare: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
         <source>State Loaded</source>
-        <translation>Tillstånd inläst</translation>
+        <translation>Snabbsparning inläst</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="387"/>
         <source>State Deleted</source>
-        <translation>Tillstånd borttaget</translation>
+        <translation>Snabbsparning borttagen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
@@ -1581,7 +1581,7 @@ koppla inte från enheten.</translation>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="61"/>
         <source>Soft Reset</source>
-        <translation>Mjuk återställning</translation>
+        <translation>Mjuk omstart</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="63"/>
@@ -1813,9 +1813,9 @@ koppla inte från enheten.</translation>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>Vi kunde inte bekräfta den här kassettens integritet. Vill du fortsätta ändå? Spelet kanske inte går att spela eller spara ordentligt.
+        <translation>Vi kunde inte kontrollera att alla data på kassetten är intakta. Vill du fortsätta ändå? Spelet kanske inte fungerar som det ska eller så går det inte att spara.
 
-Du kan prova att rengöra kassetten och sätta i den i enheten igen.
+Prova att rengöra kontakterna på kassetten och sätta tillbaka den i enheten.
 </translation>
     </message>
 </context>
@@ -2007,12 +2007,12 @@ Du kan prova att rengöra kassetten och sätta i den i enheten igen.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>Flera instanser upptäcktes!</translation>
+        <translation>Appen är redan öppen!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>Det verkar som att en annan instans av programvaran redan körs på den här datorn. Den här instansen stängs.</translation>
+        <translation>Appen är redan öppen på den här datorn. Det här fönstret stängs automatiskt.</translation>
     </message>
 </context>
 <context>
@@ -2162,17 +2162,41 @@ Du kan prova att rengöra kassetten och sätta i den i enheten igen.
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="167"/>
         <source>%1m ago</source>
-        <translation>för %1 min sedan</translation>
+        <translation>För %1 min sedan</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="168"/>
         <source>%1h ago</source>
-        <translation>för %1 tim sedan</translation>
+        <translation>För %1 tim sedan</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="169"/>
         <source>%1d ago</source>
-        <translation>för %1 dgr sedan</translation>
+        <translation>För %1 dygn sedan</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>För %n min sedan</numerusform>
+            <numerusform>För %n min sedan</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>För %n tim sedan</numerusform>
+            <numerusform>För %n tim sedan</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>För %n dygn sedan</numerusform>
+            <numerusform>För %n dygn sedan</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -2414,7 +2438,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="104"/>
         <source>Soft Reset Counter</source>
-        <translation>Räknare för mjuk återställning</translation>
+        <translation>Räknare för mjuka omstarter</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="105"/>
@@ -2459,7 +2483,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="116"/>
         <source>Enable Soft Reset</source>
-        <translation>Aktivera mjuk återställning</translation>
+        <translation>Aktivera mjuk omstart</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="117"/>
@@ -2509,7 +2533,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="133"/>
         <source>When enabled, the app tour will be shown the next time you start the application. After the tour completes, this setting will be automatically disabled.</source>
-        <translation>Nästa gång du öppnar appen visas genomgången igen. Sedan stängs alternativet av automatiskt.</translation>
+        <translation>Nästa gång du öppnar appen visas introduktionen igen. Sedan stängs alternativet av automatiskt.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="136"/>
@@ -2524,7 +2548,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="142"/>
         <source>Displays the number of soft resets performed during the current emulation session. Only resets triggered through Playback&apos;s soft reset controls are counted, such as the on-screen button, a keyboard hotkey, or a controller binding.</source>
-        <translation>Visar antalet mjukvaruomstarter under den aktuella spelsessionen. Bara omstarter som du gör via Playback räknas, till exempel med knappen på skärmen, ett kortkommando eller en knapp på handkontrollen.</translation>
+        <translation>Visar hur många mjuka omstarter du har gjort under den här spelsessionen. Bara omstarter via Playback räknas, till exempel med knappen på skärmen, ett kortkommando eller en knapp på handkontrollen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="146"/>
@@ -2569,7 +2593,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="173"/>
         <source>Enables the soft reset feature, allowing you to quickly reset the game without turning off the emulation. This is useful for quickly restarting a game or returning to the main menu.</source>
-        <translation>Aktiverar funktionen för mjuk återställning så att du snabbt kan starta om spelet utan att avsluta emuleringen. Det är praktiskt för att snabbt börja om ett spel eller återgå till huvudmenyn.</translation>
+        <translation>Med en mjuk omstart kan du snabbt starta om spelet utan att stänga av emuleringen. Det är praktiskt när du vill börja om eller gå tillbaka till huvudmenyn.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="177"/>
@@ -3068,12 +3092,12 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>Du är på väg att avsluta.</translation>
+        <translation>Du är på väg att avsluta spelet.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
         <source>Are you sure you want to exit?</source>
-        <translation>Är du säker på att du vill avsluta?</translation>
+        <translation>Vill du verkligen avsluta?</translation>
     </message>
 </context>
 <context>
@@ -3182,7 +3206,7 @@ Hardcore-läget är aktivt – fusk, tillbakaspolning, snabbsparningar och slow 
         <location filename="../src/platform/desktop/ResetCounterWidget.cpp" line="17"/>
         <location filename="../src/platform/desktop/ResetCounterWidget.cpp" line="32"/>
         <source>Soft Resets: %1</source>
-        <translation>Mjuka återställningar: %1</translation>
+        <translation>Mjuka omstarter: %1</translation>
     </message>
 </context>
 <context>
@@ -3214,7 +3238,7 @@ Vill du fortsätta?
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="135"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="293"/>
         <source>Save State</source>
-        <translation>Snabbsparning</translation>
+        <translation>Skapa snabbsparning</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="147"/>
@@ -3546,7 +3570,7 @@ Kontrollera att den är ansluten.</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>Du är på väg att avsluta.</translation>
+        <translation>Du är på väg att avsluta spelet.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
@@ -3882,6 +3906,15 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
         <source>Yesterday</source>
         <translation>Igår</translation>
     </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n poäng</numerusform>
+            <numerusform>+%n poäng</numerusform>
+        </translation>
+    </message>
 </context>
 <context>
     <name>AchievementRow</name>
@@ -4172,12 +4205,12 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CustomCheatEntry.qml" line="35"/>
         <source>Add cheat</source>
-        <translation>Lägg till fusk</translation>
+        <translation>Lägg till fuskkod</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/CustomCheatEntry.qml" line="52"/>
         <source>Add custom cheat</source>
-        <translation>Lägg till eget fusk</translation>
+        <translation>Lägg till egen fuskkod</translation>
     </message>
 </context>
 <context>
@@ -4185,7 +4218,7 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/qml/controllers/settings/cheats/CustomCheatEntryNavigation.qml" line="22"/>
         <source>Add cheat</source>
-        <translation>Lägg till fusk</translation>
+        <translation>Lägg till fuskkod</translation>
     </message>
 </context>
 <context>
@@ -4769,7 +4802,7 @@ Kontrollera att kontakterna är rena och att kassetten sitter ordentligt.</trans
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSFeedbackContent.qml" line="19"/>
         <source>Share your feedback</source>
-        <translation>Dela din återkoppling</translation>
+        <translation>Ge feedback</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSFeedbackContent.qml" line="100"/>
@@ -4800,19 +4833,19 @@ Kontrollera att kontakterna är rena och att kassetten sitter ordentligt.</trans
     <message>
         <location filename="../src/feedback/PlaybackOSFeedbackQr.cpp" line="42"/>
         <source>The feedback link contains invalid text.</source>
-        <translation>Återkopplingslänken innehåller ogiltig text.</translation>
+        <translation>Länken för feedback innehåller ogiltig text.</translation>
     </message>
     <message>
         <location filename="../src/feedback/PlaybackOSFeedbackQr.cpp" line="41"/>
         <location filename="../src/feedback/PlaybackOSFeedbackQr.cpp" line="72"/>
         <source>The feedback link is too long for a QR code.</source>
-        <translation>Återkopplingslänken är för lång för en QR-kod.</translation>
+        <translation>Länken för feedback är för lång för en QR-kod.</translation>
     </message>
     <message>
         <location filename="../src/feedback/PlaybackOSFeedbackQr.cpp" line="39"/>
         <location filename="../src/feedback/PlaybackOSFeedbackQr.cpp" line="145"/>
         <source>The feedback link is unavailable.</source>
-        <translation>Återkopplingslänken är inte tillgänglig.</translation>
+        <translation>Länken för feedback är inte tillgänglig.</translation>
     </message>
     <message>
         <location filename="../src/feedback/PlaybackOSFeedbackQr.cpp" line="147"/>
@@ -4912,12 +4945,12 @@ Kontrollera att kontakterna är rena och att kassetten sitter ordentligt.</trans
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="310"/>
         <source>State saved to slot %1.</source>
-        <translation>Snabbsparning sparad på plats %1.</translation>
+        <translation>Snabbsparning skapad på plats %1.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="319"/>
         <source>State saved, but its screenshot could not be saved.</source>
-        <translation>Snabbsparningen sparades, men dess skärmbild kunde inte sparas.</translation>
+        <translation>Snabbsparningen skapades, men skärmbilden kunde inte sparas.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="286"/>
@@ -5041,7 +5074,7 @@ Kontrollera att kontakterna är rena och att kassetten sitter ordentligt.</trans
     <message>
         <location filename="../src/settings/PlaybackOSCoreSettings.cpp" line="407"/>
         <source>Could not download %1. Select it again to retry.</source>
-        <translation>Kunde inte ladda ned %1. Välj den igen för att försöka på nytt.</translation>
+        <translation>Det gick inte att ladda ner %1. Välj den igen för att försöka på nytt.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCheatSettings.cpp" line="172"/>
@@ -5052,7 +5085,7 @@ Kontrollera att kontakterna är rena och att kassetten sitter ordentligt.</trans
     <message>
         <location filename="../src/settings/PlaybackOSCoreSettings.cpp" line="403"/>
         <source>Downloading %1…</source>
-        <translation>Laddar ned %1…</translation>
+        <translation>Laddar ner %1…</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCheatSettings.cpp" line="186"/>
@@ -5108,7 +5141,7 @@ Kontrollera att kontakterna är rena och att kassetten sitter ordentligt.</trans
     <message>
         <location filename="../src/qml/composition/PlaybackOSShell.qml" line="199"/>
         <source>Hold for feedback</source>
-        <translation>Håll inne för återkoppling</translation>
+        <translation>Håll inne för feedback</translation>
     </message>
     <message>
         <location filename="../src/qml/composition/PlaybackOSShell.qml" line="764"/>
@@ -5779,7 +5812,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
         <location filename="../src/qml/views/components/settings/CoreSelectorRow.qml" line="19"/>
         <location filename="../src/qml/views/components/settings/SettingsTabBar.qml" line="118"/>
         <source>Downloading</source>
-        <translation>Laddar ned</translation>
+        <translation>Laddar ner</translation>
     </message>
 </context>
 <context>
@@ -6503,7 +6536,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="144"/>
         <source>Last state unknown</source>
-        <translation>Senaste tillstånd okänt</translation>
+        <translation>Senaste sparandet är okänt</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
@@ -7108,7 +7141,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="182"/>
         <source>Online Multiplayer</source>
-        <translation>Flerspelarläge online</translation>
+        <translation>Nätspel</translation>
     </message>
 </context>
 <context>

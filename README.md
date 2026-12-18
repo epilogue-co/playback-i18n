@@ -34,11 +34,15 @@ You will need to change the name of the branch accordingly. Once your work is do
 Playback and Playback OS use these catalogs. Follow desktop Playback for terminology, tone and how you address the player. When the same control appears in both apps, start with the desktop label. Adjust grammar and length for the screen. Use the actual label when referring to a control in help or an error message.
 
 - Keep product names such as Playback, Playback OS, GB Operator, SN Operator and Link Cable unchanged.
-- Keep the emulator term `core` in Latin script. Use natural local plurals and endings. For example, Romanian uses `core-uri` and calls a cartridge a `casetă`.
+- Keep the emulator term `core` in Latin script. Use natural local endings. Romanian uses `core-uri` and calls a cartridge a `casetă`. In Brazilian Portuguese, `cores` can mean colors. Use `Selecionar core` for the picker and `Atualizações de core` for updates.
 - Distinguish an in-game save from an emulator save state. Keep the achievement milestone Mastered distinct from Hardcore mode.
 - Preserve Qt placeholders, plural forms and intentional whitespace. Check short labels in their controls.
 
-A scan of one app can mark the other app’s messages as vanished. Check both source trees before removing a translation.
+### Checking for new messages
+
+Run `cmake --build build --target playback_update_translations` in each configured application checkout. Check that the target writes a separate inventory (`build/desktop.ts` or `build/playback-os.ts`) before using it. Older branches can update the shared catalogs in place and retire messages used by the other app.
+
+Compare both inventories with each `main_*.ts` file by context, source text and disambiguation. Add missing translations to the language catalogs and preserve plural forms. Check both apps before retiring any entry.
 
 ### 🖼️ Updating translation files with a GUI
 
@@ -75,8 +79,8 @@ If you're correcting a translation, you can simply update the contents inside th
 
 ### ⚙️ Optional compilation
 
-Once you're done updating all entries you need to recompile the translation file and generate a `qm` file by running the command:
+Both apps compile translations during the build. To check a single catalog from this repository, run the following command and choose an output path outside the source tree.
 
 ```Bash
-lrelease i18n/main_ja.ts i18n/main_ja.qm
+lrelease main_ja.ts -qm /tmp/main_ja.qm
 ```

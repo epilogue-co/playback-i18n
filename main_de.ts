@@ -21,7 +21,7 @@
     <message>
         <location filename="../src/platform/desktop/AboutWindow.cpp" line="169"/>
         <source>Serial</source>
-        <translation>Serial</translation>
+        <translation>Seriennummer</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AboutWindow.cpp" line="197"/>
@@ -64,7 +64,7 @@
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>Willkommen zur Playback Tour!</translation>
+        <translation>Willkommen bei Playback!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
@@ -73,7 +73,7 @@
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
         <translation>Lerne die wichtigsten Funktionen der App kennen.
 
-Wenn du die Tour jetzt überspringst, wirst du nicht noch einmal danach gefragt.</translation>
+Wenn du die Einführung jetzt überspringst, wird sie dir nicht noch einmal angeboten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -1293,7 +1293,7 @@ Hersteller: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
         <source>State Saved</source>
-        <translation>Zustand gespeichert</translation>
+        <translation>Speicherzustand erstellt</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
@@ -1305,12 +1305,12 @@ Hersteller: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
         <source>State Loaded</source>
-        <translation>Zustand geladen</translation>
+        <translation>Speicherzustand geladen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="387"/>
         <source>State Deleted</source>
-        <translation>Zustand gelöscht</translation>
+        <translation>Speicherzustand gelöscht</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
@@ -1606,7 +1606,7 @@ Hersteller: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="46"/>
         <source>Unavailable during netplay</source>
-        <translation>Im Netplay nicht verfügbar</translation>
+        <translation>Im Online-Mehrspielermodus nicht verfügbar</translation>
     </message>
 </context>
 <context>
@@ -1942,7 +1942,7 @@ Reinige die Kontakte des Moduls und stecke es erneut ein.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
         <source>Follow this</source>
-        <translation>Hier findest du eine</translation>
+        <translation>In dieser</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
@@ -1952,7 +1952,7 @@ Reinige die Kontakte des Moduls und stecke es erneut ein.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>zur Einrichtung deines Operator-Geräts.</translation>
+        <translation>erfährst du, wie du deinen Operator einrichtest.</translation>
     </message>
 </context>
 <context>
@@ -2119,12 +2119,12 @@ Reinige die Kontakte des Moduls und stecke es erneut ein.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>Mehrere Instanzen entdeckt!</translation>
+        <translation>Die App läuft bereits!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>Es scheint so, als ob auf diesem Computer eine weitere Instanz der Software ausgeführt wird. Dieses Fenster wird geschlossen.</translation>
+        <translation>Die App läuft bereits auf diesem Computer. Dieses Fenster wird jetzt geschlossen.</translation>
     </message>
 </context>
 <context>
@@ -2278,17 +2278,41 @@ Reinige die Kontakte des Moduls und stecke es erneut ein.
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="167"/>
         <source>%1m ago</source>
-        <translation>Vor %1m</translation>
+        <translation>Vor %1 min</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="168"/>
         <source>%1h ago</source>
-        <translation>Vor %1h</translation>
+        <translation>Vor %1 h</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="169"/>
         <source>%1d ago</source>
-        <translation>Vor %1d</translation>
+        <translation>Vor %1 d</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>Vor %n min</numerusform>
+            <numerusform>Vor %n min</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>Vor %n Stunde</numerusform>
+            <numerusform>Vor %n Stunden</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>Vor %n Tag</numerusform>
+            <numerusform>Vor %n Tagen</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -3056,7 +3080,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="118"/>
         <source>Can&apos;t reach netplay</source>
-        <translation>Netplay nicht erreichbar</translation>
+        <translation>Keine Verbindung zum Online-Mehrspielermodus</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="128"/>
@@ -3066,7 +3090,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="106"/>
         <source>Cartridge was removed. Netplay session ended.</source>
-        <translation>Das Modul wurde entfernt. Die Netplay-Sitzung wurde beendet.</translation>
+        <translation>Das Modul wurde entfernt. Die Online-Sitzung wurde beendet.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="124"/>
@@ -3082,7 +3106,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="83"/>
         <source>Couldn&apos;t reach the netplay relay. Check your internet connection and try again.</source>
-        <translation>Der Netplay-Relayserver ist nicht erreichbar. Prüfe deine Internetverbindung und versuche es erneut.</translation>
+        <translation>Der Relay-Server für den Online-Mehrspielermodus ist nicht erreichbar. Prüfe deine Internetverbindung und versuche es erneut.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="127"/>
@@ -3117,7 +3141,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="64"/>
         <source>Netplay error</source>
-        <translation>Netplay-Fehler</translation>
+        <translation>Fehler im Online-Mehrspielermodus</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="126"/>
@@ -3152,12 +3176,12 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="114"/>
         <source>Something went wrong with netplay. Restart Playback and try again.</source>
-        <translation>Bei Netplay ist ein Fehler aufgetreten. Starte Playback neu und versuche es erneut.</translation>
+        <translation>Im Online-Mehrspielermodus ist ein Fehler aufgetreten. Starte Playback neu und versuche es erneut.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="108"/>
         <source>The netplay relay responded but the message was malformed. Try again in a moment.</source>
-        <translation>Der Netplay-Relayserver hat eine ungültige Antwort gesendet. Versuche es gleich noch einmal.</translation>
+        <translation>Der Relay-Server hat eine ungültige Antwort gesendet. Versuche es gleich noch einmal.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="121"/>
@@ -3182,7 +3206,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
         <source>Your peer is running a different netplay version. Please update Playback on both sides.</source>
-        <translation>Dein Mitspieler verwendet eine andere Netplay-Version. Aktualisiert Playback auf beiden Geräten.</translation>
+        <translation>Ihr verwendet unterschiedliche Versionen des Online-Mehrspielermodus. Aktualisiert Playback auf beiden Geräten.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="102"/>
@@ -3197,7 +3221,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/core/ErrorMessages.h" line="107"/>
         <source>The shared core options exceed the 8 KiB netplay limit. The room could not start.</source>
-        <translation>Die gemeinsamen Core-Optionen überschreiten das Netplay-Limit von 8 KiB. Der Raum konnte nicht gestartet werden.</translation>
+        <translation>Die gemeinsamen Core-Optionen überschreiten das Limit von 8 KiB für den Online-Mehrspielermodus. Der Raum konnte nicht gestartet werden.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="130"/>
@@ -3220,12 +3244,12 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>Du bist dabei, die Emulation zu beenden.</translation>
+        <translation>Du bist dabei, das Spiel zu beenden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
         <source>Are you sure you want to exit?</source>
-        <translation>Möchtest du wirklich beenden?</translation>
+        <translation>Möchtest du das Spiel wirklich beenden?</translation>
     </message>
 </context>
 <context>
@@ -3511,19 +3535,19 @@ Möchtest du fortfahren?
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="135"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="293"/>
         <source>Save State</source>
-        <translation>Zustand speichern</translation>
+        <translation>Speicherzustand erstellen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="147"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="294"/>
         <source>Load State</source>
-        <translation>Zustand laden</translation>
+        <translation>Speicherzustand laden</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="160"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="295"/>
         <source>Delete State</source>
-        <translation>Zustand löschen</translation>
+        <translation>Speicherzustand löschen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="265"/>
@@ -3769,7 +3793,7 @@ Prüfe, ob er angeschlossen ist.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="533"/>
         <source>Cheats are suspended during netplay.</source>
-        <translation>Cheats sind während des Netplays ausgesetzt.</translation>
+        <translation>Beim Online-Spielen sind Cheats vorübergehend deaktiviert.</translation>
     </message>
 </context>
 <context>
@@ -3874,7 +3898,7 @@ Prüfe, ob er angeschlossen ist.</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>Du bist dabei, die Emulation zu beenden.</translation>
+        <translation>Du bist dabei, das Spiel zu beenden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
@@ -4169,7 +4193,7 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="164"/>
         <source>In progress</source>
-        <translation>In Bearbeitung</translation>
+        <translation>Begonnen</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="106"/>
@@ -4184,7 +4208,7 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/qml/views/components/games/AchievementList.qml" line="15"/>
         <source>No achievements are in progress.</source>
-        <translation>Derzeit werden keine Erfolge verfolgt.</translation>
+        <translation>Du hast noch bei keinem Erfolg Fortschritte gemacht.</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="85"/>
@@ -4225,6 +4249,15 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="28"/>
         <source>Yesterday</source>
         <translation>Gestern</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n Punkt</numerusform>
+            <numerusform>+%n Punkte</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -5236,7 +5269,7 @@ Prüfe, ob die Kontakte sauber sind und das Modul richtig sitzt.</translation>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="277"/>
         <source>Save states are unavailable during netplay.</source>
-        <translation>Speicherzustände sind während Netplay nicht verfügbar.</translation>
+        <translation>Beim Online-Spielen sind Speicherzustände nicht verfügbar.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="275"/>
@@ -5256,17 +5289,17 @@ Prüfe, ob die Kontakte sauber sind und das Modul richtig sitzt.</translation>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="310"/>
         <source>State saved to slot %1.</source>
-        <translation>Speicherzustand in Slot %1 gespeichert.</translation>
+        <translation>Speicherzustand in Slot %1 erstellt.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="319"/>
         <source>State saved, but its screenshot could not be saved.</source>
-        <translation>Speicherzustand gespeichert, aber das zugehörige Bildschirmfoto konnte nicht gespeichert werden.</translation>
+        <translation>Der Speicherzustand wurde erstellt, aber der Screenshot konnte nicht gespeichert werden.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="286"/>
         <source>The core could not complete the state operation.</source>
-        <translation>Der Core konnte den Speicherzustandsvorgang nicht abschließen.</translation>
+        <translation>Der Core konnte die Aktion für diesen Speicherzustand nicht abschließen.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="149"/>
@@ -6852,7 +6885,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
         <source>No recorded state</source>
-        <translation>Kein Zustand erfasst</translation>
+        <translation>Kein Speicherzustand vorhanden</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
@@ -7312,7 +7345,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="101"/>
         <source>Pause is unavailable during netplay</source>
-        <translation>Im Netplay kannst du nicht pausieren</translation>
+        <translation>Beim Online-Spielen kannst du nicht pausieren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="102"/>
@@ -7327,7 +7360,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="106"/>
         <source>Rewind is unavailable during netplay</source>
-        <translation>Zurückspulen ist im Netplay nicht verfügbar</translation>
+        <translation>Beim Online-Spielen kannst du nicht zurückspulen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="107"/>
@@ -7342,7 +7375,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="112"/>
         <source>Fast-forward is unavailable during netplay</source>
-        <translation>Vorspulen ist im Netplay nicht verfügbar</translation>
+        <translation>Beim Online-Spielen kannst du nicht vorspulen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="113"/>
@@ -8727,17 +8760,17 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
         <location filename="../src/platform/desktop/NetplayController.cpp" line="316"/>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
         <source>Netplay unavailable</source>
-        <translation>Netplay nicht verfügbar</translation>
+        <translation>Online-Mehrspielermodus nicht verfügbar</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="147"/>
         <source>No connected cartridge. Insert a cartridge before starting netplay.</source>
-        <translation>Kein Modul eingelegt. Setze vor dem Start von Netplay ein Modul ein.</translation>
+        <translation>Kein Modul eingelegt. Lege ein Modul ein, um online zu spielen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="152"/>
         <source>Netplay subsystem unavailable. Restart Playback.</source>
-        <translation>Das Netplay-System ist nicht verfügbar. Starte Playback neu.</translation>
+        <translation>Der Online-Mehrspielermodus ist nicht verfügbar. Starte Playback neu.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="168"/>
@@ -8747,12 +8780,12 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
         <source>Netplay error</source>
-        <translation>Netplay-Fehler</translation>
+        <translation>Fehler im Online-Mehrspielermodus</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
         <source>Netplay session was reset. Try again.</source>
-        <translation>Die Netplay-Sitzung wurde zurückgesetzt. Versuche es erneut.</translation>
+        <translation>Die Online-Sitzung wurde zurückgesetzt. Versuche es erneut.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="215"/>
@@ -8789,7 +8822,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
         <source>Insert a cartridge to join a netplay room.</source>
-        <translation>Setze ein Modul ein, um einem Netplay-Raum beizutreten.</translation>
+        <translation>Lege ein Modul ein, um einem Online-Raum beizutreten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="371"/>
@@ -8800,17 +8833,17 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="395"/>
         <source>Netplay version mismatch</source>
-        <translation>Unterschiedliche Netplay-Versionen</translation>
+        <translation>Unterschiedliche Versionen im Online-Mehrspielermodus</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="400"/>
         <source>Netplay desync</source>
-        <translation>Netplay nicht mehr synchron</translation>
+        <translation>Online-Spiel nicht mehr synchron</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="449"/>
         <source>Netplay room expired</source>
-        <translation>Netplay-Raum abgelaufen</translation>
+        <translation>Online-Raum abgelaufen</translation>
     </message>
 </context>
 <context>
@@ -8818,7 +8851,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
         <source>Netplay</source>
-        <translation>Netplay</translation>
+        <translation>Online-Mehrspieler</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>

@@ -64,7 +64,7 @@
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>Καλώς ήρθατε στην Περιήγηση του Playback!</translation>
+        <translation>Καλώς ήρθατε στο Playback!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
@@ -73,7 +73,7 @@
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
         <translation>Ας δούμε μερικές από τις βασικές λειτουργίες της εφαρμογής.
 
-Υ.Γ. Αν επιλέξετε να παραλείψετε την περιήγηση τώρα, δεν θα σας ζητηθεί να την παρακολουθήσετε ξανά.</translation>
+Αν παραλείψετε τώρα την ξενάγηση, δεν θα σας την προτείνουμε ξανά.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -188,7 +188,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
         <source>You have the option to use default or custom cheats to transform the way you experience the game. But cheats modify the game&apos;s RAM, so they can sometimes cause crashes or other forms of instability. Our cheats database draws information from multiple sources, but it is not completed with every existing cheat code. If anything is missing, please use the custom cheat code option. Disable Autosave so that the save on your cartridge is not corrupted while cheats are running.</source>
-        <translation>Έχετε τη δυνατότητα να χρησιμοποιήσετε προκαθορισμένους ή δικούς σας κωδικούς για να αλλάξετε τον τρόπο που παίζετε το παιχνίδι. Όμως οι κωδικοί αλλάζουν τη RAM του παιχνιδιού, οπότε μπορούν μερικές φορές να προκαλέσουν καταρρεύσεις ή άλλες μορφές αστάθειας. Η βάση δεδομένων κωδικών μας συγκεντρώνει πληροφορίες από πολλές πηγές, αλλά δεν περιλαμβάνει όλους τους υπάρχοντες κωδικούς. Αν λείπει κάτι, χρησιμοποιήστε την επιλογή για δικό σας κωδικό. Απενεργοποιήστε την αυτόματη αποθήκευση ώστε το save της κασέτας σας να μη χαλάσει κατά τη χρήση κωδικών.</translation>
+        <translation>Μπορείτε να χρησιμοποιήσετε έτοιμους ή προσωπικούς κωδικούς για να αλλάξετε τον τρόπο που παίζετε. Οι κωδικοί τροποποιούν τη μνήμη RAM του παιχνιδιού, γι’ αυτό μερικές φορές το παιχνίδι μπορεί να γίνει ασταθές ή να κλείσει απροσδόκητα. Η βάση δεδομένων μας συγκεντρώνει κωδικούς από διάφορες πηγές, αλλά δεν τους περιλαμβάνει όλους. Αν λείπει κάποιος, προσθέστε τον στους προσωπικούς κωδικούς. Απενεργοποιήστε την αυτόματη αποθήκευση όσο χρησιμοποιείτε κωδικούς για να μην καταστραφούν τα αποθηκευμένα δεδομένα στην κασέτα σας.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
@@ -198,7 +198,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="158"/>
         <source>Disable the Autosave setting so that your save data is not accidentally overwritten.&lt;br&gt;&lt;br&gt;Backup your data before applying cheats because they write directly to the game&apos;s RAM and can cause an emulator crash or other system instability issues during this process.&lt;br&gt;&lt;br&gt;Check our database of default cheat codes. For anything else that is not already listed, use the custom cheat code option. Behaviours may differ across regions or versions of the same game, and some cheats may not be available. Double-check that your custom code is from a reputable source.&lt;br&gt;&lt;br&gt;If a cheat encounters issues, disable it and reload the game.</source>
-        <translation>Απενεργοποιήστε την επιλογή «Αυτόματη αποθήκευση στην κασέτα» για να μη διαγραφεί κατά λάθος το υπάρχον save.&lt;br&gt;&lt;br&gt;Πριν ενεργοποιήσετε κωδικούς, κρατήστε ένα αντίγραφο ασφαλείας. Οι κωδικοί γράφουν απευθείας στη μνήμη RAM του παιχνιδιού και μπορεί να προκαλέσουν διακοπή λειτουργίας του εξομοιωτή ή αστάθεια του συστήματος.&lt;br&gt;&lt;br&gt;Αναζητήστε πρώτα τον κωδικό στη βάση δεδομένων μας. Αν δεν υπάρχει, μπορείτε να τον προσθέσετε με την επιλογή για δικούς σας κωδικούς. Ανάλογα με την περιοχή και την έκδοση του παιχνιδιού, κάποιοι κωδικοί μπορεί να λειτουργούν διαφορετικά ή να μην είναι διαθέσιμοι. Χρησιμοποιείτε κωδικούς μόνο από αξιόπιστες πηγές.&lt;br&gt;&lt;br&gt;Αν ένας κωδικός προκαλεί προβλήματα, απενεργοποιήστε τον και φορτώστε ξανά το παιχνίδι.</translation>
+        <translation>Απενεργοποιήστε την επιλογή «Αυτόματη αποθήκευση στην κασέτα» για να μην αντικατασταθούν κατά λάθος τα αποθηκευμένα δεδομένα σας.&lt;br&gt;&lt;br&gt;Πριν ενεργοποιήσετε κωδικούς, κρατήστε ένα αντίγραφο ασφαλείας. Οι κωδικοί γράφουν απευθείας στη μνήμη RAM του παιχνιδιού και μπορεί να προκαλέσουν διακοπή λειτουργίας του εξομοιωτή ή αστάθεια του συστήματος.&lt;br&gt;&lt;br&gt;Αναζητήστε πρώτα τον κωδικό στη βάση δεδομένων μας. Αν δεν υπάρχει, μπορείτε να τον προσθέσετε στους προσωπικούς κωδικούς. Ανάλογα με την περιοχή και την έκδοση του παιχνιδιού, κάποιοι κωδικοί μπορεί να λειτουργούν διαφορετικά ή να μην είναι διαθέσιμοι. Χρησιμοποιείτε κωδικούς μόνο από αξιόπιστες πηγές.&lt;br&gt;&lt;br&gt;Αν ένας κωδικός προκαλεί προβλήματα, απενεργοποιήστε τον και φορτώστε ξανά το παιχνίδι.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="169"/>
@@ -549,7 +549,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>Προσθέστε τους δικούς σας κωδικούς…</translation>
+        <translation>Προσθέστε προσωπικούς κωδικούς…</translation>
     </message>
 </context>
 <context>
@@ -627,12 +627,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="298"/>
         <source>Save data integrity check failed!</source>
-        <translation>Ο έλεγχος ακεραιότητας του save απέτυχε!</translation>
+        <translation>Ο έλεγχος ακεραιότητας των αποθηκευμένων δεδομένων απέτυχε!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="299"/>
         <source>The save data appears to be inconsistent between read cycles. Please clean the cartridge pins and try again.</source>
-        <translation>Το save φαίνεται να παρουσιάζει ασυνέπειες μεταξύ διαδοχικών αναγνώσεων. Καθαρίστε τις επαφές της κασέτας και δοκιμάστε ξανά.</translation>
+        <translation>Οι διαδοχικές αναγνώσεις των αποθηκευμένων δεδομένων έδωσαν διαφορετικά αποτελέσματα. Καθαρίστε τις επαφές της κασέτας και δοκιμάστε ξανά.</translation>
     </message>
 </context>
 <context>
@@ -739,22 +739,22 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Write save failed</source>
-        <translation>Αποτυχία εγγραφής του save</translation>
+        <translation>Αποτυχία εγγραφής αποθηκευμένων δεδομένων</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Failed to send write save command to device.</source>
-        <translation>Δεν ήταν δυνατή η αποστολή της εντολής εγγραφής του save στη συσκευή.</translation>
+        <translation>Δεν ήταν δυνατή η αποστολή της εντολής εγγραφής των αποθηκευμένων δεδομένων στη συσκευή.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="416"/>
         <source>Save Data Integrity Check Failed!</source>
-        <translation>Ο έλεγχος ακεραιότητας του save απέτυχε!</translation>
+        <translation>Ο έλεγχος ακεραιότητας των αποθηκευμένων δεδομένων απέτυχε!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="417"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>Τα δεδομένα του save που εγγράφηκαν στην κασέτα δεν ταιριάζουν με αυτά που αναγνώστηκαν. Παρακαλούμε καθαρίστε τις επαφές της κασέτας και δοκιμάστε ξανά για μεγαλύτερη ακρίβεια.</translation>
+        <translation>Τα αποθηκευμένα δεδομένα που διαβάστηκαν από την κασέτα διαφέρουν από αυτά που γράφτηκαν. Καθαρίστε τις επαφές της κασέτας και δοκιμάστε ξανά.</translation>
     </message>
 </context>
 <context>
@@ -820,22 +820,22 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Write save failed</source>
-        <translation>Αποτυχία εγγραφής του save</translation>
+        <translation>Αποτυχία εγγραφής αποθηκευμένων δεδομένων</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Failed to send write save command to device.</source>
-        <translation>Δεν ήταν δυνατή η αποστολή της εντολής εγγραφής του save στη συσκευή.</translation>
+        <translation>Δεν ήταν δυνατή η αποστολή της εντολής εγγραφής των αποθηκευμένων δεδομένων στη συσκευή.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="409"/>
         <source>Save Data Integrity Check Failed!</source>
-        <translation>Ο έλεγχος ακεραιότητας του save απέτυχε!</translation>
+        <translation>Ο έλεγχος ακεραιότητας των αποθηκευμένων δεδομένων απέτυχε!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="410"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>Τα δεδομένα του save που εγγράφηκαν στην κασέτα δεν ταιριάζουν με αυτά που αναγνώστηκαν. Παρακαλούμε καθαρίστε τις επαφές της κασέτας και δοκιμάστε ξανά για μεγαλύτερη ακρίβεια.</translation>
+        <translation>Τα αποθηκευμένα δεδομένα που διαβάστηκαν από την κασέτα διαφέρουν από αυτά που γράφτηκαν. Καθαρίστε τις επαφές της κασέτας και δοκιμάστε ξανά.</translation>
     </message>
 </context>
 <context>
@@ -1152,12 +1152,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>Το core δεν μπόρεσε να φορτώσει το save.</translation>
+        <translation>Το core δεν μπόρεσε να φορτώσει τα αποθηκευμένα δεδομένα.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
         <source>Save size mismatch detected. Do you want to continue loading?</source>
-        <translation>Εντοπίστηκε διαφορά στο μέγεθος του save. Θέλετε να συνεχίσετε τη φόρτωση;</translation>
+        <translation>Το μέγεθος των αποθηκευμένων δεδομένων διαφέρει από το αναμενόμενο. Θέλετε να συνεχίσετε τη φόρτωση;</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="853"/>
@@ -1187,7 +1187,7 @@ Renderer: %3
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="219"/>
         <source>Save Failed</source>
-        <translation>Το save απέτυχε</translation>
+        <translation>Η αποθήκευση απέτυχε</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="219"/>
@@ -1314,17 +1314,17 @@ Renderer: %3
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="269"/>
         <source>Rewind Buffer Size (MB)</source>
-        <translation>Μέγεθος Rewind Buffer (MB)</translation>
+        <translation>Μνήμη για επαναφορά χρόνου (MB)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="270"/>
         <source>Rewind Granularity</source>
-        <translation>Ακρίβεια Rewind</translation>
+        <translation>Ακρίβεια επαναφοράς χρόνου</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="271"/>
         <source>Rewind Speed</source>
-        <translation>Ταχύτητα Rewind</translation>
+        <translation>Ταχύτητα επαναφοράς χρόνου</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="272"/>
@@ -1354,17 +1354,17 @@ Renderer: %3
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="286"/>
         <source>The amount of memory (in MB) to reserve for the rewind buffer. A larger buffer allows for a longer rewind history but might also cause system instability.</source>
-        <translation>Η ποσότητα μνήμης (σε MB) που δεσμεύεται για το rewind buffer. Μεγαλύτερο buffer επιτρέπει μεγαλύτερο ιστορικό rewind, αλλά μπορεί να προκαλέσει αστάθεια στο σύστημα.</translation>
+        <translation>Πόση μνήμη (σε MB) θα δεσμευτεί για την επαναφορά χρόνου. Με περισσότερη μνήμη μπορείτε να γυρίσετε πιο πίσω στο παιχνίδι, αλλά το σύστημα ενδέχεται να γίνει ασταθές.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="289"/>
         <source>Saves a state every N frames. Higher values use less memory but result in a less precise rewind.</source>
-        <translation>Αποθηκεύει ένα state κάθε N frames. Όσο μεγαλύτερο το N, τόσο λιγότερη μνήμη χρησιμοποιείται, αλλά το rewind γίνεται λιγότερο ακριβές.</translation>
+        <translation>Αποθηκεύει την κατάσταση του παιχνιδιού κάθε N καρέ. Οι μεγαλύτερες τιμές μειώνουν τη χρήση μνήμης, αλλά και την ακρίβεια της επαναφοράς χρόνου.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="291"/>
         <source>Controls the playback speed of the rewind animation. Higher values are faster.</source>
-        <translation>Ελέγχει την ταχύτητα του rewind animation. Όσο μεγαλύτερη η ρύθμιση, τόσο πιο γρήγορο το rewind.</translation>
+        <translation>Ρυθμίζει την ταχύτητα της επαναφοράς χρόνου. Όσο μεγαλύτερη είναι η τιμή, τόσο ταχύτερα γυρίζει το παιχνίδι προς τα πίσω.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="293"/>
@@ -1527,7 +1527,7 @@ Renderer: %3
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="181"/>
         <source>Please DO NOT disconnect or turn off your device during the update process. The LED will turn off during the update. Interruption will lead to your device becoming unusable and void warranty. By agreeing to this message box you confirm your understanding of these instructions.</source>
-        <translation>Παρακαλούμε ΜΗΝ αποσυνδέσετε και μην απενεργοποιήσετε τη συσκευή σας κατά τη διάρκεια της αναβάθμισης. Το LED θα απενεργοποιηθεί κατά τη διαδικασία αναβάθμισης. Οποιαδήποτε διακοπή ενδέχεται να καταστήσει τη συσκευή μη λειτουργική και να ακυρώσει την εγγύηση. Με την αποδοχή αυτού του μηνύματος επιβεβαιώνετε ότι κατανοείτε τις παραπάνω οδηγίες.</translation>
+        <translation>ΜΗΝ αποσυνδέσετε και μην απενεργοποιήσετε τη συσκευή σας κατά την ενημέρωση. Το LED θα σβήσει όσο διαρκεί η ενημέρωση. Αν η διαδικασία διακοπεί, η συσκευή θα αχρηστευτεί και η εγγύηση θα ακυρωθεί. Αν συμφωνήσετε, επιβεβαιώνετε ότι κατανοήσατε αυτές τις οδηγίες.</translation>
     </message>
 </context>
 <context>
@@ -1535,14 +1535,14 @@ Renderer: %3
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="68"/>
         <source>Updating...</source>
-        <translation>Αναβάθμιση σε εξέλιξη…</translation>
+        <translation>Ενημέρωση σε εξέλιξη…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="69"/>
         <source>This may take up to a minute,
 please do not disconnect the device.</source>
-        <translation>Αυτό μπορεί να διαρκέσει έως ένα λεπτό,
-παρακαλώ μην αποσυνδέσετε τη συσκευή.</translation>
+        <translation>Η ενημέρωση μπορεί να διαρκέσει έως ένα λεπτό.
+Μην αποσυνδέσετε τη συσκευή.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="70"/>
@@ -1821,9 +1821,9 @@ please do not disconnect the device.</source>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>Δεν ήταν δυνατή η επιβεβαίωση της ακεραιότητας αυτής της κασέτας. Θέλετε να συνεχίσετε; Το παιχνίδι ενδέχεται να μην παίζει ή να μην κάνει save σωστά.
+        <translation>Δεν ήταν δυνατή η επαλήθευση των δεδομένων της κασέτας. Θέλετε να συνεχίσετε; Το παιχνίδι μπορεί να μη λειτουργεί σωστά ή να μην αποθηκεύει την πρόοδό σας.
 
-Μπορείτε να δοκιμάσετε να καθαρίσετε και να τοποθετήσετε ξανά την κασέτα.
+Δοκιμάστε να καθαρίσετε τις επαφές της κασέτας και να την τοποθετήσετε ξανά στη συσκευή.
 </translation>
     </message>
 </context>
@@ -1832,22 +1832,22 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="162"/>
         <source>Permission denied. Unable to open device.</source>
-        <translation>Δεν επιτρέπεται η πρόσβαση. Δεν ήταν δυνατή η πρόσβαση στη συσκευή.</translation>
+        <translation>Δεν έχετε δικαίωμα πρόσβασης στη συσκευή.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="164"/>
         <source>Please make sure you configure your Linux system to allow unprivileged access to serial ports.</source>
-        <translation>Παρακαλούμε βεβαιωθείτε ότι έχετε ρυθμίσει το σύστημά σας Linux ώστε να επιτρέπει μη προνομιούχα πρόσβαση στις σειριακές θύρες.</translation>
+        <translation>Ρυθμίστε το Linux ώστε να μπορείτε να χρησιμοποιείτε τις σειριακές θύρες χωρίς δικαιώματα διαχειριστή.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
         <source>Follow this</source>
-        <translation>Ακολουθήστε αυτό</translation>
+        <translation>Ακολουθήστε αυτόν τον</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>tutorial</source>
-        <translation>το tutorial</translation>
+        <translation>οδηγό</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
@@ -1916,17 +1916,17 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
         <source>Save Backup Complete</source>
-        <translation>Η αντιγραφή του save ολοκληρώθηκε</translation>
+        <translation>Δημιουργήθηκε αντίγραφο της αποθήκευσης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="199"/>
         <source>Save Restored</source>
-        <translation>Το save επαναφέρθηκε</translation>
+        <translation>Η αποθήκευση επαναφέρθηκε</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="200"/>
         <source>Save was written: %1</source>
-        <translation>Το save εγγράφηκε: %1</translation>
+        <translation>Η αποθήκευση γράφτηκε στην κασέτα: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="210"/>
@@ -1956,22 +1956,22 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
         <source>Save Backup Failed</source>
-        <translation>Αποτυχία αντιγραφής του save</translation>
+        <translation>Αποτυχία αντιγραφής της αποθήκευσης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="249"/>
         <source>Failed to read save data from the cartridge.</source>
-        <translation>Η ανάγνωση δεδομένων save από την κασέτα απέτυχε.</translation>
+        <translation>Δεν ήταν δυνατή η ανάγνωση των αποθηκευμένων δεδομένων από την κασέτα.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="252"/>
         <source>Save Restore Failed</source>
-        <translation>Η επαναφορά του save απέτυχε</translation>
+        <translation>Αποτυχία επαναφοράς της αποθήκευσης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="253"/>
         <source>Failed to write save data to the cartridge.</source>
-        <translation>Η εγγραφή δεδομένων save στην κασέτα απέτυχε.</translation>
+        <translation>Δεν ήταν δυνατή η εγγραφή των αποθηκευμένων δεδομένων στην κασέτα.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="284"/>
@@ -2015,12 +2015,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>Εντοπίστηκαν πολλαπλές εκτελέσεις!</translation>
+        <translation>Η εφαρμογή είναι ήδη ανοιχτή!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>Η εφαρμογή εκτελείται ήδη σε αυτόν τον υπολογιστή. Αυτή η εκτέλεση θα τερματιστεί.</translation>
+        <translation>Η εφαρμογή εκτελείται ήδη σε αυτόν τον υπολογιστή. Αυτό το παράθυρο θα κλείσει.</translation>
     </message>
 </context>
 <context>
@@ -2044,12 +2044,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="238"/>
         <source>Loading save...</source>
-        <translation>Φόρτωση save…</translation>
+        <translation>Φόρτωση δεδομένων…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="240"/>
         <source>Writing save...</source>
-        <translation>Εγγραφή save…</translation>
+        <translation>Εγγραφή δεδομένων…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="242"/>
@@ -2081,7 +2081,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="281"/>
         <source>PLAY</source>
-        <translation>ΠΑΙΞΕ</translation>
+        <translation>ΠΑΙΧΝΙΔΙ</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="282"/>
@@ -2170,17 +2170,41 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="167"/>
         <source>%1m ago</source>
-        <translation>πριν %1 λεπτά</translation>
+        <translation>%1 λεπ. πριν</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="168"/>
         <source>%1h ago</source>
-        <translation>πριν %1 ώρες</translation>
+        <translation>%1 ώρ. πριν</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="169"/>
         <source>%1d ago</source>
-        <translation>πριν %1 ημέρες</translation>
+        <translation>%1 ημ. πριν</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>Πριν %n λεπτό</numerusform>
+            <numerusform>Πριν %n λεπτά</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>Πριν %n ώρα</numerusform>
+            <numerusform>Πριν %n ώρες</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>Πριν %n ημέρα</numerusform>
+            <numerusform>Πριν %n ημέρες</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -2198,12 +2222,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="468"/>
         <source>Backup Save</source>
-        <translation>Αντιγραφή save</translation>
+        <translation>Αντίγραφο αποθήκευσης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="469"/>
         <source>Upload Save</source>
-        <translation>Επαναφορά save</translation>
+        <translation>Επαναφορά αποθήκευσης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="470"/>
@@ -2374,7 +2398,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackApp.cpp" line="196"/>
         <source>Your device firmware has been updated successfully.</source>
-        <translation>Το firmware της συσκευής σας αναβαθμίστηκε επιτυχώς.</translation>
+        <translation>Το firmware της συσκευής σας ενημερώθηκε με επιτυχία.</translation>
     </message>
     <message>
         <source>Firmware Update Failed</source>
@@ -2465,7 +2489,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="114"/>
         <source>Enable Rewind</source>
-        <translation>Ενεργοποίηση Rewind</translation>
+        <translation>Ενεργοποίηση επαναφοράς χρόνου</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="115"/>
@@ -2579,7 +2603,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="167"/>
         <source>Enables the rewind feature, allowing you to go back in time during gameplay. This is useful for correcting mistakes or exploring different game paths without starting over.</source>
-        <translation>Ενεργοποιεί το Rewind, επιτρέποντάς σας να γυρίσετε πίσω στον χρόνο κατά τη διάρκεια του παιχνιδιού. Χρήσιμο για να διορθώνετε λάθη ή να δοκιμάζετε διαφορετικές επιλογές χωρίς να ξεκινάτε από την αρχή.</translation>
+        <translation>Με την επαναφορά χρόνου μπορείτε να γυρίσετε πίσω στο παιχνίδι, να διορθώσετε λάθη ή να δοκιμάσετε άλλη διαδρομή χωρίς να ξεκινήσετε από την αρχή.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="170"/>
@@ -2928,7 +2952,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="118"/>
         <source>Can&apos;t reach netplay</source>
-        <translation>Αδυναμία σύνδεσης στο διαδικτυακό παιχνίδι</translation>
+        <translation>Αδυναμία σύνδεσης στο δικτυακό παιχνίδι</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="128"/>
@@ -2938,7 +2962,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="106"/>
         <source>Cartridge was removed. Netplay session ended.</source>
-        <translation>Η κασέτα αφαιρέθηκε. Η συνεδρία διαδικτυακού παιχνιδιού τερματίστηκε.</translation>
+        <translation>Η κασέτα αφαιρέθηκε. Το δικτυακό παιχνίδι τερματίστηκε.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="124"/>
@@ -2954,7 +2978,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="83"/>
         <source>Couldn&apos;t reach the netplay relay. Check your internet connection and try again.</source>
-        <translation>Δεν ήταν δυνατή η σύνδεση στον διακομιστή αναμετάδοσης διαδικτυακού παιχνιδιού. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και δοκιμάστε ξανά.</translation>
+        <translation>Δεν ήταν δυνατή η σύνδεση με τον διακομιστή αναμετάδοσης για το δικτυακό παιχνίδι. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και δοκιμάστε ξανά.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="127"/>
@@ -3024,12 +3048,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="114"/>
         <source>Something went wrong with netplay. Restart Playback and try again.</source>
-        <translation>Παρουσιάστηκε πρόβλημα με το διαδικτυακό παιχνίδι. Επανεκκινήστε το Playback και δοκιμάστε ξανά.</translation>
+        <translation>Παρουσιάστηκε πρόβλημα με το δικτυακό παιχνίδι. Επανεκκινήστε το Playback και δοκιμάστε ξανά.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="108"/>
         <source>The netplay relay responded but the message was malformed. Try again in a moment.</source>
-        <translation>Ο διακομιστής αναμετάδοσης διαδικτυακού παιχνιδιού αποκρίθηκε, αλλά το μήνυμα είχε λανθασμένη μορφή. Δοκιμάστε ξανά σε λίγο.</translation>
+        <translation>Ο διακομιστής αναμετάδοσης για το δικτυακό παιχνίδι έστειλε μήνυμα με μη έγκυρη μορφή. Δοκιμάστε ξανά σε λίγο.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="121"/>
@@ -3054,7 +3078,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
         <source>Your peer is running a different netplay version. Please update Playback on both sides.</source>
-        <translation>Ο συμπαίκτης σας χρησιμοποιεί διαφορετική έκδοση διαδικτυακού παιχνιδιού. Ενημερώστε το Playback και στις δύο πλευρές.</translation>
+        <translation>Ο συμπαίκτης σας χρησιμοποιεί διαφορετική έκδοση του πρωτοκόλλου για δικτυακό παιχνίδι. Ενημερώστε το Playback και στις δύο συσκευές.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="102"/>
@@ -3092,12 +3116,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>Πρόκειται να γίνει έξοδος από το emulation.</translation>
+        <translation>Πρόκειται να βγείτε από το παιχνίδι.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
         <source>Are you sure you want to exit?</source>
-        <translation>Είστε σίγουροι ότι θέλετε να βγείτε από το emulation;</translation>
+        <translation>Θέλετε σίγουρα να βγείτε;</translation>
     </message>
 </context>
 <context>
@@ -3214,7 +3238,7 @@ Hardcore mode is active - cheats, rewind, save states and slow motion are disabl
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="115"/>
         <source>Mismatched save size</source>
-        <translation>Διαφορά στο μέγεθος του save</translation>
+        <translation>Διαφορετικό μέγεθος αποθηκευμένων δεδομένων</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="116"/>
@@ -3224,9 +3248,9 @@ Backups of the original save on the cartridge is made to the vault, however proc
 
 Would you like to proceed?
 </source>
-        <translation>Το core του εξομοιωτή αναφέρει διαφορετικό μέγεθος για το save από αυτό που εντοπίστηκε στην κασέτα.
+        <translation>Το μέγεθος των αποθηκευμένων δεδομένων που αναφέρει το core του εξομοιωτή διαφέρει από αυτό που εντοπίστηκε στην κασέτα.
 
-Στο Vault διατηρούνται αντίγραφα ασφαλείας του αρχικού save της κασέτας. Αν συνεχίσετε, τα νέα save μπορεί να μη λειτουργούν.
+Στο Vault διατηρείται αντίγραφο ασφαλείας της αρχικής αποθήκευσης. Αν συνεχίσετε, ενδέχεται να μην μπορείτε να χρησιμοποιήσετε τις νέες αποθηκεύσεις.
 
 Θέλετε να συνεχίσετε;
 </translation>
@@ -3523,7 +3547,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="61"/>
         <source>Access the Vault for this game. The vault contains auto-saves created while playing the game.</source>
-        <translation>Ανοίξτε το Vault για αυτό το παιχνίδι. Το Vault περιέχει auto-saves που δημιουργούνται όσο παίζετε.</translation>
+        <translation>Ανοίξτε το Vault για αυτό το παιχνίδι. Εκεί θα βρείτε τις αυτόματες αποθηκεύσεις που δημιουργούνται όσο παίζετε.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="23"/>
@@ -3570,13 +3594,13 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>Πρόκειται να γίνει έξοδος από το emulation.</translation>
+        <translation>Πρόκειται να βγείτε από το παιχνίδι.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
         <source>Do you want to overwrite the current save to your cartridge?
 </source>
-        <translation>Θέλετε να αντικαταστήσετε το τρέχον save στην κασέτα σας;
+        <translation>Θέλετε να αντικαταστήσετε τα αποθηκευμένα δεδομένα στην κασέτα σας;
 </translation>
     </message>
 </context>
@@ -3615,28 +3639,28 @@ Tip: Transfer your homebrew game to a cartridge and play it on original hardware
         <source>Transfer a duplicate of your save data from the cartridge to your computer. You can then back up your save file or edit it with an external program.
 
 Tip: Transfer your save to the computer, replace the battery and transfer it back to the cartridge safely.</source>
-        <translation>Αντιγράψτε το save από την κασέτα στον υπολογιστή σας. Μπορείτε να κρατήσετε ένα αντίγραφο ασφαλείας ή να επεξεργαστείτε το αρχείο με άλλο πρόγραμμα.
+        <translation>Αντιγράψτε τα αποθηκευμένα δεδομένα από την κασέτα στον υπολογιστή. Έτσι μπορείτε να κρατήσετε αντίγραφο ασφαλείας ή να επεξεργαστείτε το αρχείο αποθήκευσης με άλλο πρόγραμμα.
 
-Συμβουλή: Αντιγράψτε το save στον υπολογιστή, αλλάξτε την μπαταρία και επαναφέρετε το save στην κασέτα με ασφάλεια.</translation>
+Πριν αλλάξετε την μπαταρία, αντιγράψτε τα δεδομένα στον υπολογιστή. Μετά την αλλαγή, μπορείτε να τα επαναφέρετε με ασφάλεια στην κασέτα.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="156"/>
         <source>Backup Save</source>
-        <translation>Αντιγραφή save</translation>
+        <translation>Αντίγραφο αποθήκευσης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="160"/>
         <source>Transfer a duplicate of your save data from your computer to the cartridge and pick the game up right where you left off.
 
 Tip: Use external programs to trigger in-game events or customize gameplay.</source>
-        <translation>Αντιγράψτε το save από τον υπολογιστή στην κασέτα και συνεχίστε το παιχνίδι από εκεί που σταματήσατε.
+        <translation>Αντιγράψτε τα αποθηκευμένα δεδομένα από τον υπολογιστή στην κασέτα και συνεχίστε το παιχνίδι από εκεί που σταματήσατε.
 
-Συμβουλή: Με εξωτερικά προγράμματα μπορείτε να ενεργοποιήσετε συμβάντα στο παιχνίδι ή να αλλάξετε τον τρόπο παιχνιδιού.</translation>
+Με άλλα προγράμματα μπορείτε να ενεργοποιήσετε συμβάντα στο παιχνίδι ή να αλλάξετε τον τρόπο που παίζετε.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="163"/>
         <source>Upload Save</source>
-        <translation>Επαναφορά save</translation>
+        <translation>Επαναφορά αποθήκευσης</translation>
     </message>
 </context>
 <context>
@@ -3675,17 +3699,17 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="261"/>
         <source>Device Update Available</source>
-        <translation>Διαθέσιμη αναβάθμιση συσκευής</translation>
+        <translation>Διαθέσιμη ενημέρωση συσκευής</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="262"/>
         <source>A firmware update is available for your Operator device.</source>
-        <translation>Είναι διαθέσιμη αναβάθμιση firmware για τη συσκευή Operator.</translation>
+        <translation>Υπάρχει διαθέσιμη ενημέρωση firmware για τη συσκευή Operator.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="263"/>
         <source>Update</source>
-        <translation>Αναβάθμιση</translation>
+        <translation>Ενημέρωση</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="655"/>
@@ -3735,7 +3759,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="688"/>
         <source>Access and manage saves created automatically in the &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</source>
-        <translation>Δείτε και διαχειριστείτε τα saves που δημιουργούνται αυτόματα στο &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</translation>
+        <translation>Δείτε και διαχειριστείτε τις αποθηκεύσεις που δημιουργούνται αυτόματα στο &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="697"/>
@@ -3765,17 +3789,17 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
         <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>Αντιγράψτε, μεταφέρετε και διαχειριστείτε παιχνίδια και save από επίσημες κασέτες και κασέτες homebrew.</translation>
+        <translation>Δημιουργήστε αντίγραφα ασφαλείας, μεταφέρετε και διαχειριστείτε παιχνίδια και αποθηκευμένα δεδομένα από επίσημες κασέτες ή κασέτες homebrew.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
         <source>Backup Save</source>
-        <translation>Αντιγραφή save</translation>
+        <translation>Αντίγραφο αποθήκευσης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="722"/>
         <source>Create digital copies of your save data.</source>
-        <translation>Δημιουργήστε ψηφιακά αντίγραφα των δεδομένων save σας.</translation>
+        <translation>Δημιουργήστε ψηφιακά αντίγραφα των αποθηκευμένων δεδομένων σας.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="729"/>
@@ -3785,7 +3809,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="730"/>
         <source>Begin archiving the save data.</source>
-        <translation>Ξεκινήστε την αρχειοθέτηση των δεδομένων save.</translation>
+        <translation>Ξεκινήστε την αρχειοθέτηση των αποθηκευμένων δεδομένων.</translation>
     </message>
 </context>
 <context>
@@ -3905,6 +3929,15 @@ Please ensure your graphics drivers are up to date.</source>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="28"/>
         <source>Yesterday</source>
         <translation>Χθες</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n πόντος</numerusform>
+            <numerusform>+%n πόντοι</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -4142,7 +4175,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Οι δυνατότητες δεν είναι διαθέσιμες για προσαρμοσμένα core.</translation>
+        <translation>Δεν υπάρχουν στοιχεία συμβατότητας για αυτό το προσαρμοσμένο core.</translation>
     </message>
 </context>
 <context>
@@ -4201,7 +4234,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/components/settings/CustomCheatEntry.qml" line="52"/>
         <source>Add custom cheat</source>
-        <translation>Προσθήκη προσαρμοσμένου κωδικού</translation>
+        <translation>Προσθήκη προσωπικού κωδικού</translation>
     </message>
 </context>
 <context>
@@ -4916,7 +4949,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="277"/>
         <source>Save states are unavailable during netplay.</source>
-        <translation>Οι αποθηκευμένες καταστάσεις δεν είναι διαθέσιμες κατά το διαδικτυακό παιχνίδι.</translation>
+        <translation>Οι αποθηκευμένες καταστάσεις δεν είναι διαθέσιμες στο δικτυακό παιχνίδι.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="275"/>
@@ -4926,17 +4959,17 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="312"/>
         <source>State deleted from slot %1.</source>
-        <translation>Η κατάσταση διαγράφηκε από το slot %1.</translation>
+        <translation>Η κατάσταση διαγράφηκε από τη θέση %1.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="311"/>
         <source>State loaded from slot %1.</source>
-        <translation>Η κατάσταση φορτώθηκε από το slot %1.</translation>
+        <translation>Η κατάσταση φορτώθηκε από τη θέση %1.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="310"/>
         <source>State saved to slot %1.</source>
-        <translation>Η κατάσταση αποθηκεύτηκε στο slot %1.</translation>
+        <translation>Η κατάσταση αποθηκεύτηκε στη θέση %1.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="319"/>
@@ -5001,7 +5034,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="140"/>
         <source>Loading a state also reverts your game save. Your latest save is kept in the Vault.</source>
-        <translation>Η φόρτωση κατάστασης επαναφέρει και την αποθήκευση του παιχνιδιού. Η πιο πρόσφατη αποθήκευσή σας διατηρείται στο Vault.</translation>
+        <translation>Όταν φορτώνετε μια κατάσταση, τα αποθηκευμένα δεδομένα του παιχνιδιού επανέρχονται επίσης σε εκείνη τη χρονική στιγμή. Η τελευταία αποθήκευσή σας διατηρείται στο Vault.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="86"/>
@@ -5155,7 +5188,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="20"/>
         <source>Rewinding</source>
-        <translation>Επαναφορά προς τα πίσω σε εξέλιξη</translation>
+        <translation>Επαναφορά χρόνου σε εξέλιξη</translation>
     </message>
 </context>
 <context>
@@ -5460,7 +5493,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSVirtualKeyboardKey.qml" line="32"/>
         <source>Enter</source>
-        <translation>Εισαγωγή</translation>
+        <translation>Enter</translation>
     </message>
 </context>
 <context>
@@ -5897,7 +5930,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="303"/>
         <source>Completed — all achievements earned · %1 points.</source>
-        <translation>Κερδίσατε όλα τα επιτεύγματα · %1 πόντοι.</translation>
+        <translation>Ολοκλήρωση! Όλα τα επιτεύγματα · %1 πόντοι.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="426"/>
@@ -5963,7 +5996,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="410"/>
         <source>Save Failed</source>
-        <translation>Το save απέτυχε</translation>
+        <translation>Η αποθήκευση απέτυχε</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="397"/>
@@ -6312,7 +6345,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="34"/>
         <source>Reading and verifying save data…</source>
-        <translation>Ανάγνωση και επαλήθευση δεδομένων αποθήκευσης…</translation>
+        <translation>Ανάγνωση και επαλήθευση αποθηκευμένων δεδομένων…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="35"/>
@@ -6352,7 +6385,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="255"/>
         <source>Save data</source>
-        <translation>Δεδομένα αποθήκευσης</translation>
+        <translation>Αποθηκευμένα δεδομένα</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="255"/>
@@ -7988,7 +8021,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="612"/>
         <source>Accurate reproduces the original timing. Balanced trades a little accuracy for speed. Performance is fastest but can change how some games behave. Everyone must use the same mode for online play.</source>
-        <translation>Η «Ακρίβεια» αναπαράγει τον χρονισμό της αρχικής κονσόλας. Η «Ισορροπία» θυσιάζει λίγη ακρίβεια για μεγαλύτερη ταχύτητα. Η «Απόδοση» είναι η ταχύτερη επιλογή, αλλά μπορεί να αλλάξει τη συμπεριφορά κάποιων παιχνιδιών. Στο διαδικτυακό παιχνίδι όλοι πρέπει να επιλέξουν την ίδια λειτουργία.</translation>
+        <translation>Η «Ακρίβεια» αναπαράγει τον χρονισμό της αρχικής κονσόλας. Η «Ισορροπία» θυσιάζει λίγη ακρίβεια για μεγαλύτερη ταχύτητα. Η «Απόδοση» είναι η ταχύτερη επιλογή, αλλά μπορεί να αλλάξει τη συμπεριφορά κάποιων παιχνιδιών. Στο δικτυακό παιχνίδι όλοι πρέπει να επιλέξουν την ίδια λειτουργία.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="618"/>
@@ -8060,7 +8093,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="666"/>
         <source>Reduces slowdown in busy scenes. Automatic adds only as much speed as each scene needs. Some games keep their own pace. Leave this off for online play.</source>
-        <translation>Περιορίζει τις επιβραδύνσεις σε απαιτητικές σκηνές. Με την επιλογή «Αυτόματα» η ταχύτητα αυξάνεται μόνο όσο χρειάζεται κάθε σκηνή. Ορισμένα παιχνίδια διατηρούν τον δικό τους ρυθμό. Απενεργοποιήστε τη ρύθμιση για παιχνίδι μέσω διαδικτύου.</translation>
+        <translation>Περιορίζει τις επιβραδύνσεις σε απαιτητικές σκηνές. Με την επιλογή «Αυτόματα» η ταχύτητα αυξάνεται μόνο όσο χρειάζεται κάθε σκηνή. Ορισμένα παιχνίδια διατηρούν τον δικό τους ρυθμό. Απενεργοποιήστε τη ρύθμιση για δικτυακό παιχνίδι.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="674"/>
@@ -8355,12 +8388,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
         <source>Backing up save</source>
-        <translation>Αντιγραφή save</translation>
+        <translation>Αντιγραφή προόδου</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
         <source>Loading save</source>
-        <translation>Φόρτωση save</translation>
+        <translation>Φόρτωση δεδομένων</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="128"/>
@@ -8370,12 +8403,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
         <source>Uploading save</source>
-        <translation>Επαναφορά save</translation>
+        <translation>Επαναφορά προόδου</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
         <source>Writing save</source>
-        <translation>Εγγραφή save</translation>
+        <translation>Εγγραφή δεδομένων</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="133"/>
@@ -8432,7 +8465,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
         <source>Netplay session was reset. Try again.</source>
-        <translation>Έγινε επαναφορά της δικτυακής συνεδρίας. Δοκιμάστε ξανά.</translation>
+        <translation>Έγινε επαναφορά της συνεδρίας δικτυακού παιχνιδιού. Δοκιμάστε ξανά.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="215"/>
@@ -8498,7 +8531,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
         <source>Netplay</source>
-        <translation>Netplay</translation>
+        <translation>Δικτυακό παιχνίδι</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>
@@ -8514,7 +8547,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="444"/>
         <source>Connect with a friend online to play together in real time</source>
-        <translation>Παίξτε online με έναν φίλο σε πραγματικό χρόνο</translation>
+        <translation>Παίξτε δικτυακά με έναν φίλο σε πραγματικό χρόνο</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="445"/>

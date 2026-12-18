@@ -561,7 +561,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>Adăugați propriile coduri customizabile…</translation>
+        <translation>Adaugă propriile coduri…</translation>
     </message>
     <message>
         <source>Description</source>
@@ -1923,9 +1923,9 @@ Nu deconecta dispozitivul.</translation>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>Nu am reușit să confirmăm integritatea acestui joc, dorești să continui? Este posibil ca jocul să nu fie redat sau salvat corespunzător.
+        <translation>Nu am putut verifica dacă datele de pe casetă sunt intacte. Vrei să continui? E posibil ca jocul să nu funcționeze corect sau să nu îți salveze progresul.
 
-Poți încerca să cureți și apoi să reintroduci caseta în dispozitiv.
+Încearcă să cureți contactele casetei, apoi introdu din nou caseta în dispozitiv.
 </translation>
     </message>
 </context>
@@ -1944,17 +1944,17 @@ Poți încerca să cureți și apoi să reintroduci caseta în dispozitiv.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
         <source>Follow this</source>
-        <translation>Urmează acest</translation>
+        <translation>Află din acest</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>tutorial</source>
-        <translation>tutorial</translation>
+        <translation>ghid</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>pentru a-ți configura dispozitivul Operator.</translation>
+        <translation>cum să configurezi dispozitivul Operator.</translation>
     </message>
 </context>
 <context>
@@ -2121,12 +2121,12 @@ Poți încerca să cureți și apoi să reintroduci caseta în dispozitiv.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>Instanțe multiple detectate!</translation>
+        <translation>Aplicația este deja deschisă!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>Se pare că mai ai încă o instanță al softului rulând pe calculator. Se închide instanța curentă.</translation>
+        <translation>Aplicația este deja deschisă pe acest calculator. Fereastra aceasta se va închide automat.</translation>
     </message>
 </context>
 <context>
@@ -2292,6 +2292,33 @@ Poți încerca să cureți și apoi să reintroduci caseta în dispozitiv.
         <source>%1d ago</source>
         <translation>acum %1 z</translation>
     </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>Acum %n minut</numerusform>
+            <numerusform>Acum %n minute</numerusform>
+            <numerusform>Acum %n de minute</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>Acum %n oră</numerusform>
+            <numerusform>Acum %n ore</numerusform>
+            <numerusform>Acum %n de ore</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>Acum %n zi</numerusform>
+            <numerusform>Acum %n zile</numerusform>
+            <numerusform>Acum %n de zile</numerusform>
+        </translation>
+    </message>
 </context>
 <context>
     <name>NavbarSubmenu</name>
@@ -2334,7 +2361,7 @@ Poți încerca să cureți și apoi să reintroduci caseta în dispozitiv.
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="167"/>
         <source>Select Directory to Save Photos</source>
-        <translation>Selectați directorul pentru salvarea fotografiilor</translation>
+        <translation>Alege folderul în care salvezi fotografiile</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="170"/>
@@ -3062,7 +3089,7 @@ Cu butonul de ștergere de mai jos poți șterge toate fotografiile de pe camer�
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="118"/>
         <source>Can&apos;t reach netplay</source>
-        <translation>Nu te poți conecta la Netplay</translation>
+        <translation>Conexiunea pentru jocul în rețea a eșuat</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="128"/>
@@ -3072,7 +3099,7 @@ Cu butonul de ștergere de mai jos poți șterge toate fotografiile de pe camer�
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="106"/>
         <source>Cartridge was removed. Netplay session ended.</source>
-        <translation>Caseta a fost scoasă. Sesiunea Netplay s-a încheiat.</translation>
+        <translation>Caseta a fost scoasă. Partida în rețea s-a încheiat.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="124"/>
@@ -3083,12 +3110,12 @@ Cu butonul de ștergere de mai jos poți șterge toate fotografiile de pe camer�
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="103"/>
         <source>Couldn&apos;t load the game state from your peer. You may be running different Playback versions — update both sides and try again.</source>
-        <translation>Nu s-a putut încărca starea jocului de la celălalt jucător. Este posibil să folosiți versiuni diferite de Playback – actualizați ambele versiuni și încercați din nou.</translation>
+        <translation>Nu am putut încărca starea jocului de la celălalt jucător. E posibil ca versiunile de Playback să difere. Actualizează Playback pe ambele dispozitive și încearcă din nou.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="83"/>
         <source>Couldn&apos;t reach the netplay relay. Check your internet connection and try again.</source>
-        <translation>Nu s-a putut stabili conexiunea cu serverul intermediar Netplay. Verifică dacă ai acces la internet și încearcă din nou.</translation>
+        <translation>Nu te poți conecta la serverul intermediar pentru jocul în rețea. Verifică dacă ai acces la internet și încearcă din nou.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="127"/>
@@ -3123,7 +3150,7 @@ Cu butonul de ștergere de mai jos poți șterge toate fotografiile de pe camer�
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="64"/>
         <source>Netplay error</source>
-        <translation>Eroare Netplay</translation>
+        <translation>Eroare la jocul în rețea</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="126"/>
@@ -3158,12 +3185,12 @@ Cu butonul de ștergere de mai jos poți șterge toate fotografiile de pe camer�
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="114"/>
         <source>Something went wrong with netplay. Restart Playback and try again.</source>
-        <translation>A apărut o problemă cu Netplay. Repornește Playback și încearcă din nou.</translation>
+        <translation>A apărut o problemă la jocul în rețea. Repornește Playback și încearcă din nou.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="108"/>
         <source>The netplay relay responded but the message was malformed. Try again in a moment.</source>
-        <translation>Serverul intermediar Netplay a trimis un răspuns într-un format incorect. Încearcă din nou peste câteva momente.</translation>
+        <translation>Serverul intermediar pentru jocul în rețea a trimis un răspuns incorect. Încearcă din nou peste câteva momente.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="121"/>
@@ -3188,7 +3215,7 @@ Cu butonul de ștergere de mai jos poți șterge toate fotografiile de pe camer�
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
         <source>Your peer is running a different netplay version. Please update Playback on both sides.</source>
-        <translation>Celălalt jucător folosește o altă versiune de Netplay. Verifică dacă Playback e la zi pe ambele dispozitive.</translation>
+        <translation>Celălalt jucător folosește o altă versiune a protocolului de joc în rețea. Actualizează Playback pe ambele dispozitive.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="102"/>
@@ -3203,7 +3230,7 @@ Cu butonul de ștergere de mai jos poți șterge toate fotografiile de pe camer�
     <message>
         <location filename="../src/core/ErrorMessages.h" line="107"/>
         <source>The shared core options exceed the 8 KiB netplay limit. The room could not start.</source>
-        <translation>Setările core-ului trimise celorlalți jucători depășesc limita de 8 KiB pentru Netplay. Sesiunea nu a putut porni.</translation>
+        <translation>Setările core-ului trimise celorlalți jucători depășesc limita de 8 KiB pentru jocul în rețea. Partida nu a putut începe.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="130"/>
@@ -3226,12 +3253,12 @@ Cu butonul de ștergere de mai jos poți șterge toate fotografiile de pe camer�
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>Ești pe cale de a ieși.</translation>
+        <translation>Ești pe cale să ieși din joc.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
         <source>Are you sure you want to exit?</source>
-        <translation>Ești sigur că vrei să ieși?</translation>
+        <translation>Sigur vrei să ieși?</translation>
     </message>
 </context>
 <context>
@@ -3880,13 +3907,13 @@ Verifică dacă este conectat.</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>Ești pe cale de a ieși.</translation>
+        <translation>Ești pe cale să ieși din joc.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
         <source>Do you want to overwrite the current save to your cartridge?
 </source>
-        <translation>Vrei să suprascrii salvarea curentă pe caseta ta?
+        <translation>Vrei să suprascrii salvarea de pe casetă?
 </translation>
     </message>
 </context>
@@ -4232,6 +4259,16 @@ Verifică dacă driverele video sunt la zi.</translation>
         <source>Yesterday</source>
         <translation>Ieri</translation>
     </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n punct</numerusform>
+            <numerusform>+%n puncte</numerusform>
+            <numerusform>+%n de puncte</numerusform>
+        </translation>
+    </message>
 </context>
 <context>
     <name>AchievementRow</name>
@@ -4468,7 +4505,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Nu sunt disponibile informații despre funcțiile core-urilor personalizate.</translation>
+        <translation>Nu sunt disponibile date de compatibilitate pentru acest core personalizat.</translation>
     </message>
 </context>
 <context>
@@ -4602,7 +4639,7 @@ Verifică setările core-ului.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="57"/>
         <source>In use</source>
-        <translation>În uz</translation>
+        <translation>Ocupat</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="55"/>
@@ -4690,7 +4727,7 @@ Verifică setările core-ului.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="51"/>
         <source>In use</source>
-        <translation>În uz</translation>
+        <translation>Ocupat</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="41"/>
@@ -6448,7 +6485,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2014"/>
         <source>Tip: Player %1 has the best connection to everyone — they&apos;d make the smoothest host next time</source>
-        <translation>Sfat: Jucătorul %1 are cea mai bună conexiune cu toți ceilalți. Data viitoare, lăsați-l să găzduiască jocul</translation>
+        <translation>Jucătorul %1 are cea mai bună conexiune cu ceilalți. Data viitoare, jocul ar merge mai bine dacă ar fi gazdă</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2064"/>
@@ -8317,7 +8354,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="612"/>
         <source>Accurate reproduces the original timing. Balanced trades a little accuracy for speed. Performance is fastest but can change how some games behave. Everyone must use the same mode for online play.</source>
-        <translation>Modul „Precis” reproduce ritmul de funcționare al consolei. Modul „Echilibrat” câștigă viteză cu o mică pierdere de precizie. Modul „Performanță” e cel mai rapid, dar poate schimba comportamentul unor jocuri. Când jucați online, trebuie să folosiți toți același mod.</translation>
+        <translation>Modul „Precis” reproduce ritmul de funcționare al consolei. Modul „Echilibrat” câștigă viteză cu o mică pierdere de precizie. Modul „Performanță” e cel mai rapid, dar poate schimba comportamentul unor jocuri. Pentru jocul în rețea, toți jucătorii trebuie să aleagă același mod.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="618"/>
@@ -8736,17 +8773,17 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/platform/desktop/NetplayController.cpp" line="316"/>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
         <source>Netplay unavailable</source>
-        <translation>Netplay nu este disponibil</translation>
+        <translation>Jocul în rețea nu este disponibil</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="147"/>
         <source>No connected cartridge. Insert a cartridge before starting netplay.</source>
-        <translation>Nu s-a detectat nicio casetă. Introdu o casetă înainte de a porni o sesiune Netplay.</translation>
+        <translation>Nu s-a detectat nicio casetă. Introdu o casetă înainte să începi o partidă în rețea.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="152"/>
         <source>Netplay subsystem unavailable. Restart Playback.</source>
-        <translation>Netplay nu este disponibil. Repornește Playback.</translation>
+        <translation>Jocul în rețea nu este disponibil. Repornește Playback.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="168"/>
@@ -8756,12 +8793,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
         <source>Netplay error</source>
-        <translation>Eroare Netplay</translation>
+        <translation>Eroare la jocul în rețea</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
         <source>Netplay session was reset. Try again.</source>
-        <translation>Sesiunea Netplay a fost resetată. Încearcă din nou.</translation>
+        <translation>Sesiunea de joc în rețea a fost resetată. Încearcă din nou.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="215"/>
@@ -8798,7 +8835,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
         <source>Insert a cartridge to join a netplay room.</source>
-        <translation>Introdu o casetă ca să intri într-o cameră Netplay.</translation>
+        <translation>Introdu o casetă ca să intri într-o cameră de joc în rețea.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="371"/>
@@ -8809,7 +8846,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="395"/>
         <source>Netplay version mismatch</source>
-        <translation>Versiuni Netplay incompatibile</translation>
+        <translation>Versiuni incompatibile ale protocolului de joc în rețea</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="400"/>
@@ -8819,7 +8856,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="449"/>
         <source>Netplay room expired</source>
-        <translation>Camera Netplay a expirat</translation>
+        <translation>Camera de joc în rețea a expirat</translation>
     </message>
 </context>
 <context>
@@ -8827,7 +8864,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
         <source>Netplay</source>
-        <translation>Netplay</translation>
+        <translation>Multiplayer online</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>

@@ -64,16 +64,16 @@
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>Welkom bij de Playback Tour!</translation>
+        <translation>Welkom bij Playback!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
         <source>Let’s check out some of the app’s main features.
 
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
-        <translation>Laten we enkele hoofdfuncties van de app bekijken.
+        <translation>Maak kennis met de belangrijkste functies van de app.
 
-P.S. Als je de tour nu overslaat, wordt deze niet opnieuw aangeboden.</translation>
+Als je de rondleiding nu overslaat, krijg je die niet opnieuw aangeboden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -1293,7 +1293,7 @@ Fabrikant: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
         <source>State Saved</source>
-        <translation>State opgeslagen</translation>
+        <translation>Savestate gemaakt</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
@@ -1305,12 +1305,12 @@ Fabrikant: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
         <source>State Loaded</source>
-        <translation>State geladen</translation>
+        <translation>Savestate geladen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="387"/>
         <source>State Deleted</source>
-        <translation>State verwijderd</translation>
+        <translation>Savestate verwijderd</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
@@ -1606,7 +1606,7 @@ Fabrikant: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="46"/>
         <source>Unavailable during netplay</source>
-        <translation>Niet beschikbaar tijdens netplay</translation>
+        <translation>Niet beschikbaar tijdens het online spelen</translation>
     </message>
 </context>
 <context>
@@ -1921,9 +1921,9 @@ Koppel het apparaat niet los.</translation>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>We konden de integriteit van deze cartridge niet bevestigen. Wil je toch doorgaan? Het spel wordt mogelijk niet goed afgespeeld of opgeslagen.
+        <translation>We konden niet controleren of de gegevens op de cartridge intact zijn. Wil je toch doorgaan? Het spel werkt mogelijk niet goed of kan je voortgang niet opslaan.
 
-Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het apparaat te plaatsen.
+Maak de contactpunten van de cartridge schoon en plaats de cartridge opnieuw in het apparaat.
 </translation>
     </message>
 </context>
@@ -1932,17 +1932,17 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="162"/>
         <source>Permission denied. Unable to open device.</source>
-        <translation>Toestemming geweigerd. Kan apparaat niet openen.</translation>
+        <translation>Toegang geweigerd. Kan het apparaat niet openen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="164"/>
         <source>Please make sure you configure your Linux system to allow unprivileged access to serial ports.</source>
-        <translation>Zorg ervoor dat je Linux systeem geconfigureerd is om ongeprivilegieerde toegang tot seriële poorten toe te laten.</translation>
+        <translation>Stel Linux zo in dat je ook zonder beheerdersrechten toegang hebt tot de seriële poorten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
         <source>Follow this</source>
-        <translation>Volg dit</translation>
+        <translation>Volg deze</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
@@ -1952,7 +1952,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>om je Operator-apparaat te configureren.</translation>
+        <translation>om je Operator in te stellen.</translation>
     </message>
 </context>
 <context>
@@ -2119,12 +2119,12 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>Meerdere instanties gedetecteerd!</translation>
+        <translation>De app is al geopend!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>Het lijkt erop dat er een andere instantie van de software op deze computer draait. Deze instantie wordt gesloten.</translation>
+        <translation>De app is al geopend op deze computer. Dit venster wordt automatisch gesloten.</translation>
     </message>
 </context>
 <context>
@@ -2278,17 +2278,41 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="167"/>
         <source>%1m ago</source>
-        <translation>%1m geleden</translation>
+        <translation>%1 min geleden</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="168"/>
         <source>%1h ago</source>
-        <translation>%1u geleden</translation>
+        <translation>%1 uur geleden</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="169"/>
         <source>%1d ago</source>
-        <translation>%1d geleden</translation>
+        <translation>%1 d geleden</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>%n min geleden</numerusform>
+            <numerusform>%n min geleden</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>%n uur geleden</numerusform>
+            <numerusform>%n uur geleden</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>%n dag geleden</numerusform>
+            <numerusform>%n dagen geleden</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -3060,7 +3084,7 @@ Als je gemakkelijk alle foto’s van je camera wilt verwijderen, zonder ze één
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="118"/>
         <source>Can&apos;t reach netplay</source>
-        <translation>Netplay niet bereikbaar</translation>
+        <translation>Geen verbinding met online multiplayer</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="128"/>
@@ -3070,7 +3094,7 @@ Als je gemakkelijk alle foto’s van je camera wilt verwijderen, zonder ze één
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="106"/>
         <source>Cartridge was removed. Netplay session ended.</source>
-        <translation>De cartridge is verwijderd. De netplaysessie is beëindigd.</translation>
+        <translation>De cartridge is verwijderd. De online sessie is beëindigd.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="124"/>
@@ -3086,7 +3110,7 @@ Als je gemakkelijk alle foto’s van je camera wilt verwijderen, zonder ze één
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="83"/>
         <source>Couldn&apos;t reach the netplay relay. Check your internet connection and try again.</source>
-        <translation>De netplayrelay kon niet worden bereikt. Controleer je internetverbinding en probeer het opnieuw.</translation>
+        <translation>Kan geen verbinding maken met de relayserver voor online multiplayer. Controleer je internetverbinding en probeer het opnieuw.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="127"/>
@@ -3121,7 +3145,7 @@ Als je gemakkelijk alle foto’s van je camera wilt verwijderen, zonder ze één
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="64"/>
         <source>Netplay error</source>
-        <translation>Netplayfout</translation>
+        <translation>Fout bij online multiplayer</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="126"/>
@@ -3156,12 +3180,12 @@ Als je gemakkelijk alle foto’s van je camera wilt verwijderen, zonder ze één
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="114"/>
         <source>Something went wrong with netplay. Restart Playback and try again.</source>
-        <translation>Er is iets misgegaan met netplay. Start Playback opnieuw en probeer het nogmaals.</translation>
+        <translation>Er is iets misgegaan met online multiplayer. Start Playback opnieuw en probeer het nog eens.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="108"/>
         <source>The netplay relay responded but the message was malformed. Try again in a moment.</source>
-        <translation>De netplayrelay heeft geantwoord, maar het bericht was ongeldig. Probeer het zo opnieuw.</translation>
+        <translation>De relayserver heeft een ongeldig bericht gestuurd. Probeer het zo opnieuw.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="121"/>
@@ -3186,7 +3210,7 @@ Als je gemakkelijk alle foto’s van je camera wilt verwijderen, zonder ze één
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
         <source>Your peer is running a different netplay version. Please update Playback on both sides.</source>
-        <translation>Je medespeler gebruikt een andere netplayversie. Werk Playback aan beide kanten bij.</translation>
+        <translation>Jullie gebruiken verschillende versies van online multiplayer. Werk Playback op beide apparaten bij.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="102"/>
@@ -3201,7 +3225,7 @@ Als je gemakkelijk alle foto’s van je camera wilt verwijderen, zonder ze één
     <message>
         <location filename="../src/core/ErrorMessages.h" line="107"/>
         <source>The shared core options exceed the 8 KiB netplay limit. The room could not start.</source>
-        <translation>De gedeelde core-opties overschrijden de netplaylimiet van 8 KiB. De kamer kon niet worden gestart.</translation>
+        <translation>De gedeelde core-opties overschrijden de limiet van 8 KiB voor online multiplayer. De kamer kon niet worden gestart.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="130"/>
@@ -3224,7 +3248,7 @@ Als je gemakkelijk alle foto’s van je camera wilt verwijderen, zonder ze één
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>Je staat op het punt om te stoppen.</translation>
+        <translation>Je staat op het punt het spel af te sluiten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
@@ -3559,7 +3583,7 @@ Wil je doorgaan?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="81"/>
         <source>Failed to create savestates directory</source>
-        <translation>Aanmaken savestates-map mislukt</translation>
+        <translation>Kan de map voor savestates niet maken</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="94"/>
@@ -3595,12 +3619,12 @@ Wil je doorgaan?
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="273"/>
         <source>Could not read savestate file</source>
-        <translation>Het savestate-bestand kon niet worden gelezen</translation>
+        <translation>Kan het savestatebestand niet lezen</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="282"/>
         <source>Savestate file is empty</source>
-        <translation>Het savestate-bestand is leeg</translation>
+        <translation>Het savestatebestand is leeg</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="303"/>
@@ -3773,7 +3797,7 @@ Controleer of hij is aangesloten.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="533"/>
         <source>Cheats are suspended during netplay.</source>
-        <translation>Cheats zijn tijdelijk uitgeschakeld tijdens netplay.</translation>
+        <translation>Cheats zijn tijdelijk uitgeschakeld tijdens het online spelen.</translation>
     </message>
 </context>
 <context>
@@ -3878,7 +3902,7 @@ Controleer of hij is aangesloten.</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>Je staat op het punt om te stoppen.</translation>
+        <translation>Je staat op het punt het spel af te sluiten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
@@ -4229,6 +4253,15 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="28"/>
         <source>Yesterday</source>
         <translation>Gisteren</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n punt</numerusform>
+            <numerusform>+%n punten</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -5240,7 +5273,7 @@ Controleer of de contactpunten schoon zijn en de cartridge goed is geplaatst.</t
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="277"/>
         <source>Save states are unavailable during netplay.</source>
-        <translation>Savestates zijn niet beschikbaar tijdens netplay.</translation>
+        <translation>Savestates zijn niet beschikbaar tijdens het online spelen.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="275"/>
@@ -6856,7 +6889,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
         <source>No recorded state</source>
-        <translation>Geen status vastgelegd</translation>
+        <translation>Geen savestate vastgelegd</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
@@ -7316,7 +7349,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="101"/>
         <source>Pause is unavailable during netplay</source>
-        <translation>Pauzeren kan niet tijdens netplay</translation>
+        <translation>Je kunt niet pauzeren tijdens het online spelen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="102"/>
@@ -7331,7 +7364,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="106"/>
         <source>Rewind is unavailable during netplay</source>
-        <translation>Terugspoelen kan niet tijdens netplay</translation>
+        <translation>Je kunt niet terugspoelen tijdens het online spelen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="107"/>
@@ -7346,7 +7379,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="112"/>
         <source>Fast-forward is unavailable during netplay</source>
-        <translation>Vooruitspoelen kan niet tijdens netplay</translation>
+        <translation>Je kunt niet vooruitspoelen tijdens het online spelen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="113"/>
@@ -8731,17 +8764,17 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
         <location filename="../src/platform/desktop/NetplayController.cpp" line="316"/>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
         <source>Netplay unavailable</source>
-        <translation>Netplay niet beschikbaar</translation>
+        <translation>Online multiplayer niet beschikbaar</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="147"/>
         <source>No connected cartridge. Insert a cartridge before starting netplay.</source>
-        <translation>Geen cartridge aangesloten. Plaats een cartridge voordat je netplay start.</translation>
+        <translation>Geen cartridge geplaatst. Plaats een cartridge om online te spelen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="152"/>
         <source>Netplay subsystem unavailable. Restart Playback.</source>
-        <translation>Het netplaysysteem is niet beschikbaar. Start Playback opnieuw.</translation>
+        <translation>Online multiplayer is niet beschikbaar. Start Playback opnieuw.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="168"/>
@@ -8751,12 +8784,12 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
         <source>Netplay error</source>
-        <translation>Netplayfout</translation>
+        <translation>Fout bij online multiplayer</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
         <source>Netplay session was reset. Try again.</source>
-        <translation>De netplaysessie is opnieuw ingesteld. Probeer het nog eens.</translation>
+        <translation>De online sessie is opnieuw ingesteld. Probeer het nog eens.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="215"/>
@@ -8793,7 +8826,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
         <source>Insert a cartridge to join a netplay room.</source>
-        <translation>Plaats een cartridge om een netplaykamer binnen te gaan.</translation>
+        <translation>Plaats een cartridge om mee te doen in een online kamer.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="371"/>
@@ -8804,17 +8837,17 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="395"/>
         <source>Netplay version mismatch</source>
-        <translation>Verschillende netplayversies</translation>
+        <translation>Verschillende versies van online multiplayer</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="400"/>
         <source>Netplay desync</source>
-        <translation>Netplay loopt niet meer synchroon</translation>
+        <translation>De online sessie loopt niet meer synchroon</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="449"/>
         <source>Netplay room expired</source>
-        <translation>Netplaykamer verlopen</translation>
+        <translation>De online kamer is verlopen</translation>
     </message>
 </context>
 <context>
@@ -8822,7 +8855,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
         <source>Netplay</source>
-        <translation>Netplay</translation>
+        <translation>Online multiplayer</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>

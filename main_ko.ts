@@ -64,16 +64,16 @@
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>Playback 투어에 오신 것을 환영합니다!</translation>
+        <translation>Playback에 오신 것을 환영합니다!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
         <source>Let’s check out some of the app’s main features.
 
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
-        <translation>앱의 주요 기능을 살펴보겠습니다.
+        <translation>앱의 주요 기능을 살펴보세요.
 
-P.S. 지금 투어를 건너뛰면 다시 투어를 진행하라는 메시지가 표시되지 않습니다.</translation>
+지금 건너뛰면 다음부터는 앱을 둘러볼지 다시 묻지 않습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -83,7 +83,7 @@ P.S. 지금 투어를 건너뛰면 다시 투어를 진행하라는 메시지가
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
         <source>Skip Tour</source>
-        <translation>투어 건너뛰기</translation>
+        <translation>건너뛰기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
@@ -93,7 +93,7 @@ P.S. 지금 투어를 건너뛰면 다시 투어를 진행하라는 메시지가
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
         <source>End Tour</source>
-        <translation>투어 종료</translation>
+        <translation>둘러보기 종료</translation>
     </message>
 </context>
 <context>
@@ -188,7 +188,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
         <source>You have the option to use default or custom cheats to transform the way you experience the game. But cheats modify the game&apos;s RAM, so they can sometimes cause crashes or other forms of instability. Our cheats database draws information from multiple sources, but it is not completed with every existing cheat code. If anything is missing, please use the custom cheat code option. Disable Autosave so that the save on your cartridge is not corrupted while cheats are running.</source>
-        <translation>기본 또는 사용자 지정 치트를 사용하여 게임 경험 방식을 변경할 수 있습니다. 하지만 치트는 게임의 RAM을 수정하므로 충돌이나 다른 형태의 불안정성을 유발할 수 있습니다. 저희 치트 데이터베이스는 여러 출처에서 정보를 수집하지만 모든 기존 치트 코드를 포함하고 있지는 않습니다. 누락된 것이 있다면 사용자 지정 치트 코드 옵션을 사용해 주세요. 치트 실행 중에 카트리지의 저장이 손상되지 않도록 자동 저장을 비활성화하세요.</translation>
+        <translation>기본 치트나 사용자 지정 치트로 게임을 즐기는 방식을 바꿀 수 있습니다. 치트는 게임의 RAM을 변경하므로 게임이 불안정해지거나 갑자기 종료될 수 있습니다. 치트 데이터베이스에는 여러 출처에서 수집한 코드가 있지만 모든 코드가 있는 것은 아닙니다. 원하는 코드가 없으면 사용자 지정 치트로 추가하세요. 카트리지의 저장 데이터가 손상되지 않도록 치트를 사용하는 동안에는 자동 저장을 꺼 주세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
@@ -469,7 +469,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
         <source>Online Multiplayer</source>
-        <translation>온라인 멀티플레이</translation>
+        <translation>넷플레이</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="108"/>
@@ -561,7 +561,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>사용자 치트 추가…</translation>
+        <translation>사용자 지정 치트 추가…</translation>
     </message>
     <message>
         <source>Description</source>
@@ -786,7 +786,7 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/core/DeviceHardware.cpp" line="198"/>
         <location filename="../src/core/DeviceHardware.cpp" line="239"/>
         <source>Device disconnected</source>
-        <translation>디바이스 연결 해제됨</translation>
+        <translation>기기 연결이 끊어졌습니다</translation>
     </message>
 </context>
 <context>
@@ -795,7 +795,7 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/core/DeviceHardwareStreaming.cpp" line="122"/>
         <location filename="../src/core/DeviceHardwareStreaming.cpp" line="161"/>
         <source>Device disconnected</source>
-        <translation>디바이스 연결 해제됨</translation>
+        <translation>기기 연결이 끊어졌습니다</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="78"/>
@@ -1293,7 +1293,7 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
         <source>State Saved</source>
-        <translation>상태 저장됨</translation>
+        <translation>게임 상태를 저장했습니다</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
@@ -1305,12 +1305,12 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
         <source>State Loaded</source>
-        <translation>상태 로드됨</translation>
+        <translation>저장 상태를 불러왔습니다</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="387"/>
         <source>State Deleted</source>
-        <translation>상태 삭제됨</translation>
+        <translation>저장 상태를 삭제했습니다</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
@@ -1389,7 +1389,7 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="254"/>
         <source>Input &amp; Auxiliary Devices</source>
-        <translation>입력 및 보조 장치</translation>
+        <translation>입력 및 보조 기기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="255"/>
@@ -1612,12 +1612,12 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="179"/>
         <source>Warning! Do not disconnect your device.</source>
-        <translation>경고! 장치를 분리하지 마세요.</translation>
+        <translation>경고! 기기 연결을 해제하지 마세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="181"/>
         <source>Please DO NOT disconnect or turn off your device during the update process. The LED will turn off during the update. Interruption will lead to your device becoming unusable and void warranty. By agreeing to this message box you confirm your understanding of these instructions.</source>
-        <translation>업데이트 프로세스 중에는 디바이스를 분리하거나 전원을 끄지 마세요. 업데이트 중에는 LED가 꺼집니다. 중단하면 장치를 사용할 수 없게 되고 보증이 무효화됩니다. 이 메시지 상자에 동의하면 이 지침을 이해했음을 확인하는 것입니다.</translation>
+        <translation>업데이트 중에는 기기 연결을 해제하거나 전원을 끄지 마세요. 업데이트가 진행되는 동안 LED가 꺼집니다. 업데이트가 중단되면 기기를 사용할 수 없게 되고 보증이 무효화됩니다. 동의하면 이 안내 사항을 이해한 것으로 간주됩니다.</translation>
     </message>
 </context>
 <context>
@@ -1631,8 +1631,8 @@ OpenGL 세부 정보:
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="69"/>
         <source>This may take up to a minute,
 please do not disconnect the device.</source>
-        <translation>최대 1분 정도 소요될 수 있습니다,
-장치를 분리하지 마세요.</translation>
+        <translation>최대 1분 정도 걸릴 수 있습니다.
+기기 연결을 해제하지 마세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="70"/>
@@ -1919,9 +1919,9 @@ please do not disconnect the device.</source>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>이 카트리지의 무결성을 확인할 수 없는데 계속 진행하시겠습니까? 게임이 제대로 재생되지 않거나 저장되지 않을 수 있습니다.
+        <translation>카트리지의 데이터가 온전한지 확인하지 못했습니다. 게임이 정상적으로 실행되지 않거나 진행 상황이 저장되지 않을 수 있습니다. 그래도 계속하시겠습니까?
 
-카트리지를 청소한 후 장치에 다시 삽입해 보세요.
+카트리지의 접점을 닦은 다음 기기에 다시 꽂아 보세요.
 </translation>
     </message>
 </context>
@@ -1930,27 +1930,27 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="162"/>
         <source>Permission denied. Unable to open device.</source>
-        <translation>권한이 거부되었습니다. 장치를 열 수 없습니다.</translation>
+        <translation>권한이 없어 기기에 연결할 수 없습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="164"/>
         <source>Please make sure you configure your Linux system to allow unprivileged access to serial ports.</source>
-        <translation>직렬 포트에 대한 권한 없는 액세스를 허용하도록 Linux 시스템을 구성했는지 확인하세요.</translation>
+        <translation>관리자 권한 없이도 직렬 포트에 접근할 수 있도록 Linux를 설정하세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
         <source>Follow this</source>
-        <translation>다음을 따르세요</translation>
+        <translation>다음</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>tutorial</source>
-        <translation>튜토리얼</translation>
+        <translation>안내서</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>를 참고해 Operator 기기를 설정하세요.</translation>
+        <translation>내용에 따라 Operator를 설정하세요.</translation>
     </message>
 </context>
 <context>
@@ -2117,12 +2117,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>여러 인스턴스가 감지되었습니다!</translation>
+        <translation>앱이 이미 실행 중입니다!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>이 컴퓨터에서 실행 중인 소프트웨어의 다른 인스턴스가 있는 것 같습니다. 이 인스턴스를 닫습니다.</translation>
+        <translation>이 컴퓨터에서 이미 앱이 실행 중입니다. 이 창은 자동으로 닫힙니다.</translation>
     </message>
 </context>
 <context>
@@ -2287,6 +2287,27 @@ You can try cleaning then re-inserting the cartridge into the device.
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="169"/>
         <source>%1d ago</source>
         <translation>%1일 전</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>%n분 전</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>%n시간 전</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>%n일 전</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -2596,7 +2617,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="133"/>
         <source>When enabled, the app tour will be shown the next time you start the application. After the tour completes, this setting will be automatically disabled.</source>
-        <translation>다음에 앱을 열면 사용 안내가 다시 표시됩니다. 안내가 끝나면 이 설정은 자동으로 꺼집니다.</translation>
+        <translation>다음에 앱을 열면 앱 둘러보기가 다시 시작됩니다. 둘러보기가 끝나면 이 설정은 자동으로 꺼집니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="142"/>
@@ -3222,7 +3243,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>곧 종료하려고 합니다.</translation>
+        <translation>게임을 종료합니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
@@ -3711,7 +3732,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="424"/>
         <source>Device</source>
-        <translation>디바이스</translation>
+        <translation>기기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="425"/>
@@ -3876,7 +3897,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>곧 종료합니다.</translation>
+        <translation>게임을 종료합니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
@@ -3997,12 +4018,12 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="261"/>
         <source>Device Update Available</source>
-        <translation>디바이스 업데이트 가능</translation>
+        <translation>기기 업데이트 가능</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="262"/>
         <source>A firmware update is available for your Operator device.</source>
-        <translation>Operator 디바이스의 펌웨어 업데이트를 사용할 수 있습니다.</translation>
+        <translation>Operator 기기의 새 펌웨어가 있습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="263"/>
@@ -4067,7 +4088,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="698"/>
         <source>Select between multiple Operator devices connected to the same computer.</source>
-        <translation>동일한 컴퓨터에 연결된 여러 Operator 장치 중에서 선택합니다.</translation>
+        <translation>같은 컴퓨터에 연결된 여러 Operator 기기 중에서 사용할 기기를 선택하세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="705"/>
@@ -4227,6 +4248,14 @@ Please ensure your graphics drivers are up to date.</source>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="28"/>
         <source>Yesterday</source>
         <translation>어제</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n점</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -4523,7 +4552,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/components/settings/CustomCheatEntry.qml" line="52"/>
         <source>Add custom cheat</source>
-        <translation>사용자 정의 치트 추가</translation>
+        <translation>사용자 지정 치트 추가</translation>
     </message>
 </context>
 <context>
@@ -5011,7 +5040,7 @@ Core 설정을 확인하세요.</translation>
     <message>
         <location filename="../src/settings/controls/PlaybackOSControllerBindings.cpp" line="101"/>
         <source>Press an input…</source>
-        <translation>입력 장치를 조작하세요…</translation>
+        <translation>버튼이나 키를 누르세요…</translation>
     </message>
 </context>
 <context>
@@ -7451,7 +7480,7 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="182"/>
         <source>Online Multiplayer</source>
-        <translation>온라인 멀티플레이</translation>
+        <translation>넷플레이</translation>
     </message>
 </context>
 <context>

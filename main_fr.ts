@@ -64,16 +64,16 @@
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>Bienvenue au tour guidé de Playback !</translation>
+        <translation>Bienvenue dans Playback !</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
         <source>Let’s check out some of the app’s main features.
 
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
-        <translation>Regardons ensemble certaines des fonctionnalités principales de l’application.
+        <translation>Découvrons ensemble les principales fonctionnalités de l’application.
 
-PS : Si vous décidez de passer le tour guidé, vous ne serez pas demandé à le revoir par la suite.</translation>
+Si vous passez la visite guidée maintenant, elle ne vous sera plus proposée.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -1293,7 +1293,7 @@ Vendeur : %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
         <source>State Saved</source>
-        <translation>État sauvegardé</translation>
+        <translation>Sauvegarde instantanée créée</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
@@ -1305,12 +1305,12 @@ Vendeur : %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
         <source>State Loaded</source>
-        <translation>État chargé</translation>
+        <translation>Sauvegarde instantanée chargée</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="387"/>
         <source>State Deleted</source>
-        <translation>État supprimé</translation>
+        <translation>Sauvegarde instantanée supprimée</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
@@ -1416,7 +1416,7 @@ Vendeur : %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="269"/>
         <source>Rewind Buffer Size (MB)</source>
-        <translation>Taille du tampon pour le rembobinage (MB)</translation>
+        <translation>Taille du tampon de rembobinage (Mo)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="270"/>
@@ -1436,7 +1436,7 @@ Vendeur : %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="286"/>
         <source>The amount of memory (in MB) to reserve for the rewind buffer. A larger buffer allows for a longer rewind history but might also cause system instability.</source>
-        <translation>La quantité de mémoire (en MB) à assigner au tampon de rembobinage. Un tampon plus large permet de stocker un historique de rembobinage plus long, mais cela peut créer des instabilités.</translation>
+        <translation>Mémoire réservée au rembobinage (en Mo). Un tampon plus grand permet de remonter plus loin dans le jeu, mais peut rendre le système instable.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="289"/>
@@ -1921,9 +1921,9 @@ Ne débranchez pas l’appareil.</translation>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>Nous n’avons pas pu confirmer l’intégrité des données de cette cartouche, souhaitez-vous quand même continuer ? Il se peut que le jeu ne fonctionne pas ou ne sauvegarde pas correctement.
+        <translation>Nous n’avons pas pu vérifier l’intégrité des données de cette cartouche. Voulez-vous continuer quand même ? Le jeu risque de mal fonctionner ou de ne pas enregistrer votre progression.
 
-Vous pouvez essayer de nettoyer puis de réinsérer la cartouche dans l’appareil.
+Essayez de nettoyer les contacts de la cartouche, puis de la réinsérer dans l’appareil.
 </translation>
     </message>
 </context>
@@ -2119,12 +2119,12 @@ Vous pouvez essayer de nettoyer puis de réinsérer la cartouche dans l’appare
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>Plusieurs instances détectées !</translation>
+        <translation>L’application est déjà ouverte !</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>Il semble qu’une autre instance du logiciel soit en cours d’exécution sur cet ordinateur. Veuillez fermer cette instance.</translation>
+        <translation>L’application est déjà ouverte sur cet ordinateur. Cette fenêtre va se fermer automatiquement.</translation>
     </message>
 </context>
 <context>
@@ -2278,17 +2278,41 @@ Vous pouvez essayer de nettoyer puis de réinsérer la cartouche dans l’appare
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="167"/>
         <source>%1m ago</source>
-        <translation>Il y a %1m</translation>
+        <translation>Il y a %1 min</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="168"/>
         <source>%1h ago</source>
-        <translation>Il y a %1h</translation>
+        <translation>Il y a %1 h</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="169"/>
         <source>%1d ago</source>
-        <translation>Il y a %1j</translation>
+        <translation>Il y a %1 j</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>Il y a %n min</numerusform>
+            <numerusform>Il y a %n min</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>Il y a %n h</numerusform>
+            <numerusform>Il y a %n h</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>Il y a %n jour</numerusform>
+            <numerusform>Il y a %n jours</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -2579,7 +2603,7 @@ Si vous souhaitez supprimer facilement toutes les images de votre caméra sans a
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="118"/>
         <source>Enable Save States</source>
-        <translation>Activer les états de sauvegarde</translation>
+        <translation>Activer les sauvegardes instantanées</translation>
     </message>
     <message>
         <source>Always Show Controls</source>
@@ -2638,7 +2662,7 @@ Si vous souhaitez supprimer facilement toutes les images de votre caméra sans a
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="180"/>
         <source>Enables save states, allowing you to save and load your game progress at any point. This is useful for preserving your progress or quickly retrying difficult sections.</source>
-        <translation>Active les états de sauvegarde, permettant de sauvegarder et charger la progression de votre jeu à n’importe quel moment. Utile pour conserver votre progression ou rapidement retenter certaines sections difficiles.</translation>
+        <translation>Les sauvegardes instantanées permettent de reprendre le jeu à tout moment, par exemple pour réessayer un passage difficile.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="183"/>
@@ -3201,7 +3225,7 @@ Si vous souhaitez supprimer facilement toutes les images de votre caméra sans a
     <message>
         <location filename="../src/core/ErrorMessages.h" line="107"/>
         <source>The shared core options exceed the 8 KiB netplay limit. The room could not start.</source>
-        <translation>Les options du core partagées dépassent la limite de 8 KiB du jeu en ligne. Le salon n’a pas pu démarrer.</translation>
+        <translation>Les options du core partagées dépassent la limite de 8 Kio pour le jeu en ligne. Le salon n’a pas pu démarrer.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="130"/>
@@ -3224,12 +3248,12 @@ Si vous souhaitez supprimer facilement toutes les images de votre caméra sans a
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>Vous êtes sur le point de quitter.</translation>
+        <translation>Vous êtes sur le point de quitter le jeu.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
         <source>Are you sure you want to exit?</source>
-        <translation>Êtes-vous sûr de vouloir quitter ?</translation>
+        <translation>Voulez-vous vraiment quitter le jeu ?</translation>
     </message>
 </context>
 <context>
@@ -3316,7 +3340,7 @@ Le mode hardcore est actif - les codes de triche, le rembobinage et le mode lent
         <source>
 Hardcore mode is active - cheats, rewind, save states and slow motion are disabled.</source>
         <translation>
-Le mode hardcore est actif - les codes de triche, le rembobinage, les états de sauvegarde et le mode lent sont désactivés.</translation>
+Le mode Hardcore est actif. Les codes de triche, le rembobinage, les sauvegardes instantanées et le ralenti sont désactivés.</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="373"/>
@@ -3515,19 +3539,19 @@ Voulez-vous continuer ?
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="135"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="293"/>
         <source>Save State</source>
-        <translation>Sauvegarder un état</translation>
+        <translation>Créer une sauvegarde instantanée</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="147"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="294"/>
         <source>Load State</source>
-        <translation>Charger un état</translation>
+        <translation>Charger une sauvegarde instantanée</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="160"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="295"/>
         <source>Delete State</source>
-        <translation>Effacer un état</translation>
+        <translation>Supprimer une sauvegarde instantanée</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="265"/>
@@ -3564,7 +3588,7 @@ Voulez-vous continuer ?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="94"/>
         <source>Failed to serialize state</source>
-        <translation>L’état n’a pas pu être sérialisé</translation>
+        <translation>Impossible de préparer les données de la sauvegarde instantanée</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="117"/>
@@ -3878,13 +3902,13 @@ Assurez-vous qu’il est connecté.</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>Vous êtes sur le point de quitter.</translation>
+        <translation>Vous êtes sur le point de quitter le jeu.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
         <source>Do you want to overwrite the current save to your cartridge?
 </source>
-        <translation>Voulez-vous écraser la sauvegarde actuelle dans votre cartouche ?
+        <translation>Voulez-vous écraser la sauvegarde sur votre cartouche ?
 </translation>
     </message>
 </context>
@@ -4230,6 +4254,15 @@ Assurez-vous que vos pilotes graphiques sont à jour.</translation>
         <source>Yesterday</source>
         <translation>Hier</translation>
     </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n point</numerusform>
+            <numerusform>+%n points</numerusform>
+        </translation>
+    </message>
 </context>
 <context>
     <name>AchievementRow</name>
@@ -4466,7 +4499,7 @@ Assurez-vous que vos pilotes graphiques sont à jour.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Les fonctionnalités ne sont pas disponibles pour les cores personnalisés.</translation>
+        <translation>Aucune information sur la compatibilité de ce core personnalisé.</translation>
     </message>
 </context>
 <context>
@@ -4693,7 +4726,7 @@ Veuillez vérifier les paramètres du core.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="41"/>
         <source>Manage save states</source>
-        <translation>Gérer les états de sauvegarde</translation>
+        <translation>Gérer les sauvegardes instantanées</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="43"/>
@@ -4713,7 +4746,7 @@ Veuillez vérifier les paramètres du core.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="40"/>
         <source>View save states</source>
-        <translation>Voir les états de sauvegarde</translation>
+        <translation>Voir les sauvegardes instantanées</translation>
     </message>
 </context>
 <context>
@@ -5240,37 +5273,37 @@ Vérifiez que ses contacts sont propres et qu’elle est bien insérée.</transl
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="277"/>
         <source>Save states are unavailable during netplay.</source>
-        <translation>Les états de sauvegarde sont indisponibles pendant le jeu en ligne.</translation>
+        <translation>Les sauvegardes instantanées ne sont pas disponibles en ligne.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="275"/>
         <source>Save states are unavailable in Hardcore mode.</source>
-        <translation>Les états de sauvegarde sont indisponibles en mode Hardcore.</translation>
+        <translation>Les sauvegardes instantanées ne sont pas disponibles en mode Hardcore.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="312"/>
         <source>State deleted from slot %1.</source>
-        <translation>État supprimé de l’emplacement %1.</translation>
+        <translation>Sauvegarde instantanée supprimée de l’emplacement %1.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="311"/>
         <source>State loaded from slot %1.</source>
-        <translation>État chargé depuis l’emplacement %1.</translation>
+        <translation>Sauvegarde instantanée chargée depuis l’emplacement %1.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="310"/>
         <source>State saved to slot %1.</source>
-        <translation>État sauvegardé dans l’emplacement %1.</translation>
+        <translation>Sauvegarde instantanée créée dans l’emplacement %1.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="319"/>
         <source>State saved, but its screenshot could not be saved.</source>
-        <translation>État sauvegardé, mais sa capture d’écran n’a pas pu être enregistrée.</translation>
+        <translation>La sauvegarde instantanée a été créée, mais la capture d’écran n’a pas pu être enregistrée.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="286"/>
         <source>The core could not complete the state operation.</source>
-        <translation>Le core n’a pas pu terminer l’opération sur l’état de sauvegarde.</translation>
+        <translation>Le core n’a pas pu terminer l’opération sur la sauvegarde instantanée.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="149"/>
@@ -5280,7 +5313,7 @@ Vérifiez que ses contacts sont propres et qu’elle est bien insérée.</transl
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="280"/>
         <source>This core does not support save states.</source>
-        <translation>Ce core ne prend pas en charge les états de sauvegarde.</translation>
+        <translation>Ce core ne prend pas en charge les sauvegardes instantanées.</translation>
     </message>
 </context>
 <context>
@@ -5300,7 +5333,7 @@ Vérifiez que ses contacts sont propres et qu’elle est bien insérée.</transl
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="259"/>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="315"/>
         <source>Create save state</source>
-        <translation>Créer un état de sauvegarde</translation>
+        <translation>Créer une sauvegarde instantanée</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSSaveStatesNavigation.qml" line="37"/>
@@ -5325,13 +5358,13 @@ Vérifiez que ses contacts sont propres et qu’elle est bien insérée.</transl
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="140"/>
         <source>Loading a state also reverts your game save. Your latest save is kept in the Vault.</source>
-        <translation>Charger un état restaure aussi la sauvegarde du jeu. Votre sauvegarde la plus récente est conservée dans le Vault.</translation>
+        <translation>Charger une sauvegarde instantanée rétablit aussi la sauvegarde du jeu à ce moment-là. Votre sauvegarde la plus récente reste dans le Vault.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="86"/>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="110"/>
         <source>Manage save states</source>
-        <translation>Gérer les états de sauvegarde</translation>
+        <translation>Gérer les sauvegardes instantanées</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="231"/>
@@ -5342,12 +5375,12 @@ Vérifiez que ses contacts sont propres et qu’elle est bien insérée.</transl
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="258"/>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="316"/>
         <source>Save state %1</source>
-        <translation>État de sauvegarde %1</translation>
+        <translation>Sauvegarde instantanée %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="107"/>
         <source>Save states</source>
-        <translation>États de sauvegarde</translation>
+        <translation>Sauvegardes instantanées</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="109"/>
@@ -5365,17 +5398,17 @@ Vérifiez que ses contacts sont propres et qu’elle est bien insérée.</transl
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="128"/>
         <source>Browse your saved moments. Start the game to load or manage save states from the pause menu.</source>
-        <translation>Parcourez vos moments sauvegardés. Lancez le jeu pour charger ou gérer les états de sauvegarde depuis le menu de pause.</translation>
+        <translation>Retrouvez les moments que vous avez sauvegardés. Lancez le jeu pour charger ou gérer vos sauvegardes instantanées depuis le menu de pause.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="249"/>
         <source>Start playing to create your first save state.</source>
-        <translation>Commencez à jouer pour créer votre premier état de sauvegarde.</translation>
+        <translation>Commencez à jouer pour créer votre première sauvegarde instantanée.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="278"/>
         <source>No save states yet</source>
-        <translation>Aucun état de sauvegarde pour le moment</translation>
+        <translation>Aucune sauvegarde instantanée pour le moment</translation>
     </message>
 </context>
 <context>
@@ -6536,7 +6569,7 @@ Nous vous recommandons de relancer Playback OS depuis votre bibliothèque Steam 
     <message>
         <location filename="../src/core/NetplayClient.cpp" line="1100"/>
         <source>Shared core options exceed the 8 KiB limit.</source>
-        <translation>Les options du core partagées dépassent la limite de 8 KiB.</translation>
+        <translation>Les options du core partagées dépassent la limite de 8 Kio.</translation>
     </message>
     <message>
         <location filename="../src/core/NetplayClient.cpp" line="1696"/>
@@ -6806,7 +6839,7 @@ Nous vous recommandons de relancer Playback OS depuis votre bibliothèque Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="58"/>
         <source>Progress since your last in-game save or save state will be lost.</source>
-        <translation>La progression depuis votre dernière sauvegarde en jeu ou votre dernier état de sauvegarde sera perdue.</translation>
+        <translation>Vous perdrez toute progression depuis votre dernière sauvegarde en jeu ou votre dernière sauvegarde instantanée.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="68"/>
@@ -6816,7 +6849,7 @@ Nous vous recommandons de relancer Playback OS depuis votre bibliothèque Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="123"/>
         <source>Save state</source>
-        <translation>État de sauvegarde</translation>
+        <translation>Sauvegarde instantanée</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="123"/>
@@ -6831,7 +6864,7 @@ Nous vous recommandons de relancer Playback OS depuis votre bibliothèque Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="134"/>
         <source>No save state yet</source>
-        <translation>Aucun état de sauvegarde</translation>
+        <translation>Aucune sauvegarde instantanée</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="134"/>
@@ -6856,7 +6889,7 @@ Nous vous recommandons de relancer Playback OS depuis votre bibliothèque Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
         <source>No recorded state</source>
-        <translation>Aucun état enregistré</translation>
+        <translation>Aucune sauvegarde instantanée enregistrée</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
@@ -6959,12 +6992,12 @@ Nous vous recommandons de relancer Playback OS depuis votre bibliothèque Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="80"/>
         <source>Save state · Slot %1</source>
-        <translation>État de sauvegarde · Emplacement %1</translation>
+        <translation>Sauvegarde instantanée · Emplacement %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="80"/>
         <source>Save state</source>
-        <translation>État de sauvegarde</translation>
+        <translation>Sauvegarde instantanée</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="101"/>
@@ -6974,7 +7007,7 @@ Nous vous recommandons de relancer Playback OS depuis votre bibliothèque Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="103"/>
         <source>No save state yet</source>
-        <translation>Aucun état de sauvegarde</translation>
+        <translation>Aucune sauvegarde instantanée</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="104"/>
@@ -7002,7 +7035,7 @@ Nous vous recommandons de relancer Playback OS depuis votre bibliothèque Steam 
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="19"/>
         <source>Save states</source>
-        <translation>États de sauvegarde</translation>
+        <translation>Sauvegardes instantanées</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="19"/>
@@ -8822,7 +8855,7 @@ Nous vous recommandons de relancer Playback OS depuis votre bibliothèque Steam 
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
         <source>Netplay</source>
-        <translation>Netplay</translation>
+        <translation>Multijoueur en ligne</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>

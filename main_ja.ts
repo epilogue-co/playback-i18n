@@ -21,7 +21,7 @@
     <message>
         <location filename="../src/platform/desktop/AboutWindow.cpp" line="169"/>
         <source>Serial</source>
-        <translation>シリアル</translation>
+        <translation>シリアル番号</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AboutWindow.cpp" line="197"/>
@@ -64,16 +64,16 @@
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>Playbackツアーへようこそ！</translation>
+        <translation>Playbackへようこそ！</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
         <source>Let’s check out some of the app’s main features.
 
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
-        <translation>アプリの主な機能をいくつか見てみましょう。
+        <translation>アプリの使い方を見てみましょう。
 
-注意：今回ツアーをスキップすると、今後表示されなくなります。</translation>
+ここでスキップすると、次回からは使い方の案内が自動で表示されなくなります。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -83,7 +83,7 @@ P.S. If you choose to skip the tour now, you won’t be prompted to take it agai
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
         <source>Skip Tour</source>
-        <translation>ツアーをスキップ</translation>
+        <translation>スキップ</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
@@ -93,7 +93,7 @@ P.S. If you choose to skip the tour now, you won’t be prompted to take it agai
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
         <source>End Tour</source>
-        <translation>ツアーを終了</translation>
+        <translation>終了</translation>
     </message>
 </context>
 <context>
@@ -469,7 +469,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
         <source>Online Multiplayer</source>
-        <translation>オンラインマルチプレイ</translation>
+        <translation>ネットプレイ</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="108"/>
@@ -1293,7 +1293,7 @@ OpenGL詳細:
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
         <source>State Saved</source>
-        <translation>ステートを保存しました</translation>
+        <translation>ステートセーブを作成しました</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
@@ -1305,12 +1305,12 @@ OpenGL詳細:
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
         <source>State Loaded</source>
-        <translation>ステートを読み込みました</translation>
+        <translation>ステートセーブを読み込みました</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="387"/>
         <source>State Deleted</source>
-        <translation>ステートを削除しました</translation>
+        <translation>ステートセーブを削除しました</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
@@ -1919,9 +1919,9 @@ please do not disconnect the device.</source>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>このカートリッジの正常性を確認できませんでした。ゲームが正常にプレイできない、またはセーブできない可能性があります。
+        <translation>カートリッジのデータが正常かどうか確認できませんでした。ゲームが正しく動作しなかったり、セーブできなかったりする可能性があります。それでも続けますか？
 
-カートリッジをクリーニングしてから、デバイスに再度挿入してみてください。
+カートリッジの端子を掃除してから、もう一度差し込んでみてください。
 </translation>
     </message>
 </context>
@@ -1930,27 +1930,27 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="162"/>
         <source>Permission denied. Unable to open device.</source>
-        <translation>パーミッションが拒否されました。デバイスを開けません。</translation>
+        <translation>アクセス権限がないため、デバイスに接続できません。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="164"/>
         <source>Please make sure you configure your Linux system to allow unprivileged access to serial ports.</source>
-        <translation>シリアルポートへの非特権アクセスを許可するようにLinuxシステムを設定してください。</translation>
+        <translation>管理者権限がなくてもシリアルポートを使えるようにLinuxを設定してください。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
         <source>Follow this</source>
-        <translation>これに続く</translation>
+        <translation>こちらの</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>tutorial</source>
-        <translation>操作ガイド</translation>
+        <translation>ガイド</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>をクリックして、Operatorデバイスを設定します。</translation>
+        <translation>に従って、Operatorを設定してください。</translation>
     </message>
 </context>
 <context>
@@ -2117,12 +2117,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>複数のインスタンスが検出されました！</translation>
+        <translation>アプリはすでに起動しています！</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>このコンピューターで別のインスタンスが実行されているようです。このインスタンスを閉じてください。</translation>
+        <translation>このパソコンではすでにアプリが起動しています。このウィンドウは自動的に閉じます。</translation>
     </message>
 </context>
 <context>
@@ -2287,6 +2287,27 @@ You can try cleaning then re-inserting the cartridge into the device.
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="169"/>
         <source>%1d ago</source>
         <translation>%1日前</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>%n分前</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>%n時間前</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>%n日前</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -2458,7 +2479,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="163"/>
         <source>Choose a folder for exported photos</source>
-        <translation>写真の書き出し先フォルダを選択</translation>
+        <translation>写真の書き出し先フォルダーを選択</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="167"/>
@@ -2473,7 +2494,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="177"/>
         <source>Check the destination folder and try again. Existing files won’t be overwritten.</source>
-        <translation>保存先フォルダを確認して、もう一度お試しください。既存のファイルは上書きされません。</translation>
+        <translation>保存先フォルダーを確認して、もう一度お試しください。既存のファイルは上書きされません。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="185"/>
@@ -2775,7 +2796,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="113"/>
         <source>Open Log Directory</source>
-        <translation>ログフォルダを開く</translation>
+        <translation>ログフォルダーを開く</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="41"/>
@@ -2966,7 +2987,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="99"/>
         <source>Open log folder</source>
-        <translation>ログフォルダを開く</translation>
+        <translation>ログフォルダーを開く</translation>
     </message>
 </context>
 <context>
@@ -2974,7 +2995,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="252"/>
         <source>Open Log Directory</source>
-        <translation>ログフォルダを開く</translation>
+        <translation>ログフォルダーを開く</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="258"/>
@@ -3222,7 +3243,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>エミュレーションを終了しようとしています。</translation>
+        <translation>ゲームを終了します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
@@ -3513,19 +3534,19 @@ Would you like to proceed?
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="135"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="293"/>
         <source>Save State</source>
-        <translation>ステートを保存</translation>
+        <translation>ステートセーブを作成</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="147"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="294"/>
         <source>Load State</source>
-        <translation>ステートを読み込み</translation>
+        <translation>ステートセーブを読み込む</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="160"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="295"/>
         <source>Delete State</source>
-        <translation>ステートを削除</translation>
+        <translation>ステートセーブを削除</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="265"/>
@@ -3557,28 +3578,28 @@ Would you like to proceed?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="81"/>
         <source>Failed to create savestates directory</source>
-        <translation>ステート保存用ディレクトリの作成に失敗しました</translation>
+        <translation>ステートセーブ用のフォルダーを作成できませんでした</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="94"/>
         <source>Failed to serialize state</source>
-        <translation>ステートの保存に失敗しました</translation>
+        <translation>ステートセーブ用のデータに変換できませんでした</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="117"/>
         <location filename="../src/core/SavestateManager.cpp" line="145"/>
         <source>No savestate in slot %1</source>
-        <translation>スロット %1 にステートがありません</translation>
+        <translation>スロット%1にステートセーブがありません</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="127"/>
         <source>Failed to load state</source>
-        <translation>ステートの読み込みに失敗しました</translation>
+        <translation>ステートセーブを読み込めませんでした</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="160"/>
         <source>Failed to delete state</source>
-        <translation>ステートの削除に失敗しました</translation>
+        <translation>ステートセーブを削除できませんでした</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="289"/>
@@ -3876,7 +3897,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>エミュレーションを終了しようとしています。</translation>
+        <translation>ゲームを終了します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
@@ -4227,6 +4248,14 @@ Please ensure your graphics drivers are up to date.</source>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="28"/>
         <source>Yesterday</source>
         <translation>昨日</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%nポイント</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -5248,27 +5277,27 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="312"/>
         <source>State deleted from slot %1.</source>
-        <translation>スロット%1のステートを削除しました。</translation>
+        <translation>スロット%1のステートセーブを削除しました。</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="311"/>
         <source>State loaded from slot %1.</source>
-        <translation>スロット%1のステートを読み込みました。</translation>
+        <translation>スロット%1のステートセーブを読み込みました。</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="310"/>
         <source>State saved to slot %1.</source>
-        <translation>スロット%1にステートを保存しました。</translation>
+        <translation>スロット%1にステートセーブを作成しました。</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="319"/>
         <source>State saved, but its screenshot could not be saved.</source>
-        <translation>ステートは保存されましたが、スクリーンショットを保存できませんでした。</translation>
+        <translation>ステートセーブを作成しましたが、スクリーンショットを保存できませんでした。</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="286"/>
         <source>The core could not complete the state operation.</source>
-        <translation>Coreがステートの操作を完了できませんでした。</translation>
+        <translation>Coreがステートセーブの処理を完了できませんでした。</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="149"/>
@@ -5323,7 +5352,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="140"/>
         <source>Loading a state also reverts your game save. Your latest save is kept in the Vault.</source>
-        <translation>ステートを読み込むと、ゲームのセーブデータも以前の状態に戻ります。最新のセーブデータはVaultに保持されます。</translation>
+        <translation>ステートセーブを読み込むと、ゲーム内のセーブデータもその時点に戻ります。最新のセーブデータはVaultに残ります。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="86"/>
@@ -6851,7 +6880,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
         <source>No recorded state</source>
-        <translation>状態の記録はありません</translation>
+        <translation>ステートセーブの記録はありません</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
@@ -7451,7 +7480,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="182"/>
         <source>Online Multiplayer</source>
-        <translation>オンラインマルチプレイ</translation>
+        <translation>ネットプレイ</translation>
     </message>
 </context>
 <context>
@@ -7542,7 +7571,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
         <source>Boot with the console&apos;s real BIOS when one is in Playback&apos;s system folder. Games run the same without it.</source>
-        <translation>Playbackのシステムフォルダに実機のBIOSがあれば、それを使って起動します。BIOSがなくてもゲームの動作は変わりません。</translation>
+        <translation>Playbackのシステムフォルダーに実機のBIOSがあれば、それを使って起動します。BIOSがなくてもゲームの動作は変わりません。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="59"/>
@@ -8902,7 +8931,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../res/qml/PhotoScalePicker.qml" line="23"/>
         <source>Applies to exported photos and photos dragged to a folder.</source>
-        <translation>書き出す写真とフォルダにドラッグする写真に適用されます。</translation>
+        <translation>書き出す写真とフォルダーにドラッグする写真に適用されます。</translation>
     </message>
     <message>
         <location filename="../res/qml/PhotoScalePicker.qml" line="181"/>

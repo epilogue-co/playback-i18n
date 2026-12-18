@@ -64,16 +64,16 @@
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>¡Bienvenido al recorrido de Playback!</translation>
+        <translation>¡Te damos la bienvenida a Playback!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
         <source>Let’s check out some of the app’s main features.
 
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
-        <translation>Veamos algunas de las características principales de la aplicación.
+        <translation>Vamos a ver las funciones principales de la aplicación.
 
-P.D. Si decides omitir el recorrido ahora, no se te volverá a solicitar.</translation>
+Si omites la guía ahora, no volveremos a ofrecértela.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -188,7 +188,7 @@ No retires el cartucho mientras haya una operación en curso.</translation>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
         <source>You have the option to use default or custom cheats to transform the way you experience the game. But cheats modify the game&apos;s RAM, so they can sometimes cause crashes or other forms of instability. Our cheats database draws information from multiple sources, but it is not completed with every existing cheat code. If anything is missing, please use the custom cheat code option. Disable Autosave so that the save on your cartridge is not corrupted while cheats are running.</source>
-        <translation>Tienes la opción de usar trucos predeterminados o personalizados para transformar la forma en que experimentas el juego. Sin embargo, los trucos modifican la RAM del juego, por lo que a veces pueden causar fallos u otras formas de inestabilidad. Nuestra base de datos de trucos reúne información de varias fuentes, pero no incluye todos los códigos de truco existentes. Si falta algo, usa la opción de código de truco personalizado. Desactiva el Autoguardado para que el guardado de tu cartucho no se corrompa mientras los trucos están en ejecución.</translation>
+        <translation>Puedes cambiar tu forma de jugar con trucos predefinidos o propios. Los trucos modifican la RAM del juego y a veces provocan fallos o cierres inesperados. Nuestra base de datos reúne trucos de varias fuentes, pero no los incluye todos. Si falta alguno, añádelo a «Trucos propios». Desactiva el guardado automático mientras uses trucos para que no se dañen los datos de guardado del cartucho.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
@@ -364,7 +364,7 @@ No retires el cartucho mientras haya una operación en curso.</translation>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
         <source>Cores (*%1)</source>
-        <translation>Cores (*%1)</translation>
+        <translation>Archivo de core (*%1)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="287"/>
@@ -2119,12 +2119,12 @@ Prueba a limpiar los contactos del cartucho y vuelve a insertarlo en el disposit
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>¡Se han detectado varias instancias!</translation>
+        <translation>¡La aplicación ya está abierta!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>Ya hay otra instancia de la aplicación abierta en este equipo. Esta se cerrará.</translation>
+        <translation>La aplicación ya está abierta en este equipo. Esta ventana se cerrará automáticamente.</translation>
     </message>
 </context>
 <context>
@@ -2278,17 +2278,41 @@ Prueba a limpiar los contactos del cartucho y vuelve a insertarlo en el disposit
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="167"/>
         <source>%1m ago</source>
-        <translation>Hace %1m</translation>
+        <translation>Hace %1 min</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="168"/>
         <source>%1h ago</source>
-        <translation>Hace %1h</translation>
+        <translation>Hace %1 h</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="169"/>
         <source>%1d ago</source>
-        <translation>Hace %1d</translation>
+        <translation>Hace %1 d</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>Hace %n min</numerusform>
+            <numerusform>Hace %n min</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>Hace %n h</numerusform>
+            <numerusform>Hace %n h</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>Hace %n día</numerusform>
+            <numerusform>Hace %n días</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -2579,7 +2603,7 @@ Si quieres eliminar fácilmente todas las fotos de tu cámara, sin tener que bor
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="118"/>
         <source>Enable Save States</source>
-        <translation>Activar estados de guardado</translation>
+        <translation>Activar los estados guardados</translation>
     </message>
     <message>
         <source>Always Show Controls</source>
@@ -2638,7 +2662,7 @@ Si quieres eliminar fácilmente todas las fotos de tu cámara, sin tener que bor
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="180"/>
         <source>Enables save states, allowing you to save and load your game progress at any point. This is useful for preserving your progress or quickly retrying difficult sections.</source>
-        <translation>Activa los estados de guardado, permitiéndote guardar y cargar tu progreso en cualquier momento. Es útil para preservar tu avance o reintentar secciones difíciles rápidamente.</translation>
+        <translation>Puedes guardar el estado del juego en cualquier momento y cargarlo más tarde. Así puedes conservar tus avances o volver a intentar un tramo difícil.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="183"/>
@@ -3171,7 +3195,7 @@ Si quieres eliminar fácilmente todas las fotos de tu cámara, sin tener que bor
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="94"/>
         <source>You&apos;re using a different emulator core than the host. Open Settings &gt; Core and make sure you both selected the same core and have the same core version.</source>
-        <translation>Usas un core distinto al del anfitrión. En Ajustes &gt; Selector de cores, comprueba que hayas elegido el mismo core y la misma versión que el anfitrión.</translation>
+        <translation>Usas un core distinto al del anfitrión. En Ajustes &gt; Seleccionar core, comprueba que el core y la versión coincidan con los del anfitrión.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="91"/>
@@ -3224,7 +3248,7 @@ Si quieres eliminar fácilmente todas las fotos de tu cámara, sin tener que bor
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>Estás a punto de dejarlo.</translation>
+        <translation>Estás a punto de salir del juego.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
@@ -3316,7 +3340,7 @@ El modo Hardcore está activo: los trucos, el rebobinado y la cámara lenta est�
         <source>
 Hardcore mode is active - cheats, rewind, save states and slow motion are disabled.</source>
         <translation>
-El modo Hardcore está activo: los trucos, el rebobinado, los estados de guardado y la cámara lenta están desactivados.</translation>
+El modo Hardcore está activo. Los trucos, el rebobinado, los estados guardados y la cámara lenta están desactivados.</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="373"/>
@@ -3703,7 +3727,7 @@ Comprueba que esté conectado.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="422"/>
         <source>Core Selector</source>
-        <translation>Selector de cores</translation>
+        <translation>Seleccionar core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="423"/>
@@ -3878,7 +3902,7 @@ Comprueba que esté conectado.</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>Estás a punto de dejarlo.</translation>
+        <translation>Estás a punto de salir del juego.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
@@ -4230,6 +4254,15 @@ Por favor, asegúrate de que tus drivers gráficos estén actualizados.</transla
         <source>Yesterday</source>
         <translation>Ayer</translation>
     </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n punto</numerusform>
+            <numerusform>+%n puntos</numerusform>
+        </translation>
+    </message>
 </context>
 <context>
     <name>AchievementRow</name>
@@ -4466,7 +4499,7 @@ Por favor, asegúrate de que tus drivers gráficos estén actualizados.</transla
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Las capacidades no están disponibles para cores personalizados.</translation>
+        <translation>No hay datos de compatibilidad para este core personalizado.</translation>
     </message>
 </context>
 <context>
@@ -4525,7 +4558,7 @@ Por favor, asegúrate de que tus drivers gráficos estén actualizados.</transla
     <message>
         <location filename="../src/qml/views/components/settings/CustomCheatEntry.qml" line="52"/>
         <source>Add custom cheat</source>
-        <translation>Añadir truco personalizado</translation>
+        <translation>Añadir truco propio</translation>
     </message>
 </context>
 <context>
@@ -4693,7 +4726,7 @@ Comprueba los ajustes del core.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="41"/>
         <source>Manage save states</source>
-        <translation>Gestionar estados de guardado</translation>
+        <translation>Gestionar estados guardados</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="43"/>
@@ -4713,7 +4746,7 @@ Comprueba los ajustes del core.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="40"/>
         <source>View save states</source>
-        <translation>Ver estados de guardado</translation>
+        <translation>Ver estados guardados</translation>
     </message>
 </context>
 <context>
@@ -5240,12 +5273,12 @@ Comprueba que los contactos estén limpios y que esté bien insertado.</translat
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="277"/>
         <source>Save states are unavailable during netplay.</source>
-        <translation>Los estados de guardado no están disponibles durante el juego en línea.</translation>
+        <translation>Los estados guardados no están disponibles durante el juego en línea.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="275"/>
         <source>Save states are unavailable in Hardcore mode.</source>
-        <translation>Los estados de guardado no están disponibles en el modo Hardcore.</translation>
+        <translation>Los estados guardados no están disponibles en el modo Hardcore.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="312"/>
@@ -5270,7 +5303,7 @@ Comprueba que los contactos estén limpios y que esté bien insertado.</translat
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="286"/>
         <source>The core could not complete the state operation.</source>
-        <translation>El core no pudo completar la operación con el estado de guardado.</translation>
+        <translation>El core no pudo completar la operación con el estado guardado.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="149"/>
@@ -5280,7 +5313,7 @@ Comprueba que los contactos estén limpios y que esté bien insertado.</translat
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="280"/>
         <source>This core does not support save states.</source>
-        <translation>Este core no admite estados de guardado.</translation>
+        <translation>Este core no admite estados guardados.</translation>
     </message>
 </context>
 <context>
@@ -5300,7 +5333,7 @@ Comprueba que los contactos estén limpios y que esté bien insertado.</translat
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="259"/>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="315"/>
         <source>Create save state</source>
-        <translation>Crear estado de guardado</translation>
+        <translation>Guardar estado</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSSaveStatesNavigation.qml" line="37"/>
@@ -5325,13 +5358,13 @@ Comprueba que los contactos estén limpios y que esté bien insertado.</translat
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="140"/>
         <source>Loading a state also reverts your game save. Your latest save is kept in the Vault.</source>
-        <translation>Cargar un estado también revierte la partida guardada. Tu guardado más reciente se conserva en el Vault.</translation>
+        <translation>Al cargar un estado, la partida guardada también vuelve a ese momento. Tu partida más reciente se conserva en el Vault.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="86"/>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="110"/>
         <source>Manage save states</source>
-        <translation>Gestionar estados de guardado</translation>
+        <translation>Gestionar estados guardados</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="231"/>
@@ -5342,12 +5375,12 @@ Comprueba que los contactos estén limpios y que esté bien insertado.</translat
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="258"/>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="316"/>
         <source>Save state %1</source>
-        <translation>Estado de guardado %1</translation>
+        <translation>Estado guardado %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="107"/>
         <source>Save states</source>
-        <translation>Estados de guardado</translation>
+        <translation>Estados guardados</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="109"/>
@@ -5365,17 +5398,17 @@ Comprueba que los contactos estén limpios y que esté bien insertado.</translat
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="128"/>
         <source>Browse your saved moments. Start the game to load or manage save states from the pause menu.</source>
-        <translation>Explora tus momentos guardados. Inicia el juego para cargar o gestionar estados de guardado desde el menú de pausa.</translation>
+        <translation>Repasa los momentos que has guardado. Inicia el juego para cargar o gestionar los estados guardados desde el menú de pausa.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="249"/>
         <source>Start playing to create your first save state.</source>
-        <translation>Empieza a jugar para crear tu primer estado de guardado.</translation>
+        <translation>Empieza a jugar para guardar tu primer estado.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="278"/>
         <source>No save states yet</source>
-        <translation>Todavía no hay estados de guardado</translation>
+        <translation>Aún no hay estados guardados</translation>
     </message>
 </context>
 <context>
@@ -6806,7 +6839,7 @@ Recomendamos reiniciar Playback OS desde tu biblioteca de Steam para usar Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="58"/>
         <source>Progress since your last in-game save or save state will be lost.</source>
-        <translation>Se perderá el progreso desde el último guardado dentro del juego o estado de guardado.</translation>
+        <translation>Perderás los avances desde la última vez que guardaste la partida en el juego o creaste un estado guardado.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="68"/>
@@ -6816,7 +6849,7 @@ Recomendamos reiniciar Playback OS desde tu biblioteca de Steam para usar Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="123"/>
         <source>Save state</source>
-        <translation>Estado de guardado</translation>
+        <translation>Estado guardado</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="123"/>
@@ -6959,12 +6992,12 @@ Recomendamos reiniciar Playback OS desde tu biblioteca de Steam para usar Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="80"/>
         <source>Save state · Slot %1</source>
-        <translation>Estado de guardado · Ranura %1</translation>
+        <translation>Estado guardado · Ranura %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="80"/>
         <source>Save state</source>
-        <translation>Estado de guardado</translation>
+        <translation>Estado guardado</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="101"/>
@@ -7002,7 +7035,7 @@ Recomendamos reiniciar Playback OS desde tu biblioteca de Steam para usar Steam 
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="19"/>
         <source>Save states</source>
-        <translation>Estados de guardado</translation>
+        <translation>Estados guardados</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="19"/>
@@ -8822,7 +8855,7 @@ Recomendamos reiniciar Playback OS desde tu biblioteca de Steam para usar Steam 
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
         <source>Netplay</source>
-        <translation>Netplay</translation>
+        <translation>Multijugador en línea</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>

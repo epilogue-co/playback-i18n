@@ -64,16 +64,16 @@
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>Benvenuto al Tour di Playback!</translation>
+        <translation>Ti diamo il benvenuto in Playback!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
         <source>Let’s check out some of the app’s main features.
 
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
-        <translation>Diamo un’occhiata ad alcune delle funzionalità principali dell’app.
+        <translation>Vediamo insieme le funzioni principali dell’app.
 
-P.S. Se scegli di saltare il tour ora, non ti verrà chiesto di rifarlo.</translation>
+Se salti la presentazione adesso, non ti verrà più proposta.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -83,7 +83,7 @@ P.S. Se scegli di saltare il tour ora, non ti verrà chiesto di rifarlo.</transl
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
         <source>Skip Tour</source>
-        <translation>Salta il Tour</translation>
+        <translation>Salta</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
@@ -168,7 +168,7 @@ P.S. Se scegli di saltare il tour ora, non ti verrà chiesto di rifarlo.</transl
     <message>
         <location filename="../src/platform/desktop/CartSearchPage.cpp" line="54"/>
         <source>Please insert a cartridge</source>
-        <translation>Inserire una cartuccia</translation>
+        <translation>Inserisci una cartuccia</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CartSearchPage.cpp" line="52"/>
@@ -188,7 +188,7 @@ Non rimuoverla durante le operazioni.</translation>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
         <source>You have the option to use default or custom cheats to transform the way you experience the game. But cheats modify the game&apos;s RAM, so they can sometimes cause crashes or other forms of instability. Our cheats database draws information from multiple sources, but it is not completed with every existing cheat code. If anything is missing, please use the custom cheat code option. Disable Autosave so that the save on your cartridge is not corrupted while cheats are running.</source>
-        <translation>Puoi usare trucchi predefiniti o personalizzati per trasformare il modo in cui giochi. Tuttavia, i trucchi modificano la RAM del gioco, quindi a volte possono causare crash o altre forme di instabilità. Il nostro database di trucchi attinge informazioni da più fonti, ma non contiene tutti i codici trucco esistenti. Se manca qualcosa, usa l’opzione del codice trucco personalizzato. Disattiva il Salvataggio automatico per evitare che il salvataggio sulla cartuccia si corrompa mentre i trucchi sono attivi.</translation>
+        <translation>Puoi cambiare il modo in cui giochi con i trucchi predefiniti o con i tuoi. I trucchi modificano la RAM del gioco e a volte possono renderlo instabile o farlo chiudere all’improvviso. Il nostro database raccoglie trucchi da varie fonti, ma non li contiene tutti. Se ne manca uno, aggiungilo in “Trucchi personali”. Disattiva il salvataggio automatico mentre usi i trucchi per evitare di danneggiare i dati di salvataggio sulla cartuccia.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
@@ -277,7 +277,7 @@ Non rimuoverla durante le operazioni.</translation>
     <message>
         <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="62"/>
         <source>Custom Cheats</source>
-        <translation>Trucchi propri</translation>
+        <translation>Trucchi personali</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="66"/>
@@ -494,7 +494,7 @@ Non rimuoverla durante le operazioni.</translation>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="253"/>
         <source>Select Core</source>
-        <translation>Seleziona Core</translation>
+        <translation>Seleziona core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
@@ -556,12 +556,12 @@ Non rimuoverla durante le operazioni.</translation>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="182"/>
         <source>Custom Cheats</source>
-        <translation>Trucchi propri</translation>
+        <translation>Trucchi personali</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>Aggiungi i tuoi trucchi personalizzati…</translation>
+        <translation>Aggiungi i tuoi trucchi…</translation>
     </message>
     <message>
         <source>Description</source>
@@ -1451,7 +1451,7 @@ Fornitore: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="293"/>
         <source>Enables high-fidelity mode, making audio and video run at rates close to what you would encounter on the original hardware. This will increase CPU usage, disable it if you notice low framerates.</source>
-        <translation>Abilita la modalità ad alta fedeltà, facendo girare l’audio e il video a velocità vicine a quelle che si avrebbero con l’hardware originale. Questo aumenta l’utilizzo della CPU; disattivatelo se notate un framerate basso.</translation>
+        <translation>In modalità ad alta fedeltà, la velocità di riproduzione di audio e video si avvicina a quella della console originale. Il carico sulla CPU aumenta. Se noti un calo della frequenza dei fotogrammi, disattiva questa modalità.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="313"/>
@@ -1921,9 +1921,9 @@ non scollegare il dispositivo.</translation>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>Non siamo riusciti a confermare l’integrità di questa cartuccia, vuole comunque procedere? Il gioco potrebbe non funzionare o non salvare correttamente.
+        <translation>Non è stato possibile verificare l’integrità dei dati sulla cartuccia. Vuoi continuare comunque? Il gioco potrebbe non funzionare correttamente o non salvare i progressi.
 
-È possibile provare a pulire e reinserire la cartuccia nel dispositivo.
+Prova a pulire i contatti della cartuccia e a reinserirla nel dispositivo.
 </translation>
     </message>
 </context>
@@ -1942,17 +1942,17 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
         <source>Follow this</source>
-        <translation>Seguire questo</translation>
+        <translation>Segui questa</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>tutorial</source>
-        <translation>tutorial</translation>
+        <translation>guida</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>per configurare il dispositivo Operator.</translation>
+        <translation>per configurare il tuo Operator.</translation>
     </message>
 </context>
 <context>
@@ -2119,12 +2119,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>Rilevate istanze multiple!</translation>
+        <translation>L’app è già aperta!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>Sembra che su questo computer sia in esecuzione un’altra istanza del software. Chiudere questa istanza.</translation>
+        <translation>L’app è già aperta su questo computer. Questa finestra si chiuderà automaticamente.</translation>
     </message>
 </context>
 <context>
@@ -2278,17 +2278,41 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="167"/>
         <source>%1m ago</source>
-        <translation>%1m fa</translation>
+        <translation>%1 min fa</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="168"/>
         <source>%1h ago</source>
-        <translation>%1h fa</translation>
+        <translation>%1 h fa</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="169"/>
         <source>%1d ago</source>
-        <translation>%1g fa</translation>
+        <translation>%1 g fa</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>%n min fa</numerusform>
+            <numerusform>%n min fa</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>%n ora fa</numerusform>
+            <numerusform>%n ore fa</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>%n giorno fa</numerusform>
+            <numerusform>%n giorni fa</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -2579,7 +2603,7 @@ Con il pulsante qui sotto puoi eliminare tutte le foto dalla fotocamera senza do
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="118"/>
         <source>Enable Save States</source>
-        <translation>Abilita salvataggi rapidi</translation>
+        <translation>Abilita il salvataggio degli stati</translation>
     </message>
     <message>
         <source>Always Show Controls</source>
@@ -2638,7 +2662,7 @@ Con il pulsante qui sotto puoi eliminare tutte le foto dalla fotocamera senza do
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="180"/>
         <source>Enables save states, allowing you to save and load your game progress at any point. This is useful for preserving your progress or quickly retrying difficult sections.</source>
-        <translation>Abilita i salvataggi rapidi, permettendoti di salvare e caricare i progressi in qualsiasi momento. Utile per preservare i progressi o riprovare velocemente sezioni difficili.</translation>
+        <translation>Puoi salvare lo stato del gioco in qualsiasi momento e ricaricarlo in seguito. È utile per conservare i progressi o riprovare subito un passaggio difficile.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="183"/>
@@ -3224,12 +3248,12 @@ Con il pulsante qui sotto puoi eliminare tutte le foto dalla fotocamera senza do
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>State per abbandonare.</translation>
+        <translation>Stai per uscire dal gioco.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
         <source>Are you sure you want to exit?</source>
-        <translation>È sicuro di voler uscire?</translation>
+        <translation>Vuoi davvero uscire?</translation>
     </message>
 </context>
 <context>
@@ -3564,7 +3588,7 @@ Vuoi procedere?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="94"/>
         <source>Failed to serialize state</source>
-        <translation>Serializzazione stato non riuscita</translation>
+        <translation>Impossibile convertire lo stato in dati da salvare</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="117"/>
@@ -3575,12 +3599,12 @@ Vuoi procedere?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="127"/>
         <source>Failed to load state</source>
-        <translation>Caricamento stato non riuscito</translation>
+        <translation>Impossibile caricare lo stato salvato</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="160"/>
         <source>Failed to delete state</source>
-        <translation>Eliminazione stato non riuscita</translation>
+        <translation>Impossibile eliminare lo stato salvato</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="289"/>
@@ -3878,7 +3902,7 @@ Verifica che sia collegato.</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>State per abbandonare.</translation>
+        <translation>Stai per uscire dal gioco.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
@@ -4019,7 +4043,7 @@ Assicurati che i driver grafici siano aggiornati.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="656"/>
         <source>Choose between playing the game, transferring data or accessing more info.</source>
-        <translation>Scegli tra giocare, trasferire dati o accedere a maggiori informazioni.</translation>
+        <translation>Scegli se giocare, trasferire dati o consultare altre informazioni.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="663"/>
@@ -4229,6 +4253,15 @@ Assicurati che i driver grafici siano aggiornati.</translation>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="28"/>
         <source>Yesterday</source>
         <translation>Ieri</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n punto</numerusform>
+            <numerusform>+%n punti</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -4466,7 +4499,7 @@ Assicurati che i driver grafici siano aggiornati.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Le funzionalità non sono disponibili per i core personalizzati.</translation>
+        <translation>Non ci sono informazioni sulla compatibilità di questo core personalizzato.</translation>
     </message>
 </context>
 <context>
@@ -4525,7 +4558,7 @@ Assicurati che i driver grafici siano aggiornati.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CustomCheatEntry.qml" line="52"/>
         <source>Add custom cheat</source>
-        <translation>Aggiungi trucco personalizzato</translation>
+        <translation>Aggiungi trucco personale</translation>
     </message>
 </context>
 <context>
@@ -4693,7 +4726,7 @@ Controlla le impostazioni del core.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="41"/>
         <source>Manage save states</source>
-        <translation>Gestisci stati di salvataggio</translation>
+        <translation>Gestisci stati salvati</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="43"/>
@@ -4713,7 +4746,7 @@ Controlla le impostazioni del core.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="40"/>
         <source>View save states</source>
-        <translation>Visualizza stati di salvataggio</translation>
+        <translation>Vedi stati salvati</translation>
     </message>
 </context>
 <context>
@@ -5240,12 +5273,12 @@ Verifica che i contatti siano puliti e che sia inserita correttamente.</translat
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="277"/>
         <source>Save states are unavailable during netplay.</source>
-        <translation>Gli stati di salvataggio non sono disponibili durante il gioco in rete.</translation>
+        <translation>Gli stati salvati non sono disponibili durante il gioco in rete.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="275"/>
         <source>Save states are unavailable in Hardcore mode.</source>
-        <translation>Gli stati di salvataggio non sono disponibili in modalità Hardcore.</translation>
+        <translation>Gli stati salvati non sono disponibili in modalità Hardcore.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="312"/>
@@ -5270,7 +5303,7 @@ Verifica che i contatti siano puliti e che sia inserita correttamente.</translat
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="286"/>
         <source>The core could not complete the state operation.</source>
-        <translation>Il core non ha potuto completare l’operazione sullo stato di salvataggio.</translation>
+        <translation>Il core non ha potuto completare l’operazione sullo stato salvato.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="149"/>
@@ -5280,7 +5313,7 @@ Verifica che i contatti siano puliti e che sia inserita correttamente.</translat
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="280"/>
         <source>This core does not support save states.</source>
-        <translation>Questo core non supporta gli stati di salvataggio.</translation>
+        <translation>Questo core non supporta il salvataggio degli stati.</translation>
     </message>
 </context>
 <context>
@@ -5300,7 +5333,7 @@ Verifica che i contatti siano puliti e che sia inserita correttamente.</translat
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="259"/>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="315"/>
         <source>Create save state</source>
-        <translation>Crea stato di salvataggio</translation>
+        <translation>Salva stato</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSSaveStatesNavigation.qml" line="37"/>
@@ -5331,7 +5364,7 @@ Verifica che i contatti siano puliti e che sia inserita correttamente.</translat
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="86"/>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="110"/>
         <source>Manage save states</source>
-        <translation>Gestisci stati di salvataggio</translation>
+        <translation>Gestisci stati salvati</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="231"/>
@@ -5342,12 +5375,12 @@ Verifica che i contatti siano puliti e che sia inserita correttamente.</translat
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="258"/>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="316"/>
         <source>Save state %1</source>
-        <translation>Stato di salvataggio %1</translation>
+        <translation>Stato salvato %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="107"/>
         <source>Save states</source>
-        <translation>Stati di salvataggio</translation>
+        <translation>Stati salvati</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="109"/>
@@ -5365,17 +5398,17 @@ Verifica che i contatti siano puliti e che sia inserita correttamente.</translat
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="128"/>
         <source>Browse your saved moments. Start the game to load or manage save states from the pause menu.</source>
-        <translation>Sfoglia i tuoi momenti salvati. Avvia il gioco per caricare o gestire gli stati di salvataggio dal menu di pausa.</translation>
+        <translation>Sfoglia i momenti che hai salvato. Avvia il gioco per caricare o gestire gli stati salvati dal menu di pausa.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="249"/>
         <source>Start playing to create your first save state.</source>
-        <translation>Inizia a giocare per creare il tuo primo stato di salvataggio.</translation>
+        <translation>Inizia a giocare per salvare il primo stato.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="278"/>
         <source>No save states yet</source>
-        <translation>Ancora nessuno stato di salvataggio</translation>
+        <translation>Non ci sono ancora stati salvati</translation>
     </message>
 </context>
 <context>
@@ -6193,7 +6226,7 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     <message>
         <location filename="../playback/src/platform/common/ShaderCatalog.cpp" line="28"/>
         <source>Smooth</source>
-        <translation>Smussato</translation>
+        <translation>Morbido</translation>
     </message>
 </context>
 <context>
@@ -6806,7 +6839,7 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="58"/>
         <source>Progress since your last in-game save or save state will be lost.</source>
-        <translation>I progressi dall’ultimo salvataggio nel gioco o stato di salvataggio andranno persi.</translation>
+        <translation>Perderai i progressi fatti dopo l’ultimo salvataggio nel gioco o l’ultimo stato salvato.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="68"/>
@@ -6816,7 +6849,7 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="123"/>
         <source>Save state</source>
-        <translation>Stato di salvataggio</translation>
+        <translation>Stato salvato</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="123"/>
@@ -6831,7 +6864,7 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="134"/>
         <source>No save state yet</source>
-        <translation>Nessuno stato di salvataggio</translation>
+        <translation>Nessuno stato salvato</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="134"/>
@@ -6959,12 +6992,12 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="80"/>
         <source>Save state · Slot %1</source>
-        <translation>Stato di salvataggio · Slot %1</translation>
+        <translation>Stato salvato · Slot %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="80"/>
         <source>Save state</source>
-        <translation>Stato di salvataggio</translation>
+        <translation>Stato salvato</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="101"/>
@@ -6974,7 +7007,7 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="103"/>
         <source>No save state yet</source>
-        <translation>Nessuno stato di salvataggio</translation>
+        <translation>Nessuno stato salvato</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="104"/>
@@ -7002,7 +7035,7 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="19"/>
         <source>Save states</source>
-        <translation>Stati di salvataggio</translation>
+        <translation>Stati salvati</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="19"/>
@@ -8822,7 +8855,7 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
         <source>Netplay</source>
-        <translation>Netplay</translation>
+        <translation>Multigiocatore online</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>

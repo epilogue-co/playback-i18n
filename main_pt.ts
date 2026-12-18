@@ -21,7 +21,7 @@
     <message>
         <location filename="../src/platform/desktop/AboutWindow.cpp" line="169"/>
         <source>Serial</source>
-        <translation>Serial</translation>
+        <translation>Número de série</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AboutWindow.cpp" line="196"/>
@@ -64,16 +64,16 @@
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>Bem-vindo ao Tour do Playback!</translation>
+        <translation>Boas-vindas ao Playback!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
         <source>Let’s check out some of the app’s main features.
 
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
-        <translation>Vamos conferir alguns dos principais recursos do aplicativo.
+        <translation>Vamos conhecer os principais recursos do aplicativo.
 
-P.S. Se você optar por pular o tour agora, não será solicitado a fazê-lo novamente.</translation>
+Se você pular a apresentação agora, não vamos oferecê-la novamente.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -83,7 +83,7 @@ P.S. Se você optar por pular o tour agora, não será solicitado a fazê-lo nov
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
         <source>Skip Tour</source>
-        <translation>Pular Tour</translation>
+        <translation>Pular</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
@@ -93,7 +93,7 @@ P.S. Se você optar por pular o tour agora, não será solicitado a fazê-lo nov
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
         <source>End Tour</source>
-        <translation>Finalizar Tour</translation>
+        <translation>Concluir</translation>
     </message>
 </context>
 <context>
@@ -188,7 +188,7 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
         <source>You have the option to use default or custom cheats to transform the way you experience the game. But cheats modify the game&apos;s RAM, so they can sometimes cause crashes or other forms of instability. Our cheats database draws information from multiple sources, but it is not completed with every existing cheat code. If anything is missing, please use the custom cheat code option. Disable Autosave so that the save on your cartridge is not corrupted while cheats are running.</source>
-        <translation>Você pode usar trapaças padrão ou personalizadas para transformar a forma como joga. Porém, as trapaças modificam a RAM do jogo, então podem causar travamentos ou outras formas de instabilidade. Nosso banco de dados de trapaças reúne informações de várias fontes, mas não cobre todos os códigos de trapaça existentes. Se algo estiver faltando, use a opção de código de trapaça personalizado. Desative o Salvamento Automático para que o save do seu cartucho não seja corrompido enquanto as trapaças estão em execução.</translation>
+        <translation>Você pode mudar o jeito de jogar com trapaças predefinidas ou próprias. Elas alteram a RAM do jogo e podem causar instabilidade ou travamentos. Nosso banco de dados reúne trapaças de várias fontes, mas não inclui todas. Se faltar alguma, adicione o código em “Trapaças próprias”. Desative o salvamento automático enquanto usar trapaças para evitar danos aos dados salvos no cartucho.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
@@ -364,7 +364,7 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
         <source>Cores (*%1)</source>
-        <translation>Cores (*%1)</translation>
+        <translation>Arquivo de core (*%1)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="287"/>
@@ -499,7 +499,7 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
         <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Você pode trocar o core de emulação do seu Operator. Baixe um core ou use o seu. A Epilogue oferece suporte a todos os recursos apenas em alguns cores.</translation>
+        <translation>Você pode trocar o core de emulação do seu Operator. Baixe um core da internet ou use um arquivo próprio. A compatibilidade com todos os recursos só é garantida se o core tiver suporte completo da Epilogue.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -1921,9 +1921,9 @@ por favor, não desconecte o dispositivo.</translation>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>Não foi possível confirmar a integridade deste cartucho. Deseja continuar mesmo assim? O jogo pode não funcionar ou salvar corretamente.
+        <translation>Não foi possível verificar a integridade dos dados do cartucho. Quer continuar mesmo assim? O jogo pode não funcionar direito ou não salvar seu progresso.
 
-Você pode tentar limpar e reinseri-lo no dispositivo.
+Tente limpar os contatos do cartucho e inseri-lo novamente no dispositivo.
 </translation>
     </message>
 </context>
@@ -1952,7 +1952,7 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>para configurar seu dispositivo Operator.</translation>
+        <translation>para configurar seu Operator.</translation>
     </message>
 </context>
 <context>
@@ -2119,12 +2119,12 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>Múltiplas instâncias detectadas!</translation>
+        <translation>O aplicativo já está aberto!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>Parece que há outra instância do software em execução neste computador. Fechando esta instância.</translation>
+        <translation>O aplicativo já está aberto neste computador. Esta janela será fechada automaticamente.</translation>
     </message>
 </context>
 <context>
@@ -2278,17 +2278,41 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="167"/>
         <source>%1m ago</source>
-        <translation>%1m atrás</translation>
+        <translation>Há %1 min</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="168"/>
         <source>%1h ago</source>
-        <translation>%1h atrás</translation>
+        <translation>Há %1 h</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="169"/>
         <source>%1d ago</source>
-        <translation>%1d atrás</translation>
+        <translation>Há %1 d</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>Há %n min</numerusform>
+            <numerusform>Há %n min</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>Há %n h</numerusform>
+            <numerusform>Há %n h</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>Há %n dia</numerusform>
+            <numerusform>Há %n dias</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -2653,7 +2677,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="133"/>
         <source>When enabled, the app tour will be shown the next time you start the application. After the tour completes, this setting will be automatically disabled.</source>
-        <translation>O tour será exibido de novo na próxima vez que você abrir o aplicativo. Quando o tour terminar, esta opção será desativada automaticamente.</translation>
+        <translation>A apresentação será exibida na próxima vez que você abrir o aplicativo. Quando ela terminar, esta opção será desativada automaticamente.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="136"/>
@@ -3171,7 +3195,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="94"/>
         <source>You&apos;re using a different emulator core than the host. Open Settings &gt; Core and make sure you both selected the same core and have the same core version.</source>
-        <translation>Você usa um core diferente do anfitrião. Em Configurações &gt; Seletor de cores, confira se escolheu o mesmo core e a mesma versão que o anfitrião.</translation>
+        <translation>Seu core é diferente do usado pelo anfitrião. Em Configurações &gt; Selecionar core, confira se vocês usam o mesmo core e a mesma versão.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="91"/>
@@ -3224,12 +3248,12 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>Você está prestes a sair.</translation>
+        <translation>Você está prestes a sair do jogo.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
         <source>Are you sure you want to exit?</source>
-        <translation>Tem certeza que deseja sair?</translation>
+        <translation>Tem certeza de que deseja sair?</translation>
     </message>
 </context>
 <context>
@@ -3727,7 +3751,7 @@ Certifique-se de que ele está conectado.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="422"/>
         <source>Core Selector</source>
-        <translation>Seletor de cores</translation>
+        <translation>Selecionar core</translation>
     </message>
     <message>
         <source>Emulator Settings</source>
@@ -3878,13 +3902,13 @@ Certifique-se de que ele está conectado.</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>Você está prestes a sair.</translation>
+        <translation>Você está prestes a sair do jogo.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
         <source>Do you want to overwrite the current save to your cartridge?
 </source>
-        <translation>Deseja sobrescrever o salvamento atual para o seu cartucho?
+        <translation>Deseja substituir os dados salvos no cartucho?
 </translation>
     </message>
 </context>
@@ -4230,6 +4254,15 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
         <source>Yesterday</source>
         <translation>Ontem</translation>
     </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n ponto</numerusform>
+            <numerusform>+%n pontos</numerusform>
+        </translation>
+    </message>
 </context>
 <context>
     <name>AchievementRow</name>
@@ -4466,7 +4499,7 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Os recursos não estão disponíveis para cores personalizados.</translation>
+        <translation>Não há informações de compatibilidade para este core personalizado.</translation>
     </message>
 </context>
 <context>
@@ -4507,7 +4540,7 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="12"/>
         <source>Core updates</source>
-        <translation>Atualizações de cores</translation>
+        <translation>Atualizações de core</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="13"/>
@@ -4525,7 +4558,7 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CustomCheatEntry.qml" line="52"/>
         <source>Add custom cheat</source>
-        <translation>Adicionar trapaça personalizada</translation>
+        <translation>Adicionar trapaça própria</translation>
     </message>
 </context>
 <context>
@@ -5021,17 +5054,17 @@ Verifique as configurações do core.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="119"/>
         <source>%1 update(s) available. Could not check %2 core(s).</source>
-        <translation>Atualizações disponíveis: %1. Cores que não foi possível verificar: %2.</translation>
+        <translation>Atualizações de core disponíveis: %1. Falhas na verificação: %2.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="27"/>
         <source>Checking installed cores…</source>
-        <translation>Verificando os cores instalados…</translation>
+        <translation>Verificando cada core instalado…</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="196"/>
         <source>Core updates cancelled. Completed downloads were kept.</source>
-        <translation>Atualizações de cores canceladas. Os downloads concluídos foram mantidos.</translation>
+        <translation>Atualizações de core canceladas. Os downloads já concluídos foram mantidos.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="48"/>
@@ -5041,27 +5074,27 @@ Verifique as configurações do core.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="122"/>
         <source>Installed cores are up to date.</source>
-        <translation>Os cores instalados estão atualizados.</translation>
+        <translation>Nenhum core instalado precisa de atualização.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="23"/>
         <source>No downloaded cores are installed.</source>
-        <translation>Nenhum core baixado está instalado.</translation>
+        <translation>Nenhum core baixado foi instalado.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="189"/>
         <source>Updated %1 core(s).</source>
-        <translation>Cores atualizados: %1.</translation>
+        <translation>Atualizações de core concluídas: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="190"/>
         <source>Updated %1 core(s); %2 failed. Check for updates to retry.</source>
-        <translation>Cores atualizados: %1. Falhas: %2. Busque atualizações novamente para tentar de novo.</translation>
+        <translation>Atualizações de core concluídas: %1. Falhas: %2. Para tentar de novo, busque atualizações.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="123"/>
         <source>Updates available for %1 core(s).</source>
-        <translation>Cores com atualizações disponíveis: %1.</translation>
+        <translation>Atualizações de core disponíveis: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="147"/>
@@ -8533,7 +8566,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="39"/>
         <source>Play anyway</source>
-        <translation>Jogar assim</translation>
+        <translation>Jogar mesmo assim</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="55"/>
@@ -8822,7 +8855,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
         <source>Netplay</source>
-        <translation>Netplay</translation>
+        <translation>Multijogador online</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>
