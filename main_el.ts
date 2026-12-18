@@ -160,7 +160,7 @@ P.S. If you choose to skip the tour now, you won’t be prompted to take it agai
     <message>
         <location filename="../src/platform/desktop/CartDetailsWidget.cpp" line="677"/>
         <source>Tip: Learn how to use your GB Camera as a webcam &lt;a href=&apos;https://support.epilogue.co/hc/en-us/articles/19387756265244&apos; style=&apos;color:white;&apos;&gt;with this tutorial&lt;/a&gt;.</source>
-        <translation>Tip: Μάθετε πώς να χρησιμοποιείτε το GB Camera ως webcam &lt;a href=&apos;https://support.epilogue.co/hc/en-us/articles/19387756265244&apos; style=&apos;color:white;&apos;&gt;με αυτό το tutorial&lt;/a&gt;.</translation>
+        <translation>Συμβουλή: Μάθετε πώς να χρησιμοποιείτε το GB Camera ως webcam &lt;a href=&apos;https://support.epilogue.co/hc/en-us/articles/19387756265244&apos; style=&apos;color:white;&apos;&gt;με αυτόν τον οδηγό&lt;/a&gt;.</translation>
     </message>
 </context>
 <context>
@@ -169,7 +169,7 @@ P.S. If you choose to skip the tour now, you won’t be prompted to take it agai
         <location filename="../src/platform/desktop/CartSearchPage.cpp" line="52"/>
         <source>Make sure your cartridge is properly inserted and its pins are clean.
 Do not remove the cartridge while any operation is running.</source>
-        <translation>Βεβαιωθείτε ότι η κασέτα έχει τοποθετηθεί σωστά και ότι οι επαφές της είναι καθαρές
+        <translation>Βεβαιωθείτε ότι η κασέτα έχει τοποθετηθεί σωστά και ότι οι επαφές της είναι καθαρές.
 Μην αφαιρείτε την κασέτα ενώ εκτελείται οποιαδήποτε διαδικασία.</translation>
     </message>
     <message>
@@ -237,7 +237,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="30"/>
         <source>Previous</source>
-        <translation>Πίσω</translation>
+        <translation>Προηγούμενο</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="34"/>
@@ -1314,7 +1314,7 @@ Renderer: %3
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="268"/>
         <source>Fast-forward speed multiplier (Re-enable)</source>
-        <translation>Πολλαπλασιαστής ταχύτητας fast-forward (Επανενεργοποίηση)</translation>
+        <translation>Πολλαπλασιαστής ταχύτητας γρήγορης προώθησης (Επανενεργοποίηση)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="269"/>
@@ -1730,12 +1730,12 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="259"/>
         <source>Show Leaderboards Notifications</source>
-        <translation>Ειδοποιήσεις για τους πίνακες κατάταξης</translation>
+        <translation>Ειδοποιήσεις για τη βαθμολογία</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="260"/>
         <source>Show Leaderboards Tracker</source>
-        <translation>Παρακολούθηση κατάταξης</translation>
+        <translation>Παρακολούθηση βαθμολογίας</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="261"/>
@@ -1760,12 +1760,12 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="273"/>
         <source>Show leaderboards related notifications in the notification area.</source>
-        <translation>Εμφάνιση ενημερώσεων για τους πίνακες κατάταξης στην περιοχή ειδοποιήσεων.</translation>
+        <translation>Εμφάνιση ενημερώσεων για τη βαθμολογία στην περιοχή ειδοποιήσεων.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="275"/>
         <source>Show leaderboards tracker in the notification area.</source>
-        <translation>Εμφάνιση της πορείας σας στους πίνακες κατάταξης στην περιοχή ειδοποιήσεων.</translation>
+        <translation>Εμφάνιση της πορείας σας στη βαθμολογία στην περιοχή ειδοποιήσεων.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="277"/>
@@ -2283,7 +2283,7 @@ You can try cleaning then re-inserting the cartridge into the device.
         <source>Transfer your pics from your Game Boy Camera to your PC in just two clicks. The images are stored as PNGs of 128x112 pixels. You can scale this using the scaling function.
 
 If you&apos;d like to easily remove all the pictures from your camera, without having to manually delete them one by one in the camera software, you can use the delete button below.</source>
-        <translation>Μεταφέρετε τις φωτογραφίες σας από το Game Boy Camera στον υπολογιστή σας με μόλις δύο κλικ. Οι εικόνες αποθηκεύονται ως PNG 128 × 112 pixels. Μπορείτε να αλλάξετε το μέγεθός τους χρησιμοποιώντας τη λειτουργία scaling.
+        <translation>Μεταφέρετε τις φωτογραφίες σας από το Game Boy Camera στον υπολογιστή σας με μόλις δύο κλικ. Οι εικόνες αποθηκεύονται ως PNG 128 × 112 pixels. Μπορείτε να αλλάξετε το μέγεθός τους από τη ρύθμιση «Κλιμάκωση φωτογραφιών».
 
 Αν θέλετε να αφαιρέσετε εύκολα όλες τις φωτογραφίες από την κάμερα, χωρίς να τις διαγράψετε μία-μία στο λογισμικό της κάμερας, μπορείτε να χρησιμοποιήσετε το κουμπί διαγραφής παρακάτω.</translation>
     </message>
@@ -2732,7 +2732,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="18"/>
         <source>See the introduction again, or gather details for a bug report.</source>
-        <translation>Δείτε ξανά την εισαγωγή ή συλλέξτε στοιχεία για αναφορά σφάλματος.</translation>
+        <translation>Δείτε ξανά την ξενάγηση ή συλλέξτε στοιχεία για αναφορά σφάλματος.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="20"/>
@@ -3211,17 +3211,17 @@ Hardcore mode is active - cheats, rewind, save states and slow motion are disabl
     <message>
         <location filename="../src/core/RAController.cpp" line="400"/>
         <source>Leaderboard attempt started: %1</source>
-        <translation>Ξεκίνησε προσπάθεια Leaderboard: %1</translation>
+        <translation>Ξεκίνησε προσπάθεια στη βαθμολογία: %1</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="412"/>
         <source>Leaderboard attempt failed: %1</source>
-        <translation>Αποτυχία προσπάθειας Leaderboard: %1</translation>
+        <translation>Αποτυχία προσπάθειας στη βαθμολογία: %1</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="424"/>
         <source>Leaderboard attempt submitted: %1</source>
-        <translation>Η προσπάθεια Leaderboard υποβλήθηκε: %1</translation>
+        <translation>Η προσπάθεια στη βαθμολογία υποβλήθηκε: %1</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="425"/>
@@ -3390,7 +3390,7 @@ Would you like to proceed?
     <message>
         <location filename="../src/platform/desktop/CartDetailsWidget.cpp" line="771"/>
         <source>Fun, but could be better.</source>
-        <translation>Διασκεδαστικό, αλλά θα μπορούσε να ήταν καλύτερο.</translation>
+        <translation>Διασκεδαστικό, αλλά θα μπορούσε να είναι καλύτερο.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CartDetailsWidget.cpp" line="773"/>
@@ -3616,7 +3616,7 @@ Please make sure it&apos;s connected.</source>
         <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. You can use the file with other emulators, software or hardware.
 
 Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
-        <translation>Δημιουργήστε ένα αντίγραφο αρχειοθέτησης μιας κασέτας που σας ανήκει και φυλάξτε το στον υπολογιστή σας, ώστε το παιχνίδι να διατηρηθεί αν η κασέτα χαλάσει. Μπορείτε να χρησιμοποιήσετε το αρχείο με άλλους εξομοιωτές, λογισμικού ή υλικού.
+        <translation>Δημιουργήστε ένα αντίγραφο αρχειοθέτησης μιας κασέτας που σας ανήκει και φυλάξτε το στον υπολογιστή σας, ώστε το παιχνίδι να διατηρηθεί αν η κασέτα χαλάσει. Μπορείτε να χρησιμοποιήσετε το αρχείο με άλλους εξομοιωτές, άλλο λογισμικό ή άλλο υλικό.
 
 Συμβουλή: Το Playback ελέγχει την ακεραιότητα των δεδομένων για να επιβεβαιώσει ότι το αντίγραφο ταιριάζει με το περιεχόμενο της κασέτας.</translation>
     </message>
@@ -5756,7 +5756,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreTabsNavigation.qml" line="33"/>
         <source>Cannot change while playing</source>
-        <translation>Δεν αλλάζει κατά το παιχνίδι</translation>
+        <translation>Δεν μπορεί να αλλάξει κατά το παιχνίδι</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/controls/ControllerAssignmentNavigation.qml" line="10"/>
@@ -6154,7 +6154,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2043"/>
         <source>Session ended — returning to your library in %1...</source>
-        <translation>Η συνεδρία έληξε. Επιστροφή στη βιβλιοθήκη σε %1 δευτ…</translation>
+        <translation>Η συνεδρία έληξε. Επιστροφή στη βιβλιοθήκη σε %1 δευτερόλεπτα…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2014"/>
@@ -6887,7 +6887,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="16"/>
         <source>Integer scale</source>
-        <translation>Ακέραιη κλιμάκωση</translation>
+        <translation>Ακέραια κλιμάκωση</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="16"/>
@@ -7954,7 +7954,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="569"/>
         <source>Turn this on for crisp pixels. Leave it off for the softer picture of an original N64 on a TV.</source>
-        <translation>Ενεργοποιήστε τη ρύθμιση για να διακρίνονται καθαρά τα pixel. Αφήστε τη απενεργοποιημένη για πιο απαλή εικόνα, όπως σε μια N64 συνδεδεμένη σε τηλεόραση.</translation>
+        <translation>Ενεργοποιήστε τη ρύθμιση για να διακρίνονται καθαρά τα pixel. Αφήστε την απενεργοποιημένη για πιο απαλή εικόνα, όπως σε μια N64 συνδεδεμένη σε τηλεόραση.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="573"/>
