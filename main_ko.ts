@@ -48,22 +48,32 @@
         <source>Software License Agreement</source>
         <translation>소프트웨어 라이선스 계약</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/AboutWindow.cpp" line="224"/>
+        <source>Calibration</source>
+        <translation>보정</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/AboutWindow.cpp" line="225"/>
+        <source>View</source>
+        <translation>보기</translation>
+    </message>
 </context>
 <context>
     <name>AppTour</name>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>Playback 투어에 오신 것을 환영합니다!</translation>
+        <translation>Playback에 오신 것을 환영합니다!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
         <source>Let’s check out some of the app’s main features.
 
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
-        <translation>앱의 주요 기능을 살펴보겠습니다.
+        <translation>앱의 주요 기능을 살펴보세요.
 
-P.S. 지금 투어를 건너뛰면 다시 투어를 진행하라는 메시지가 표시되지 않습니다.</translation>
+지금 건너뛰면 다음부터는 앱을 둘러볼지 다시 묻지 않습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -73,7 +83,7 @@ P.S. 지금 투어를 건너뛰면 다시 투어를 진행하라는 메시지가
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
         <source>Skip Tour</source>
-        <translation>투어 건너뛰기</translation>
+        <translation>건너뛰기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
@@ -83,7 +93,7 @@ P.S. 지금 투어를 건너뛰면 다시 투어를 진행하라는 메시지가
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
         <source>End Tour</source>
-        <translation>투어 종료</translation>
+        <translation>둘러보기 종료</translation>
     </message>
 </context>
 <context>
@@ -178,12 +188,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
         <source>You have the option to use default or custom cheats to transform the way you experience the game. But cheats modify the game&apos;s RAM, so they can sometimes cause crashes or other forms of instability. Our cheats database draws information from multiple sources, but it is not completed with every existing cheat code. If anything is missing, please use the custom cheat code option. Disable Autosave so that the save on your cartridge is not corrupted while cheats are running.</source>
-        <translation>기본 또는 사용자 지정 치트를 사용하여 게임 경험 방식을 변경할 수 있습니다. 하지만 치트는 게임의 RAM을 수정하므로 충돌이나 다른 형태의 불안정성을 유발할 수 있습니다. 저희 치트 데이터베이스는 여러 출처에서 정보를 수집하지만 모든 기존 치트 코드를 포함하고 있지는 않습니다. 누락된 것이 있다면 사용자 지정 치트 코드 옵션을 사용해 주세요. 치트 실행 중에 카트리지의 저장이 손상되지 않도록 자동 저장을 비활성화하세요.</translation>
+        <translation>기본 치트나 사용자 지정 치트로 게임을 즐기는 방식을 바꿀 수 있습니다. 치트는 게임의 RAM을 변경하므로 게임이 불안정해지거나 갑자기 종료될 수 있습니다. 치트 데이터베이스에는 여러 출처에서 수집한 코드가 있지만 모든 코드가 있는 것은 아닙니다. 원하는 코드가 없으면 사용자 지정 치트로 추가하세요. 카트리지의 저장 데이터가 손상되지 않도록 치트를 사용하는 동안에는 자동 저장을 꺼 주세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
         <source>Before you enable cheats...</source>
-        <translation>치트를 활성화하기 전에...</translation>
+        <translation>치트를 활성화하기 전에…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="158"/>
@@ -198,6 +208,121 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <source>Enable predefined cheats or use cheats from the internet to transform how you play, from abilities and mechanics to audio effects. Make sure you have autosave disabled so that your cartridge&apos;s save isn&apos;t overwritten while you&apos;re running cheats.</source>
         <translation type="vanished">미리 정의된 치트를 활성화하거나 인터넷에서 찾은 치트를 사용하여 능력과 메커니즘부터 오디오 효과까지 플레이 방식을 바꿀 수 있습니다. 치트를 실행하는 동안 카트리지의 저장을 덮어쓰지 않도록 자동 저장을 비활성화해야 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="8"/>
+        <source>Cheats write to the game&apos;s memory and can crash it. Turn off Autosave before using them, so your cartridge&apos;s save stays safe. Turning off a database cheat stops future writes. Earlier changes may last until you reload.</source>
+        <translation>치트는 게임 메모리에 값을 기록하므로 게임이 멈출 수 있습니다. 카트리지의 저장 데이터를 보호하려면 치트를 사용하기 전에 자동 저장을 끄세요. 데이터베이스의 치트를 끄면 더 이상 값을 기록하지 않습니다. 이미 적용된 변경 사항은 게임을 다시 불러올 때까지 남을 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="14"/>
+        <source>Cheat Database</source>
+        <translation>치트 데이터베이스</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="18"/>
+        <source>Codes for %1. Not every cheat is here.</source>
+        <translation>%1용 코드입니다. 모든 치트가 포함되어 있지는 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="22"/>
+        <source>Search cheats</source>
+        <translation>치트 검색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="26"/>
+        <source>No cheats match “%1”.</source>
+        <translation>‘%1’에 맞는 치트가 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="30"/>
+        <source>Previous</source>
+        <translation>이전</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="34"/>
+        <source>Next</source>
+        <translation>다음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="38"/>
+        <source>%1–%2 of %3</source>
+        <translation>총 %3개 중 %1–%2</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="42"/>
+        <source>Cheats matching “%1”</source>
+        <translation>‘%1’에 맞는 치트</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="46"/>
+        <source>Compatible</source>
+        <translation>호환됨</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="50"/>
+        <source>Untested</source>
+        <translation>미검증</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="54"/>
+        <source>Not yet tested with this version of the game. Some may not work.</source>
+        <translation>이 게임 버전에서 아직 테스트하지 않았습니다. 일부 치트는 작동하지 않을 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="58"/>
+        <source>Untested cheats (%1)</source>
+        <translation>테스트하지 않은 치트(%1개)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="62"/>
+        <source>Custom Cheats</source>
+        <translation>사용자 지정 치트</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="66"/>
+        <source>Codes you add yourself, kept for this game. Only use codes from a source you trust.</source>
+        <translation>직접 추가한 코드는 이 게임에만 저장됩니다. 신뢰할 수 있는 출처의 코드만 사용하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="70"/>
+        <source>+  Add cheat</source>
+        <translation>+  치트 추가</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="74"/>
+        <source>Name</source>
+        <translation>이름</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="78"/>
+        <source>Code</source>
+        <translation>코드</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="82"/>
+        <source>Save</source>
+        <translation>저장</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="86"/>
+        <source>Cancel</source>
+        <translation>취소</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="90"/>
+        <source>Edit</source>
+        <translation>편집</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="94"/>
+        <source>Remove</source>
+        <translation>삭제</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="98"/>
+        <source>On until the game is reloaded</source>
+        <translation>게임을 다시 불러올 때까지 켜짐</translation>
     </message>
 </context>
 <context>
@@ -234,12 +359,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="207"/>
         <source>Load Custom Core</source>
-        <translation>사용자 정의 코어 로드</translation>
+        <translation>사용자 정의 Core 불러오기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
         <source>Cores (*%1)</source>
-        <translation>코어 (*%1)</translation>
+        <translation>Core (*%1)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="287"/>
@@ -272,7 +397,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="321"/>
         <source>Failed to download core</source>
-        <translation>코어 다운로드 실패</translation>
+        <translation>Core 다운로드 실패</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="328"/>
@@ -324,7 +449,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="142"/>
         <source>Shaders</source>
-        <translation>쉐이더</translation>
+        <translation>셰이더</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="143"/>
@@ -334,17 +459,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="114"/>
         <source>GBA Wireless Adapter</source>
-        <translation>GBA 무선 어댑터</translation>
+        <translation>GBA Wireless Adapter</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="112"/>
         <source>Link Cable</source>
-        <translation>통신 케이블</translation>
+        <translation>Link Cable</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
         <source>Online Multiplayer</source>
-        <translation>온라인 멀티플레이</translation>
+        <translation>넷플레이</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="108"/>
@@ -364,32 +489,32 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="74"/>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="264"/>
         <source>Alternative Core</source>
-        <translation>대체 코어</translation>
+        <translation>대체 Core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="253"/>
         <source>Select Core</source>
-        <translation>코어 선택</translation>
+        <translation>Core 선택</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
-        <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Operator 기기의 에뮬레이션 코어를 변경할 수 있습니다. 코어를 온라인으로 다운로드하거나 직접 제공할 수 있지만, 주의하세요: 일부 코어만 Epilogue에서 완전히 지원되어 완전한 기능 호환성을 보장합니다.</translation>
+        <source>Choose an emulation core for your Operator. Download one in Playback or use your own. Some features may be unavailable with cores that Epilogue doesn&apos;t fully support.</source>
+        <translation>Operator에서 사용할 에뮬레이션 Core를 선택하세요. Playback에서 내려받거나 보유한 Core를 사용할 수 있습니다. Epilogue에서 완전히 지원하지 않는 Core는 일부 기능이 제한될 수 있습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
         <source>Custom Core</source>
-        <translation>사용자 정의 코어</translation>
+        <translation>사용자 정의 Core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="260"/>
         <source>Your own core</source>
-        <translation>나만의 코어</translation>
+        <translation>나만의 Core</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsDescriptions.qml" line="6"/>
         <source>You can change the emulation core for your Operator device.</source>
-        <translation>Operator 기기의 에뮬레이션 코어를 변경할 수 있습니다.</translation>
+        <translation>Operator 기기의 에뮬레이션 Core를 변경할 수 있습니다.</translation>
     </message>
 </context>
 <context>
@@ -436,7 +561,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>사용자 치트 추가...</translation>
+        <translation>사용자 지정 치트 추가…</translation>
     </message>
     <message>
         <source>Description</source>
@@ -456,12 +581,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="282"/>
         <source>Description...</source>
-        <translation>설명...</translation>
+        <translation>설명…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="283"/>
         <source>Code...</source>
-        <translation>코드...</translation>
+        <translation>코드…</translation>
     </message>
 </context>
 <context>
@@ -490,7 +615,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DatabaseCheatCodesWidget.cpp" line="120"/>
         <source>Search...</source>
-        <translation>검색...</translation>
+        <translation>검색…</translation>
     </message>
 </context>
 <context>
@@ -539,7 +664,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="299"/>
         <source>The save data appears to be inconsistent between read cycles. Please clean the cartridge pins and try again.</source>
-        <translation>저장 데이터가 읽기 사이클 간 일관성이 없어 보입니다. 카트리지 핀을 청소한 후 다시 시도해 주세요.</translation>
+        <translation>저장 데이터를 읽을 때마다 내용이 다릅니다. 카트리지 접점을 청소한 후 다시 시도하세요.</translation>
     </message>
 </context>
 <context>
@@ -547,22 +672,22 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="150"/>
         <source>Static</source>
-        <translation>정적</translation>
+        <translation>계속 켜기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="152"/>
         <source>Dark</source>
-        <translation>어둡게</translation>
+        <translation>꺼짐</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="154"/>
         <source>Pulse</source>
-        <translation>펄스</translation>
+        <translation>숨쉬기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="156"/>
         <source>Strobe</source>
-        <translation>스트로브</translation>
+        <translation>깜박임</translation>
     </message>
 </context>
 <context>
@@ -575,7 +700,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="71"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playback이 접촉 연결 문제를 감지했습니다. 정확도를 높이기 위해 카트리지 핀을 청소하고, 카트리지를 제대로 다시 삽입하고 다시 시도해주세요.</translation>
+        <translation>Playback에서 카트리지 접촉 불량을 감지했습니다. 접점을 청소하고 카트리지를 제대로 다시 꽂은 후 다시 시도하세요.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="126"/>
@@ -585,27 +710,27 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="127"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback에서 예상 게임 데이터와 백업된 데이터 간에 불일치가 감지되었습니다. 카트리지 핀을 청소하고 정확성을 위해 다시 시도하세요.</translation>
+        <translation>Playback에서 백업한 게임 데이터가 예상한 데이터와 다릅니다. 카트리지 접점을 청소한 후 다시 시도하세요.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
         <source>Empty File Was Provided!</source>
-        <translation>빈 파일이 제공되었습니다!</translation>
+        <translation>파일이 비어 있습니다!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="160"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> 업로드하려는 Homebrew 게임의 바이트가 0바이트인 것으로 Playback에서 감지된 것 같습니다. 업로드하려는 데이터가 정확한지 확인해 주세요.</translation>
+        <translation> Playback에서 확인한 홈브루 게임 파일의 크기가 0바이트입니다. 올바른 파일을 선택했는지, 파일에 데이터가 들어 있는지 확인하세요.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="170"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Homebrew 명령 업로드에 실패했습니다!</translation>
+        <translation>홈브루 쓰기를 시작하지 못했습니다!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="171"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Homebrew 업로드 명령을 시작하는 동안 오류가 발생했습니다. 애플리케이션을 다시 시작하고 운영자 디바이스를 다시 연결하세요. 문제가 계속되면 지원팀에 문의하세요.</translation>
+        <translation>홈브루 게임 쓰기를 시작할 수 없습니다. 앱을 다시 시작하고 Operator를 다시 연결하세요. 문제가 계속되면 지원팀에 문의하세요.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="199"/>
@@ -615,7 +740,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="200"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>Playback이 Homebrew 카트리지의 콘텐츠를 삭제할 수 없습니다. 카트리지 핀을 청소하고 다시 시도하세요. 문제가 지속되면 지원팀에 문의하세요.</translation>
+        <translation>Playback에서 홈브루 카트리지의 내용을 지우지 못했습니다. 카트리지 접점을 청소한 후 다시 시도하세요. 문제가 계속되면 고객 지원팀에 문의하세요.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="219"/>
@@ -626,6 +751,11 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="220"/>
         <source>The cartridge was erased successfully, but the data written does not match the data read back. This issue might occur with some homebrew cartridges. Make sure the game is playable, either by testing on an original console or in the Playback app.</source>
         <translation>카트리지가 성공적으로 지워졌지만 기록된 데이터가 다시 읽은 데이터와 일치하지 않습니다. 일부 Homebrew 카트리지에서 이 문제가 발생할 수 있습니다. 원래 콘솔 또는 Playback 앱에서 테스트하여 게임을 플레이할 수 있는지 확인하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
+        <source>Homebrew integrity check failed</source>
+        <translation>홈브루 무결성 검사 실패</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
@@ -640,12 +770,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Write save failed</source>
-        <translation>쓰기 저장 실패</translation>
+        <translation>저장 데이터 쓰기 실패</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Failed to send write save command to device.</source>
-        <translation>장치에 쓰기 저장 명령을 보내지 못했습니다.</translation>
+        <translation>기기에 저장 데이터 쓰기 명령을 보내지 못했습니다.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="416"/>
@@ -655,13 +785,13 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="417"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>카트리지에 기록된 저장 데이터가 다시 읽은 데이터와 일치하지 않습니다. 카트리지 핀을 청소하고 일관성을 유지하려면 다시 시도하세요.</translation>
+        <translation>카트리지에 기록한 저장 데이터와 다시 읽은 데이터가 일치하지 않습니다. 카트리지 접점을 청소한 후 다시 시도하세요.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardware.cpp" line="198"/>
         <location filename="../src/core/DeviceHardware.cpp" line="239"/>
         <source>Device disconnected</source>
-        <translation>디바이스 연결 해제됨</translation>
+        <translation>기기 연결이 끊어졌습니다</translation>
     </message>
 </context>
 <context>
@@ -670,7 +800,7 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/core/DeviceHardwareStreaming.cpp" line="122"/>
         <location filename="../src/core/DeviceHardwareStreaming.cpp" line="161"/>
         <source>Device disconnected</source>
-        <translation>디바이스 연결 해제됨</translation>
+        <translation>기기 연결이 끊어졌습니다</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="78"/>
@@ -682,7 +812,7 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="79"/>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="283"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playback이 접촉 연결 문제를 감지했습니다. 정확도를 높이기 위해 카트리지 핀을 청소하고, 카트리지를 제대로 다시 삽입하고 다시 시도해주세요.</translation>
+        <translation>Playback에서 카트리지 접촉 불량을 감지했습니다. 접점을 청소하고 카트리지를 제대로 다시 꽂은 후 다시 시도하세요.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="134"/>
@@ -692,27 +822,27 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="135"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback에서 예상 게임 데이터와 백업된 데이터 간에 불일치가 감지되었습니다. 카트리지 핀을 청소하고 정확성을 위해 다시 시도하세요.</translation>
+        <translation>Playback에서 백업한 게임 데이터가 예상한 데이터와 다릅니다. 카트리지 접점을 청소한 후 다시 시도하세요.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
         <source>Empty File Was Provided!</source>
-        <translation>빈 파일이 제공되었습니다!</translation>
+        <translation>파일이 비어 있습니다!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="161"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> 업로드하려는 Homebrew 게임의 바이트가 0바이트인 것으로 Playback에서 감지된 것 같습니다. 업로드하려는 데이터가 정확한지 확인해 주세요.</translation>
+        <translation> Playback에서 확인한 홈브루 게임 파일의 크기가 0바이트입니다. 올바른 파일을 선택했는지, 파일에 데이터가 들어 있는지 확인하세요.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="171"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Homebrew 명령 업로드에 실패했습니다!</translation>
+        <translation>홈브루 쓰기를 시작하지 못했습니다!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="172"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Homebrew 업로드 명령을 시작하는 동안 오류가 발생했습니다. 애플리케이션을 다시 시작하고 운영자 디바이스를 다시 연결하세요. 문제가 계속되면 지원팀에 문의하세요.</translation>
+        <translation>홈브루 게임 쓰기를 시작할 수 없습니다. 앱을 다시 시작하고 Operator를 다시 연결하세요. 문제가 계속되면 지원팀에 문의하세요.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="189"/>
@@ -722,17 +852,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="190"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>Playback이 Homebrew 카트리지의 콘텐츠를 삭제할 수 없습니다. 카트리지 핀을 청소하고 다시 시도하세요. 문제가 지속되면 지원팀에 문의하세요.</translation>
+        <translation>Playback에서 홈브루 카트리지의 내용을 지우지 못했습니다. 카트리지 접점을 청소한 후 다시 시도하세요. 문제가 계속되면 고객 지원팀에 문의하세요.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Write save failed</source>
-        <translation>쓰기 저장 실패</translation>
+        <translation>저장 데이터 쓰기 실패</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Failed to send write save command to device.</source>
-        <translation>장치에 쓰기 저장 명령을 보내지 못했습니다.</translation>
+        <translation>기기에 저장 데이터 쓰기 명령을 보내지 못했습니다.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="409"/>
@@ -742,7 +872,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="410"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>카트리지에 기록된 저장 데이터가 다시 읽은 데이터와 일치하지 않습니다. 카트리지 핀을 청소하고 일관성을 유지하려면 다시 시도하세요.</translation>
+        <translation>카트리지에 기록한 저장 데이터와 다시 읽은 데이터가 일치하지 않습니다. 카트리지 접점을 청소한 후 다시 시도하세요.</translation>
     </message>
 </context>
 <context>
@@ -755,27 +885,277 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="78"/>
         <source>Choose one of the options below to set the status of your device’s LED light. Select ‘Static’ to keep the light on or ‘Dark’ to shut it off. Pulse and Strobe coming soon.</source>
-        <translation>아래 옵션 중 하나를 선택하여 디바이스의 LED 조명 상태를 설정합니다. 조명을 계속 켜려면 &apos;정적&apos;을 선택하고, 끄려면 &apos;어둡게&apos;를 선택합니다. 펄스 및 스트로브가 곧 출시됩니다.</translation>
+        <translation>기기의 LED 효과를 선택하세요. ‘계속 켜기’를 선택하면 불이 계속 켜지고 ‘꺼짐’을 선택하면 꺼집니다. ‘숨쉬기’와 ‘깜박임’은 곧 추가될 예정입니다.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="18"/>
         <source>Dark</source>
-        <translation>어둡게</translation>
+        <translation>꺼짐</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="20"/>
         <source>Pulse</source>
-        <translation>펄스</translation>
+        <translation>숨쉬기</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="16"/>
         <source>Static</source>
-        <translation>정적</translation>
+        <translation>계속 켜기</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="22"/>
         <source>Strobe</source>
-        <translation>스트로브</translation>
+        <translation>깜박임</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="4"/>
+        <source>Status light</source>
+        <translation>상태 표시등</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="8"/>
+        <source>Pick what the Operator is doing, then how its light looks while it does. Your Operator shows it as you go.</source>
+        <translation>Operator의 동작을 선택하고 그때 표시등이 어떻게 켜질지 정하세요. 변경 사항은 Operator에서 바로 확인할 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="15"/>
+        <source>Idle</source>
+        <translation>대기 중</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="17"/>
+        <source>Reading a game</source>
+        <translation>게임 읽기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="19"/>
+        <source>Uploading homebrew</source>
+        <translation>홈브루 쓰기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="21"/>
+        <source>Reading a save</source>
+        <translation>저장 데이터 읽기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="23"/>
+        <source>Writing a save</source>
+        <translation>저장 데이터 쓰기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="31"/>
+        <source>While the Operator is connected and waiting.</source>
+        <translation>Operator가 연결된 상태로 대기할 때입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="33"/>
+        <source>While a game is read from the cartridge.</source>
+        <translation>카트리지에서 게임을 읽을 때입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="35"/>
+        <source>While homebrew is uploaded to the cartridge.</source>
+        <translation>카트리지에 홈브루를 쓸 때입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="37"/>
+        <source>While a save is read from the cartridge.</source>
+        <translation>카트리지에서 저장 데이터를 읽을 때입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="39"/>
+        <source>While a save is written to the cartridge.</source>
+        <translation>카트리지에 저장 데이터를 쓸 때입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="47"/>
+        <source>Off</source>
+        <translation>꺼짐</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="49"/>
+        <source>Solid</source>
+        <translation>계속 켜기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="51"/>
+        <source>Breathing</source>
+        <translation>숨쉬기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="53"/>
+        <source>Blink</source>
+        <translation>깜박임</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="55"/>
+        <source>Shift</source>
+        <translation>색상 전환</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="57"/>
+        <source>Swap</source>
+        <translation>색상 교대</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="65"/>
+        <source>No light.</source>
+        <translation>표시등이 꺼집니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="67"/>
+        <source>One steady color.</source>
+        <translation>한 가지 색상으로 계속 켜집니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="69"/>
+        <source>Fades gently in and out.</source>
+        <translation>서서히 밝아졌다가 어두워집니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="71"/>
+        <source>On and off in equal measure.</source>
+        <translation>같은 간격으로 켜졌다 꺼집니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="73"/>
+        <source>Glides between two colors.</source>
+        <translation>두 색상이 부드럽게 바뀝니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="75"/>
+        <source>Jumps between two colors.</source>
+        <translation>두 색상이 번갈아 바로 바뀝니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="81"/>
+        <source>Effect</source>
+        <translation>효과</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="85"/>
+        <source>Color</source>
+        <translation>색상</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="89"/>
+        <source>Second color</source>
+        <translation>두 번째 색상</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="93"/>
+        <source>Speed</source>
+        <translation>속도</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="97"/>
+        <source>Orange</source>
+        <translation>주황색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="98"/>
+        <source>Amber</source>
+        <translation>호박색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="99"/>
+        <source>Yellow</source>
+        <translation>노란색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="100"/>
+        <source>Lime</source>
+        <translation>연두색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="101"/>
+        <source>Green</source>
+        <translation>초록색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="102"/>
+        <source>Teal</source>
+        <translation>청록색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="103"/>
+        <source>Cyan</source>
+        <translation>하늘색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="104"/>
+        <source>Blue</source>
+        <translation>파란색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="105"/>
+        <source>Lilac</source>
+        <translation>연보라색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="106"/>
+        <source>Pink</source>
+        <translation>분홍색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="107"/>
+        <source>White</source>
+        <translation>흰색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="114"/>
+        <source>Low</source>
+        <translation>낮음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="116"/>
+        <source>Medium</source>
+        <translation>보통</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="118"/>
+        <source>High</source>
+        <translation>높음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="124"/>
+        <source>Brightness</source>
+        <translation>밝기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="128"/>
+        <source>Slow</source>
+        <translation>느리게</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="132"/>
+        <source>Fast</source>
+        <translation>빠르게</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="136"/>
+        <source>This Operator&apos;s firmware cannot report its lights, so changes here are shown on the device but not kept. Update the firmware to change them, or restore the defaults.</source>
+        <translation>이 Operator의 펌웨어는 표시등 설정을 알려 줄 수 없습니다. 변경 사항은 기기에 표시되지만 저장되지 않습니다. 설정을 변경하려면 펌웨어를 업데이트하거나 기본값을 복원하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="141"/>
+        <source>Playback could not read this Operator&apos;s lights. Changes are shown on the device but not kept; open this tab again to retry.</source>
+        <translation>Playback에서 이 Operator의 표시등 설정을 읽지 못했습니다. 변경 사항은 기기에 표시되지만 저장되지 않습니다. 다시 시도하려면 이 탭을 다시 여세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="146"/>
+        <source>Playback could not save these lights to the Operator. Reopen this tab to retry.</source>
+        <translation>Playback에서 표시등 설정을 Operator에 저장하지 못했습니다. 다시 시도하려면 이 탭을 다시 여세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="150"/>
+        <source>Turn all lights off</source>
+        <translation>모든 표시등 끄기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="150"/>
+        <source>Turn the lights back on</source>
+        <translation>표시등 다시 켜기</translation>
     </message>
 </context>
 <context>
@@ -788,8 +1168,8 @@ epilogue.co에서 확인하세요</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSwitcherDropdown.cpp" line="96"/>
-        <source>Expand your collection on epilogue.co</source>
-        <translation>epilogue.co에서 컬렉션 확장하기</translation>
+        <source>Explore hardware at epilogue.co</source>
+        <translation>epilogue.co에서 기기 살펴보기</translation>
     </message>
 </context>
 <context>
@@ -846,27 +1226,27 @@ OpenGL 세부 정보:
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">코어가 저장 데이터를 로드하지 못했습니다.</translation>
+        <translation type="vanished">Core가 저장 데이터를 불러오지 못했습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
-        <source>ROM integrity check failed. Do you want to continue loading?</source>
-        <translation>ROM 무결성 검사에 실패했습니다. 계속 로드할까요?</translation>
+        <source>Game data integrity check failed. Do you want to continue loading?</source>
+        <translation>게임 데이터 무결성 검사에 실패했습니다. 계속 불러올까요?</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
         <source>Failed to load game! Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation>게임을 로드하지 못했습니다! 게임을 실행할 수 없습니다. 카트리지가 깨끗한지 확인하세요.</translation>
+        <translation>게임을 시작할 수 없습니다. 카트리지 접점이 깨끗한지 확인하세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>세이브 데이터를 로드하지 못했습니다! 코어가 세이브 데이터를 로드하지 못했습니다.</translation>
+        <translation>Core가 저장 데이터를 불러오지 못했습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
         <source>Save size mismatch detected. Do you want to continue loading?</source>
-        <translation>세이브 크기 불일치가 감지되었습니다. 계속 로드할까요?</translation>
+        <translation>저장 데이터의 크기가 일치하지 않습니다. 계속 불러올까요?</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="853"/>
@@ -884,6 +1264,11 @@ OpenGL 세부 정보:
 버전: %2
 렌더러: %3
 제조업체: %4</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
+        <source>Game data integrity check failed</source>
+        <translation>게임 데이터 무결성 검사 실패</translation>
     </message>
 </context>
 <context>
@@ -913,7 +1298,7 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
         <source>State Saved</source>
-        <translation>상태 저장됨</translation>
+        <translation>게임 상태를 저장했습니다</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
@@ -925,12 +1310,46 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
         <source>State Loaded</source>
-        <translation>상태 로드됨</translation>
+        <translation>저장 상태를 불러왔습니다</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="387"/>
         <source>State Deleted</source>
-        <translation>상태 삭제됨</translation>
+        <translation>저장 상태를 삭제했습니다</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
+        <source>End the session?</source>
+        <translation>세션을 종료하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
+        <source>Leave the session?</source>
+        <translation>세션에서 나가시겠습니까?</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="438"/>
+        <source>The other %n player(s) will be disconnected. Your game keeps running.</source>
+        <translation>
+            <numerusform>다른 플레이어 %n명의 연결이 끊어집니다. 내 게임은 계속 실행됩니다.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="439"/>
+        <source>You&apos;ll return to your own game. The host keeps playing.</source>
+        <translation>자신의 게임으로 돌아갑니다. 호스트는 계속 플레이합니다.</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="441"/>
+        <source>The match will end for the other %n player(s), and your game will close.</source>
+        <translation>
+            <numerusform>다른 플레이어 %n명의 경기가 끝나고 내 게임도 종료됩니다.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="442"/>
+        <source>The match will end, and your game will close.</source>
+        <translation>경기가 끝나고 내 게임도 종료됩니다.</translation>
     </message>
 </context>
 <context>
@@ -939,7 +1358,7 @@ OpenGL 세부 정보:
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="171"/>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="194"/>
         <source>  Install shaders...</source>
-        <translation>  쉐이더 설치...</translation>
+        <translation>  셰이더 설치…</translation>
     </message>
 </context>
 <context>
@@ -960,7 +1379,7 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="281"/>
         <source>A fast-forward speed higher than 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature. You will need to disable and enable it by clicking the fast-forward button.</source>
-        <translation>빨리 감기 속도를 2배 이상으로 설정하면 &apos;카트리지에 자동 저장&apos; 기능과 함께 예기치 않은 버그가 발생할 수 있습니다. 빨리 감기 버튼을 클릭하여 이 기능을 비활성화했다가 다시 활성화해야 합니다.</translation>
+        <translation>빨리 감기 속도가 2배를 넘으면 ‘카트리지에 자동 저장’ 기능에 문제가 생길 수 있습니다. 빨리 감기 버튼을 눌러 기능을 껐다가 다시 켜세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="272"/>
@@ -975,12 +1394,12 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="254"/>
         <source>Input &amp; Auxiliary Devices</source>
-        <translation>입력 및 보조 장치</translation>
+        <translation>입력 및 보조 기기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="255"/>
         <source>Core</source>
-        <translation>코어</translation>
+        <translation>Core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="260"/>
@@ -995,7 +1414,7 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="262"/>
         <source>Core settings</source>
-        <translation>코어 설정</translation>
+        <translation>Core 설정</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="269"/>
@@ -1015,7 +1434,7 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="273"/>
         <source>RTC Battery State Emulation</source>
-        <translation>RTC 배터리 상태 에뮬레이션</translation>
+        <translation>카트리지 시계 배터리 상태 반영</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="286"/>
@@ -1065,37 +1484,132 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="274"/>
         <source>Gamepad rumble</source>
-        <translation>게임 패드 럼블</translation>
+        <translation>컨트롤러 진동</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="298"/>
         <source>With this setting Enabled, the in-app emulator will match the state of your cartridge’s battery (dry/not dry). Leave the option Disabled if your cartridge battery is dry, but you still want the emulated game to offer in-game time-based events.</source>
-        <translation>이 설정을 활성화하면, 앱 내 에뮬레이터가 카트리지 배터리의 상태(방전/비방전)와 일치하게 됩니다. 카트리지 배터리가 방전되었지만 에뮬레이트된 게임에서 시간 기반 이벤트를 제공하기를 원하는 경우 이 옵션을 비활성화하세요.</translation>
+        <translation>켜면 게임 속 시계가 카트리지 시계처럼 작동해 실시간 시계(RTC) 배터리가 방전되면 멈춥니다. 배터리가 방전돼도 낮과 밤의 변화와 시간에 따른 이벤트가 작동하도록 하려면 꺼 두세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="303"/>
         <source>Enable rumble support for games that support it, for more compatibility make sure you also enable Game Boy Player Rumble.</source>
-        <translation>럼블을 지원하는 게임에서 럼블 지원을 활성화하고, 호환성을 높이려면 게임보이 플레이어 럼블도 활성화하세요.</translation>
+        <translation>진동을 지원하는 게임에서 컨트롤러가 진동합니다. Game Boy Player 진동도 켜면 더 많은 게임에서 사용할 수 있습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="275"/>
         <source>In-game save verifications</source>
-        <translation>게임 내 저장 확인</translation>
+        <translation>게임 내 저장 데이터 검증</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="306"/>
         <source>Enable in-game integrity checks for save data. This feature is still in beta and may not work with all games.</source>
-        <translation>게임 내 저장 데이터의 무결성 검사를 활성화합니다. 이 기능은 아직 베타 버전이므로 모든 게임에서 작동하지 않을 수 있습니다.</translation>
+        <translation>게임 안에서 저장한 데이터가 손상되지 않았는지 확인합니다. 아직 베타 기능으로, 일부 게임에서는 작동하지 않습니다.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="31"/>
         <source>Controls fast-forward and rewind speed. Speeds above 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature; toggle fast-forward off and on after changing it.</source>
-        <translation>빨리 감기와 되감기 속도를 설정합니다. 2배를 초과하는 속도는 &apos;카트리지에 자동 저장&apos; 기능과 함께 사용할 때 예기치 않은 오류를 일으킬 수 있습니다. 변경 후 빨리 감기를 껐다가 다시 켜세요.</translation>
+        <translation>빨리 감거나 되감을 때 게임이 실행되는 속도입니다. 2배를 넘으면 ‘카트리지에 자동 저장’에 문제가 생길 수 있습니다. 변경한 후에는 빨리 감기를 껐다가 다시 켜세요.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="22"/>
         <source>Fast-forward and rewind speed</source>
         <translation>빨리 감기 및 되감기 속도</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="11"/>
+        <source>Performance</source>
+        <translation>성능 우선</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="12"/>
+        <source>Other</source>
+        <translation>기타</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="20"/>
+        <source>Trade accuracy for speed. The defaults suit almost every game.</source>
+        <translation>정확도를 낮춰 속도를 높입니다. 기본값은 거의 모든 게임에 적합합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="21"/>
+        <source>Options this core offers that are not grouped yet.</source>
+        <translation>이 Core에서 제공하는 옵션 중 아직 분류하지 않은 항목입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="27"/>
+        <source>Match cartridge clock battery</source>
+        <translation>카트리지 시계 배터리 상태 반영</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="28"/>
+        <source>Controller rumble</source>
+        <translation>컨트롤러 진동</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="29"/>
+        <source>Verify in-game saves</source>
+        <translation>게임 내 저장 데이터 검증</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="35"/>
+        <source>How fast the game runs while you fast-forward or rewind. Above 2x can cause problems with &apos;Autosave to cartridge&apos;. Turn fast-forward off and on again after changing this.</source>
+        <translation>빨리 감거나 되감을 때 게임이 실행되는 속도입니다. 2배를 넘으면 ‘카트리지에 자동 저장’에 문제가 생길 수 있습니다. 변경한 후에는 빨리 감기를 껐다가 다시 켜세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="38"/>
+        <source>When on, the in-game clock behaves like your cartridge&apos;s: it stops if the cartridge&apos;s clock (RTC) battery is dead. Leave it off to keep day and night and other timed events working with a dead battery.</source>
+        <translation>켜면 게임 속 시계가 카트리지 시계처럼 작동해 실시간 시계(RTC) 배터리가 방전되면 멈춥니다. 배터리가 방전돼도 낮과 밤의 변화와 시간에 따른 이벤트가 작동하도록 하려면 꺼 두세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="42"/>
+        <source>Vibrates your controller in games that support rumble. Turn on Game Boy Player rumble as well to cover more games.</source>
+        <translation>진동을 지원하는 게임에서 컨트롤러가 진동합니다. Game Boy Player 진동도 켜면 더 많은 게임에서 사용할 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="45"/>
+        <source>Checks that a save you make in the game is intact. Still in beta, and it does not work with every game.</source>
+        <translation>게임 안에서 저장한 데이터가 손상되지 않았는지 확인합니다. 아직 베타 기능으로, 일부 게임에서는 작동하지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="51"/>
+        <source>Preset</source>
+        <translation>프리셋</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="55"/>
+        <source>Your own choice of the advanced options. Kept while you try a preset.</source>
+        <translation>직접 선택한 고급 옵션은 프리셋을 시험해 보는 동안에도 유지됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="59"/>
+        <source>Custom</source>
+        <translation>사용자 지정</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="63"/>
+        <source>Advanced options (%1)</source>
+        <translation>고급 옵션(%1개)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="67"/>
+        <source>Reset</source>
+        <translation>초기화</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="71"/>
+        <source>Restart the game to apply.</source>
+        <translation>게임을 다시 시작하면 적용됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="45"/>
+        <source>Set by the host</source>
+        <translation>호스트가 설정</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="46"/>
+        <source>Unavailable during netplay</source>
+        <translation>넷플레이 중 사용 불가</translation>
     </message>
 </context>
 <context>
@@ -1103,12 +1617,12 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="179"/>
         <source>Warning! Do not disconnect your device.</source>
-        <translation>경고! 장치를 분리하지 마세요.</translation>
+        <translation>경고! 기기 연결을 해제하지 마세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="181"/>
         <source>Please DO NOT disconnect or turn off your device during the update process. The LED will turn off during the update. Interruption will lead to your device becoming unusable and void warranty. By agreeing to this message box you confirm your understanding of these instructions.</source>
-        <translation>업데이트 프로세스 중에는 디바이스를 분리하거나 전원을 끄지 마세요. 업데이트 중에는 LED가 꺼집니다. 중단하면 장치를 사용할 수 없게 되고 보증이 무효화됩니다. 이 메시지 상자에 동의하면 이 지침을 이해했음을 확인하는 것입니다.</translation>
+        <translation>업데이트 중에는 기기 연결을 해제하거나 전원을 끄지 마세요. 업데이트가 진행되는 동안 LED가 꺼집니다. 업데이트가 중단되면 기기를 사용할 수 없게 되고 보증이 무효화됩니다. 동의하면 이 안내 사항을 이해한 것으로 간주됩니다.</translation>
     </message>
 </context>
 <context>
@@ -1116,14 +1630,14 @@ OpenGL 세부 정보:
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="68"/>
         <source>Updating...</source>
-        <translation>업데이트 중...</translation>
+        <translation>업데이트 중…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="69"/>
         <source>This may take up to a minute,
 please do not disconnect the device.</source>
-        <translation>최대 1분 정도 소요될 수 있습니다,
-장치를 분리하지 마세요.</translation>
+        <translation>최대 1분 정도 걸릴 수 있습니다.
+기기 연결을 해제하지 마세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="70"/>
@@ -1138,7 +1652,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="88"/>
         <source>Configuring...</source>
-        <translation>구성 중...</translation>
+        <translation>구성 중…</translation>
     </message>
 </context>
 <context>
@@ -1151,7 +1665,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="47"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation>…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="57"/>
@@ -1195,6 +1709,11 @@ please do not disconnect the device.</source>
         <source>None</source>
         <translation>없음</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/HotkeyBindingWidget.cpp" line="19"/>
+        <source>Hotkeys</source>
+        <translation>단축키</translation>
+    </message>
 </context>
 <context>
     <name>InputBindingsScreen</name>
@@ -1211,7 +1730,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="256"/>
         <source>Rebind keys</source>
-        <translation>키 리바인드</translation>
+        <translation>키 재지정</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="262"/>
@@ -1221,7 +1740,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="263"/>
         <source>Controls</source>
-        <translation>컨트롤</translation>
+        <translation>조작</translation>
     </message>
     <message>
         <source>Controls Settings</source>
@@ -1235,7 +1754,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="257"/>
         <source>Cancel rebind</source>
-        <translation>리바인드 취소</translation>
+        <translation>취소</translation>
     </message>
 </context>
 <context>
@@ -1300,7 +1819,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="258"/>
         <source>Encore Mode (needs emulator restart)</source>
-        <translation>앵코르 모드 (에뮬레이터 재시작 필요)</translation>
+        <translation>앙코르 모드 (에뮬레이터 재시작 필요)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="259"/>
@@ -1329,7 +1848,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="268"/>
         <source>Disables cheats, rewind, save states and slow-motion. Achievements earned in hardcore mode are uniquely marked so that you can show others what you&apos;ve achieved without emulator assistance features.</source>
-        <translation>치트, 되감기, 상태 저장, 슬로우 모션을 비활성화합니다. 하드코어 모드에서 달성한 업적은 고유하게 표시되어 에뮬레이터 보조 기능 없이 달성한 업적을 다른 사람들에게 보여줄 수 있습니다.</translation>
+        <translation>치트, 되감기, 상태 저장, 슬로 모션을 사용할 수 없게 됩니다. 하드코어 모드에서 달성한 업적에는 특별한 표시가 붙어 에뮬레이터의 도움 없이 달성했다는 것을 다른 사람에게 보여 줄 수 있습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="271"/>
@@ -1383,8 +1902,8 @@ please do not disconnect the device.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
-        <source>Link Playback to your Discord account, and share the exact game you’re playing with your friends!</source>
-        <translation>Playback을 Discord 계정과 연동해, 지금 플레이 중인 게임을 친구에게 공유하세요!</translation>
+        <source>Link Playback to your Discord account and show your friends which game you’re playing!</source>
+        <translation>Playback을 Discord 계정에 연결해 지금 어떤 게임을 플레이하고 있는지 친구들에게 보여 주세요!</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/IntegrationsSettingsText.cpp" line="28"/>
@@ -1405,9 +1924,9 @@ please do not disconnect the device.</source>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>이 카트리지의 무결성을 확인할 수 없는데 계속 진행하시겠습니까? 게임이 제대로 재생되지 않거나 저장되지 않을 수 있습니다.
+        <translation>카트리지의 데이터가 온전한지 확인하지 못했습니다. 게임이 정상적으로 실행되지 않거나 진행 상황이 저장되지 않을 수 있습니다. 그래도 계속하시겠습니까?
 
-카트리지를 청소한 후 장치에 다시 삽입해 보세요.
+카트리지의 접점을 닦은 다음 기기에 다시 꽂아 보세요.
 </translation>
     </message>
 </context>
@@ -1416,27 +1935,27 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="162"/>
         <source>Permission denied. Unable to open device.</source>
-        <translation>권한이 거부되었습니다. 장치를 열 수 없습니다.</translation>
+        <translation>권한이 없어 기기에 연결할 수 없습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="164"/>
         <source>Please make sure you configure your Linux system to allow unprivileged access to serial ports.</source>
-        <translation>직렬 포트에 대한 권한 없는 액세스를 허용하도록 Linux 시스템을 구성했는지 확인하세요.</translation>
+        <translation>관리자 권한 없이도 직렬 포트에 접근할 수 있도록 Linux를 설정하세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
         <source>Follow this</source>
-        <translation>다음을 따르세요</translation>
+        <translation>다음</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>tutorial</source>
-        <translation>튜토리얼</translation>
+        <translation>안내서</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>를 클릭하여 운영자 장치를 구성합니다.</translation>
+        <translation>내용에 따라 Operator를 설정하세요.</translation>
     </message>
 </context>
 <context>
@@ -1449,7 +1968,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="133"/>
         <source>Your Operator device did not manage to read your cartridge properly. Please make sure that the cartridge is clean and try again.</source>
-        <translation>운영자 장치가 카트리지를 제대로 읽지 못했습니다. 카트리지가 깨끗한지 확인한 후 다시 시도하세요.</translation>
+        <translation>Operator 기기에서 카트리지를 제대로 읽지 못했습니다. 카트리지가 깨끗한지 확인한 후 다시 시도하세요.</translation>
     </message>
 </context>
 <context>
@@ -1503,23 +2022,23 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="192"/>
-        <source>Game was written: %1</source>
-        <translation>게임이 기록되었습니다: %1</translation>
+        <source>Homebrew uploaded: %1</source>
+        <translation>홈브루가 기록되었습니다: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
         <source>Save Backup Complete</source>
-        <translation>세이브 백업 완료</translation>
+        <translation>저장 데이터 백업 완료</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="199"/>
         <source>Save Restored</source>
-        <translation>세이브 복원됨</translation>
+        <translation>저장 데이터 복원 완료</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="200"/>
         <source>Save was written: %1</source>
-        <translation>세이브가 기록되었습니다: %1</translation>
+        <translation>저장 데이터를 기록했습니다: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="210"/>
@@ -1543,28 +2062,28 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="245"/>
-        <source>Failed to write game data to the cartridge.</source>
-        <translation>카트리지에 게임 데이터를 쓰지 못했습니다.</translation>
+        <source>Failed to upload homebrew to the cartridge.</source>
+        <translation>카트리지에 홈브루를 쓰지 못했습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
         <source>Save Backup Failed</source>
-        <translation>세이브 백업 실패</translation>
+        <translation>저장 데이터 백업 실패</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="249"/>
         <source>Failed to read save data from the cartridge.</source>
-        <translation>카트리지에서 세이브 데이터를 읽지 못했습니다.</translation>
+        <translation>카트리지에서 저장 데이터를 읽지 못했습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="252"/>
         <source>Save Restore Failed</source>
-        <translation>세이브 복원 실패</translation>
+        <translation>저장 데이터 복원 실패</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="253"/>
         <source>Failed to write save data to the cartridge.</source>
-        <translation>카트리지에 세이브 데이터를 쓰지 못했습니다.</translation>
+        <translation>카트리지에 저장 데이터를 쓰지 못했습니다.</translation>
     </message>
 </context>
 <context>
@@ -1578,12 +2097,12 @@ You can try cleaning then re-inserting the cartridge into the device.
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="47"/>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="108"/>
         <source>STOP</source>
-        <translation>STOP</translation>
+        <translation>중지</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="377"/>
         <source>The file you have selected is %0, while the memory on the device is reported as %1. Would you like to proceed?</source>
-        <translation>선택한 파일은 %0이지만, 장치의 메모리는 %1로 보고됩니다. 계속하시겠습니까?</translation>
+        <translation>선택한 파일의 크기는 %0이고 기기에서 보고한 용량은 %1입니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="140"/>
@@ -1603,12 +2122,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>여러 인스턴스가 감지되었습니다!</translation>
+        <translation>앱이 이미 실행 중입니다!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>이 컴퓨터에서 실행 중인 소프트웨어의 다른 인스턴스가 있는 것 같습니다. 이 인스턴스를 닫습니다.</translation>
+        <translation>이 컴퓨터에서 이미 앱이 실행 중입니다. 이 창은 자동으로 닫힙니다.</translation>
     </message>
 </context>
 <context>
@@ -1624,22 +2143,22 @@ You can try cleaning then re-inserting the cartridge into the device.
         <location filename="../src/platform/desktop/Navbar.cpp" line="246"/>
         <location filename="../src/platform/desktop/Navbar.cpp" line="248"/>
         <source>Preparing cartridge...</source>
-        <translation>카트리지 준비 중...</translation>
+        <translation>카트리지 준비 중…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="244"/>
         <source>Preparing...</source>
-        <translation>준비 중...</translation>
+        <translation>준비 중…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="250"/>
         <source>Preparing cartridge... (this may take a moment)</source>
-        <translation>카트리지 준비 중... (잠시 기다려주세요)</translation>
+        <translation>카트리지 준비 중… (잠시 기다려주세요)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="252"/>
         <source>Finishing up...</source>
-        <translation>마무리 중...</translation>
+        <translation>마무리 중…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="275"/>
@@ -1649,22 +2168,22 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="234"/>
         <source>Loading game...</source>
-        <translation>게임 로드 중...</translation>
+        <translation>게임 불러오는 중…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="236"/>
         <source>Writing game...</source>
-        <translation>게임 기록 중...</translation>
+        <translation>게임 기록 중…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="238"/>
         <source>Loading save...</source>
-        <translation>저장 데이터 로드 중...</translation>
+        <translation>저장 데이터 로드 중…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="240"/>
         <source>Writing save...</source>
-        <translation>저장 중...</translation>
+        <translation>저장 데이터 쓰는 중…</translation>
     </message>
     <message>
         <source>Erasing data...</source>
@@ -1774,28 +2293,49 @@ You can try cleaning then re-inserting the cartridge into the device.
         <source>%1d ago</source>
         <translation>%1일 전</translation>
     </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>%n분 전</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>%n시간 전</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>%n일 전</numerusform>
+        </translation>
+    </message>
 </context>
 <context>
     <name>NavbarSubmenu</name>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>백업 게임</translation>
+        <translation>게임 백업</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
         <source>Upload Homebrew</source>
-        <translation>Homebrew 업로드</translation>
+        <translation>홈브루 쓰기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="468"/>
         <source>Backup Save</source>
-        <translation>백업 저장</translation>
+        <translation>저장 데이터 백업</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="469"/>
         <source>Upload Save</source>
-        <translation>업로드 저장</translation>
+        <translation>저장 데이터 복원</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="470"/>
@@ -1831,23 +2371,23 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="198"/>
         <source>This will permanently delete all the pictures on your Game Boy Camera. Are you sure?</source>
-        <translation>이렇게 하면 게임보이 카메라에 있는 모든 사진이 영구적으로 삭제됩니다. 정말 괜찮으세요?</translation>
+        <translation>Game Boy Camera의 사진을 모두 삭제합니다. 이 작업은 취소할 수 없습니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="327"/>
         <source>Found %1 photos on your Game Boy Camera.</source>
-        <translation>게임보이 카메라에서 %1개의 사진을 발견했습니다.</translation>
+        <translation>Game Boy Camera에 사진이 %1장 있습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="330"/>
         <source>Found 1 photo on your Game Boy Camera.</source>
-        <translation>게임보이 카메라에서 1개의 사진을 발견했습니다.</translation>
+        <translation>Game Boy Camera에 사진이 1장 있습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="334"/>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="363"/>
         <source>Found no photos on your Game Boy Camera.</source>
-        <translation>게임보이 카메라에서 사진을 발견하지 못했습니다.</translation>
+        <translation>Game Boy Camera에 사진이 없습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="360"/>
@@ -1869,9 +2409,9 @@ You can try cleaning then re-inserting the cartridge into the device.
         <source>Transfer your pics from your Game Boy Camera to your PC in just two clicks. The images are stored as PNGs of 128x112 pixels. You can scale this using the scaling function.
 
 If you&apos;d like to easily remove all the pictures from your camera, without having to manually delete them one by one in the camera software, you can use the delete button below.</source>
-        <translation>단 두 번의 클릭으로 게임보이 카메라에서 PC로 사진을 전송할 수 있습니다. 이미지는 128x112픽셀의 PNG로 저장됩니다. 스케일링 기능을 사용하여 크기를 조정할 수 있습니다.
+        <translation>두 번만 클릭하면 Game Boy Camera의 사진을 PC로 옮길 수 있습니다. 사진은 128×112픽셀 크기의 PNG 파일로 저장되며, 배율을 조절해 확대할 수도 있습니다.
 
-카메라 소프트웨어에서 하나씩 수동으로 삭제할 필요 없이 카메라에서 모든 사진을 쉽게 제거하려면 아래의 삭제 버튼을 사용하면 됩니다.</translation>
+아래의 삭제 버튼을 누르면 카메라 메뉴에서 사진을 한 장씩 지울 필요 없이 모든 사진을 한 번에 삭제할 수 있습니다.</translation>
     </message>
     <message>
         <source>SAVE ALL</source>
@@ -1880,6 +2420,96 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <source>DELETE ALL</source>
         <translation type="vanished">모두 삭제</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="66"/>
+        <source>Couldn’t export photo</source>
+        <translation>사진을 내보낼 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="66"/>
+        <source>Couldn’t create a temporary PNG file.</source>
+        <translation>임시 PNG 파일을 만들 수 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="126"/>
+        <source>EXPORT ALL</source>
+        <translation>모두 내보내기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="126"/>
+        <source>EXPORT</source>
+        <translation>내보내기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="132"/>
+        <source>Loading photos…</source>
+        <translation>사진 불러오는 중…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="136"/>
+        <source>Deleting photos…</source>
+        <translation>사진 삭제 중…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="139"/>
+        <source>Couldn’t load photos</source>
+        <translation>사진을 불러올 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="142"/>
+        <source>Couldn’t verify deletion</source>
+        <translation>삭제 여부를 확인할 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="146"/>
+        <source>%1 selected</source>
+        <translation>%1장 선택됨</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="148"/>
+        <source>1 photo</source>
+        <translation>사진 1장</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="148"/>
+        <source>%1 photos</source>
+        <translation>사진 %1장</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="151"/>
+        <source>No photos on this camera</source>
+        <translation>이 카메라에 사진이 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="163"/>
+        <source>Choose a folder for exported photos</source>
+        <translation>사진을 내보낼 폴더 선택</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="167"/>
+        <source>Export</source>
+        <translation>내보내기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="176"/>
+        <source>Couldn’t export photos</source>
+        <translation>사진을 내보낼 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="177"/>
+        <source>Check the destination folder and try again. Existing files won’t be overwritten.</source>
+        <translation>대상 폴더를 확인한 후 다시 시도하세요. 기존 파일은 덮어쓰지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="185"/>
+        <source>Delete all photos…</source>
+        <translation>모든 사진 삭제…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="187"/>
+        <source>Retry loading photos</source>
+        <translation>사진 다시 불러오기</translation>
     </message>
 </context>
 <context>
@@ -1913,17 +2543,17 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="136"/>
         <source>Once you save in-game, or the game modifies the save internally, your Operator device will automatically write the save to the cartridge. This feature is still in development.</source>
-        <translation>게임 내에서 저장하거나 게임에서 내부적으로 저장을 수정하면 운영자 기기가 자동으로 카트리지에 저장 내용을 기록합니다. 이 기능은 아직 개발 중입니다.</translation>
+        <translation>게임에서 직접 저장하거나 게임이 저장 데이터를 변경하면 Operator가 자동으로 카트리지에 기록합니다. 이 기능은 아직 개발 중입니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="103"/>
         <source>FPS Counter</source>
-        <translation>FPS 카운터</translation>
+        <translation>FPS 표시</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="140"/>
         <source>Displays the current frames per second (FPS) of the game being played.</source>
-        <translation>플레이 중인 게임의 현재 초당 프레임 수(FPS)를 표시합니다.</translation>
+        <translation>게임의 초당 프레임 수를 표시합니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="102"/>
@@ -1933,7 +2563,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="101"/>
         <source>Replay App Tour</source>
-        <translation>앱 투어 다시 보기</translation>
+        <translation>앱 둘러보기 다시 보기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="104"/>
@@ -1943,12 +2573,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="105"/>
         <source>Pixel Perfect Mode</source>
-        <translation>픽셀 퍼펙트 모드</translation>
+        <translation>정수 배율 조정</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="106"/>
         <source>RTC data in save file</source>
-        <translation>저장 파일에 RTC 데이터</translation>
+        <translation>저장 파일에 시계 데이터 포함</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="114"/>
@@ -1992,7 +2622,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="133"/>
         <source>When enabled, the app tour will be shown the next time you start the application. After the tour completes, this setting will be automatically disabled.</source>
-        <translation>활성화하면 다음에 애플리케이션을 시작할 때 앱 투어가 표시됩니다. 투어가 완료되면 이 설정은 자동으로 비활성화됩니다.</translation>
+        <translation>다음에 앱을 열면 앱 둘러보기가 다시 시작됩니다. 둘러보기가 끝나면 이 설정은 자동으로 꺼집니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="142"/>
@@ -2002,12 +2632,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="146"/>
         <source>When enabled, games are displayed with integer scaling to ensure pixels are displayed at exact multiples of their original size. This eliminates graphical artifacts and preserves the authentic look of retro games at the expense of some screen space.</source>
-        <translation>활성화하면 게임이 정수 배율로 표시되어 픽셀이 원래 크기의 정확한 배수로 표시됩니다. 이는 그래픽 아티팩트를 제거하고 일부 화면 공간을 희생하는 대신 레트로 게임의 본래 모습을 보존합니다.</translation>
+        <translation>화면을 정수 배율로만 확대합니다. 화면 가장자리에 여백이 생길 수 있지만 모든 픽셀의 크기가 같아 화면이 선명하게 보입니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="151"/>
         <source>When enabled and supported by the game, Playback adds real-time clock (RTC) data to the save file. This ensures accurate preservation of time-based events. Note that this will increase the file size and might make it incompatible with other software.</source>
-        <translation>게임에서 지원되고 활성화된 경우, Playback이 실시간 시계 (RTC) 데이터를 저장 파일에 추가합니다. 이는 시간 기반 이벤트의 정확한 보존을 보장합니다. 이 기능은 파일 크기를 증가시키며, 다른 소프트웨어와 호환되지 않을 수 있습니다.</translation>
+        <translation>지원하는 게임에서는 Playback이 저장 파일에 실시간 시계(RTC) 데이터를 포함해 시간에 따라 발생하는 이벤트를 유지합니다. 파일 크기가 커지고 다른 프로그램에서 열지 못할 수 있습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="167"/>
@@ -2037,7 +2667,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="183"/>
         <source>Controls how the emulation control bar behaves during gameplay. &quot;Always On&quot; keeps it visible at all times, &quot;Auto-Hide&quot; lets it fade out after a few seconds of inactivity, and &quot;Always Off&quot; keeps it hidden regardless of activity.</source>
-        <translation>게임플레이 중 에뮬레이션 컨트롤 바의 동작을 제어합니다. &quot;항상 표시&quot;는 항상 표시된 상태로 유지하고, &quot;자동 숨김&quot;은 몇 초간 활동이 없으면 사라지게 하며, &quot;항상 숨김&quot;은 활동에 관계없이 숨겨진 상태로 유지합니다.</translation>
+        <translation>게임플레이 중 에뮬레이션 컨트롤 바의 동작을 제어합니다. ‘항상 표시’는 항상 표시된 상태로 유지하고, ‘자동 숨김’은 몇 초간 활동이 없으면 사라지게 하며, ‘항상 숨김’은 활동에 관계없이 숨겨진 상태로 유지합니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="187"/>
@@ -2061,67 +2691,67 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="108"/>
         <source>Verify Save After Writing Process</source>
-        <translation>쓰기 프로세스 후 저장 확인</translation>
+        <translation>기록 후 저장 데이터 검증</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="100"/>
         <source>Preferred Language</source>
-        <translation>선호하는 언어</translation>
+        <translation>언어</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="119"/>
         <source>Emulator Controls Visibility</source>
-        <translation>에뮬레이터 컨트롤 표시</translation>
+        <translation>조작 바</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="120"/>
         <source>Hide Navigation Bar in Emulation</source>
-        <translation>에뮬레이션 중 네비게이션 바 숨기기</translation>
+        <translation>게임 중 탐색 바 숨기기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="155"/>
         <source>Activating this setting prompts Playback to check that the save file remains uncorrupted after being written to the cartridge. It ensures your game progress has been safely stored.</source>
-        <translation>이 설정을 활성화하면 카트리지에 기록된 후에도 저장 파일이 손상되지 않았는지 확인하는 Playback 메시지가 표시됩니다. 게임 진행 상황을 안전하게 저장할 수 있습니다.</translation>
+        <translation>카트리지에 기록한 뒤 Playback이 저장 데이터가 손상되지 않았는지 확인합니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="109"/>
         <source>Verify Save is Read Properly</source>
-        <translation>저장이 제대로 읽혔는지 확인</translation>
+        <translation>읽을 때 저장 데이터 검증</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="158"/>
         <source>When this setting is enabled, Playback reads the save file from the cartridge multiple times and reviews any discrepancies to prevent data corruption.</source>
-        <translation>이 설정을 활성화하면 Playback 카트리지에서 저장 파일을 여러 번 읽고 불일치하는 부분이 있는지 검토하여 데이터 손상을 방지합니다.</translation>
+        <translation>Playback이 카트리지에서 저장 데이터를 여러 번 읽고 결과를 비교해 읽기 오류를 확인합니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="111"/>
         <source>Verify Homebrew File Integrity</source>
-        <translation>Homebrew 파일 무결성 확인</translation>
+        <translation>홈브루 전송 검증</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="161"/>
         <source>This setting enables Playback to confirm the integrity of a homebrew game after transferring it to the cartridge, making sure there are no issues affecting your work.</source>
-        <translation>이 설정을 사용하면 Homebrew 게임을 카트리지로 전송한 후 Playback이 무결성을 확인하여 작업에 영향을 주는 문제가 없는지 확인할 수 있습니다.</translation>
+        <translation>Playback이 홈브루 게임을 카트리지로 오류 없이 전송했는지 확인합니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="113"/>
         <source>Enable verbose debug logs (requires restart)</source>
-        <translation>상세한 디버그 로그를 활성화합니다 (재시작 필요)</translation>
+        <translation>상세 로그(다시 시작해야 적용)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="164"/>
         <source>When enabled, the Playback software will output more detailed logs to help diagnose issues. This setting is useful for troubleshooting and should be disabled when not needed.</source>
-        <translation>이 설정을 활성화하면, Playback 소프트웨어가 문제 진단을 돕기 위해 더 상세한 로그를 출력합니다. 이 설정은 문제 해결에 유용하며, 필요하지 않을 때는 비활성화하는 것이 좋습니다.</translation>
+        <translation>문제의 원인을 찾을 수 있도록 Playback이 더 자세한 로그를 기록합니다. 확인이 끝나면 이 옵션을 끄세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="87"/>
         <source>General</source>
-        <translation>일반 설정</translation>
+        <translation>일반</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="93"/>
         <source>Customize general settings to offer a personalized experience.</source>
-        <translation>일반 설정을 사용자 맞춤형 경험으로 조정하세요.</translation>
+        <translation>앱을 원하는 대로 설정하세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="88"/>
@@ -2131,12 +2761,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="95"/>
         <source>Configure how transfers are handled in the Data section of Playback.</source>
-        <translation>Playback의 데이터 섹션에서 전송이 처리되는 방식을 구성합니다.</translation>
+        <translation>Playback의 데이터 메뉴에서 전송 방식을 설정하세요.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
         <source>Allows you to change the language in which the Playback software is presented.</source>
-        <translation>Playback 소프트웨어의 표시 언어를 변경할 수 있습니다.</translation>
+        <translation>Playback에 표시할 언어입니다.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="104"/>
@@ -2156,7 +2786,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="39"/>
         <source>Confirm Before Exiting Emulation</source>
-        <translation>에뮬레이션 종료 전 확인</translation>
+        <translation>게임 종료 전 확인</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="101"/>
@@ -2171,22 +2801,198 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="113"/>
         <source>Open Log Directory</source>
-        <translation>로그 디렉터리 열기</translation>
+        <translation>로그 폴더 열기</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="41"/>
         <source>Start Emulator in Fullscreen</source>
-        <translation>에뮬레이터를 전체 화면으로 시작</translation>
+        <translation>전체 화면으로 게임 시작</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="88"/>
         <source>When enabled, leaving a game asks for confirmation first. A game with unsaved changes always asks, regardless of this setting.</source>
-        <translation>활성화하면 게임을 종료하기 전에 확인합니다. 저장하지 않은 변경 사항이 있는 게임은 이 설정에 관계없이 항상 확인합니다.</translation>
+        <translation>게임을 종료하기 전에 확인합니다. 저장하지 않은 변경 사항이 있으면 항상 확인합니다.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="91"/>
         <source>When enabled, starting a game puts the window into fullscreen automatically. Exiting emulation restores the previous window size.</source>
-        <translation>활성화하면 게임을 시작할 때 창이 자동으로 전체 화면으로 전환됩니다. 에뮬레이션을 종료하면 이전 창 크기로 돌아갑니다.</translation>
+        <translation>게임을 시작할 때 전체 화면으로 전환하고 종료하면 원래 창으로 돌아갑니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="6"/>
+        <source>Interface</source>
+        <translation>인터페이스</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="7"/>
+        <source>Playing</source>
+        <translation>게임 플레이</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="8"/>
+        <source>Saves and cartridge</source>
+        <translation>저장 데이터 및 카트리지</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="9"/>
+        <source>Help and troubleshooting</source>
+        <translation>도움말 및 문제 해결</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="15"/>
+        <source>Language, and which bars stay on screen during a game.</source>
+        <translation>언어와 게임 중에 화면에 표시할 바를 설정합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="16"/>
+        <source>How a game starts, ends and is shown.</source>
+        <translation>게임 시작, 종료 및 표시 방식을 설정합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="18"/>
+        <source>See the introduction again, or gather details for a bug report.</source>
+        <translation>앱 소개를 다시 보거나 오류 신고에 필요한 정보를 수집합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="20"/>
+        <source>How Playback reads from and writes to your cartridge.</source>
+        <translation>Playback이 카트리지에서 데이터를 읽고 쓰는 방식을 설정합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="25"/>
+        <source>Language</source>
+        <translation>언어</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="26"/>
+        <source>Replay app tour</source>
+        <translation>앱 둘러보기 다시 보기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="28"/>
+        <source>FPS counter</source>
+        <translation>FPS 표시</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="29"/>
+        <source>Integer scaling</source>
+        <translation>정수 배율 조정</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="30"/>
+        <source>Clock data in save files</source>
+        <translation>저장 파일에 시계 데이터 포함</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="31"/>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="32"/>
+        <source>Verify saves</source>
+        <translation>저장 데이터 검증</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="34"/>
+        <source>Verify homebrew uploads</source>
+        <translation>홈브루 전송 검증</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="35"/>
+        <source>Detailed logs</source>
+        <translation>상세 로그</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="36"/>
+        <source>Control bar</source>
+        <translation>조작 바</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="38"/>
+        <source>Hide navigation bar while playing</source>
+        <translation>게임 중 탐색 바 숨기기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="40"/>
+        <source>Confirm before exiting a game</source>
+        <translation>게임 종료 전 확인</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="42"/>
+        <source>Start games in fullscreen</source>
+        <translation>전체 화면으로 게임 시작</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="47"/>
+        <source>The language Playback is shown in.</source>
+        <translation>Playback에 표시할 언어입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
+        <source>Shows the app tour the next time Playback starts, then turns itself off.</source>
+        <translation>다음에 Playback을 시작할 때 앱 둘러보기를 표시하고 자동으로 꺼집니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="51"/>
+        <source>Writes your save to the cartridge whenever the game saves, so the cartridge is always up to date.</source>
+        <translation>게임에서 저장할 때마다 카트리지에도 저장해 항상 최신 상태를 유지합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="53"/>
+        <source>Shows how many frames per second the game is running at.</source>
+        <translation>게임의 초당 프레임 수를 표시합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="55"/>
+        <source>Scales the picture by whole numbers only, so every pixel is the same size. Sharper, at the cost of some screen space.</source>
+        <translation>모든 픽셀의 크기가 같도록 정수 배율로만 화면을 확대합니다. 이미지가 더 선명해지지만 화면에 여백이 생깁니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="58"/>
+        <source>Adds the cartridge&apos;s real-time clock (RTC) to save files, so time-based events carry over. The file is larger and other software may not open it.</source>
+        <translation>카트리지의 실시간 시계(RTC) 데이터를 저장 파일에 추가해 시간에 따른 이벤트가 이어지도록 합니다. 파일이 커지며 다른 프로그램에서 열지 못할 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="62"/>
+        <source>Reads a save more than once and checks it again after writing, so a bad cartridge connection cannot corrupt it. Transfers take a little longer.</source>
+        <translation>저장 데이터를 여러 번 읽고 기록한 뒤 다시 검사해 카트리지 접촉 불량으로 인한 손상을 방지합니다. 전송 시간이 조금 더 걸립니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="65"/>
+        <source>Checks a homebrew game after writing it to the cartridge.</source>
+        <translation>홈브루 게임을 카트리지에 기록한 뒤 검사합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="67"/>
+        <source>Records more detail to help diagnose a problem. Restart Playback to apply, and turn it off when you are done.</source>
+        <translation>문제 진단에 도움이 되는 정보를 더 자세히 기록합니다. Playback을 다시 시작해 적용하고 작업을 마치면 끄세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="70"/>
+        <source>The bar of game controls: always shown, hidden after a few seconds without input, or never shown. The mouse pointer hides with it.</source>
+        <translation>게임 조작 바를 항상 표시하거나 몇 초간 입력이 없으면 숨기거나 항상 숨길 수 있습니다. 마우스 포인터도 함께 숨겨집니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="73"/>
+        <source>Keeps the top navigation bar out of the way while a game is running.</source>
+        <translation>게임이 실행되는 동안 위쪽 탐색 바를 숨깁니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="75"/>
+        <source>Asks before leaving a game. A game with unsaved changes always asks.</source>
+        <translation>게임을 종료하기 전에 확인합니다. 저장하지 않은 변경 사항이 있으면 항상 확인합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="77"/>
+        <source>Goes fullscreen when a game starts and restores the window when you leave it.</source>
+        <translation>게임을 시작할 때 전체 화면으로 전환하고 종료하면 원래 창으로 돌아갑니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="95"/>
+        <source>Mixed</source>
+        <translation>혼합</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="99"/>
+        <source>Open log folder</source>
+        <translation>로그 폴더 열기</translation>
     </message>
 </context>
 <context>
@@ -2194,7 +3000,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="252"/>
         <source>Open Log Directory</source>
-        <translation>로그 디렉터리 열기</translation>
+        <translation>로그 폴더 열기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="258"/>
@@ -2235,37 +3041,37 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="6"/>
         <source>Static</source>
-        <translation>정적</translation>
+        <translation>계속 켜기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="7"/>
         <source>Dark</source>
-        <translation>어둡게</translation>
+        <translation>꺼짐</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="8"/>
         <source>Pulse</source>
-        <translation>펄스</translation>
+        <translation>숨쉬기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="9"/>
         <source>Strobe</source>
-        <translation>스트로브</translation>
+        <translation>깜박임</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="26"/>
         <source>Follow this</source>
-        <translation>다음을 따르세요</translation>
+        <translation>카트리지 접점을 청소하려면</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>tutorial</source>
-        <translation>튜토리얼</translation>
+        <translation>안내서</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>for cleaning your cartridge pins.</source>
-        <translation>카트리지 핀을 청소할 수 있습니다.</translation>
+        <translation>내용을 따라 주세요.</translation>
     </message>
     <message>
         <source>Enabled</source>
@@ -2314,7 +3120,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="123"/>
         <source>Different core</source>
-        <translation>다른 코어</translation>
+        <translation>다른 Core</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="122"/>
@@ -2389,7 +3195,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="94"/>
         <source>You&apos;re using a different emulator core than the host. Open Settings &gt; Core and make sure you both selected the same core and have the same core version.</source>
-        <translation>호스트와 다른 에뮬레이터 코어를 사용 중입니다. 설정 &gt; 코어를 열고 양쪽 모두 동일한 코어와 동일한 코어 버전을 선택했는지 확인하세요.</translation>
+        <translation>호스트와 다른 Core를 사용하고 있습니다. 설정 &gt; Core 선택에서 호스트와 같은 Core와 버전을 선택했는지 확인하세요.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="91"/>
@@ -2399,12 +3205,42 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="110"/>
         <source>Your cartridge and your peer&apos;s cartridge appear to be different versions of the same game (different revision, region, or translation patch), so they set up the link cable differently. Try using cartridges from matching game revisions.</source>
-        <translation>자신과 상대방의 카트리지가 같은 게임의 서로 다른 버전(리비전, 지역 또는 번역 패치 차이)으로 보여 통신 케이블 설정이 달라집니다. 게임 리비전이 일치하는 카트리지를 사용해 보세요.</translation>
+        <translation>두 카트리지가 같은 게임의 다른 버전인 것 같습니다. 리비전, 지역 또는 번역 패치가 다르면 Link Cable 설정이 달라질 수 있습니다. 같은 리비전의 카트리지로 시도해 보세요.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
         <source>Your peer is running a different netplay version. Please update Playback on both sides.</source>
         <translation>상대방이 다른 넷플레이 버전을 사용 중입니다. 양쪽 모두 Playback을 업데이트하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="102"/>
+        <source>The emulator couldn&apos;t load your peer&apos;s game state. Check that the core options and state format are compatible on both devices.</source>
+        <translation>에뮬레이터에서 상대방의 게임 상태를 불러오지 못했습니다. 두 기기의 Core 옵션과 상태 형식이 호환되는지 확인하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="105"/>
+        <source>Match the host&apos;s core settings and reopen the game before joining.</source>
+        <translation>Core 설정을 호스트와 같게 맞추고 게임을 다시 연 뒤 참가하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="107"/>
+        <source>The shared core options exceed the 8 KiB netplay limit. The room could not start.</source>
+        <translation>공유한 Core 옵션이 넷플레이 제한인 8 KiB를 초과해 방을 시작하지 못했습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="130"/>
+        <source>Core option or state mismatch</source>
+        <translation>Core 옵션 또는 상태 불일치</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="131"/>
+        <source>Core options too large</source>
+        <translation>Core 옵션 크기 초과</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="132"/>
+        <source>Different startup options</source>
+        <translation>시작 옵션 불일치</translation>
     </message>
 </context>
 <context>
@@ -2412,7 +3248,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>곧 종료하려고 합니다.</translation>
+        <translation>게임을 종료합니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
@@ -2477,7 +3313,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="150"/>
         <source>You have earned %1 of %2 achievements and %3 of %4 points.</source>
-        <translation>%2개 업적 중 %1개를 달성하여 %4포인트 중 %3포인트를 획득했습니다.</translation>
+        <translation>업적 %2개 중 %1개를 달성하고 총 %4포인트 중 %3포인트를 획득했습니다.</translation>
     </message>
 </context>
 <context>
@@ -2485,7 +3321,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/core/RAController.cpp" line="326"/>
         <source>You have earned %1 of %2 achievements and %3 of %4 points.</source>
-        <translation>%2개 업적 중 %1개를 달성하여 %4포인트 중 %3포인트를 획득했습니다.</translation>
+        <translation>업적 %2개 중 %1개를 달성하고 총 %4포인트 중 %3포인트를 획득했습니다.</translation>
     </message>
     <message>
         <source>
@@ -2675,9 +3511,9 @@ Backups of the original save on the cartridge is made to the vault, however proc
 
 Would you like to proceed?
 </source>
-        <translation>에뮬레이터 코어가 보고하는 세이브 크기가 카트리지에서 감지된 값과 다릅니다.
+        <translation>Core가 보고한 저장 데이터 크기가 카트리지에서 확인한 크기와 다릅니다.
 
-카트리지의 원본 세이브는 Vault에 백업되지만, 계속 진행하면 사용할 수 없는 세이브가 생성될 수 있습니다.
+카트리지의 원본 저장 데이터는 Vault에 백업됩니다. 계속 진행하면 새로 저장한 데이터를 사용하지 못할 수 있습니다.
 
 계속 진행할까요?
 </translation>
@@ -2689,11 +3525,11 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">에뮬레이터 코어가 현재 카트리지에서 감지한 것과 다른 저장 크기를 보고하고 있습니다.
+        <translation type="vanished">Core가 보고한 저장 데이터 크기가 카트리지에서 확인한 크기와 다릅니다.
 
-이 문제에 대한 자세한 내용은 여기에서 확인할 수 있습니다. 카트리지에 저장된 원본 세이브는 볼트에 백업되지만, 계속 진행하면 사용할 수 없는 세이브가 생성될 수 있습니다.
+이 문제에 대한 자세한 내용은 여기에서 확인할 수 있습니다. 카트리지의 원본 저장 데이터는 Vault에 백업됩니다. 계속 진행하면 새로 저장한 데이터를 사용하지 못할 수 있습니다.
 
-계속 진행하시겠습니까?
+계속 진행할까요?
 </translation>
     </message>
 </context>
@@ -2773,12 +3609,12 @@ Would you like to proceed?
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="289"/>
         <source>Core does not support savestates</source>
-        <translation>코어가 상태 저장을 지원하지 않습니다</translation>
+        <translation>Core가 상태 저장을 지원하지 않습니다</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="304"/>
         <source>Core rejected the savestate (it may be from a different core version)</source>
-        <translation>코어가 저장 상태를 거부했습니다(다른 버전의 코어로 생성되었을 수 있습니다)</translation>
+        <translation>Core가 저장 상태를 거부했습니다(다른 버전의 Core로 생성되었을 수 있습니다)</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="273"/>
@@ -2793,7 +3629,7 @@ Would you like to proceed?
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="303"/>
         <source>Savestate was created by a different core version and can&apos;t be loaded</source>
-        <translation>다른 버전의 코어로 생성된 저장 상태이므로 불러올 수 없습니다</translation>
+        <translation>다른 버전의 Core로 생성된 저장 상태이므로 불러올 수 없습니다</translation>
     </message>
 </context>
 <context>
@@ -2839,14 +3675,14 @@ Would you like to proceed?
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="69"/>
         <source>Searching...</source>
-        <translation>검색 중...</translation>
+        <translation>검색 중…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="70"/>
         <source>Looking for your Operator device.
 Please make sure it&apos;s connected.</source>
-        <translation>운영자 디바이스를 찾고 있습니다.
-장치가 연결되어 있는지 확인하세요.</translation>
+        <translation>Operator 기기를 찾는 중입니다.
+기기가 연결되어 있는지 확인하세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="72"/>
@@ -2871,12 +3707,12 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="389"/>
         <source>Core Load Failed</source>
-        <translation>코어 로드 실패</translation>
+        <translation>Core 로드 실패</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="389"/>
         <source>Failed to load core. Please load a valid core.</source>
-        <translation>코어를 로드하지 못했습니다. 유효한 코어를 로드해 주세요.</translation>
+        <translation>Core를 로드하지 못했습니다. 유효한 Core를 로드해 주세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="420"/>
@@ -2891,7 +3727,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="422"/>
         <source>Core Selector</source>
-        <translation>코어 선택기</translation>
+        <translation>Core 선택</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="423"/>
@@ -2901,12 +3737,12 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="424"/>
         <source>Device</source>
-        <translation>디바이스</translation>
+        <translation>기기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="425"/>
         <source>Controls</source>
-        <translation>컨트롤</translation>
+        <translation>조작</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="426"/>
@@ -2938,6 +3774,31 @@ Please make sure it&apos;s connected.</source>
         <source>Playback Settings</source>
         <translation type="vanished">Playback 설정</translation>
     </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="38"/>
+        <source>Restore defaults</source>
+        <translation>기본값 복원</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="42"/>
+        <source>Rebind keys</source>
+        <translation>키 재지정</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="46"/>
+        <source>Search</source>
+        <translation>검색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="50"/>
+        <source>No results</source>
+        <translation>검색 결과 없음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/SettingsWindow.cpp" line="533"/>
+        <source>Cheats are suspended during netplay.</source>
+        <translation>넷플레이 중에는 치트가 일시 중지됩니다.</translation>
+    </message>
 </context>
 <context>
     <name>SettingsWindowButtonGroup</name>
@@ -2954,7 +3815,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="133"/>
         <source>Rebind keys</source>
-        <translation>키 재바인딩</translation>
+        <translation>키 재지정</translation>
     </message>
 </context>
 <context>
@@ -2994,7 +3855,23 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="61"/>
         <source>Access the Vault for this game. The vault contains auto-saves created while playing the game.</source>
-        <translation>이 게임의 보관함에 액세스합니다. 보관소에는 게임을 플레이하는 동안 생성된 자동 저장이 저장되어 있습니다.</translation>
+        <translation>이 게임의 Vault를 엽니다. 게임 중에 자동 저장된 데이터를 확인할 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="23"/>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="62"/>
+        <source>Multiplayer — host or join a game</source>
+        <translation>멀티플레이 · 게임을 주최하거나 참가하기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="58"/>
+        <source>Link Cable — trade over the internet</source>
+        <translation>Link Cable · 인터넷으로 교환하기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="60"/>
+        <source>Wireless Adapter — connect over the internet</source>
+        <translation>Wireless Adapter · 인터넷으로 연결하기</translation>
     </message>
 </context>
 <context>
@@ -3025,7 +3902,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>곧 종료합니다.</translation>
+        <translation>게임을 종료합니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
@@ -3039,31 +3916,31 @@ Please make sure it&apos;s connected.</source>
     <name>ViewRouter</name>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="137"/>
-        <source>Archive your game data securely on your computer, making a digital equivalent of your game collection. Game files are compatible with your chosen emulator.
+        <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. You can use the file with other emulators, software or hardware.
 
-Tip: Our app runs a Data Integrity Test to make sure that you are getting an accurate reproduction of the cartridge’s content.</source>
-        <translation>게임 데이터를 컴퓨터에 안전하게 보관하여 게임 컬렉션과 동일한 디지털 파일을 만들 수 있습니다. 게임 파일은 선택한 에뮬레이터와 호환됩니다.
+Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
+        <translation>소유한 카트리지의 보관용 사본을 만들어 컴퓨터에 보관하세요. 카트리지가 고장 나도 게임을 보존할 수 있습니다. 이 파일은 소프트웨어든 하드웨어든 다른 에뮬레이터에서도 사용할 수 있습니다.
 
-팁: 저희 앱은 데이터 무결성 테스트를 실행하여 카트리지 콘텐츠가 정확하게 재생되는지 확인합니다.</translation>
+팁: Playback은 데이터 무결성 검사를 실행해 사본이 카트리지의 내용과 일치하는지 확인합니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>백업 게임</translation>
+        <translation>게임 백업</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
-        <source>Overwrite the game data on your cartridge with a different file. Make sure the game file you’re writing is valid by testing it in an external emulator first.
+        <source>Write your homebrew game to a rewritable cartridge and play it on original hardware. This replaces the data already on the cartridge.
 
-Tip: Transfer your homebrew game to a cartridge and play it on original hardware.</source>
-        <translation>카트리지에 있는 게임 데이터를 다른 파일로 덮어씁니다. 먼저 외부 에뮬레이터에서 테스트하여 작성 중인 게임 파일이 유효한지 확인합니다.
+Tip: Test the file in an emulator first to make sure it works.</source>
+        <translation>내 홈브루 게임을 다시 쓸 수 있는 카트리지에 기록해 실제 게임기에서 플레이하세요. 카트리지에 있던 데이터는 교체됩니다.
 
-팁: 직접 만든 게임을 카트리지로 전송하여 원래 하드웨어에서 플레이하세요.</translation>
+팁: 먼저 에뮬레이터에서 파일이 제대로 실행되는지 확인하세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
         <source>Upload Homebrew</source>
-        <translation>Homebrew 업로드</translation>
+        <translation>홈브루 쓰기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="151"/>
@@ -3077,7 +3954,7 @@ Tip: Transfer your save to the computer, replace the battery and transfer it bac
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="156"/>
         <source>Backup Save</source>
-        <translation>백업 저장</translation>
+        <translation>저장 데이터 백업</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="160"/>
@@ -3091,7 +3968,7 @@ Tip: Use external programs to trigger in-game events or customize gameplay.</sou
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="163"/>
         <source>Upload Save</source>
-        <translation>업로드 저장</translation>
+        <translation>저장 데이터 복원</translation>
     </message>
 </context>
 <context>
@@ -3146,12 +4023,12 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="261"/>
         <source>Device Update Available</source>
-        <translation>디바이스 업데이트 가능</translation>
+        <translation>기기 업데이트 가능</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="262"/>
         <source>A firmware update is available for your Operator device.</source>
-        <translation>Operator 디바이스의 펌웨어 업데이트를 사용할 수 있습니다.</translation>
+        <translation>Operator 기기의 새 펌웨어가 있습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="263"/>
@@ -3216,17 +4093,17 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="698"/>
         <source>Select between multiple Operator devices connected to the same computer.</source>
-        <translation>동일한 컴퓨터에 연결된 여러 Operator 장치 중에서 선택합니다.</translation>
+        <translation>같은 컴퓨터에 연결된 여러 Operator 기기 중에서 사용할 기기를 선택하세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="705"/>
         <source>Counterfeit Detection</source>
-        <translation>복제품 감지</translation>
+        <translation>위조품 감지</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="706"/>
         <source>Your cartridge has been analysed for some of the most common counterfeit markers.</source>
-        <translation>카트리지가 가장 일반적인 복제품 표시에 대해 분석되었습니다.</translation>
+        <translation>카트리지에 위조품에서 흔히 나타나는 특징이 있는지 확인했습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="713"/>
@@ -3235,13 +4112,13 @@ Please ensure your graphics drivers are up to date.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
-        <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>공식/홀브루 게임과 저장 데이터를 백업, 전송 및 관리합니다.</translation>
+        <source>Back up your games and saves, upload homebrew, and manage your save data.</source>
+        <translation>내 게임과 저장 데이터를 백업하고, 홈브루를 쓰고, 저장 데이터를 관리하세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
         <source>Backup Save</source>
-        <translation>백업 저장</translation>
+        <translation>저장 데이터 백업</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="722"/>
@@ -3284,7 +4161,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="116"/>
         <source>%1 doesn’t support RetroAchievements.</source>
-        <translation>%1 코어는 RetroAchievements를 지원하지 않습니다.</translation>
+        <translation>%1은(는) RetroAchievements를 지원하지 않습니다.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="16"/>
@@ -3325,7 +4202,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="106"/>
         <source>Loading...</source>
-        <translation>불러오는 중...</translation>
+        <translation>불러오는 중…</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="96"/>
@@ -3355,7 +4232,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="115"/>
         <source>Please choose a compatible emulation core</source>
-        <translation>호환되는 에뮬레이션 코어를 선택하세요</translation>
+        <translation>호환되는 에뮬레이션 Core를 선택하세요</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="76"/>
@@ -3376,6 +4253,14 @@ Please ensure your graphics drivers are up to date.</source>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="28"/>
         <source>Yesterday</source>
         <translation>어제</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n점</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -3398,12 +4283,12 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="178"/>
         <source>You gained</source>
-        <translation>획득:</translation>
+        <translation>획득</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="275"/>
         <source>You&apos;re part of %1 players who unlocked this!</source>
-        <translation>전체 플레이어 중 이 업적을 달성한 %1에 포함됩니다!</translation>
+        <translation>이 업적을 달성한 플레이어는 전체의 %1입니다. 그중 한 명이 되셨습니다!</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="194"/>
@@ -3578,6 +4463,84 @@ Please ensure your graphics drivers are up to date.</source>
     </message>
 </context>
 <context>
+    <name>ControlsSettings</name>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Keyboard</source>
+        <translation>키보드</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Mouse</source>
+        <translation>마우스</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Lightgun</source>
+        <translation>라이트건</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Up</source>
+        <translation>방향 패드 위</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Left</source>
+        <translation>방향 패드 왼쪽</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Down</source>
+        <translation>방향 패드 아래</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>Dpad-Right</source>
+        <translation>방향 패드 오른쪽</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Up</source>
+        <translation>C 버튼 위</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Left</source>
+        <translation>C 버튼 왼쪽</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Down</source>
+        <translation>C 버튼 아래</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Right</source>
+        <translation>C 버튼 오른쪽</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>Analog-Up</source>
+        <translation>스틱 위</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Left</source>
+        <translation>스틱 왼쪽</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Down</source>
+        <translation>스틱 아래</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Right</source>
+        <translation>스틱 오른쪽</translation>
+    </message>
+</context>
+<context>
     <name>ControlsSettingsRow</name>
     <message>
         <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="16"/>
@@ -3613,7 +4576,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>사용자 정의 코어의 지원 기능은 확인할 수 없습니다.</translation>
+        <translation>사용자 정의 Core가 지원하는 시스템과 기능에 대한 정보가 없습니다.</translation>
     </message>
 </context>
 <context>
@@ -3654,7 +4617,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="12"/>
         <source>Core updates</source>
-        <translation>코어 업데이트</translation>
+        <translation>Core 업데이트</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="13"/>
@@ -3672,7 +4635,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/components/settings/CustomCheatEntry.qml" line="52"/>
         <source>Add custom cheat</source>
-        <translation>사용자 정의 치트 추가</translation>
+        <translation>사용자 지정 치트 추가</translation>
     </message>
 </context>
 <context>
@@ -3706,7 +4669,7 @@ Please ensure your graphics drivers are up to date.</source>
         <source>Unable to start game.
 Please check core settings.</source>
         <translation>게임을 시작할 수 없습니다.
-코어 설정을 확인하세요.</translation>
+Core 설정을 확인하세요.</translation>
     </message>
 </context>
 <context>
@@ -3715,6 +4678,11 @@ Please check core settings.</source>
         <location filename="../src/qml/views/components/games/GameGallery.qml" line="32"/>
         <source>Screenshot %1</source>
         <translation>스크린샷 %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/games/GameGallery.qml" line="67"/>
+        <source>%1–%2 of %3</source>
+        <translation>총 %3개 중 %1–%2</translation>
     </message>
 </context>
 <context>
@@ -3756,8 +4724,8 @@ Please check core settings.</source>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
-        <source>Navigate your whole game collection.</source>
-        <translation>전체 게임 컬렉션을 둘러보세요.</translation>
+        <source>Browse all your cartridges.</source>
+        <translation>보유한 카트리지를 모두 둘러보세요.</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -3778,6 +4746,11 @@ Please check core settings.</source>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="56"/>
         <source>Insert a cartridge to begin.</source>
         <translation>카트리지를 삽입하여 시작하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="78"/>
+        <source>Back</source>
+        <translation>뒤로</translation>
     </message>
 </context>
 <context>
@@ -3882,8 +4855,8 @@ Please check core settings.</source>
     </message>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
-        <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>이 필터에 맞는 게임이 없습니다. 전체를 선택하면 컬렉션을 볼 수 있습니다.</translation>
+        <source>No games match this filter. Choose All to see all your cartridges.</source>
+        <translation>이 필터에 맞는 게임이 없습니다. ‘전체’를 선택하면 모든 카트리지를 볼 수 있습니다.</translation>
     </message>
 </context>
 <context>
@@ -3914,7 +4887,7 @@ Please check core settings.</source>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="75"/>
         <source>%1 does not support RetroAchievements. Please choose another core in Settings.</source>
-        <translation>%1 코어는 RetroAchievements를 지원하지 않습니다. 설정에서 다른 코어를 선택하세요.</translation>
+        <translation>%1 Core는 RetroAchievements를 지원하지 않습니다. 설정에서 다른 Core를 선택하세요.</translation>
     </message>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="74"/>
@@ -4150,7 +5123,7 @@ Please check core settings.</source>
     <message>
         <location filename="../src/settings/controls/PlaybackOSControllerBindings.cpp" line="101"/>
         <source>Press an input…</source>
-        <translation>입력 장치를 조작하세요…</translation>
+        <translation>버튼이나 키를 누르세요…</translation>
     </message>
 </context>
 <context>
@@ -4158,17 +5131,17 @@ Please check core settings.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="119"/>
         <source>%1 update(s) available. Could not check %2 core(s).</source>
-        <translation>업데이트 %1개가 있습니다. 코어 %2개를 확인하지 못했습니다.</translation>
+        <translation>사용 가능한 업데이트가 %1개 있습니다. Core %2개를 확인하지 못했습니다.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="27"/>
         <source>Checking installed cores…</source>
-        <translation>설치된 코어 확인 중…</translation>
+        <translation>설치된 Core 확인 중…</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="196"/>
         <source>Core updates cancelled. Completed downloads were kept.</source>
-        <translation>코어 업데이트가 취소되었습니다. 완료된 다운로드는 유지됩니다.</translation>
+        <translation>Core 업데이트가 취소되었습니다. 완료된 다운로드는 유지됩니다.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="48"/>
@@ -4178,27 +5151,27 @@ Please check core settings.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="122"/>
         <source>Installed cores are up to date.</source>
-        <translation>설치된 코어가 최신 버전입니다.</translation>
+        <translation>설치된 Core가 최신 버전입니다.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="23"/>
         <source>No downloaded cores are installed.</source>
-        <translation>다운로드하여 설치한 코어가 없습니다.</translation>
+        <translation>다운로드하여 설치한 Core가 없습니다.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="189"/>
         <source>Updated %1 core(s).</source>
-        <translation>코어 %1개를 업데이트했습니다.</translation>
+        <translation>Core %1개를 업데이트했습니다.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="190"/>
         <source>Updated %1 core(s); %2 failed. Check for updates to retry.</source>
-        <translation>코어 %1개를 업데이트했고 %2개는 실패했습니다. 업데이트를 확인하여 다시 시도하세요.</translation>
+        <translation>Core %1개를 업데이트했고 %2개는 업데이트하지 못했습니다. 다시 시도하려면 업데이트를 확인하세요.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="123"/>
         <source>Updates available for %1 core(s).</source>
-        <translation>코어 %1개의 업데이트가 있습니다.</translation>
+        <translation>Core %1개를 업데이트할 수 있습니다.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="147"/>
@@ -4241,7 +5214,7 @@ Please check core settings.</source>
         <source>Couldn&apos;t read the cartridge.
 Check the pins are clean and it&apos;s seated securely.</source>
         <translation>카트리지를 읽지 못했습니다.
-접촉 핀이 깨끗하고 카트리지가 제대로 꽂혀 있는지 확인하세요.</translation>
+접점이 깨끗하고 카트리지가 제대로 꽂혀 있는지 확인하세요.</translation>
     </message>
 </context>
 <context>
@@ -4407,7 +5380,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="286"/>
         <source>The core could not complete the state operation.</source>
-        <translation>코어가 상태 작업을 완료하지 못했습니다.</translation>
+        <translation>Core가 상태 작업을 완료하지 못했습니다.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="149"/>
@@ -4417,7 +5390,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="280"/>
         <source>This core does not support save states.</source>
-        <translation>이 코어는 상태 저장을 지원하지 않습니다.</translation>
+        <translation>이 Core는 상태 저장을 지원하지 않습니다.</translation>
     </message>
 </context>
 <context>
@@ -4594,6 +5567,11 @@ Check the pins are clean and it&apos;s seated securely.</source>
         <source>Hold for feedback</source>
         <translation>길게 눌러 피드백 보내기</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="764"/>
+        <source>Continue</source>
+        <translation>계속</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSShortcutOverlay</name>
@@ -4605,7 +5583,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="16"/>
         <source>Resetting</source>
-        <translation>재설정 중</translation>
+        <translation>게임 재시작 중</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="20"/>
@@ -5050,12 +6028,12 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsLogin.qml" line="58"/>
         <source>Signing in...</source>
-        <translation>로그인 중...</translation>
+        <translation>로그인 중…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="167"/>
         <source>Signing out...</source>
-        <translation>로그아웃 중...</translation>
+        <translation>로그아웃 중…</translation>
     </message>
 </context>
 <context>
@@ -5076,7 +6054,7 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../playback/src/core/RetroCore.cpp" line="629"/>
         <source>link cable checkpoint failed</source>
-        <translation>통신 케이블 체크포인트 실패</translation>
+        <translation>Link Cable 체크포인트에서 동기화 실패</translation>
     </message>
 </context>
 <context>
@@ -5104,12 +6082,12 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="56"/>
         <source>No emulation cores are available for this Operator.</source>
-        <translation>이 Operator에는 사용할 수 있는 에뮬레이션 코어가 없습니다.</translation>
+        <translation>이 Operator에는 사용할 수 있는 에뮬레이션 Core가 없습니다.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="50"/>
         <source>No emulator settings are available for the selected core.</source>
-        <translation>선택한 코어에는 사용할 수 있는 에뮬레이터 설정이 없습니다.</translation>
+        <translation>선택한 Core에는 사용할 수 있는 에뮬레이터 설정이 없습니다.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="109"/>
@@ -5127,12 +6105,12 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="114"/>
         <source>%1 active</source>
-        <translation>%1 실행 중</translation>
+        <translation>%1개 활성화</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="113"/>
         <source>%1 selected</source>
-        <translation>%1 선택됨</translation>
+        <translation>%1개 선택됨</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="17"/>
@@ -5239,6 +6217,11 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
         <location filename="../src/qml/controllers/settings/controls/ControllerPreviewNavigation.qml" line="11"/>
         <source>Test controller</source>
         <translation>컨트롤러 테스트</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="767"/>
+        <source>Cancel</source>
+        <translation>취소</translation>
     </message>
 </context>
 <context>
@@ -5347,7 +6330,7 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="303"/>
         <source>Completed — all achievements earned · %1 points.</source>
-        <translation>완료 — 모든 업적 달성 · %1점.</translation>
+        <translation>완료 · 모든 업적 달성 · %1점.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="426"/>
@@ -5357,7 +6340,7 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="312"/>
         <source>Game beaten — %1/%2 achievements earned.</source>
-        <translation>게임 클리어 — 업적 %1/%2 달성.</translation>
+        <translation>게임 클리어 · 업적 %1/%2 달성.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="224"/>
@@ -5377,7 +6360,7 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="299"/>
         <source>Mastered — all %1 achievements unlocked.</source>
-        <translation>완전 정복 — 업적 %1개 모두 달성.</translation>
+        <translation>완전 정복! 업적 %1개를 모두 달성했습니다.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="201"/>
@@ -5465,12 +6448,12 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2062"/>
         <source>Connecting to host...</source>
-        <translation>호스트에 연결 중...</translation>
+        <translation>호스트에 연결 중…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2094"/>
         <source>Connection lost — recovering...</source>
-        <translation>연결 끊김 — 복구 중...</translation>
+        <translation>연결 끊김 — 복구 중…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -5480,23 +6463,23 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2103"/>
         <source>Host disconnected — waiting for reconnection...</source>
-        <translation>호스트 연결 끊김 — 재연결 대기 중...</translation>
+        <translation>호스트 연결 끊김 — 재연결 대기 중…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2079"/>
         <source>Joining session...</source>
-        <translation>세션에 참가 중...</translation>
+        <translation>세션에 참가 중…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2077"/>
         <source>Joining session... %1%</source>
-        <translation>세션에 참가 중... %1%</translation>
+        <translation>세션에 참가 중… %1%</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1273"/>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1281"/>
         <source>Link Trade requires exactly two players</source>
-        <translation>통신 교환에는 정확히 두 명의 플레이어가 필요합니다</translation>
+        <translation>Link Cable 교환은 두 명만 참여할 수 있습니다</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -5541,17 +6524,17 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2092"/>
         <source>Reconnecting to signaling...</source>
-        <translation>시그널링에 다시 연결 중...</translation>
+        <translation>시그널링에 다시 연결 중…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2089"/>
         <source>Reconnecting to signaling... (attempt %1/%2)</source>
-        <translation>시그널링에 다시 연결 중... (시도 %1/%2)</translation>
+        <translation>시그널링에 다시 연결 중… (시도 %1/%2)</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2046"/>
         <source>Reconnecting...</source>
-        <translation>다시 연결 중...</translation>
+        <translation>다시 연결 중…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2054"/>
@@ -5566,7 +6549,7 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2043"/>
         <source>Session ended — returning to your library in %1...</source>
-        <translation>세션 종료 — %1 후 라이브러리로 돌아갑니다...</translation>
+        <translation>세션이 종료되었습니다. %1초 후 라이브러리로 돌아갑니다…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2014"/>
@@ -5596,17 +6579,17 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="792"/>
         <source>core name mismatch: host=%1 local=%2</source>
-        <translation>코어 이름 불일치: host=%1 local=%2</translation>
+        <translation>Core 이름 불일치: host=%1 local=%2</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1657"/>
         <source>core rejected peer state during late-join/resync</source>
-        <translation>중도 참가 또는 재동기화 중 코어가 상대방의 상태를 거부했습니다</translation>
+        <translation>중도 참가 또는 재동기화 중 Core가 상대방의 상태를 거부했습니다</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="827"/>
         <source>core version mismatch: host=%1 local=%2</source>
-        <translation>코어 버전 불일치: host=%1 local=%2</translation>
+        <translation>Core 버전 불일치: host=%1 local=%2</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="746"/>
@@ -5647,17 +6630,32 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1295"/>
         <source>the loaded core does not support Link Trade</source>
-        <translation>불러온 코어가 통신 교환을 지원하지 않습니다</translation>
+        <translation>불러온 Core는 Link Cable 교환을 지원하지 않습니다</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1294"/>
         <source>the loaded core does not support Wireless Adapter trading</source>
-        <translation>불러온 코어가 무선 어댑터 교환을 지원하지 않습니다</translation>
+        <translation>불러온 Core는 Wireless Adapter를 통한 교환을 지원하지 않습니다</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="56"/>
         <source>waited too long for host to start the game</source>
         <translation>호스트의 게임 시작 대기 시간이 초과되었습니다</translation>
+    </message>
+    <message>
+        <location filename="../src/core/NetplayClient.cpp" line="1100"/>
+        <source>Shared core options exceed the 8 KiB limit.</source>
+        <translation>공유한 Core 옵션이 8 KiB 제한을 초과합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/NetplayClient.cpp" line="1696"/>
+        <source>Core option or state mismatch</source>
+        <translation>Core 옵션 또는 상태 불일치</translation>
+    </message>
+    <message>
+        <location filename="../src/core/NetplayClient.cpp" line="2369"/>
+        <source>The host initialized %1 with %2.</source>
+        <translation>호스트가 %2 설정으로 %1을(를) 초기화했습니다.</translation>
     </message>
 </context>
 <context>
@@ -5848,12 +6846,12 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseAchievements.qml" line="18"/>
         <source>Unpin achievement</source>
-        <translation>도전 과제 고정 해제</translation>
+        <translation>업적 고정 해제</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseAchievements.qml" line="18"/>
         <source>Pin as next achievement</source>
-        <translation>다음 도전 과제로 고정</translation>
+        <translation>다음 업적으로 고정</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseAchievements.qml" line="22"/>
@@ -5977,13 +6975,29 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
         <source>Cancel</source>
         <translation>취소</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="41"/>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="182"/>
+        <source>Save and exit</source>
+        <translation>저장하고 종료</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="68"/>
+        <source>Save and exit writes your in-game save to the cartridge. Exit without saving leaves the cartridge unchanged.</source>
+        <translation>‘저장하고 종료’를 선택하면 게임 내 저장 데이터를 카트리지에 씁니다. ‘저장하지 않고 종료’를 선택하면 카트리지의 내용은 바뀌지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="182"/>
+        <source>Hold to exit without saving</source>
+        <translation>길게 눌러 저장하지 않고 종료</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSPauseGame</name>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseGame.qml" line="26"/>
         <source>Pinned achievement</source>
-        <translation>고정된 도전 과제</translation>
+        <translation>고정된 업적</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseGame.qml" line="27"/>
@@ -5993,7 +7007,7 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseGame.qml" line="27"/>
         <source>Up next</source>
-        <translation>다음 도전 과제</translation>
+        <translation>다음 업적</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseGame.qml" line="83"/>
@@ -6029,12 +7043,12 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseInfo.qml" line="157"/>
         <source>All achievements unlocked. Nicely played.</source>
-        <translation>모든 도전 과제를 달성했습니다. 잘하셨습니다.</translation>
+        <translation>모든 업적을 달성했습니다. 축하합니다.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseInfo.qml" line="157"/>
         <source>No achievement progress to show.</source>
-        <translation>표시할 도전 과제 진행 상황이 없습니다.</translation>
+        <translation>표시할 업적 진행 상황이 없습니다.</translation>
     </message>
 </context>
 <context>
@@ -6158,6 +7172,37 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
         <source>Back</source>
         <translation>뒤로</translation>
     </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="21"/>
+        <source>Save and exit</source>
+        <translation>저장하고 종료</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="21"/>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>Take screenshot</source>
+        <translation>스크린샷 촬영</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="24"/>
+        <source>Saved</source>
+        <translation>저장됨</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>Select</source>
+        <translation>선택</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>View screenshot</source>
+        <translation>스크린샷 보기</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="69"/>
+        <source>Hold to exit without saving</source>
+        <translation>길게 눌러 저장하지 않고 종료</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSPauseQuickPanel</name>
@@ -6270,7 +7315,7 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="19"/>
         <source>FPS counter</source>
-        <translation>FPS 카운터</translation>
+        <translation>FPS 표시</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="19"/>
@@ -6287,14 +7332,14 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="22"/>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="23"/>
         <source>On</source>
-        <translation>켬</translation>
+        <translation>켜짐</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="20"/>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="22"/>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="23"/>
         <source>Off</source>
-        <translation>끔</translation>
+        <translation>꺼짐</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="28"/>
@@ -6305,6 +7350,1873 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="33"/>
         <source>Back</source>
         <translation>뒤로</translation>
+    </message>
+</context>
+<context>
+    <name>AlertDialog</name>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="62"/>
+        <source>OK</source>
+        <translation>확인</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="62"/>
+        <source>Cancel</source>
+        <translation>취소</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="62"/>
+        <source>Yes</source>
+        <translation>예</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="63"/>
+        <source>No</source>
+        <translation>아니요</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="63"/>
+        <source>Save</source>
+        <translation>저장</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="63"/>
+        <source>Discard</source>
+        <translation>변경 사항 버리기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="64"/>
+        <source>Close</source>
+        <translation>닫기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="64"/>
+        <source>Retry</source>
+        <translation>다시 시도</translation>
+    </message>
+</context>
+<context>
+    <name>CaptionButton</name>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="66"/>
+        <source>Minimize</source>
+        <translation>최소화</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="68"/>
+        <source>Restore</source>
+        <translation>이전 크기로 복원</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="69"/>
+        <source>Maximize</source>
+        <translation>최대화</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="71"/>
+        <source>Close</source>
+        <translation>닫기</translation>
+    </message>
+</context>
+<context>
+    <name>ControlBarBridge</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="101"/>
+        <source>Pause is unavailable during netplay</source>
+        <translation>넷플레이 중에는 일시 정지할 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="102"/>
+        <source>Play</source>
+        <translation>계속하기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="102"/>
+        <source>Pause</source>
+        <translation>일시 정지</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="106"/>
+        <source>Rewind is unavailable during netplay</source>
+        <translation>넷플레이 중에는 되감을 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="107"/>
+        <source>Rewind is disabled in hardcore mode</source>
+        <translation>하드코어 모드에서는 되감기가 비활성화됩니다</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="108"/>
+        <source>Rewind</source>
+        <translation>되감기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="112"/>
+        <source>Fast-forward is unavailable during netplay</source>
+        <translation>넷플레이 중에는 빨리 감기를 사용할 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="113"/>
+        <source>Fast-forward</source>
+        <translation>빨리 감기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="117"/>
+        <source>Unmute</source>
+        <translation>음소거 해제</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="117"/>
+        <source>Mute</source>
+        <translation>음소거</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="121"/>
+        <source>Options</source>
+        <translation>옵션</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="125"/>
+        <source>Exit fullscreen</source>
+        <translation>전체 화면 종료</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="125"/>
+        <source>Fullscreen</source>
+        <translation>전체 화면</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="129"/>
+        <source>Capture mouse</source>
+        <translation>마우스 고정</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="133"/>
+        <source>Dithering patterns</source>
+        <translation>디더링 패턴</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="157"/>
+        <source>DISPLAY</source>
+        <translation>화면</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="158"/>
+        <source>GAME</source>
+        <translation>게임</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="159"/>
+        <source>SYSTEM</source>
+        <translation>시스템</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="160"/>
+        <source>Filters</source>
+        <translation>필터</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="161"/>
+        <source>Achievements</source>
+        <translation>업적</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="162"/>
+        <source>Resume Points</source>
+        <translation>재개 지점</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="163"/>
+        <source>Settings</source>
+        <translation>설정</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="164"/>
+        <source>Reset Game</source>
+        <translation>게임 재시작</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="168"/>
+        <source>End Multiplayer Session</source>
+        <translation>멀티플레이 세션 종료</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="168"/>
+        <source>Leave Multiplayer Session</source>
+        <translation>멀티플레이 세션 나가기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="170"/>
+        <source>Exit Game</source>
+        <translation>게임 종료</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="178"/>
+        <source>Link Cable Session</source>
+        <translation>Link Cable 세션</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="180"/>
+        <source>GBA Wireless Adapter Session</source>
+        <translation>GBA Wireless Adapter 세션</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="182"/>
+        <source>Online Multiplayer</source>
+        <translation>넷플레이</translation>
+    </message>
+</context>
+<context>
+    <name>CoreOptionProfiles</name>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="9"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="121"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="149"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="178"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="535"/>
+        <source>On</source>
+        <translation>켜짐</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="10"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="122"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="124"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="153"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="179"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="383"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="536"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="672"/>
+        <source>Off</source>
+        <translation>꺼짐</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="14"/>
+        <source>System</source>
+        <translation>시스템</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="15"/>
+        <source>Speed controls and the console hardware to emulate.</source>
+        <translation>게임 속도와 에뮬레이션할 콘솔 하드웨어를 설정합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="17"/>
+        <source>Controls</source>
+        <translation>조작</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="19"/>
+        <source>Rumble and how button presses reach the game.</source>
+        <translation>진동과 버튼 입력이 게임에 전달되는 방식을 설정합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="27"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="214"/>
+        <source>Video</source>
+        <translation>비디오</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="28"/>
+        <source>Colors and borders for Game Boy games.</source>
+        <translation>Game Boy 게임의 색상과 테두리를 설정합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="30"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="223"/>
+        <source>Audio</source>
+        <translation>오디오</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="31"/>
+        <source>How the handheld&apos;s sound is reproduced.</source>
+        <translation>휴대용 콘솔의 소리를 재현하는 방식을 설정합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="40"/>
+        <source>Game Boy model</source>
+        <translation>Game Boy 모델</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="41"/>
+        <source>Which Game Boy to emulate for Game Boy and Game Boy Color games. Autodetect picks the best match for each game.</source>
+        <translation>Game Boy 및 Game Boy Color 게임에 사용할 Game Boy 모델을 선택합니다. 자동 감지는 게임마다 가장 적합한 모델을 선택합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="45"/>
+        <source>Autodetect</source>
+        <translation>자동 감지</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="49"/>
+        <source>Use BIOS file</source>
+        <translation>BIOS 파일 사용</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
+        <source>Boot with a BIOS file when one is in Playback&apos;s system folder. Games can also run without it.</source>
+        <translation>Playback의 시스템 폴더에 BIOS 파일이 있으면 시작할 때 사용합니다. BIOS 파일이 없어도 게임을 실행할 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="59"/>
+        <source>Skip BIOS intro</source>
+        <translation>BIOS 시작 화면 건너뛰기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="60"/>
+        <source>Go straight to the game instead of playing the console&apos;s startup animation. Only matters when a BIOS file is in use.</source>
+        <translation>콘솔 시작 애니메이션을 건너뛰고 바로 게임을 시작합니다. BIOS 파일을 사용할 때만 적용됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="68"/>
+        <source>Needs Use BIOS file.</source>
+        <translation>‘BIOS 파일 사용’을 켜야 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="72"/>
+        <source>Game Boy palette</source>
+        <translation>Game Boy 팔레트</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="73"/>
+        <source>Colors for original Game Boy games, which were made for a screen with four shades of green.</source>
+        <translation>녹색을 네 단계로 표시하는 화면에 맞춰 제작된 초기 Game Boy 게임의 색상입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="77"/>
+        <source>Grayscale</source>
+        <translation>회색조</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="78"/>
+        <source>DMG Green</source>
+        <translation>DMG 녹색</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="79"/>
+        <source>GBC Brown ↑</source>
+        <translation>GBC 갈색 ↑</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="80"/>
+        <source>GBC Red ↑A</source>
+        <translation>GBC 빨간색 ↑A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="81"/>
+        <source>GBC Dark Brown ↑B</source>
+        <translation>GBC 진한 갈색 ↑B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="82"/>
+        <source>GBC Pale Yellow ↓</source>
+        <translation>GBC 연노랑 ↓</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="83"/>
+        <source>GBC Orange ↓A</source>
+        <translation>GBC 주황색 ↓A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="84"/>
+        <source>GBC Yellow ↓B</source>
+        <translation>GBC 노란색 ↓B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="85"/>
+        <source>GBC Blue ←</source>
+        <translation>GBC 파란색 ←</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="86"/>
+        <source>GBC Dark Blue ←A</source>
+        <translation>GBC 진한 파란색 ←A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="87"/>
+        <source>GBC Gray ←B</source>
+        <translation>GBC 회색 ←B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="88"/>
+        <source>GBC Green →</source>
+        <translation>GBC 녹색 →</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="89"/>
+        <source>GBC Dark Green →A</source>
+        <translation>GBC 진한 녹색 →A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="90"/>
+        <source>GBC Reverse →B</source>
+        <translation>GBC 색상 반전 →B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="94"/>
+        <source>Super Game Boy borders</source>
+        <translation>Super Game Boy 테두리</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="95"/>
+        <source>Show the decorative frame that Super Game Boy enhanced games draw around the picture.</source>
+        <translation>Super Game Boy 기능을 지원하는 게임에서 화면 주위에 그리는 장식 테두리를 표시합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="103"/>
+        <source>Automatic palettes</source>
+        <translation>자동 팔레트</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="104"/>
+        <source>Use the colors a Game Boy Color or Super Game Boy would choose for an original Game Boy game, when it has them.</source>
+        <translation>초기 Game Boy 게임에 Game Boy Color 또는 Super Game Boy용 색상 조합이 있으면 해당 색상을 사용합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="110"/>
+        <source>Default Game Boy preset</source>
+        <translation>Game Boy 기본 팔레트</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
+        <source>Game Boy Color presets only</source>
+        <translation>Game Boy Color 팔레트만</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="112"/>
+        <source>Super Game Boy presets only</source>
+        <translation>Super Game Boy 팔레트만</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="113"/>
+        <source>Any available presets</source>
+        <translation>사용 가능한 모든 팔레트</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="117"/>
+        <source>Low-pass filter</source>
+        <translation>저역 통과 필터</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="118"/>
+        <source>Softens harsh, high-pitched sound, closer to how the handheld&apos;s small speaker sounded. Stronger settings remove more treble.</source>
+        <translation>날카로운 고음을 줄여 휴대용 콘솔의 작은 스피커에 가까운 소리를 냅니다. 강도를 높일수록 고음이 더 많이 줄어듭니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="127"/>
+        <source>Light</source>
+        <translation>약하게</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="131"/>
+        <source>Medium</source>
+        <translation>보통</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="135"/>
+        <source>Strong</source>
+        <translation>강하게</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="142"/>
+        <source>Rumble</source>
+        <translation>진동</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="143"/>
+        <source>Vibrates your controller in games that support rumble, including games that only rumble on a Game Boy Player.</source>
+        <translation>지원하는 게임에서 컨트롤러가 진동합니다. Game Boy Player에서만 진동하는 게임도 포함됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="161"/>
+        <source>Solar sensor level</source>
+        <translation>태양광 센서 밝기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="163"/>
+        <source>Simulated sunlight for games with a light sensor in the cartridge, such as Boktai. 0 is darkness, 10 is full sun.</source>
+        <translation>Boktai 등 카트리지에 광센서가 있는 게임에서 햇빛을 재현합니다. 0은 어둠, 10은 강한 햇빛입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="167"/>
+        <source>Use device sensor if available</source>
+        <translation>기기 센서 사용(지원 시)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="171"/>
+        <source>Allow opposing directions</source>
+        <translation>반대 방향 동시 입력 허용</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="173"/>
+        <source>Lets Left and Right, or Up and Down, register at the same time. A real D-pad cannot do this, and some games glitch when it happens.</source>
+        <translation>왼쪽과 오른쪽 또는 위와 아래를 동시에 입력할 수 있습니다. 실제 방향 패드에서는 불가능하며 일부 게임에서 오류가 생길 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="183"/>
+        <source>Idle loop skipping</source>
+        <translation>대기 루프 건너뛰기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="185"/>
+        <source>Skips the moments where a game only waits for the next frame, which lowers CPU and battery use. Remove Known does this only in games where it is known to be safe.</source>
+        <translation>게임이 다음 프레임을 기다리는 동안 반복되는 처리를 건너뛰어 CPU 부하와 배터리 소모를 줄입니다. ‘알려진 루프만’을 선택하면 안전하게 건너뛸 수 있는 루프에만 적용됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="191"/>
+        <source>Remove Known</source>
+        <translation>알려진 루프만</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="192"/>
+        <source>Detect and Remove</source>
+        <translation>자동 감지 후 건너뛰기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="193"/>
+        <source>Don&apos;t Remove</source>
+        <translation>건너뛰지 않음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="197"/>
+        <source>Frame skip</source>
+        <translation>프레임 건너뛰기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="199"/>
+        <source>Draws fewer frames so the game keeps full speed on a slow computer. 0 draws every frame; higher values look choppier.</source>
+        <translation>느린 컴퓨터에서도 게임 속도를 유지하도록 그리는 프레임 수를 줄입니다. 0이면 모든 프레임을 그립니다. 값이 높을수록 움직임이 끊겨 보입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="207"/>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="208"/>
+        <source>%1% (Default)</source>
+        <translation>%1%(기본값)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="216"/>
+        <source>Picture shape, television effects and color.</source>
+        <translation>화면 비율, TV 효과 및 색상을 설정합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="218"/>
+        <source>HD Mode 7</source>
+        <translation>HD Mode 7</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="219"/>
+        <source>Sharper rotating and scaling backgrounds, as seen in racing and flying games.</source>
+        <translation>레이싱이나 비행 게임 등에서 회전하거나 확대·축소되는 배경을 더 선명하게 표시합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="224"/>
+        <source>How the console&apos;s sound is reproduced.</source>
+        <translation>콘솔의 소리를 재현하는 방식을 설정합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="233"/>
+        <source>Aspect ratio</source>
+        <translation>화면 비율</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="235"/>
+        <source>Choose 4:3 for the shape of a traditional TV screen. Choose 1:1 to keep each pixel square.</source>
+        <translation>옛날 TV와 같은 화면 비율로 보려면 4:3을, 픽셀을 정사각형으로 표시하려면 1:1을 선택하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="237"/>
+        <source>Auto</source>
+        <translation>자동</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="239"/>
+        <source>1:1 PAR (Pixel Perfect)</source>
+        <translation>1:1(정사각형 픽셀)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="243"/>
+        <source>NTSC filter</source>
+        <translation>NTSC 필터</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="244"/>
+        <source>Imitates an old television connection, from sharp RGB to fuzzy RF. None shows clean pixels.</source>
+        <translation>선명한 RGB부터 흐릿한 RF까지 예전 TV의 연결 방식을 재현합니다. ‘없음’을 선택하면 필터 없이 픽셀을 그대로 표시합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="247"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="458"/>
+        <source>None</source>
+        <translation>없음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="249"/>
+        <source>NTSC (Composite)</source>
+        <translation>NTSC(컴포지트)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="253"/>
+        <source>CRT blur</source>
+        <translation>CRT 흐림 효과</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="254"/>
+        <source>Blends neighboring pixels the way a CRT television did, so the transparency tricks some games rely on look right.</source>
+        <translation>브라운관 TV처럼 인접한 픽셀을 섞어 일부 게임의 투명 효과가 제대로 보이게 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="261"/>
+        <source>Crop overscan</source>
+        <translation>오버스캔 영역 자르기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="262"/>
+        <source>Trims the rows at the top and bottom edges of the picture, which old televisions hid.</source>
+        <translation>예전 TV에서 보이지 않던 화면 위아래 가장자리의 줄을 잘라냅니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="266"/>
+        <source>0 Lines</source>
+        <translation>0줄</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="267"/>
+        <source>8 Lines</source>
+        <translation>8줄</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="268"/>
+        <source>12 Lines</source>
+        <translation>12줄</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="269"/>
+        <source>16 Lines</source>
+        <translation>16줄</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="273"/>
+        <source>Brightness</source>
+        <translation>밝기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="274"/>
+        <source>Overall brightness of the picture.</source>
+        <translation>화면 전체의 밝기입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="280"/>
+        <source>Saturation</source>
+        <translation>채도</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="281"/>
+        <source>How vivid the colors are.</source>
+        <translation>색상의 선명한 정도입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="287"/>
+        <source>Gamma</source>
+        <translation>감마</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="288"/>
+        <source>Brightness of the mid-tones. Adjust it to imitate the darker picture of a CRT television.</source>
+        <translation>중간 톤의 밝기입니다. 브라운관 TV의 어두운 화면을 재현하려면 이 값을 조절하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="296"/>
+        <source>Deinterlace</source>
+        <translation>디인터레이싱</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="297"/>
+        <source>Steadies the few games that use the console&apos;s high-resolution interlaced mode, which otherwise flickers.</source>
+        <translation>콘솔의 고해상도 인터레이스 모드를 사용하는 일부 게임에서 화면 깜박임을 줄입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="304"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="316"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="326"/>
+        <source>Needs Fast video emulation.</source>
+        <translation>‘고속 비디오 에뮬레이션’을 켜야 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="308"/>
+        <source>Remove sprite limit</source>
+        <translation>스프라이트 제한 해제</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="309"/>
+        <source>Lifts the console&apos;s cap on sprites per line, which removes flicker in busy scenes. A few games rely on the limit.</source>
+        <translation>한 줄에 표시할 수 있는 스프라이트 수의 제한을 없애 복잡한 장면에서 깜박임을 줄입니다. 일부 게임은 이 제한이 있어야 정상적으로 작동합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="320"/>
+        <source>Resolution scale</source>
+        <translation>해상도 배율</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="321"/>
+        <source>Renders Mode 7 scenes, such as racing tracks and world maps, at a higher resolution. 1x is the original.</source>
+        <translation>레이싱 트랙이나 월드맵 같은 Mode 7 장면을 더 높은 해상도로 그립니다. 1배가 원래 해상도입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="330"/>
+        <source>Perspective correction</source>
+        <translation>원근 보정</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="331"/>
+        <source>Corrects the slight distortion Mode 7 scenes show at higher resolutions.</source>
+        <translation>Mode 7 장면을 높은 해상도로 표시할 때 나타나는 미세한 왜곡을 바로잡습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="337"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="350"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="363"/>
+        <source>Needs a resolution scale above 1x.</source>
+        <translation>해상도 배율이 1배보다 높아야 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="341"/>
+        <source>Supersampling</source>
+        <translation>슈퍼샘플링</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="343"/>
+        <source>Smooths shimmering in Mode 7 scenes by rendering them larger and scaling down. Demanding on the computer.</source>
+        <translation>Mode 7 장면을 크게 그린 뒤 축소해 반짝임을 줄입니다. 컴퓨터의 처리 부담이 큽니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="354"/>
+        <source>Keep mosaic effect</source>
+        <translation>모자이크 효과 유지</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="356"/>
+        <source>Keeps the pixelated mosaic transitions in HD Mode 7 scenes as the games intended.</source>
+        <translation>HD Mode 7 장면에서도 원래 게임의 픽셀 모자이크 전환 효과를 유지합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="367"/>
+        <source>Sharper audio (cubic interpolation)</source>
+        <translation>선명한 오디오(3차 보간)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="369"/>
+        <source>Brighter, clearer sound than the original hardware produced. Off is authentic.</source>
+        <translation>실제 하드웨어보다 밝고 선명한 소리를 냅니다. 원래 소리를 들으려면 끄세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="376"/>
+        <source>Run-ahead</source>
+        <translation>선행 실행(Run-Ahead)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="378"/>
+        <source>Reduces input lag by running the game ahead and showing a later frame. Each frame costs more CPU, and too many makes the picture jump.</source>
+        <translation>게임을 미리 실행하고 이후 프레임을 표시해 입력 지연을 줄입니다. 프레임을 늘릴수록 CPU 부하가 커지며 너무 많으면 화면이 튑니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="384"/>
+        <source>1 frame</source>
+        <translation>1프레임</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="385"/>
+        <source>2 frames</source>
+        <translation>2프레임</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="386"/>
+        <source>3 frames</source>
+        <translation>3프레임</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="387"/>
+        <source>4 frames</source>
+        <translation>4프레임</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="391"/>
+        <source>Fast video emulation</source>
+        <translation>고속 비디오 에뮬레이션</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="393"/>
+        <source>Draws the picture a line at a time instead of dot by dot. Much faster, and required for HD Mode 7; a handful of games need it off.</source>
+        <translation>화면을 점 단위 대신 한 줄씩 그립니다. 훨씬 빠르며 HD Mode 7에 필요합니다. 일부 게임에서는 꺼야 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="401"/>
+        <source>Fast audio emulation</source>
+        <translation>고속 오디오 에뮬레이션</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="403"/>
+        <source>Uses a quicker emulation of the sound chip. Inaudible in almost every game.</source>
+        <translation>사운드 칩을 더 빠르게 에뮬레이션합니다. 거의 모든 게임에서 소리 차이를 느끼기 어렵습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="411"/>
+        <source>Fast coprocessor emulation</source>
+        <translation>고속 보조 프로세서 에뮬레이션</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="413"/>
+        <source>Synchronizes cartridge chips such as SuperFX less strictly. Faster, and rarely affects a game.</source>
+        <translation>SuperFX 같은 카트리지 칩의 동기화 정밀도를 조금 낮춥니다. 속도가 빨라지고 게임에는 거의 영향을 주지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="421"/>
+        <source>High-level coprocessor emulation (HLE)</source>
+        <translation>보조 프로세서 고수준 에뮬레이션(HLE)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="422"/>
+        <source>Emulates cartridge chips such as the DSP-1 by imitating them instead of running their firmware, so no firmware files are needed.</source>
+        <translation>DSP-1 같은 카트리지 칩의 동작을 펌웨어 실행 없이 재현하므로 펌웨어 파일이 필요하지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="430"/>
+        <source>CPU fast math</source>
+        <translation>CPU 고속 연산</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="432"/>
+        <source>Returns multiplication and division results instantly instead of after the real delay. Slightly faster; can break games that depend on the timing.</source>
+        <translation>실제 하드웨어의 지연 없이 곱셈과 나눗셈 결과를 즉시 반환합니다. 조금 더 빠르지만 처리 시점에 민감한 게임에 문제가 생길 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
+        <source>Compatibility fixes</source>
+        <translation>호환성 개선</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
+        <source>Adjusts emulation to work around known issues in some games, including issues that also occur on the original hardware.</source>
+        <translation>일부 게임에서 알려진 문제를 피하도록 에뮬레이션 방식을 조정합니다. 실제 콘솔에서도 발생하는 문제가 포함됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
+        <source>Power-on memory randomization</source>
+        <translation>전원을 켤 때 메모리 무작위화</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="451"/>
+        <source>How random memory is when the console powers on. Low matches real hardware; None helps the few games and homebrew that expect clean memory.</source>
+        <translation>전원을 켤 때 메모리의 내용이 얼마나 달라질지 설정합니다. ‘낮음’이 실제 게임기와 가장 비슷합니다. ‘없음’은 항상 같은 값으로 메모리를 초기화하므로 고정된 초기값이 필요한 일부 게임과 홈브루에 적합합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="456"/>
+        <source>Low</source>
+        <translation>낮음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="457"/>
+        <source>High</source>
+        <translation>높음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="462"/>
+        <source>CPU overclock (%)</source>
+        <translation>CPU 오버클럭(%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="464"/>
+        <source>Speeds up the console&apos;s processor to remove slowdown in demanding games. 100% is the original speed; higher values can break timing.</source>
+        <translation>콘솔 프로세서의 속도를 높여 부하가 큰 게임의 느려짐을 줄입니다. 100%가 원래 속도입니다. 더 높이면 타이밍이 어긋날 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="472"/>
+        <source>SA-1 overclock (%)</source>
+        <translation>SA-1 오버클럭(%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="474"/>
+        <source>Speeds up the SA-1 chip in cartridges that have one, such as Super Mario RPG. 100% is the original speed.</source>
+        <translation>Super Mario RPG 등 SA-1 칩이 들어 있는 카트리지에서 칩의 속도를 높입니다. 100%가 원래 속도입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="482"/>
+        <source>SuperFX overclock (%)</source>
+        <translation>SuperFX 오버클럭(%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="484"/>
+        <source>Speeds up the SuperFX chip for smoother 3D in games such as Star Fox. 100% is the original speed.</source>
+        <translation>SuperFX 칩의 속도를 높여 Star Fox 같은 게임에서 3D 화면을 더 부드럽게 표시합니다. 100%가 원래 속도입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="492"/>
+        <source>Allow VRAM access during rendering</source>
+        <translation>화면을 그리는 동안 VRAM 접근 허용</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
+        <source>Leave this off unless an older homebrew game displays graphics incorrectly. It makes video emulation slower and less accurate.</source>
+        <translation>오래된 홈브루 게임에서 그래픽이 제대로 표시되지 않을 때만 켜세요. 비디오 에뮬레이션 속도와 정확도가 떨어집니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
+        <source>Separate echo memory</source>
+        <translation>에코용 메모리 분리</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
+        <source>Some older homebrew games may need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>일부 오래된 홈브루 게임은 에코 효과에 별도의 메모리가 필요할 수 있습니다. 이 옵션을 끄면 게임이 비정상 종료되는 경우에만 켜세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="721"/>
+        <source>Accuracy</source>
+        <translation>정확도 우선</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="514"/>
+        <source>Emulates video, audio and cartridge chips cycle by cycle. Uses the most CPU and battery.</source>
+        <translation>비디오, 오디오 및 카트리지 칩을 한 사이클씩 에뮬레이션합니다. CPU와 배터리를 가장 많이 사용합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="523"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="619"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="730"/>
+        <source>Balanced</source>
+        <translation>균형</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="524"/>
+        <source>Uses the fast video, audio and coprocessor emulation. Recommended.</source>
+        <translation>비디오, 오디오 및 보조 프로세서에 고속 에뮬레이션을 사용합니다. 권장 설정입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="543"/>
+        <source>Picture</source>
+        <translation>화면</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="544"/>
+        <source>How the game looks</source>
+        <translation>게임 화면 표시 방식</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="547"/>
+        <source>Console</source>
+        <translation>게임기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="548"/>
+        <source>Hardware and region</source>
+        <translation>하드웨어 및 지역</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="556"/>
+        <source>Resolution</source>
+        <translation>해상도</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="558"/>
+        <source>Renders the game at a higher resolution for a sharper picture. Higher resolutions need a faster GPU.</source>
+        <translation>해상도를 높이면 화면이 더 선명해집니다. 해상도가 높을수록 더 빠른 GPU가 필요합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="561"/>
+        <source>Original (240p)</source>
+        <translation>원본(240p)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="562"/>
+        <source>Sharper (480p)</source>
+        <translation>선명하게(480p)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="564"/>
+        <source>Sharpest (960p)</source>
+        <translation>가장 선명하게(960p)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="568"/>
+        <source>Pixel Sharpness</source>
+        <translation>픽셀 선명도</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="569"/>
+        <source>Turn this on for crisp pixels. Leave it off for the softer picture of an original N64 on a TV.</source>
+        <translation>픽셀을 또렷하게 보려면 켜세요. 끄면 N64를 TV에 연결했을 때처럼 화면이 부드러워집니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="573"/>
+        <source>Soft (original)</source>
+        <translation>부드럽게(원본)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="574"/>
+        <source>Sharp</source>
+        <translation>선명하게</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="578"/>
+        <source>Color Smoothing</source>
+        <translation>색상 부드럽게 처리</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="579"/>
+        <source>Blends the speckled colors of the original console into smooth gradients.</source>
+        <translation>원래 게임기 화면의 작은 색 점들을 섞어 색이 부드럽게 이어지도록 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="585"/>
+        <source>Graphics Mode</source>
+        <translation>그래픽 모드</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="587"/>
+        <source>Steady avoids stutter. Fast runs quicker but can pause briefly the first time a new effect appears.</source>
+        <translation>‘안정’ 모드에서는 화면 끊김을 방지합니다. ‘고속’ 모드에서는 게임이 더 빠르게 실행되지만 새 효과를 처음 표시할 때 잠시 멈출 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="590"/>
+        <source>Steady</source>
+        <translation>안정</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="591"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="631"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="704"/>
+        <source>Fast</source>
+        <translation>고속</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="595"/>
+        <source>Performance Boost</source>
+        <translation>성능 향상</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="597"/>
+        <source>Runs games faster at the cost of a little input lag. Leave this off for the most responsive controls.</source>
+        <translation>게임이 더 빠르게 실행되지만 버튼을 누른 뒤 반응이 조금 늦어집니다. 빠른 입력 반응을 원하면 꺼 두세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="603"/>
+        <source>Power Saver</source>
+        <translation>절전 모드</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="604"/>
+        <source>Saves power by skipping duplicate frames. With color smoothing on, the faint grain stays still while a frame repeats.</source>
+        <translation>같은 프레임을 다시 그리지 않아 전력을 절약합니다. 색상을 부드럽게 처리할 때 같은 프레임이 반복되면 화면의 미세한 입자도 움직이지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="611"/>
+        <source>Emulation Mode</source>
+        <translation>에뮬레이션 모드</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="612"/>
+        <source>Accurate reproduces the original timing. Balanced trades a little accuracy for speed. Performance is fastest but can change how some games behave. Everyone must use the same mode for online play.</source>
+        <translation>‘정확도 우선’ 모드는 실제 게임기의 타이밍을 재현합니다. ‘균형’ 모드는 정확도를 조금 낮춰 속도를 높입니다. ‘성능 우선’ 모드가 가장 빠르지만 일부 게임의 동작이 달라질 수 있습니다. 온라인에서는 모두 같은 모드를 사용해야 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="618"/>
+        <source>Accurate</source>
+        <translation>정확도 우선</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="621"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="736"/>
+        <source>Performance</source>
+        <translation>성능 우선</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="625"/>
+        <source>Processor Mode</source>
+        <translation>프로세서 모드</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="627"/>
+        <source>Leave this on for faster emulation. Turn it off to try the slower compatibility mode if a game has problems.</source>
+        <translation>빠른 에뮬레이션을 위해 켜 두세요. 게임에 문제가 있다면 이 옵션을 끄고 속도가 느린 호환성 모드를 사용해 보세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="633"/>
+        <source>Compatibility</source>
+        <translation>호환성 우선</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="637"/>
+        <source>Idle Skip</source>
+        <translation>대기 루프 건너뛰기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="638"/>
+        <source>Skips empty loops while the game waits, without changing the result.</source>
+        <translation>게임이 대기하는 동안 아무 작업도 하지 않는 루프를 건너뜁니다. 결과는 달라지지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="646"/>
+        <source>Region</source>
+        <translation>지역</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="648"/>
+        <source>Uses the cartridge region automatically. If you choose a different region, some games may not start.</source>
+        <translation>카트리지의 지역을 자동으로 감지합니다. 다른 지역을 선택하면 일부 게임이 실행되지 않을 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="651"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="673"/>
+        <source>Automatic</source>
+        <translation>자동</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="655"/>
+        <source>Expansion Pak</source>
+        <translation>Expansion Pak</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="657"/>
+        <source>Adds the extra memory required by games such as Donkey Kong 64. Leave this on for most games.</source>
+        <translation>Donkey Kong 64 같은 게임에 필요한 메모리를 추가합니다. 대부분의 게임에서는 켜 두세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="664"/>
+        <source>Reduce Slowdown</source>
+        <translation>게임 속도 저하 완화</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="666"/>
+        <source>Reduces slowdown in busy scenes. Automatic adds only as much speed as each scene needs. Some games keep their own pace. Leave this off for online play.</source>
+        <translation>복잡한 장면에서 속도 저하를 줄입니다. ‘자동’ 모드는 장면마다 필요한 만큼만 속도를 높입니다. 일부 게임은 원래 속도로 실행됩니다. 온라인 플레이 시에는 꺼 두세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="674"/>
+        <source>Some (+25%)</source>
+        <translation>약하게(+25%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="675"/>
+        <source>More (+50%)</source>
+        <translation>보통(+50%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="676"/>
+        <source>Even More (+100%)</source>
+        <translation>강하게(+100%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="677"/>
+        <source>Maximum (+300%)</source>
+        <translation>최대(+300%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="681"/>
+        <source>Overclock Ceiling</source>
+        <translation>오버클럭 상한</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="682"/>
+        <source>Limits Automatic to the speed this device can sustain. With No Limit, only the game determines how far to overclock.</source>
+        <translation>‘자동’ 모드의 속도를 이 기기에서 유지할 수 있는 수준으로 제한합니다. ‘제한 없음’을 선택하면 게임에 필요한 만큼 클럭을 높입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="686"/>
+        <source>This Device</source>
+        <translation>이 기기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="687"/>
+        <source>No Limit</source>
+        <translation>제한 없음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="690"/>
+        <source>Needs Reduce Slowdown set to Automatic.</source>
+        <translation>‘게임 속도 저하 완화’ 설정에서 ‘자동’을 선택해야 합니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="695"/>
+        <source>PAL Bus Phase</source>
+        <translation>PAL 버스 위상</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="697"/>
+        <source>PAL consoles start with one of two timings between the CPU and the RCP. Fast shortens RCP register reads by about one RCP cycle. This has no effect on NTSC games.</source>
+        <translation>PAL 게임기는 켜질 때 CPU와 RCP의 클럭이 두 가지 방식 중 하나로 맞춰집니다. ‘고속’으로 설정하면 RCP 레지스터를 읽는 시간이 RCP 한 주기 정도 줄어듭니다. NTSC 게임에는 영향을 주지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="703"/>
+        <source>Slow</source>
+        <translation>저속</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="707"/>
+        <source>Only applies to PAL games.</source>
+        <translation>PAL 게임에만 적용됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="711"/>
+        <source>Homebrew Mode</source>
+        <translation>홈브루 모드</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="712"/>
+        <source>Lets you run homebrew games. Leave this off for retail cartridges.</source>
+        <translation>홈브루 게임을 실행할 수 있습니다. 시판 카트리지에서는 꺼 두세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="723"/>
+        <source>Follows the console&apos;s timing in full, with the most responsive controls. Needs the fastest computer. Recommended.</source>
+        <translation>콘솔의 타이밍을 충실하게 재현해 조작에 가장 빠르게 반응합니다. 가장 높은 컴퓨터 성능이 필요합니다. 권장 설정입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="732"/>
+        <source>Simplifies some of the console&apos;s timing to run faster.</source>
+        <translation>콘솔 타이밍의 일부를 단순화해 속도를 높입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="738"/>
+        <source>The fastest: simplifies the timing much more and adds a little button delay. A few games may act a little differently.</source>
+        <translation>가장 빠른 설정입니다. 타이밍을 훨씬 더 단순화하며 버튼 입력이 약간 지연됩니다. 일부 게임은 동작이 조금 달라질 수 있습니다.</translation>
+    </message>
+</context>
+<context>
+    <name>DialogCatalog</name>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="10"/>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="84"/>
+        <source>Cancel</source>
+        <translation>취소</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="14"/>
+        <source>Exit game?</source>
+        <translation>게임을 종료하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="15"/>
+        <source>Any unsaved progress will be lost.</source>
+        <translation>저장하지 않은 진행 상황은 모두 사라집니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="17"/>
+        <source>Exit game</source>
+        <translation>게임 종료</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="22"/>
+        <source>Save before exiting?</source>
+        <translation>종료하기 전에 저장하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="23"/>
+        <source>Saving will overwrite the current save on your cartridge. Exiting without saving will discard your changes.</source>
+        <translation>저장하면 카트리지의 현재 저장 데이터를 덮어씁니다. 저장하지 않고 종료하면 변경 사항이 사라집니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="26"/>
+        <source>Exit without saving</source>
+        <translation>저장하지 않고 종료</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="30"/>
+        <source>Save and exit</source>
+        <translation>저장하고 종료</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="35"/>
+        <source>Cartridge check failed</source>
+        <translation>카트리지 검사 실패</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="36"/>
+        <source>The game may not run or save correctly. Try cleaning the cartridge contacts and reinserting the cartridge.</source>
+        <translation>게임이 정상적으로 실행되거나 저장되지 않을 수 있습니다. 카트리지의 접점을 닦은 후 다시 꽂아 보세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="39"/>
+        <source>Play anyway</source>
+        <translation>계속 플레이</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="55"/>
+        <source>Proceed</source>
+        <translation>계속</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="68"/>
+        <source>I Understand</source>
+        <translation>이해했습니다</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="73"/>
+        <source>Restore default settings?</source>
+        <translation>기본 설정으로 복원하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="74"/>
+        <source>This resets only the settings on the %1 tab.</source>
+        <translation>%1 탭의 설정만 초기화됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="76"/>
+        <source>Restore defaults</source>
+        <translation>기본값 복원</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="81"/>
+        <source>Delete all photos?</source>
+        <translation>사진을 모두 삭제하시겠습니까?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="82"/>
+        <source>This resets the entire Game Boy Camera save, including all photos and settings. You can’t undo this.</source>
+        <translation>모든 사진과 설정을 포함한 Game Boy Camera의 저장 데이터 전체가 초기화됩니다. 이 작업은 되돌릴 수 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="85"/>
+        <source>Delete all photos</source>
+        <translation>모든 사진 삭제</translation>
+    </message>
+</context>
+<context>
+    <name>DitheringMenuModel</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="24"/>
+        <source>Standard</source>
+        <translation>표준</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="25"/>
+        <source>None</source>
+        <translation>없음</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="26"/>
+        <source>Blocks</source>
+        <translation>블록</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="27"/>
+        <source>Grid</source>
+        <translation>격자</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="28"/>
+        <source>Maze</source>
+        <translation>미로</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="29"/>
+        <source>Nest</source>
+        <translation>둥지</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="30"/>
+        <source>Fuzz</source>
+        <translation>노이즈</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="31"/>
+        <source>Vertical</source>
+        <translation>세로</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="32"/>
+        <source>Horizontal</source>
+        <translation>가로</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="33"/>
+        <source>Diagonal</source>
+        <translation>대각선</translation>
+    </message>
+</context>
+<context>
+    <name>NavbarStatus</name>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="111"/>
+        <source>Release mouse</source>
+        <translation>마우스 고정 해제</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="111"/>
+        <source>Exit game</source>
+        <translation>게임 종료</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="112"/>
+        <source>Tab</source>
+        <translation>Tab</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="112"/>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
+        <source>Backing up game</source>
+        <translation>게임 백업 중</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
+        <source>Loading game</source>
+        <translation>게임 불러오는 중</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="118"/>
+        <source>Uploading homebrew</source>
+        <translation>홈브루 쓰는 중</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="118"/>
+        <source>Writing game</source>
+        <translation>게임 쓰는 중</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="122"/>
+        <source>Loading photos</source>
+        <translation>사진 불러오는 중</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
+        <source>Backing up save</source>
+        <translation>저장 데이터 백업 중</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
+        <source>Loading save</source>
+        <translation>저장 데이터 로드 중</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="128"/>
+        <source>Deleting photos</source>
+        <translation>사진 삭제 중</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
+        <source>Uploading save</source>
+        <translation>저장 데이터 복원 중</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
+        <source>Writing save</source>
+        <translation>저장 데이터 쓰는 중</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="133"/>
+        <source>Preparing</source>
+        <translation>준비 중</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="138"/>
+        <source>Preparing cartridge</source>
+        <translation>카트리지 준비 중</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="141"/>
+        <source>This may take a moment</source>
+        <translation>잠시 시간이 걸릴 수 있습니다</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="144"/>
+        <source>Finishing up</source>
+        <translation>마무리 중</translation>
+    </message>
+</context>
+<context>
+    <name>NetplayController</name>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="146"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="152"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="215"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="316"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
+        <source>Netplay unavailable</source>
+        <translation>넷플레이 사용 불가</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="147"/>
+        <source>No connected cartridge. Insert a cartridge before starting netplay.</source>
+        <translation>연결된 카트리지가 없습니다. 넷플레이를 시작하기 전에 카트리지를 꽂으세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="152"/>
+        <source>Netplay subsystem unavailable. Restart Playback.</source>
+        <translation>넷플레이 시스템을 사용할 수 없습니다. Playback을 다시 시작하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="168"/>
+        <source>Creating room...</source>
+        <translation>방 만드는 중…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
+        <source>Netplay error</source>
+        <translation>넷플레이 오류</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
+        <source>Netplay session was reset. Try again.</source>
+        <translation>넷플레이 세션이 초기화되었습니다. 다시 시도하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="215"/>
+        <source>Insert a cartridge to start playing.</source>
+        <translation>게임을 시작하려면 카트리지를 꽂으세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="222"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="339"/>
+        <source>Launching game...</source>
+        <translation>게임 시작 중…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="264"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="345"/>
+        <source>Joining...</source>
+        <translation>참가 중…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="310"/>
+        <source>The game did not start in time. Try again.</source>
+        <translation>게임이 제한 시간 내에 시작되지 않았습니다. 다시 시도하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="322"/>
+        <source>Invalid room code</source>
+        <translation>유효하지 않은 방 코드</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="322"/>
+        <source>Room codes are 8 characters.</source>
+        <translation>방 코드는 8자입니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
+        <source>Insert a cartridge to join a netplay room.</source>
+        <translation>넷플레이 방에 참가하려면 카트리지를 꽂으세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="371"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="453"/>
+        <source>Expires in %1</source>
+        <translation>%1 후 만료</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="395"/>
+        <source>Netplay version mismatch</source>
+        <translation>넷플레이 버전 불일치</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="400"/>
+        <source>Netplay desync</source>
+        <translation>넷플레이 동기화 오류</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="449"/>
+        <source>Netplay room expired</source>
+        <translation>넷플레이 방 만료</translation>
+    </message>
+</context>
+<context>
+    <name>NetplayWindow</name>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
+        <source>Netplay</source>
+        <translation>넷플레이</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>
+        <source>Host game</source>
+        <translation>게임 주최</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="443"/>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="449"/>
+        <source>Join game</source>
+        <translation>게임 참가</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="444"/>
+        <source>Connect with a friend online to play together in real time</source>
+        <translation>온라인으로 친구와 연결해 실시간으로 함께 플레이하세요</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="445"/>
+        <source>Share this code with your friend, then start playing</source>
+        <translation>이 코드를 친구에게 알려 준 후 게임을 시작하세요</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="446"/>
+        <source>Start hosting</source>
+        <translation>호스팅 시작</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="447"/>
+        <source>Enter the code your friend shared with you to join their game</source>
+        <translation>친구가 보낸 코드를 입력해 게임에 참가하세요</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="448"/>
+        <source>Enter Code</source>
+        <translation>코드 입력</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="450"/>
+        <source>Creating room...</source>
+        <translation>방 만드는 중…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
+        <source>Joining...</source>
+        <translation>참가 중…</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoGrid</name>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="72"/>
+        <source>Hold %1 to select multiple photos</source>
+        <translation>%1 키를 누른 채 클릭하여 여러 사진 선택</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="135"/>
+        <source>Photo %1</source>
+        <translation>사진 %1</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoPreview</name>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="247"/>
+        <source>Photo %1</source>
+        <translation>사진 %1</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="254"/>
+        <source>%1 × %2 px</source>
+        <translation>%1 × %2 px</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoScalePicker</name>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="22"/>
+        <source>Export size</source>
+        <translation>내보내기 크기</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="23"/>
+        <source>Applies to exported photos and photos dragged to a folder.</source>
+        <translation>내보내는 사진과 폴더로 드래그하는 사진에 적용됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="181"/>
+        <source>%1 × %2 px</source>
+        <translation>%1 × %2 px</translation>
+    </message>
+</context>
+<context>
+    <name>ResumePointsModel</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="38"/>
+        <source>Slot %1 / %2</source>
+        <translation>슬롯 %1 / %2</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="68"/>
+        <source>MENU</source>
+        <translation>메뉴</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="69"/>
+        <source>Overwrite</source>
+        <translation>덮어쓰기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="69"/>
+        <source>Write</source>
+        <translation>저장</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="70"/>
+        <source>Load</source>
+        <translation>불러오기</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="71"/>
+        <source>Delete</source>
+        <translation>삭제</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="72"/>
+        <source>No Data</source>
+        <translation>데이터 없음</translation>
+    </message>
+</context>
+<context>
+    <name>ShaderMenuModel</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="34"/>
+        <source>MENU</source>
+        <translation>메뉴</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="38"/>
+        <source>Install GLSLP shaders...</source>
+        <translation>GLSLP 셰이더 설치…</translation>
+    </message>
+</context>
+<context>
+    <name>LibraryDetailPageNavigation</name>
+    <message>
+        <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="43"/>
+        <source>View screenshot</source>
+        <translation>스크린샷 보기</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSDebugKeyboardHelp</name>
+    <message>
+        <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="69"/>
+        <source>Toggle Epilogue intro</source>
+        <translation>Epilogue 인트로 켜기/끄기</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="71"/>
+        <source>Insert or remove demo cartridge</source>
+        <translation>데모 카트리지 삽입 또는 제거</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSScreenshotNavigation</name>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="29"/>
+        <source>Change shader</source>
+        <translation>셰이더 변경</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="35"/>
+        <source>Hold to remove</source>
+        <translation>길게 눌러 삭제</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="43"/>
+        <source>Back</source>
+        <translation>뒤로</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSScreenshotPreview</name>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="20"/>
+        <source>Less than a minute of play time</source>
+        <translation>1분 미만</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="24"/>
+        <source>%n hours</source>
+        <translation>
+            <numerusform>%n시간</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="24"/>
+        <source>1 hour</source>
+        <translation>1시간</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="25"/>
+        <source>%n minutes</source>
+        <translation>
+            <numerusform>%n분</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="25"/>
+        <source>1 minute</source>
+        <translation>1분</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="26"/>
+        <source>%1 and %2</source>
+        <translation>%1 %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="27"/>
+        <source>%1 of play time</source>
+        <translation>%1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="32"/>
+        <source>Date unavailable</source>
+        <translation>날짜를 확인할 수 없음</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="37"/>
+        <source>Today at %1</source>
+        <translation>오늘 %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="38"/>
+        <source>Yesterday at %1</source>
+        <translation>어제 %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="39"/>
+        <source>On %1 at %2</source>
+        <translation>%1 %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="89"/>
+        <source>This screenshot is no longer available.</source>
+        <translation>이 스크린샷은 더 이상 볼 수 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="161"/>
+        <source>%1 of %2</source>
+        <translation>전체 %2개 중 %1번째</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="161"/>
+        <source>Previewing memory</source>
+        <translation>스크린샷</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="163"/>
+        <source>Captured</source>
+        <translation>촬영 일시</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="164"/>
+        <source>After</source>
+        <translation>촬영 시점의 플레이 시간</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="165"/>
+        <source>Play time not recorded</source>
+        <translation>플레이 시간 기록 없음</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="166"/>
+        <source>Shader</source>
+        <translation>셰이더</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="167"/>
+        <source>Saved at</source>
+        <translation>저장 위치</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="235"/>
+        <source>Could not save the shader change.</source>
+        <translation>셰이더 변경 사항을 저장하지 못했습니다.</translation>
     </message>
 </context>
 </TS>

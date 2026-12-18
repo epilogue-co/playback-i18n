@@ -21,7 +21,7 @@
     <message>
         <location filename="../src/platform/desktop/AboutWindow.cpp" line="169"/>
         <source>Serial</source>
-        <translation>シリアル</translation>
+        <translation>シリアル番号</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AboutWindow.cpp" line="197"/>
@@ -48,22 +48,32 @@
         <source>Software License Agreement</source>
         <translation>ソフトウェア使用許諾契約</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/AboutWindow.cpp" line="224"/>
+        <source>Calibration</source>
+        <translation>キャリブレーション</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/AboutWindow.cpp" line="225"/>
+        <source>View</source>
+        <translation>表示</translation>
+    </message>
 </context>
 <context>
     <name>AppTour</name>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>Playbackツアーへようこそ！</translation>
+        <translation>Playbackへようこそ！</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
         <source>Let’s check out some of the app’s main features.
 
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
-        <translation>アプリの主な機能をいくつか見てみましょう。
+        <translation>アプリの使い方を見てみましょう。
 
-注意：今回ツアーをスキップすると、今後表示されなくなります。</translation>
+ここでスキップすると、次回からは使い方の案内が自動で表示されなくなります。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -73,7 +83,7 @@ P.S. If you choose to skip the tour now, you won’t be prompted to take it agai
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
         <source>Skip Tour</source>
-        <translation>ツアーをスキップ</translation>
+        <translation>スキップ</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
@@ -83,7 +93,7 @@ P.S. If you choose to skip the tour now, you won’t be prompted to take it agai
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
         <source>End Tour</source>
-        <translation>ツアーを終了</translation>
+        <translation>終了</translation>
     </message>
 </context>
 <context>
@@ -178,17 +188,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
         <source>You have the option to use default or custom cheats to transform the way you experience the game. But cheats modify the game&apos;s RAM, so they can sometimes cause crashes or other forms of instability. Our cheats database draws information from multiple sources, but it is not completed with every existing cheat code. If anything is missing, please use the custom cheat code option. Disable Autosave so that the save on your cartridge is not corrupted while cheats are running.</source>
-        <translation>デフォルトまたはカスタムのチートを使って、ゲームの体験方法を変えることができます。ただし、チートはゲームのRAMを書き換えるため、クラッシュやその他のシステム不安定を引き起こすことがあります。当社のチートデータベースは複数のソースから情報を集めていますが、既存のチートコードをすべて網羅しているわけではありません。不足しているものがある場合は、カスタムチートコードのオプションをご利用ください。チートの実行中にカートリッジのセーブが破損しないよう、自動保存を無効にしてください。</translation>
+        <translation>デフォルトまたはカスタムのチートを使って、ゲームの体験方法を変えることができます。ただし、チートはゲームのRAMを書き換えるため、クラッシュやその他のシステム不安定を引き起こすことがあります。当社のチートデータベースは複数のソースから情報を集めていますが、既存のチートコードをすべて網羅しているわけではありません。不足しているものがある場合は、カスタムチートコードのオプションをご利用ください。チートの実行中にカートリッジのセーブが破損しないよう、自動セーブを無効にしてください。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
         <source>Before you enable cheats...</source>
-        <translation>チートを有効にする前に...</translation>
+        <translation>チートを有効にする前に…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="158"/>
         <source>Disable the Autosave setting so that your save data is not accidentally overwritten.&lt;br&gt;&lt;br&gt;Backup your data before applying cheats because they write directly to the game&apos;s RAM and can cause an emulator crash or other system instability issues during this process.&lt;br&gt;&lt;br&gt;Check our database of default cheat codes. For anything else that is not already listed, use the custom cheat code option. Behaviours may differ across regions or versions of the same game, and some cheats may not be available. Double-check that your custom code is from a reputable source.&lt;br&gt;&lt;br&gt;If a cheat encounters issues, disable it and reload the game.</source>
-        <translation>セーブデータが誤って上書きされないよう、自動保存の設定を無効にしてください。&lt;br&gt;&lt;br&gt;チートを適用する前にデータのバックアップを取ってください。チートはゲームのRAMに直接書き込むため、この処理中にエミュレータのクラッシュやその他のシステム不安定の問題を引き起こす可能性があります。&lt;br&gt;&lt;br&gt;デフォルトのチートコードのデータベースをご確認ください。一覧にないものについては、カスタムチートコードのオプションをご利用ください。同じゲームでも地域やバージョンによって動作が異なる場合があり、利用できないチートもあります。カスタムコードが信頼できるソースからのものであることを確認してください。&lt;br&gt;&lt;br&gt;チートに問題が発生した場合は、無効にしてゲームを再読み込みしてください。</translation>
+        <translation>セーブデータが誤って上書きされないよう、自動セーブの設定を無効にしてください。&lt;br&gt;&lt;br&gt;チートを適用する前にデータのバックアップを取ってください。チートはゲームのRAMに直接書き込むため、この処理中にエミュレータのクラッシュやその他のシステム不安定の問題を引き起こす可能性があります。&lt;br&gt;&lt;br&gt;デフォルトのチートコードのデータベースをご確認ください。一覧にないものについては、カスタムチートコードのオプションをご利用ください。同じゲームでも地域やバージョンによって動作が異なる場合があり、利用できないチートもあります。カスタムコードが信頼できるソースからのものであることを確認してください。&lt;br&gt;&lt;br&gt;チートに問題が発生した場合は、無効にしてゲームを再読み込みしてください。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="169"/>
@@ -198,6 +208,121 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <source>Enable predefined cheats or use cheats from the internet to transform how you play, from abilities and mechanics to audio effects. Make sure you have autosave disabled so that your cartridge&apos;s save isn&apos;t overwritten while you&apos;re running cheats.</source>
         <translation type="vanished">あらかじめ設定されたチートを有効にするか、インターネット上のチートを使用することで、アビリティやメカニクスからオーディオ効果に至るまで、プレイ方法を変えることができます。チート実行中にカートリッジのセーブが上書きされないよう、カートリッジへの自動保存が無効になっていることを確認してください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="8"/>
+        <source>Cheats write to the game&apos;s memory and can crash it. Turn off Autosave before using them, so your cartridge&apos;s save stays safe. Turning off a database cheat stops future writes. Earlier changes may last until you reload.</source>
+        <translation>チートはゲームのメモリを書き換えるため、ゲームが停止することがあります。カートリッジのセーブデータを守るため、使用前に自動セーブをオフにしてください。データベースのチートをオフにすると、以降の書き込みは止まります。すでに行われた変更は、ゲームを読み込み直すまで残ることがあります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="14"/>
+        <source>Cheat Database</source>
+        <translation>チートデータベース</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="18"/>
+        <source>Codes for %1. Not every cheat is here.</source>
+        <translation>%1 用のコードです。すべてのチートが掲載されているわけではありません。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="22"/>
+        <source>Search cheats</source>
+        <translation>チートを検索</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="26"/>
+        <source>No cheats match “%1”.</source>
+        <translation>「%1」に一致するチートはありません。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="30"/>
+        <source>Previous</source>
+        <translation>前へ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="34"/>
+        <source>Next</source>
+        <translation>次へ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="38"/>
+        <source>%1–%2 of %3</source>
+        <translation>%1～%2 / %3</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="42"/>
+        <source>Cheats matching “%1”</source>
+        <translation>「%1」に一致するチート</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="46"/>
+        <source>Compatible</source>
+        <translation>対応済み</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="50"/>
+        <source>Untested</source>
+        <translation>動作未確認</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="54"/>
+        <source>Not yet tested with this version of the game. Some may not work.</source>
+        <translation>このバージョンのゲームではまだ動作を確認していません。一部のチートは使えない場合があります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="58"/>
+        <source>Untested cheats (%1)</source>
+        <translation>動作未確認のチート（%1）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="62"/>
+        <source>Custom Cheats</source>
+        <translation>カスタムチート</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="66"/>
+        <source>Codes you add yourself, kept for this game. Only use codes from a source you trust.</source>
+        <translation>自分で追加したコードは、このゲーム用に保存されます。信頼できる提供元のコードだけを使用してください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="70"/>
+        <source>+  Add cheat</source>
+        <translation>+  チートを追加</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="74"/>
+        <source>Name</source>
+        <translation>名前</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="78"/>
+        <source>Code</source>
+        <translation>コード</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="82"/>
+        <source>Save</source>
+        <translation>保存</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="86"/>
+        <source>Cancel</source>
+        <translation>キャンセル</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="90"/>
+        <source>Edit</source>
+        <translation>編集</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="94"/>
+        <source>Remove</source>
+        <translation>削除</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="98"/>
+        <source>On until the game is reloaded</source>
+        <translation>ゲームを読み込み直すまで有効</translation>
     </message>
 </context>
 <context>
@@ -234,12 +359,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="207"/>
         <source>Load Custom Core</source>
-        <translation>カスタムコアをロード</translation>
+        <translation>カスタムCoreを読み込む</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
         <source>Cores (*%1)</source>
-        <translation>コア (*%1)</translation>
+        <translation>Core (*%1)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="287"/>
@@ -272,7 +397,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="321"/>
         <source>Failed to download core</source>
-        <translation>コアのダウンロードに失敗しました</translation>
+        <translation>Coreのダウンロードに失敗しました</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="328"/>
@@ -300,7 +425,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="138"/>
         <source>Cartridge Autosave</source>
-        <translation>カートリッジ自動保存</translation>
+        <translation>カートリッジに自動セーブ</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="139"/>
@@ -315,7 +440,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="141"/>
         <source>Achievements Support</source>
-        <translation>アチーブメントサポート</translation>
+        <translation>実績に対応</translation>
     </message>
     <message>
         <source>Controller Support</source>
@@ -334,17 +459,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="114"/>
         <source>GBA Wireless Adapter</source>
-        <translation>GBAワイヤレスアダプター</translation>
+        <translation>GBA Wireless Adapter</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="112"/>
         <source>Link Cable</source>
-        <translation>通信ケーブル</translation>
+        <translation>Link Cable</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
         <source>Online Multiplayer</source>
-        <translation>オンラインマルチプレイヤー</translation>
+        <translation>ネットプレイ</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="108"/>
@@ -364,32 +489,32 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="74"/>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="264"/>
         <source>Alternative Core</source>
-        <translation>代替コア</translation>
+        <translation>代替Core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="253"/>
         <source>Select Core</source>
-        <translation>コアを選択</translation>
+        <translation>Coreを選択</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
-        <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Operatorデバイス用のエミュレーションコアを変更できます。オンラインでコアをダウンロードするか独自のコアを使用できますが、完全な機能互換性を確保するためには、Epilogueが完全にサポートしているコアのみ使用してください。</translation>
+        <source>Choose an emulation core for your Operator. Download one in Playback or use your own. Some features may be unavailable with cores that Epilogue doesn&apos;t fully support.</source>
+        <translation>Operator で使う Core を選びます。Playback からダウンロードするか、お手持ちの Core を使えます。Epilogue のサポートが限定されている Core では、一部の機能が使えない場合があります。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
         <source>Custom Core</source>
-        <translation>カスタムコア</translation>
+        <translation>カスタムCore</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="260"/>
         <source>Your own core</source>
-        <translation>カスタムコア</translation>
+        <translation>カスタムCore</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsDescriptions.qml" line="6"/>
         <source>You can change the emulation core for your Operator device.</source>
-        <translation>Operatorデバイスのエミュレーションコアを変更できます。</translation>
+        <translation>OperatorデバイスのCoreを変更できます。</translation>
     </message>
 </context>
 <context>
@@ -403,22 +528,22 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="98"/>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="100"/>
         <source>Game Boy</source>
-        <translation>ゲームボーイ</translation>
+        <translation>Game Boy</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="101"/>
         <source>Game Boy Color</source>
-        <translation>ゲームボーイカラー</translation>
+        <translation>Game Boy Color</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="102"/>
         <source>Game Boy Advance</source>
-        <translation>ゲームボーイアドバンス</translation>
+        <translation>Game Boy Advance</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="103"/>
         <source>Super Nintendo</source>
-        <translation>スーパーファミコン</translation>
+        <translation>Super Nintendo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="104"/>
@@ -436,7 +561,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>自分でチートを追加...</translation>
+        <translation>自分でチートを追加…</translation>
     </message>
     <message>
         <source>Description</source>
@@ -456,12 +581,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="282"/>
         <source>Description...</source>
-        <translation>説明...</translation>
+        <translation>説明…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="283"/>
         <source>Code...</source>
-        <translation>コード...</translation>
+        <translation>コード…</translation>
     </message>
 </context>
 <context>
@@ -490,7 +615,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DatabaseCheatCodesWidget.cpp" line="120"/>
         <source>Search...</source>
-        <translation>検索...</translation>
+        <translation>検索…</translation>
     </message>
 </context>
 <context>
@@ -534,12 +659,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="298"/>
         <source>Save data integrity check failed!</source>
-        <translation>保存データの整合性チェックに失敗しました！</translation>
+        <translation>セーブデータの整合性チェックに失敗しました！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="299"/>
         <source>The save data appears to be inconsistent between read cycles. Please clean the cartridge pins and try again.</source>
-        <translation>読み出しサイクルの間で保存データに一貫性がないようです。カートリッジのピンを清掃し、再度お試しください。</translation>
+        <translation>セーブデータを読み込むたびに内容が異なります。カートリッジの端子を清掃して、もう一度お試しください。</translation>
     </message>
 </context>
 <context>
@@ -552,17 +677,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="152"/>
         <source>Dark</source>
-        <translation>消灯</translation>
+        <translation>オフ</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="154"/>
         <source>Pulse</source>
-        <translation>パルス</translation>
+        <translation>ゆっくり明滅</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="156"/>
         <source>Strobe</source>
-        <translation>ストロボ</translation>
+        <translation>点滅</translation>
     </message>
 </context>
 <context>
@@ -575,7 +700,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="71"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playbackが接触接続の問題を検出しました。カートリッジの端子をクリーニングし、カートリッジを正しく挿入し直して、精度を向上させるためにもう一度お試しください。</translation>
+        <translation>Playbackがカートリッジの接触不良を検出しました。端子を清掃し、カートリッジをしっかり差し込んでから、もう一度お試しください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="126"/>
@@ -585,27 +710,27 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="127"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback が、想定されるゲームデータとバックアップされたデータの不一致を検出しました。カートリッジのピンを清掃し、もう一度お試しください。</translation>
+        <translation>Playbackがバックアップしたゲームデータが、本来のデータと一致しません。カートリッジの端子を清掃して、もう一度お試しください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
         <source>Empty File Was Provided!</source>
-        <translation>空のファイルが指定されました！</translation>
+        <translation>ファイルが空です！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="160"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> アップロードしようとしているHomebrewゲームは、Playbackによって0バイトと検出されたようです。アップロードしようとしているデータが正確かどうか確認してください。</translation>
+        <translation> Playback で確認したところ、自作ソフトのファイルサイズは 0 バイトでした。選択したファイルに間違いがなく、データがすべて揃っているか確認してください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="170"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Homebrewのアップロードコマンドに失敗しました！</translation>
+        <translation>自作ソフトの書き込みを開始できませんでした！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="171"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>homebrewアップロードコマンドを開始しようとしてエラーが発生しました。アプリケーションを再起動し、Operatorデバイスを再接続してください。問題が解決しない場合は、サポートチームに連絡してください。</translation>
+        <translation>自作ソフトの書き込みを開始できませんでした。アプリを再起動し、Operator を接続し直してください。問題が解決しない場合は、サポートにお問い合わせください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="199"/>
@@ -615,7 +740,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="200"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>Playback が Homebrew カートリッジの内容を削除できませんでした。カートリッジのピンを清掃してから、もう一度お試しください。問題が解決しない場合は、サポートチームまでご連絡ください。</translation>
+        <translation>Playbackで自作ソフト用カートリッジの内容を消去できませんでした。端子を清掃して、もう一度お試しください。問題が解決しない場合はサポートにお問い合わせください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="219"/>
@@ -626,6 +751,11 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="220"/>
         <source>The cartridge was erased successfully, but the data written does not match the data read back. This issue might occur with some homebrew cartridges. Make sure the game is playable, either by testing on an original console or in the Playback app.</source>
         <translation>カートリッジは正常に消去されましたが、書き込まれたデータと読み出されたデータが一致しません。この問題は一部の自作カートリッジで発生する可能性があります。オリジナルのゲーム機、またはPlaybackアプリでテストして、ゲームがプレイ可能であることを確認してください。</translation>
+    </message>
+    <message>
+        <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
+        <source>Homebrew integrity check failed</source>
+        <translation>自作ソフトの整合性チェックに失敗</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
@@ -640,12 +770,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Write save failed</source>
-        <translation>セーブの書き込みに失敗しました</translation>
+        <translation>セーブデータの書き込みに失敗しました</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Failed to send write save command to device.</source>
-        <translation>デバイスへの書き込み保存コマンドの送信に失敗しました。</translation>
+        <translation>セーブデータを書き込むコマンドをデバイスに送信できませんでした。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="416"/>
@@ -655,7 +785,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="417"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>カートリッジに書き込まれた保存データと読み込まれたデータが一致しません。カートリッジのピンを清掃し、整合性を確認するためにもう一度やり直してください。</translation>
+        <translation>カートリッジに書き込んだセーブデータと読み戻したデータが一致しません。カートリッジの端子を清掃して、もう一度お試しください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardware.cpp" line="198"/>
@@ -682,7 +812,7 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="79"/>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="283"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playbackが接触接続の問題を検出しました。カートリッジの端子をクリーニングし、カートリッジを正しく挿入し直して、精度を向上させるためにもう一度お試しください。</translation>
+        <translation>Playbackがカートリッジの接触不良を検出しました。端子を清掃し、カートリッジをしっかり差し込んでから、もう一度お試しください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="134"/>
@@ -692,27 +822,27 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="135"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback が、想定されるゲームデータとバックアップされたデータの不一致を検出しました。カートリッジのピンを清掃し、もう一度お試しください。</translation>
+        <translation>Playbackがバックアップしたゲームデータが、本来のデータと一致しません。カートリッジの端子を清掃して、もう一度お試しください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
         <source>Empty File Was Provided!</source>
-        <translation>空のファイルが指定されました！</translation>
+        <translation>ファイルが空です！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="161"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> アップロードしようとしているHomebrewゲームは、Playbackによって0バイトと検出されたようです。アップロードしようとしているデータが正確かどうか確認してください。</translation>
+        <translation> Playback で確認したところ、自作ソフトのファイルサイズは 0 バイトでした。選択したファイルに間違いがなく、データがすべて揃っているか確認してください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="171"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Homebrewのアップロードコマンドに失敗しました！</translation>
+        <translation>自作ソフトの書き込みを開始できませんでした！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="172"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>homebrewアップロードコマンドを開始しようとしてエラーが発生しました。アプリケーションを再起動し、Operatorデバイスを再接続してください。問題が解決しない場合は、サポートチームに連絡してください。</translation>
+        <translation>自作ソフトの書き込みを開始できませんでした。アプリを再起動し、Operator を接続し直してください。問題が解決しない場合は、サポートにお問い合わせください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="189"/>
@@ -722,17 +852,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="190"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>Playback が Homebrew カートリッジの内容を削除できませんでした。カートリッジのピンを清掃してから、もう一度お試しください。問題が解決しない場合は、サポートチームまでご連絡ください。</translation>
+        <translation>Playbackで自作ソフト用カートリッジの内容を消去できませんでした。端子を清掃して、もう一度お試しください。問題が解決しない場合はサポートにお問い合わせください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Write save failed</source>
-        <translation>セーブの書き込みに失敗しました</translation>
+        <translation>セーブデータの書き込みに失敗しました</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Failed to send write save command to device.</source>
-        <translation>デバイスへの書き込み保存コマンドの送信に失敗しました。</translation>
+        <translation>セーブデータを書き込むコマンドをデバイスに送信できませんでした。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="409"/>
@@ -742,7 +872,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="410"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>カートリッジに書き込まれた保存データと読み込まれたデータが一致しません。カートリッジのピンを清掃し、整合性を確認するためにもう一度やり直してください。</translation>
+        <translation>カートリッジに書き込んだセーブデータと読み戻したデータが一致しません。カートリッジの端子を清掃して、もう一度お試しください。</translation>
     </message>
 </context>
 <context>
@@ -755,17 +885,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="78"/>
         <source>Choose one of the options below to set the status of your device’s LED light. Select ‘Static’ to keep the light on or ‘Dark’ to shut it off. Pulse and Strobe coming soon.</source>
-        <translation>デバイスのLEDライトの状態を設定するには、以下のオプションのいずれかを選択します。点灯し続ける場合は「Static」、消灯する場合は「Dark」を選択してください。パルスとストロボは近日公開予定です。</translation>
+        <translation>デバイスのLEDの光り方を選びます。「点灯」で常に点灯し、「オフ」で消灯します。「ゆっくり明滅」と「点滅」は近日中に追加予定です。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="18"/>
         <source>Dark</source>
-        <translation>消灯</translation>
+        <translation>オフ</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="20"/>
         <source>Pulse</source>
-        <translation>パルス</translation>
+        <translation>ゆっくり明滅</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="16"/>
@@ -775,7 +905,257 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="22"/>
         <source>Strobe</source>
-        <translation>ストロボ</translation>
+        <translation>点滅</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="4"/>
+        <source>Status light</source>
+        <translation>ステータスランプ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="8"/>
+        <source>Pick what the Operator is doing, then how its light looks while it does. Your Operator shows it as you go.</source>
+        <translation>Operatorの動作を選び、そのときのランプの光り方を設定します。変更はすぐにOperatorで確認できます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="15"/>
+        <source>Idle</source>
+        <translation>待機中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="17"/>
+        <source>Reading a game</source>
+        <translation>ゲームの読み込み</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="19"/>
+        <source>Uploading homebrew</source>
+        <translation>自作ソフトの書き込み</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="21"/>
+        <source>Reading a save</source>
+        <translation>セーブデータの読み込み</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="23"/>
+        <source>Writing a save</source>
+        <translation>セーブデータの書き込み</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="31"/>
+        <source>While the Operator is connected and waiting.</source>
+        <translation>Operatorを接続して待機しているとき。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="33"/>
+        <source>While a game is read from the cartridge.</source>
+        <translation>カートリッジからゲームを読み込んでいるとき。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="35"/>
+        <source>While homebrew is uploaded to the cartridge.</source>
+        <translation>カートリッジに自作ソフトを書き込んでいるとき。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="37"/>
+        <source>While a save is read from the cartridge.</source>
+        <translation>カートリッジからセーブデータを読み込んでいるとき。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="39"/>
+        <source>While a save is written to the cartridge.</source>
+        <translation>カートリッジにセーブデータを書き込んでいるとき。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="47"/>
+        <source>Off</source>
+        <translation>オフ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="49"/>
+        <source>Solid</source>
+        <translation>点灯</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="51"/>
+        <source>Breathing</source>
+        <translation>ゆっくり明滅</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="53"/>
+        <source>Blink</source>
+        <translation>点滅</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="55"/>
+        <source>Shift</source>
+        <translation>なめらかに変化</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="57"/>
+        <source>Swap</source>
+        <translation>交互に点灯</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="65"/>
+        <source>No light.</source>
+        <translation>ランプを消灯します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="67"/>
+        <source>One steady color.</source>
+        <translation>1色で点灯し続けます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="69"/>
+        <source>Fades gently in and out.</source>
+        <translation>ゆっくりと明るくなったり暗くなったりします。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="71"/>
+        <source>On and off in equal measure.</source>
+        <translation>一定の間隔で点灯と消灯を繰り返します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="73"/>
+        <source>Glides between two colors.</source>
+        <translation>2色の間でなめらかに色が変わります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="75"/>
+        <source>Jumps between two colors.</source>
+        <translation>2色が交互に切り替わります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="81"/>
+        <source>Effect</source>
+        <translation>効果</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="85"/>
+        <source>Color</source>
+        <translation>色</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="89"/>
+        <source>Second color</source>
+        <translation>2色目</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="93"/>
+        <source>Speed</source>
+        <translation>速度</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="97"/>
+        <source>Orange</source>
+        <translation>オレンジ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="98"/>
+        <source>Amber</source>
+        <translation>琥珀色</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="99"/>
+        <source>Yellow</source>
+        <translation>黄色</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="100"/>
+        <source>Lime</source>
+        <translation>黄緑</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="101"/>
+        <source>Green</source>
+        <translation>緑</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="102"/>
+        <source>Teal</source>
+        <translation>青緑</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="103"/>
+        <source>Cyan</source>
+        <translation>シアン</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="104"/>
+        <source>Blue</source>
+        <translation>青</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="105"/>
+        <source>Lilac</source>
+        <translation>薄紫</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="106"/>
+        <source>Pink</source>
+        <translation>ピンク</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="107"/>
+        <source>White</source>
+        <translation>白</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="114"/>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="116"/>
+        <source>Medium</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="118"/>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="124"/>
+        <source>Brightness</source>
+        <translation>明るさ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="128"/>
+        <source>Slow</source>
+        <translation>遅い</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="132"/>
+        <source>Fast</source>
+        <translation>速い</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="136"/>
+        <source>This Operator&apos;s firmware cannot report its lights, so changes here are shown on the device but not kept. Update the firmware to change them, or restore the defaults.</source>
+        <translation>このOperatorのファームウェアはランプ設定の読み出しに対応していません。変更は本体に反映されますが保存されません。設定を変更するにはファームウェアを更新するか、初期設定に戻してください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="141"/>
+        <source>Playback could not read this Operator&apos;s lights. Changes are shown on the device but not kept; open this tab again to retry.</source>
+        <translation>PlaybackでこのOperatorのランプ設定を読み出せませんでした。変更は本体に反映されますが保存されません。このタブを開き直して再試行してください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="146"/>
+        <source>Playback could not save these lights to the Operator. Reopen this tab to retry.</source>
+        <translation>Playbackでランプ設定をOperatorに保存できませんでした。このタブを開き直して再試行してください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="150"/>
+        <source>Turn all lights off</source>
+        <translation>すべてのランプを消す</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="150"/>
+        <source>Turn the lights back on</source>
+        <translation>ランプを再び点ける</translation>
     </message>
 </context>
 <context>
@@ -788,8 +1168,8 @@ epilogue.coで入手</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSwitcherDropdown.cpp" line="96"/>
-        <source>Expand your collection on epilogue.co</source>
-        <translation>epilogue.coでコレクションを広げよう</translation>
+        <source>Explore hardware at epilogue.co</source>
+        <translation>epilogue.co でハードウェアを見る</translation>
     </message>
 </context>
 <context>
@@ -846,22 +1226,22 @@ OpenGL詳細:
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">コアがセーブデータのロードに失敗しました。</translation>
+        <translation type="vanished">Coreがセーブデータを読み込めませんでした。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
-        <source>ROM integrity check failed. Do you want to continue loading?</source>
-        <translation>ROMの整合性チェックに失敗しました。読み込みを続行しますか？</translation>
+        <source>Game data integrity check failed. Do you want to continue loading?</source>
+        <translation>ゲームデータの整合性を確認できませんでした。読み込みを続けますか？</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
         <source>Failed to load game! Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation>ゲームの読み込みに失敗しました！起動できません。カートリッジが汚れていないか確認してください。</translation>
+        <translation>ゲームを起動できませんでした。カートリッジの端子が汚れていないか確認してください。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>セーブデータの読み込みに失敗しました！コアがセーブデータを読み込めませんでした。</translation>
+        <translation>Coreがセーブデータを読み込めませんでした。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
@@ -884,6 +1264,11 @@ OpenGL詳細:
 バージョン: %2
 レンダラー: %3
 ベンダー: %4</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
+        <source>Game data integrity check failed</source>
+        <translation>ゲームデータの整合性チェックに失敗しました</translation>
     </message>
 </context>
 <context>
@@ -913,7 +1298,7 @@ OpenGL詳細:
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
         <source>State Saved</source>
-        <translation>ステートを保存しました</translation>
+        <translation>ステートセーブを作成しました</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
@@ -925,12 +1310,46 @@ OpenGL詳細:
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
         <source>State Loaded</source>
-        <translation>ステートを読み込みました</translation>
+        <translation>ステートセーブを読み込みました</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="387"/>
         <source>State Deleted</source>
-        <translation>ステートを削除しました</translation>
+        <translation>ステートセーブを削除しました</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
+        <source>End the session?</source>
+        <translation>セッションを終了しますか？</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
+        <source>Leave the session?</source>
+        <translation>セッションから退出しますか？</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="438"/>
+        <source>The other %n player(s) will be disconnected. Your game keeps running.</source>
+        <translation>
+            <numerusform>他のプレイヤー%n人の接続が切れます。あなたのゲームは続行します。</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="439"/>
+        <source>You&apos;ll return to your own game. The host keeps playing.</source>
+        <translation>自分のゲームに戻ります。ホストはそのままプレイを続けます。</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="441"/>
+        <source>The match will end for the other %n player(s), and your game will close.</source>
+        <translation>
+            <numerusform>他のプレイヤー%n人の対戦が終了し、あなたのゲームは閉じます。</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="442"/>
+        <source>The match will end, and your game will close.</source>
+        <translation>対戦が終了し、あなたのゲームは閉じます。</translation>
     </message>
 </context>
 <context>
@@ -939,7 +1358,7 @@ OpenGL詳細:
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="171"/>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="194"/>
         <source>  Install shaders...</source>
-        <translation>  シェーダーをインストール...</translation>
+        <translation>  シェーダーをインストール…</translation>
     </message>
 </context>
 <context>
@@ -960,7 +1379,7 @@ OpenGL詳細:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="281"/>
         <source>A fast-forward speed higher than 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature. You will need to disable and enable it by clicking the fast-forward button.</source>
-        <translation>早送り速度を2倍以上にすると、「カートリッジに自動保存」機能との組み合わせで予期せぬバグが発生する可能性があります。早送りボタンをクリックして、この機能を無効にしたり有効にしたりする必要があります。</translation>
+        <translation>早送りの速度が2倍を超えると、「カートリッジに自動セーブ」で問題が発生することがあります。早送りボタンでいったん早送りをオフにし、もう一度オンにしてください。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="272"/>
@@ -980,7 +1399,7 @@ OpenGL詳細:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="255"/>
         <source>Core</source>
-        <translation>コア</translation>
+        <translation>Core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="260"/>
@@ -995,7 +1414,7 @@ OpenGL詳細:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="262"/>
         <source>Core settings</source>
-        <translation>コア設定</translation>
+        <translation>Core設定</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="269"/>
@@ -1015,7 +1434,7 @@ OpenGL詳細:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="273"/>
         <source>RTC Battery State Emulation</source>
-        <translation>RTCバッテリー状態エミュレーション</translation>
+        <translation>カートリッジの時計用電池の状態を反映</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="286"/>
@@ -1065,37 +1484,132 @@ OpenGL詳細:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="274"/>
         <source>Gamepad rumble</source>
-        <translation>ゲームパッド振動</translation>
+        <translation>コントローラーの振動</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="298"/>
         <source>With this setting Enabled, the in-app emulator will match the state of your cartridge’s battery (dry/not dry). Leave the option Disabled if your cartridge battery is dry, but you still want the emulated game to offer in-game time-based events.</source>
-        <translation>この設定を有効にすると、アプリ内エミュレーターはカートリッジのバッテリー状態（消耗/未消耗）に合わせます。カートリッジのバッテリーが消耗していても、エミュレートされたゲーム内で時間ベースのイベントを提供したい場合は、このオプションを無効のままにしておいてください。</translation>
+        <translation>オンにすると、ゲーム内の時計がカートリッジと同じように動き、リアルタイムクロック（RTC）用の電池が切れると止まります。電池切れでも昼夜の切り替えや時間に応じたイベントを有効にするには、オフのままにしてください。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="303"/>
         <source>Enable rumble support for games that support it, for more compatibility make sure you also enable Game Boy Player Rumble.</source>
-        <translation>エミュレータの振動に対応しているゲームでは振動機能を有効にします。より高い互換性を得るために、Game Boy Playerの振動も有効にしてください。</translation>
+        <translation>対応ゲームでコントローラーが振動します。Game Boy Player の振動もオンにすると、さらに多くのゲームで使えます。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="275"/>
         <source>In-game save verifications</source>
-        <translation>ゲーム内セーブ確認</translation>
+        <translation>ゲーム内のセーブデータを検証</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="306"/>
         <source>Enable in-game integrity checks for save data. This feature is still in beta and may not work with all games.</source>
-        <translation>セーブデータのゲーム内整合性チェックを有効にします。この機能はまだベータ版であり、すべてのゲームで動作するとは限りません。</translation>
+        <translation>ゲーム内で保存したセーブデータに問題がないか確認します。ベータ版のため、一部のゲームでは使用できません。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="31"/>
         <source>Controls fast-forward and rewind speed. Speeds above 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature; toggle fast-forward off and on after changing it.</source>
-        <translation>早送りと巻き戻しの速度を設定します。2倍を超える速度では、「カートリッジに自動セーブ」と併用すると予期しない不具合が発生する場合があります。変更後は早送りを一度オフにしてから再びオンにしてください。</translation>
+        <translation>早送りや巻き戻し時のゲーム速度です。2倍を超えると「カートリッジに自動セーブ」で問題が起こる場合があります。変更後は早送りを一度オフにしてからオンにしてください。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="22"/>
         <source>Fast-forward and rewind speed</source>
         <translation>早送りと巻き戻しの速度</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="11"/>
+        <source>Performance</source>
+        <translation>速度優先</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="12"/>
+        <source>Other</source>
+        <translation>その他</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="20"/>
+        <source>Trade accuracy for speed. The defaults suit almost every game.</source>
+        <translation>精度を下げて速度を上げます。ほとんどのゲームには初期設定が適しています。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="21"/>
+        <source>Options this core offers that are not grouped yet.</source>
+        <translation>このCoreのオプションのうち、まだ分類されていないものです。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="27"/>
+        <source>Match cartridge clock battery</source>
+        <translation>カートリッジの時計用電池の状態を反映</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="28"/>
+        <source>Controller rumble</source>
+        <translation>コントローラーの振動</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="29"/>
+        <source>Verify in-game saves</source>
+        <translation>ゲーム内のセーブデータを検証</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="35"/>
+        <source>How fast the game runs while you fast-forward or rewind. Above 2x can cause problems with &apos;Autosave to cartridge&apos;. Turn fast-forward off and on again after changing this.</source>
+        <translation>早送りや巻き戻し時のゲーム速度です。2倍を超えると「カートリッジに自動セーブ」で問題が起こる場合があります。変更後は早送りを一度オフにしてからオンにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="38"/>
+        <source>When on, the in-game clock behaves like your cartridge&apos;s: it stops if the cartridge&apos;s clock (RTC) battery is dead. Leave it off to keep day and night and other timed events working with a dead battery.</source>
+        <translation>オンにすると、ゲーム内の時計がカートリッジと同じように動き、リアルタイムクロック（RTC）用の電池が切れると止まります。電池切れでも昼夜の切り替えや時間に応じたイベントを有効にするには、オフのままにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="42"/>
+        <source>Vibrates your controller in games that support rumble. Turn on Game Boy Player rumble as well to cover more games.</source>
+        <translation>対応ゲームでコントローラーが振動します。Game Boy Player の振動もオンにすると、さらに多くのゲームで使えます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="45"/>
+        <source>Checks that a save you make in the game is intact. Still in beta, and it does not work with every game.</source>
+        <translation>ゲーム内で保存したセーブデータに問題がないか確認します。ベータ版のため、一部のゲームでは使用できません。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="51"/>
+        <source>Preset</source>
+        <translation>プリセット</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="55"/>
+        <source>Your own choice of the advanced options. Kept while you try a preset.</source>
+        <translation>自分で選んだ詳細設定です。プリセットを試している間も保持されます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="59"/>
+        <source>Custom</source>
+        <translation>カスタム</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="63"/>
+        <source>Advanced options (%1)</source>
+        <translation>詳細設定（%1）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="67"/>
+        <source>Reset</source>
+        <translation>リセット</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="71"/>
+        <source>Restart the game to apply.</source>
+        <translation>ゲームを再起動すると反映されます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="45"/>
+        <source>Set by the host</source>
+        <translation>ホストが設定</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="46"/>
+        <source>Unavailable during netplay</source>
+        <translation>ネットプレイ中は使用できません</translation>
     </message>
 </context>
 <context>
@@ -1116,7 +1630,7 @@ OpenGL詳細:
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="68"/>
         <source>Updating...</source>
-        <translation>更新中...</translation>
+        <translation>更新中…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="69"/>
@@ -1138,7 +1652,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="88"/>
         <source>Configuring...</source>
-        <translation>設定中...</translation>
+        <translation>設定中…</translation>
     </message>
 </context>
 <context>
@@ -1151,7 +1665,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="47"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation>…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="57"/>
@@ -1185,7 +1699,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="67"/>
         <source>Fullscreen</source>
-        <translation>フルスクリーン</translation>
+        <translation>全画面表示</translation>
     </message>
 </context>
 <context>
@@ -1194,6 +1708,11 @@ please do not disconnect the device.</source>
         <location filename="../src/platform/desktop/HotkeyBindingWidget.cpp" line="112"/>
         <source>None</source>
         <translation>なし</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/HotkeyBindingWidget.cpp" line="19"/>
+        <source>Hotkeys</source>
+        <translation>ショートカットキー</translation>
     </message>
 </context>
 <context>
@@ -1235,7 +1754,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="257"/>
         <source>Cancel rebind</source>
-        <translation>リバインドのキャンセル</translation>
+        <translation>キャンセル</translation>
     </message>
 </context>
 <context>
@@ -1329,12 +1848,12 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="268"/>
         <source>Disables cheats, rewind, save states and slow-motion. Achievements earned in hardcore mode are uniquely marked so that you can show others what you&apos;ve achieved without emulator assistance features.</source>
-        <translation>チート、巻き戻し、ステートセーブ、スローモーションを無効化します。ハードコアモードで獲得したアチーブメントは特別にマークされ、エミュレーター支援機能なしで達成したことを他の人に示すことができます。</translation>
+        <translation>チート、巻き戻し、ステートセーブ、スローモーションを無効にします。ハードコアモードで解除した実績には特別なマークが付き、エミュレーターの補助機能を使わずに達成したことがわかります。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="271"/>
         <source>Re-activate previously earned achievements to experience them again. Note: Points are not re-awarded.</source>
-        <translation>以前に獲得したアチーブメントを再有効化し、再び体験することができます。注意：ポイントの再付与はありません。</translation>
+        <translation>解除済みの実績にもう一度挑戦できます。ポイントは再度獲得できません。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="273"/>
@@ -1349,12 +1868,12 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="277"/>
         <source>Show progress indicator in the notification area when an achievement is being tracked.</source>
-        <translation>アチーブメントが追跡されているときに、通知エリアに進行状況インジケーターを表示します。</translation>
+        <translation>実績の進捗を追跡しているときに、通知エリアに進捗状況を表示します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="279"/>
         <source>Show challenge indicators in the notification area when achievements are being attempted.</source>
-        <translation>アチーブメントに挑戦している間、通知エリアにチャレンジ指標を表示します。</translation>
+        <translation>実績に挑戦している間、通知エリアにチャレンジのアイコンを表示します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="284"/>
@@ -1379,12 +1898,12 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="296"/>
         <source>Link Playback to your RA account, and start earning achievements in your favorite classic games.</source>
-        <translation>PlaybackをRAアカウントに連携して、お気に入りのクラシックゲームで実績を獲得しましょう。</translation>
+        <translation>Playback を RA アカウントと連携して、お気に入りのレトロゲームで実績を解除しましょう。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
-        <source>Link Playback to your Discord account, and share the exact game you’re playing with your friends!</source>
-        <translation>PlaybackをDiscordアカウントに連携して、プレイ中のゲームを友だちに共有しましょう！</translation>
+        <source>Link Playback to your Discord account and show your friends which game you’re playing!</source>
+        <translation>Playback を Discord アカウントと連携して、今プレイしているゲームのタイトルをフレンドに表示しましょう！</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/IntegrationsSettingsText.cpp" line="28"/>
@@ -1405,9 +1924,9 @@ please do not disconnect the device.</source>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>このカートリッジの正常性を確認できませんでした。ゲームが正常にプレイできない、またはセーブできない可能性があります。
+        <translation>カートリッジのデータが正常かどうか確認できませんでした。ゲームが正しく動作しなかったり、セーブできなかったりする可能性があります。それでも続けますか？
 
-カートリッジをクリーニングしてから、デバイスに再度挿入してみてください。
+カートリッジの端子を掃除してから、もう一度差し込んでみてください。
 </translation>
     </message>
 </context>
@@ -1416,27 +1935,27 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="162"/>
         <source>Permission denied. Unable to open device.</source>
-        <translation>パーミッションが拒否されました。デバイスを開けません。</translation>
+        <translation>アクセス権限がないため、デバイスに接続できません。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="164"/>
         <source>Please make sure you configure your Linux system to allow unprivileged access to serial ports.</source>
-        <translation>シリアルポートへの非特権アクセスを許可するようにLinuxシステムを設定してください。</translation>
+        <translation>管理者権限がなくてもシリアルポートを使えるようにLinuxを設定してください。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
         <source>Follow this</source>
-        <translation>これに続く</translation>
+        <translation>こちらの</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>tutorial</source>
-        <translation>操作ガイド</translation>
+        <translation>ガイド</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>をクリックして、Operatorデバイスを設定します。</translation>
+        <translation>に従って、Operatorを設定してください。</translation>
     </message>
 </context>
 <context>
@@ -1488,7 +2007,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>バックアップ完了</translation>
+        <translation>ゲームのバックアップ完了</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -1503,23 +2022,23 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="192"/>
-        <source>Game was written: %1</source>
-        <translation>ゲームを書き込みました: %1</translation>
+        <source>Homebrew uploaded: %1</source>
+        <translation>自作ソフトを書き込みました: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
         <source>Save Backup Complete</source>
-        <translation>セーブバックアップ完了</translation>
+        <translation>セーブデータのコピー完了</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="199"/>
         <source>Save Restored</source>
-        <translation>セーブを復元しました</translation>
+        <translation>セーブデータを復元しました</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="200"/>
         <source>Save was written: %1</source>
-        <translation>セーブを書き込みました: %1</translation>
+        <translation>セーブデータを書き込みました: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="210"/>
@@ -1529,7 +2048,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>バックアップ失敗</translation>
+        <translation>ゲームのバックアップ失敗</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -1543,13 +2062,13 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="245"/>
-        <source>Failed to write game data to the cartridge.</source>
-        <translation>カートリッジにゲームデータを書き込めませんでした。</translation>
+        <source>Failed to upload homebrew to the cartridge.</source>
+        <translation>カートリッジに自作ソフトを書き込めませんでした。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
         <source>Save Backup Failed</source>
-        <translation>セーブバックアップ失敗</translation>
+        <translation>セーブデータのコピー失敗</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="249"/>
@@ -1559,7 +2078,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="252"/>
         <source>Save Restore Failed</source>
-        <translation>セーブ復元失敗</translation>
+        <translation>セーブデータの復元失敗</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="253"/>
@@ -1583,7 +2102,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="377"/>
         <source>The file you have selected is %0, while the memory on the device is reported as %1. Would you like to proceed?</source>
-        <translation>選択したファイルは%0ですが、デバイスのメモリは%1と報告されています。続行しますか？</translation>
+        <translation>選択したファイルのサイズは %0 です。デバイスから報告された容量は %1 です。続行しますか？</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="140"/>
@@ -1603,12 +2122,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>複数のインスタンスが検出されました！</translation>
+        <translation>アプリはすでに起動しています！</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>このコンピューターで別のインスタンスが実行されているようです。このインスタンスを閉じてください。</translation>
+        <translation>このパソコンではすでにアプリが起動しています。このウィンドウは自動的に閉じます。</translation>
     </message>
 </context>
 <context>
@@ -1624,22 +2143,22 @@ You can try cleaning then re-inserting the cartridge into the device.
         <location filename="../src/platform/desktop/Navbar.cpp" line="246"/>
         <location filename="../src/platform/desktop/Navbar.cpp" line="248"/>
         <source>Preparing cartridge...</source>
-        <translation>カートリッジを準備中...</translation>
+        <translation>カートリッジを準備中…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="244"/>
         <source>Preparing...</source>
-        <translation>準備中...</translation>
+        <translation>準備中…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="250"/>
         <source>Preparing cartridge... (this may take a moment)</source>
-        <translation>カートリッジを準備中...（少々お待ちください）</translation>
+        <translation>カートリッジを準備中…（少々お待ちください）</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="252"/>
         <source>Finishing up...</source>
-        <translation>完了処理中...</translation>
+        <translation>完了処理中…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="275"/>
@@ -1649,22 +2168,22 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="234"/>
         <source>Loading game...</source>
-        <translation>ゲーム読み込み中...</translation>
+        <translation>ゲームを読み込み中…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="236"/>
         <source>Writing game...</source>
-        <translation>ゲームを記録中...</translation>
+        <translation>ゲームを記録中…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="238"/>
         <source>Loading save...</source>
-        <translation>保存の読み込み中...</translation>
+        <translation>保存の読み込み中…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="240"/>
         <source>Writing save...</source>
-        <translation>保存を記録中...</translation>
+        <translation>セーブを書き込み中…</translation>
     </message>
     <message>
         <source>Erasing data...</source>
@@ -1673,7 +2192,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="281"/>
         <source>PLAY</source>
-        <translation>プレー</translation>
+        <translation>プレイ</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="282"/>
@@ -1686,12 +2205,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/NavbarComponents.cpp" line="132"/>
         <source>Nightly</source>
-        <translation>ナイトリービルド</translation>
+        <translation>Nightly</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarComponents.cpp" line="130"/>
         <source>Debug</source>
-        <translation>デバッグ</translation>
+        <translation>Debug</translation>
     </message>
 </context>
 <context>
@@ -1774,28 +2293,49 @@ You can try cleaning then re-inserting the cartridge into the device.
         <source>%1d ago</source>
         <translation>%1日前</translation>
     </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>%n分前</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>%n時間前</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>%n日前</numerusform>
+        </translation>
+    </message>
 </context>
 <context>
     <name>NavbarSubmenu</name>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>バックアップゲーム</translation>
+        <translation>ゲームをバックアップ</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
         <source>Upload Homebrew</source>
-        <translation>Homebrewのアップロード</translation>
+        <translation>自作ソフトを書き込む</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="468"/>
         <source>Backup Save</source>
-        <translation>セーブバックアップ</translation>
+        <translation>セーブをコピー</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="469"/>
         <source>Upload Save</source>
-        <translation>セーブアップロード</translation>
+        <translation>セーブを復元</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="470"/>
@@ -1831,23 +2371,23 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="198"/>
         <source>This will permanently delete all the pictures on your Game Boy Camera. Are you sure?</source>
-        <translation>これでゲームボーイカメラの写真は永久に削除されます。本当ですか？</translation>
+        <translation>Game Boy Cameraの写真をすべて削除します。この操作は取り消せません。よろしいですか？</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="327"/>
         <source>Found %1 photos on your Game Boy Camera.</source>
-        <translation>ゲームボーイカメラで%1枚の写真が見つかりました。</translation>
+        <translation>Game Boy Cameraに写真が%1枚あります。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="330"/>
         <source>Found 1 photo on your Game Boy Camera.</source>
-        <translation>ゲームボーイカメラで1枚の写真が見つかりました。</translation>
+        <translation>Game Boy Cameraに写真が1枚あります。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="334"/>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="363"/>
         <source>Found no photos on your Game Boy Camera.</source>
-        <translation>ゲームボーイカメラに写真が見つかりませんでした。</translation>
+        <translation>Game Boy Cameraに写真がありません。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="360"/>
@@ -1869,9 +2409,9 @@ You can try cleaning then re-inserting the cartridge into the device.
         <source>Transfer your pics from your Game Boy Camera to your PC in just two clicks. The images are stored as PNGs of 128x112 pixels. You can scale this using the scaling function.
 
 If you&apos;d like to easily remove all the pictures from your camera, without having to manually delete them one by one in the camera software, you can use the delete button below.</source>
-        <translation>ゲームボーイカメラからPCへ、わずか2クリックで写真を転送できます。画像は128x112ピクセルのPNGで保存されます。スケーリング機能で拡大縮小が可能です。
+        <translation>Game Boy Cameraの写真を2回のクリックでパソコンに転送できます。写真は128×112ピクセルのPNG形式で保存されます。拡大率を指定することもできます。
 
-カメラソフトで一枚ずつ手動で削除しなくても、簡単にすべての写真をカメラから削除したい場合は、下の削除ボタンを使ってください。</translation>
+下の削除ボタンを使うと、カメラのメニューで1枚ずつ削除せずに、すべての写真をまとめて削除できます。</translation>
     </message>
     <message>
         <source>SAVE ALL</source>
@@ -1880,6 +2420,96 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <source>DELETE ALL</source>
         <translation type="vanished">すべて削除</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="66"/>
+        <source>Couldn’t export photo</source>
+        <translation>写真を書き出せませんでした</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="66"/>
+        <source>Couldn’t create a temporary PNG file.</source>
+        <translation>一時 PNG ファイルを作成できませんでした。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="126"/>
+        <source>EXPORT ALL</source>
+        <translation>すべて書き出す</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="126"/>
+        <source>EXPORT</source>
+        <translation>書き出す</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="132"/>
+        <source>Loading photos…</source>
+        <translation>写真を読み込み中…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="136"/>
+        <source>Deleting photos…</source>
+        <translation>写真を削除中…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="139"/>
+        <source>Couldn’t load photos</source>
+        <translation>写真を読み込めませんでした</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="142"/>
+        <source>Couldn’t verify deletion</source>
+        <translation>削除を確認できませんでした</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="146"/>
+        <source>%1 selected</source>
+        <translation>%1 枚を選択中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="148"/>
+        <source>1 photo</source>
+        <translation>写真 1 枚</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="148"/>
+        <source>%1 photos</source>
+        <translation>写真 %1 枚</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="151"/>
+        <source>No photos on this camera</source>
+        <translation>このカメラに写真はありません</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="163"/>
+        <source>Choose a folder for exported photos</source>
+        <translation>写真の書き出し先フォルダーを選択</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="167"/>
+        <source>Export</source>
+        <translation>書き出す</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="176"/>
+        <source>Couldn’t export photos</source>
+        <translation>写真を書き出せませんでした</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="177"/>
+        <source>Check the destination folder and try again. Existing files won’t be overwritten.</source>
+        <translation>保存先フォルダーを確認して、もう一度お試しください。既存のファイルは上書きされません。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="185"/>
+        <source>Delete all photos…</source>
+        <translation>すべての写真を削除…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="187"/>
+        <source>Retry loading photos</source>
+        <translation>写真を再読み込み</translation>
     </message>
 </context>
 <context>
@@ -1913,7 +2543,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="136"/>
         <source>Once you save in-game, or the game modifies the save internally, your Operator device will automatically write the save to the cartridge. This feature is still in development.</source>
-        <translation>ゲーム内でセーブするか、ゲームが内部的にセーブを変更すると、Operatorデバイスが自動的にカートリッジにセーブを書き込みます。この機能はまだ開発中です。</translation>
+        <translation>ゲーム内でセーブしたり、ゲームがセーブデータを更新したりすると、Operator が自動的にカートリッジへ書き込みます。この機能は現在開発中です。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="103"/>
@@ -1923,7 +2553,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="140"/>
         <source>Displays the current frames per second (FPS) of the game being played.</source>
-        <translation>現在プレイしているゲームの秒間フレーム数（FPS）を表示します。</translation>
+        <translation>ゲームの1秒あたりのフレーム数を表示します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="102"/>
@@ -1933,7 +2563,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="101"/>
         <source>Replay App Tour</source>
-        <translation>アプリツアーを再表示</translation>
+        <translation>アプリの使い方をもう一度見る</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="104"/>
@@ -1943,12 +2573,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="105"/>
         <source>Pixel Perfect Mode</source>
-        <translation>ピクセルパーフェクトモード</translation>
+        <translation>整数倍表示</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="106"/>
         <source>RTC data in save file</source>
-        <translation>セーブファイル内のRTC（リアルタイムクロック）データ</translation>
+        <translation>セーブファイルに時計データを含める</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="114"/>
@@ -1992,7 +2622,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="133"/>
         <source>When enabled, the app tour will be shown the next time you start the application. After the tour completes, this setting will be automatically disabled.</source>
-        <translation>有効にすると、次回アプリケーション起動時にアプリツアーが表示されます。ツアー完了後、この設定は自動的に無効になります。</translation>
+        <translation>次回アプリを起動したときに、使い方をもう一度表示します。案内が終わると、この設定は自動的にオフになります。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="142"/>
@@ -2002,12 +2632,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="146"/>
         <source>When enabled, games are displayed with integer scaling to ensure pixels are displayed at exact multiples of their original size. This eliminates graphical artifacts and preserves the authentic look of retro games at the expense of some screen space.</source>
-        <translation>有効にすると、ゲームは整数倍のスケーリングで表示され、ピクセルが元のサイズの正確な倍数で表示されます。これにより、画面スペースが多少犠牲になるものの、グラフィックの乱れが解消され、レトロゲームの本来の見た目が保たれます。</translation>
+        <translation>画面を整数倍に拡大します。画面の端に余白ができることがありますが、ピクセルの大きさがそろい、映像がくっきりと表示されます。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="151"/>
         <source>When enabled and supported by the game, Playback adds real-time clock (RTC) data to the save file. This ensures accurate preservation of time-based events. Note that this will increase the file size and might make it incompatible with other software.</source>
-        <translation>有効にすると、ゲームが対応している場合、Playback はリアルタイムクロック (RTC) データをセーブファイルに追加します。これにより、時間に基づくイベントが正確に保存されます。ただし、ファイルサイズが増加し、他のソフトウェアと互換性がなくなる可能性があります。</translation>
+        <translation>対応ゲームでは、Playback がリアルタイムクロック（RTC）のデータをセーブファイルに含めるため、時刻に連動するイベントを引き継げます。ファイルサイズが大きくなり、ほかのソフトで開けなくなる場合があります。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="167"/>
@@ -2061,67 +2691,67 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="108"/>
         <source>Verify Save After Writing Process</source>
-        <translation>書き込み後の保存を確認する</translation>
+        <translation>書き込み後にセーブデータを検証</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="100"/>
         <source>Preferred Language</source>
-        <translation>希望言語</translation>
+        <translation>言語</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="119"/>
         <source>Emulator Controls Visibility</source>
-        <translation>エミュレータ操作バーの表示</translation>
+        <translation>操作バー</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="120"/>
         <source>Hide Navigation Bar in Emulation</source>
-        <translation>エミュレーション中はナビゲーションバーを非表示にする</translation>
+        <translation>ゲーム中はナビゲーションバーを隠す</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="155"/>
         <source>Activating this setting prompts Playback to check that the save file remains uncorrupted after being written to the cartridge. It ensures your game progress has been safely stored.</source>
-        <translation>この設定を有効にすると、カートリッジに書き込まれた後、セーブファイルが壊れていないことを確認するようPlaybackに要求します。これにより、ゲームの進行状況が安全に保存されます。</translation>
+        <translation>カートリッジに書き込んだ後、Playback がセーブデータに破損がないか確認します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="109"/>
         <source>Verify Save is Read Properly</source>
-        <translation>セーブが正しく読み込まれているか確認する</translation>
+        <translation>読み込み時にセーブデータを検証</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="158"/>
         <source>When this setting is enabled, Playback reads the save file from the cartridge multiple times and reviews any discrepancies to prevent data corruption.</source>
-        <translation>この設定を有効にすると、Playbackはカートリッジから保存ファイルを複数回読み込み、データの破損を防ぐために不一致がないか確認します。</translation>
+        <translation>Playback がカートリッジからセーブデータを複数回読み込み、結果を比較して読み取りエラーがないか確認します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="111"/>
         <source>Verify Homebrew File Integrity</source>
-        <translation>Homebrewファイルの完全性を確認する</translation>
+        <translation>自作ソフトの転送を検証</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="161"/>
         <source>This setting enables Playback to confirm the integrity of a homebrew game after transferring it to the cartridge, making sure there are no issues affecting your work.</source>
-        <translation>この設定により、自作ゲームをカートリッジに移した後、Playbackが自作ゲームの完全性を確認し、作品に問題がないことを確認することができます。</translation>
+        <translation>Playback が自作ソフトをカートリッジに正しく転送できたか確認します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="113"/>
         <source>Enable verbose debug logs (requires restart)</source>
-        <translation>冗長なデバッグ・ログを有効にする（再起動が必要）</translation>
+        <translation>詳細ログ（再起動が必要）</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="164"/>
         <source>When enabled, the Playback software will output more detailed logs to help diagnose issues. This setting is useful for troubleshooting and should be disabled when not needed.</source>
-        <translation>この設定を有効にすると、Playbackソフトウェアがより詳細なログを出力し、問題の診断に役立ちます。この設定はトラブルシューティングに役立ちますが、必要ない場合は無効にしてください。</translation>
+        <translation>問題の原因を調べるため、Playback が詳しいログを記録します。調査が終わったらオフにしてください。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="87"/>
         <source>General</source>
-        <translation>一般設定</translation>
+        <translation>一般</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="93"/>
         <source>Customize general settings to offer a personalized experience.</source>
-        <translation>一般設定をカスタマイズして、個別の体験を提供します。</translation>
+        <translation>アプリを好みに合わせて設定します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="88"/>
@@ -2131,12 +2761,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="95"/>
         <source>Configure how transfers are handled in the Data section of Playback.</source>
-        <translation>Playback のデータセクションで、転送の処理方法を設定します。</translation>
+        <translation>Playback の「データ」での転送方法を設定します。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
         <source>Allows you to change the language in which the Playback software is presented.</source>
-        <translation>Playbackの表示言語を変更できます。</translation>
+        <translation>Playbackの表示言語です。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="104"/>
@@ -2156,7 +2786,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="39"/>
         <source>Confirm Before Exiting Emulation</source>
-        <translation>エミュレーション終了前に確認</translation>
+        <translation>ゲームの終了前に確認する</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="101"/>
@@ -2171,22 +2801,198 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="113"/>
         <source>Open Log Directory</source>
-        <translation>ログディレクトリを開く</translation>
+        <translation>ログフォルダーを開く</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="41"/>
         <source>Start Emulator in Fullscreen</source>
-        <translation>エミュレーターを全画面で起動</translation>
+        <translation>全画面表示でゲームを開始</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="88"/>
         <source>When enabled, leaving a game asks for confirmation first. A game with unsaved changes always asks, regardless of this setting.</source>
-        <translation>有効にすると、ゲームを終了する前に確認します。未保存の変更があるゲームでは、この設定に関係なく必ず確認します。</translation>
+        <translation>ゲームを終了する前に確認します。保存していない変更がある場合は必ず確認します。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="91"/>
         <source>When enabled, starting a game puts the window into fullscreen automatically. Exiting emulation restores the previous window size.</source>
-        <translation>有効にすると、ゲーム開始時にウィンドウが自動的に全画面になります。エミュレーションを終了すると、元のウィンドウサイズに戻ります。</translation>
+        <translation>ゲーム開始時に全画面表示にし、終了時に元のウィンドウに戻します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="6"/>
+        <source>Interface</source>
+        <translation>インターフェース</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="7"/>
+        <source>Playing</source>
+        <translation>ゲームプレイ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="8"/>
+        <source>Saves and cartridge</source>
+        <translation>セーブデータとカートリッジ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="9"/>
+        <source>Help and troubleshooting</source>
+        <translation>ヘルプとトラブルシューティング</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="15"/>
+        <source>Language, and which bars stay on screen during a game.</source>
+        <translation>表示言語とゲーム中に表示するバーを設定します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="16"/>
+        <source>How a game starts, ends and is shown.</source>
+        <translation>ゲームの起動、終了、表示方法を設定します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="18"/>
+        <source>See the introduction again, or gather details for a bug report.</source>
+        <translation>使い方をもう一度見たり、不具合の報告に必要な情報を集めたりできます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="20"/>
+        <source>How Playback reads from and writes to your cartridge.</source>
+        <translation>Playbackとカートリッジの間でデータを読み書きする方法を設定します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="25"/>
+        <source>Language</source>
+        <translation>言語</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="26"/>
+        <source>Replay app tour</source>
+        <translation>アプリの使い方をもう一度見る</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="28"/>
+        <source>FPS counter</source>
+        <translation>FPSカウンター</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="29"/>
+        <source>Integer scaling</source>
+        <translation>整数倍表示</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="30"/>
+        <source>Clock data in save files</source>
+        <translation>セーブファイルに時計データを含める</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="31"/>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="32"/>
+        <source>Verify saves</source>
+        <translation>セーブデータを検証</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="34"/>
+        <source>Verify homebrew uploads</source>
+        <translation>自作ソフトの転送を検証</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="35"/>
+        <source>Detailed logs</source>
+        <translation>詳細ログ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="36"/>
+        <source>Control bar</source>
+        <translation>操作バー</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="38"/>
+        <source>Hide navigation bar while playing</source>
+        <translation>ゲーム中はナビゲーションバーを隠す</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="40"/>
+        <source>Confirm before exiting a game</source>
+        <translation>ゲームの終了前に確認する</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="42"/>
+        <source>Start games in fullscreen</source>
+        <translation>全画面表示でゲームを開始</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="47"/>
+        <source>The language Playback is shown in.</source>
+        <translation>Playbackの表示言語です。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
+        <source>Shows the app tour the next time Playback starts, then turns itself off.</source>
+        <translation>次回のPlayback起動時にアプリの使い方を表示し、その後自動でオフになります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="51"/>
+        <source>Writes your save to the cartridge whenever the game saves, so the cartridge is always up to date.</source>
+        <translation>ゲーム内でセーブするたびにカートリッジにも書き込み、常に最新の状態に保ちます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="53"/>
+        <source>Shows how many frames per second the game is running at.</source>
+        <translation>ゲームの1秒あたりのフレーム数を表示します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="55"/>
+        <source>Scales the picture by whole numbers only, so every pixel is the same size. Sharper, at the cost of some screen space.</source>
+        <translation>画像を整数倍で拡大し、すべてのピクセルを同じ大きさにします。画面に余白ができますが、表示が鮮明になります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="58"/>
+        <source>Adds the cartridge&apos;s real-time clock (RTC) to save files, so time-based events carry over. The file is larger and other software may not open it.</source>
+        <translation>カートリッジのリアルタイムクロック（RTC）の情報をセーブファイルに追加し、時刻に応じたイベントを引き継ぎます。ファイルが大きくなり、他のソフトで開けない場合があります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="62"/>
+        <source>Reads a save more than once and checks it again after writing, so a bad cartridge connection cannot corrupt it. Transfers take a little longer.</source>
+        <translation>セーブデータを複数回読み込み、書き込み後にもう一度確認して、カートリッジの接触不良による破損を防ぎます。転送に少し時間がかかります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="65"/>
+        <source>Checks a homebrew game after writing it to the cartridge.</source>
+        <translation>自作ソフトをカートリッジに書き込んだ後、内容を確認します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="67"/>
+        <source>Records more detail to help diagnose a problem. Restart Playback to apply, and turn it off when you are done.</source>
+        <translation>問題の調査に役立つ詳細情報を記録します。Playbackを再起動して設定を反映し、調査後はオフにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="70"/>
+        <source>The bar of game controls: always shown, hidden after a few seconds without input, or never shown. The mouse pointer hides with it.</source>
+        <translation>ゲームの操作バーを常に表示するか、数秒間操作がないときに隠すか、常に隠すかを選べます。マウスポインターも一緒に隠れます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="73"/>
+        <source>Keeps the top navigation bar out of the way while a game is running.</source>
+        <translation>ゲーム中は画面上部のナビゲーションバーを隠します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="75"/>
+        <source>Asks before leaving a game. A game with unsaved changes always asks.</source>
+        <translation>ゲームを終了する前に確認します。保存していない変更がある場合は必ず確認します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="77"/>
+        <source>Goes fullscreen when a game starts and restores the window when you leave it.</source>
+        <translation>ゲーム開始時に全画面表示にし、終了時に元のウィンドウに戻します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="95"/>
+        <source>Mixed</source>
+        <translation>混合</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="99"/>
+        <source>Open log folder</source>
+        <translation>ログフォルダーを開く</translation>
     </message>
 </context>
 <context>
@@ -2194,7 +3000,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="252"/>
         <source>Open Log Directory</source>
-        <translation>ログディレクトリを開く</translation>
+        <translation>ログフォルダーを開く</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="258"/>
@@ -2240,32 +3046,32 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="7"/>
         <source>Dark</source>
-        <translation>消灯</translation>
+        <translation>オフ</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="8"/>
         <source>Pulse</source>
-        <translation>パルス</translation>
+        <translation>ゆっくり明滅</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="9"/>
         <source>Strobe</source>
-        <translation>ストロボ</translation>
+        <translation>点滅</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="26"/>
         <source>Follow this</source>
-        <translation>これに続く</translation>
+        <translation>カートリッジの端子の清掃方法は、こちらの</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>tutorial</source>
-        <translation>操作ガイド</translation>
+        <translation>ガイド</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>for cleaning your cartridge pins.</source>
-        <translation>カートリッジピンのクリーニング。</translation>
+        <translation>をご覧ください。</translation>
     </message>
     <message>
         <source>Enabled</source>
@@ -2314,7 +3120,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="123"/>
         <source>Different core</source>
-        <translation>コアが異なります</translation>
+        <translation>Coreが異なります</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="122"/>
@@ -2389,7 +3195,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="94"/>
         <source>You&apos;re using a different emulator core than the host. Open Settings &gt; Core and make sure you both selected the same core and have the same core version.</source>
-        <translation>ホストとは異なるエミュレーターコアを使用しています。設定 &gt; コアを開き、双方が同じコアと同じバージョンを選択していることを確認してください。</translation>
+        <translation>ホストと異なるCoreを使用しています。「設定 &gt; Core選択」で、ホストと同じCoreとバージョンを選択しているか確認してください。</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="91"/>
@@ -2399,12 +3205,42 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="110"/>
         <source>Your cartridge and your peer&apos;s cartridge appear to be different versions of the same game (different revision, region, or translation patch), so they set up the link cable differently. Try using cartridges from matching game revisions.</source>
-        <translation>あなたと相手のカートリッジは、同じゲームの異なるバージョン（リビジョン、地域、翻訳パッチの違い）と思われるため、通信ケーブルの設定が一致しません。リビジョンが一致するゲームのカートリッジをお試しください。</translation>
+        <translation>同じゲームでも、カートリッジのリビジョン、地域、翻訳パッチが異なると、Link Cable の設定が一致しないことがあります。同じリビジョンのカートリッジでお試しください。</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
         <source>Your peer is running a different netplay version. Please update Playback on both sides.</source>
         <translation>相手が異なるバージョンのネットプレイを使用しています。双方のPlaybackを更新してください。</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="102"/>
+        <source>The emulator couldn&apos;t load your peer&apos;s game state. Check that the core options and state format are compatible on both devices.</source>
+        <translation>他のプレイヤーのゲーム状態を読み込めませんでした。両方の端末でCoreの設定とステートの形式に互換性があるか確認してください。</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="105"/>
+        <source>Match the host&apos;s core settings and reopen the game before joining.</source>
+        <translation>ホストと同じCore設定にしてゲームを開き直してから参加してください。</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="107"/>
+        <source>The shared core options exceed the 8 KiB netplay limit. The room could not start.</source>
+        <translation>共有するCore設定がネットプレイの上限（8 KiB）を超えているため、ルームを開始できませんでした。</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="130"/>
+        <source>Core option or state mismatch</source>
+        <translation>Core設定またはステートの不一致</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="131"/>
+        <source>Core options too large</source>
+        <translation>Core設定のサイズが大きすぎます</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="132"/>
+        <source>Different startup options</source>
+        <translation>起動オプションの不一致</translation>
     </message>
 </context>
 <context>
@@ -2412,7 +3248,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>エミュレーションを終了しようとしています。</translation>
+        <translation>ゲームを終了します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
@@ -2425,7 +3261,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="470"/>
         <source>%1% of players have this achievement</source>
-        <translation>プレイヤーの%1%がこのアチーブメントを取得</translation>
+        <translation>プレイヤーの %1% がこの実績を解除</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="474"/>
@@ -2472,12 +3308,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="103"/>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="162"/>
         <source>Unlocked</source>
-        <translation>アンロック済み</translation>
+        <translation>解除済み</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="150"/>
         <source>You have earned %1 of %2 achievements and %3 of %4 points.</source>
-        <translation>%2中%1のアチーブメントを取得し、%4ポイント中%3ポイントを獲得しました。</translation>
+        <translation>実績を %2 個中 %1 個解除し、合計 %4 ポイントのうち %3 ポイントを獲得しました。</translation>
     </message>
 </context>
 <context>
@@ -2485,7 +3321,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/core/RAController.cpp" line="326"/>
         <source>You have earned %1 of %2 achievements and %3 of %4 points.</source>
-        <translation>%2中%1のアチーブメントを取得し、%4ポイント中%3ポイントを獲得しました。</translation>
+        <translation>実績を %2 個中 %1 個解除し、合計 %4 ポイントのうち %3 ポイントを獲得しました。</translation>
     </message>
     <message>
         <source>
@@ -2509,7 +3345,7 @@ Hardcore mode is active - cheats, rewind, save states and slow motion are disabl
     <message>
         <location filename="../src/core/RAController.cpp" line="373"/>
         <source>You have mastered %1 achievements and earned %2 points.</source>
-        <translation>%1のアチーブメントをマスターし、%2ポイントを獲得しました。</translation>
+        <translation>実績を全%1個解除し、%2ポイントを獲得しました。</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="400"/>
@@ -2675,7 +3511,7 @@ Backups of the original save on the cartridge is made to the vault, however proc
 
 Would you like to proceed?
 </source>
-        <translation>エミュレーターコアが報告しているセーブサイズが、カートリッジで検出したものと異なります。
+        <translation>Coreが報告しているセーブサイズが、カートリッジで検出したものと異なります。
 
 カートリッジ上の元のセーブはVaultにバックアップされますが、続行すると使用できないセーブが作成される可能性があります。
 
@@ -2689,9 +3525,9 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">エミュレータのコアは現在、カートリッジで検出されたものとは異なるセーブサイズを報告しています。
+        <translation type="vanished">Coreが報告しているセーブサイズが、カートリッジで検出したものと異なります。
 
-	この問題についてはこちらをご覧ください。カートリッジ上のオリジナルセーブはVaultにバックアップされますが、バックアップを進めると使用できないセーブが作成される可能性があります。
+この問題の詳細はこちらで確認できます。カートリッジ上の元のセーブはVaultにバックアップされますが、続行すると使用できないセーブが作成される可能性があります。
 
 続行しますか？
 </translation>
@@ -2703,19 +3539,19 @@ Would you like to proceed?
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="135"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="293"/>
         <source>Save State</source>
-        <translation>ステートを保存</translation>
+        <translation>ステートセーブを作成</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="147"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="294"/>
         <source>Load State</source>
-        <translation>ステートを読み込み</translation>
+        <translation>ステートセーブを読み込む</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="160"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="295"/>
         <source>Delete State</source>
-        <translation>ステートを削除</translation>
+        <translation>ステートセーブを削除</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="265"/>
@@ -2747,38 +3583,38 @@ Would you like to proceed?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="81"/>
         <source>Failed to create savestates directory</source>
-        <translation>ステート保存用ディレクトリの作成に失敗しました</translation>
+        <translation>ステートセーブ用のフォルダーを作成できませんでした</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="94"/>
         <source>Failed to serialize state</source>
-        <translation>ステートの保存に失敗しました</translation>
+        <translation>ステートセーブ用のデータに変換できませんでした</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="117"/>
         <location filename="../src/core/SavestateManager.cpp" line="145"/>
         <source>No savestate in slot %1</source>
-        <translation>スロット %1 にステートがありません</translation>
+        <translation>スロット%1にステートセーブがありません</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="127"/>
         <source>Failed to load state</source>
-        <translation>ステートの読み込みに失敗しました</translation>
+        <translation>ステートセーブを読み込めませんでした</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="160"/>
         <source>Failed to delete state</source>
-        <translation>ステートの削除に失敗しました</translation>
+        <translation>ステートセーブを削除できませんでした</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="289"/>
         <source>Core does not support savestates</source>
-        <translation>コアはステートセーブに対応していません</translation>
+        <translation>Coreはステートセーブに対応していません</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="304"/>
         <source>Core rejected the savestate (it may be from a different core version)</source>
-        <translation>コアがステートセーブを拒否しました（別のバージョンのコアで作成された可能性があります）</translation>
+        <translation>Coreがステートセーブを拒否しました（別のバージョンのCoreで作成された可能性があります）</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="273"/>
@@ -2793,7 +3629,7 @@ Would you like to proceed?
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="303"/>
         <source>Savestate was created by a different core version and can&apos;t be loaded</source>
-        <translation>別のバージョンのコアで作成されたステートセーブのため、読み込めません</translation>
+        <translation>別のバージョンのCoreで作成されたステートセーブのため、読み込めません</translation>
     </message>
 </context>
 <context>
@@ -2839,7 +3675,7 @@ Would you like to proceed?
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="69"/>
         <source>Searching...</source>
-        <translation>検索...</translation>
+        <translation>検索中…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="70"/>
@@ -2871,12 +3707,12 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="389"/>
         <source>Core Load Failed</source>
-        <translation>コアの読み込みに失敗しました</translation>
+        <translation>Coreの読み込みに失敗しました</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="389"/>
         <source>Failed to load core. Please load a valid core.</source>
-        <translation>コアの読み込みに失敗しました。有効なコアを読み込んでください。</translation>
+        <translation>Coreの読み込みに失敗しました。有効なCoreを読み込んでください。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="420"/>
@@ -2891,7 +3727,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="422"/>
         <source>Core Selector</source>
-        <translation>コアセレクター</translation>
+        <translation>Core選択</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="423"/>
@@ -2938,6 +3774,31 @@ Please make sure it&apos;s connected.</source>
         <source>Playback Settings</source>
         <translation type="vanished">Playbackの設定</translation>
     </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="38"/>
+        <source>Restore defaults</source>
+        <translation>初期設定に戻す</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="42"/>
+        <source>Rebind keys</source>
+        <translation>キーの再設定</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="46"/>
+        <source>Search</source>
+        <translation>検索</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="50"/>
+        <source>No results</source>
+        <translation>結果がありません</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/SettingsWindow.cpp" line="533"/>
+        <source>Cheats are suspended during netplay.</source>
+        <translation>ネットプレイ中はチートを使えません。</translation>
+    </message>
 </context>
 <context>
     <name>SettingsWindowButtonGroup</name>
@@ -2949,12 +3810,12 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="132"/>
         <source>Restore defaults</source>
-        <translation>デフォルトに戻す</translation>
+        <translation>初期設定に戻す</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="133"/>
         <source>Rebind keys</source>
-        <translation>キーを再割り当て</translation>
+        <translation>キーの再設定</translation>
     </message>
 </context>
 <context>
@@ -2981,7 +3842,7 @@ Please make sure it&apos;s connected.</source>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="156"/>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="162"/>
         <source>START</source>
-        <translation>スタート</translation>
+        <translation>開始</translation>
     </message>
 </context>
 <context>
@@ -2994,7 +3855,23 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="61"/>
         <source>Access the Vault for this game. The vault contains auto-saves created while playing the game.</source>
-        <translation>このゲームのVaultにアクセスします。Vaultには、ゲームプレイ中に作成されたオートセーブが保存されています。</translation>
+        <translation>このゲームのVaultを開きます。プレイ中に自動セーブされたデータが入っています。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="23"/>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="62"/>
+        <source>Multiplayer — host or join a game</source>
+        <translation>マルチプレイ · ゲームを主催するか、他のゲームに参加</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="58"/>
+        <source>Link Cable — trade over the internet</source>
+        <translation>Link Cable · インターネットで交換</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="60"/>
+        <source>Wireless Adapter — connect over the internet</source>
+        <translation>Wireless Adapter · インターネットで接続</translation>
     </message>
 </context>
 <context>
@@ -3025,7 +3902,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>エミュレーションを終了しようとしています。</translation>
+        <translation>ゲームを終了します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
@@ -3039,31 +3916,31 @@ Please make sure it&apos;s connected.</source>
     <name>ViewRouter</name>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="137"/>
-        <source>Archive your game data securely on your computer, making a digital equivalent of your game collection. Game files are compatible with your chosen emulator.
+        <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. You can use the file with other emulators, software or hardware.
 
-Tip: Our app runs a Data Integrity Test to make sure that you are getting an accurate reproduction of the cartridge’s content.</source>
-        <translation>ゲームデータをコンピュータに安全にアーカイブし、ゲームコレクションのデジタル版を作成できます。ゲームファイルは、選択したエミュレータと互換性があります。
+Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
+        <translation>お持ちのカートリッジのアーカイブコピーを作成してコンピュータに保管し、カートリッジが故障してもゲームを残せるようにします。ファイルは、他のエミュレーター（ソフトウェア、ハードウェア）でも使用できます。
 
-ヒント：当社のアプリは、カートリッジの内容を正確に再現していることを確認するために、データ完全性テストを実行します。</translation>
+ヒント：Playback はデータ整合性テストを実行し、コピーがカートリッジの内容と一致することを確認します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>バックアップゲーム</translation>
+        <translation>ゲームをバックアップ</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
-        <source>Overwrite the game data on your cartridge with a different file. Make sure the game file you’re writing is valid by testing it in an external emulator first.
+        <source>Write your homebrew game to a rewritable cartridge and play it on original hardware. This replaces the data already on the cartridge.
 
-Tip: Transfer your homebrew game to a cartridge and play it on original hardware.</source>
-        <translation>カートリッジのゲームデータを別のファイルで上書きします。外部エミュレーターでテストして、書き込むゲームファイルが有効であることを確認してください。
+Tip: Test the file in an emulator first to make sure it works.</source>
+        <translation>自作ソフトを書き換え可能なカートリッジに書き込み、実機でプレイできます。カートリッジ上の既存のデータは置き換えられます。
 
-ヒント：自作ゲームをカートリッジに移し、オリジナルのハードウェアでプレイします。</translation>
+ヒント：先にエミュレーターでファイルをテストし、正しく動作することを確認してください。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
         <source>Upload Homebrew</source>
-        <translation>Homebrewのアップロード</translation>
+        <translation>自作ソフトを書き込む</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="151"/>
@@ -3077,7 +3954,7 @@ Tip: Transfer your save to the computer, replace the battery and transfer it bac
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="156"/>
         <source>Backup Save</source>
-        <translation>セーブバックアップ</translation>
+        <translation>セーブをコピー</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="160"/>
@@ -3091,7 +3968,7 @@ Tip: Use external programs to trigger in-game events or customize gameplay.</sou
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="163"/>
         <source>Upload Save</source>
-        <translation>セーブアップロード</translation>
+        <translation>セーブを復元</translation>
     </message>
 </context>
 <context>
@@ -3235,13 +4112,13 @@ Please ensure your graphics drivers are up to date.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
-        <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>公式/ホームブリューゲームとセーブデータのバックアップ、転送、管理を行います。</translation>
+        <source>Back up your games and saves, upload homebrew, and manage your save data.</source>
+        <translation>ゲームとセーブデータのバックアップ、自作ソフトの書き込み、セーブデータの管理を行います。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
         <source>Backup Save</source>
-        <translation>セーブバックアップ</translation>
+        <translation>セーブをコピー</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="722"/>
@@ -3300,7 +4177,7 @@ Please ensure your graphics drivers are up to date.</source>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="39"/>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="146"/>
         <source>Achievement</source>
-        <translation>アチーブメント</translation>
+        <translation>実績</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="168"/>
@@ -3325,37 +4202,37 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="106"/>
         <source>Loading...</source>
-        <translation>読み込み中...</translation>
+        <translation>読み込み中…</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="96"/>
         <source>Log in to view your achievements and track your progress.</source>
-        <translation>ログインしてアチーブメントを表示し、進行状況を確認しましょう。</translation>
+        <translation>ログインすると、実績と進行状況を確認できます。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementList.qml" line="15"/>
         <source>No achievements are in progress.</source>
-        <translation>進行中のアチーブメントはありません。</translation>
+        <translation>進行中の実績はありません。</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="85"/>
         <source>No achievements available</source>
-        <translation>アチーブメントはありません</translation>
+        <translation>実績はありません</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementList.qml" line="17"/>
         <source>No achievements have been unlocked.</source>
-        <translation>まだアチーブメントをアンロックしていません。</translation>
+        <translation>まだ実績を解除していません。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementList.qml" line="18"/>
         <source>No locked achievements remain.</source>
-        <translation>未アンロックのアチーブメントは残っていません。</translation>
+        <translation>すべての実績を解除しました。</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="115"/>
         <source>Please choose a compatible emulation core</source>
-        <translation>対応するエミュレーションコアを選択してください</translation>
+        <translation>対応するCoreを選択してください</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="76"/>
@@ -3365,7 +4242,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="86"/>
         <source>Sadly, this game has no RetroAchievements to unlock</source>
-        <translation>残念ながら、このゲームには獲得できるRetroAchievementsのアチーブメントがありません</translation>
+        <translation>このゲームには解除できるRetroAchievementsの実績がありません</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="26"/>
@@ -3376,6 +4253,14 @@ Please ensure your graphics drivers are up to date.</source>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="28"/>
         <source>Yesterday</source>
         <translation>昨日</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%nポイント</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -3398,12 +4283,12 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="178"/>
         <source>You gained</source>
-        <translation>獲得:</translation>
+        <translation>獲得</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="275"/>
         <source>You&apos;re part of %1 players who unlocked this!</source>
-        <translation>このアチーブメントを獲得した%1のプレイヤーの一員です！</translation>
+        <translation>この実績を解除したプレイヤーは全体の%1です。あなたもその一人です！</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="194"/>
@@ -3455,13 +4340,13 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="179"/>
         <source>%1% unlocked</source>
-        <translation>%1% アンロック済み</translation>
+        <translation>%1%解除済み</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="168"/>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="169"/>
         <source>%1/%2 achievements</source>
-        <translation>アチーブメント %1/%2</translation>
+        <translation>実績 %1/%2</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="151"/>
@@ -3489,7 +4374,7 @@ Please ensure your graphics drivers are up to date.</source>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="27"/>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="142"/>
         <source>You&apos;ve unlocked %1/%2 achievements</source>
-        <translation>アチーブメントを%1/%2アンロックしました</translation>
+        <translation>実績を%1/%2個解除しました</translation>
     </message>
 </context>
 <context>
@@ -3505,7 +4390,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/controllers/settings/cheats/CheatCodesSettingsNavigation.qml" line="36"/>
         <source>Go to Autosave settings</source>
-        <translation>自動保存の設定へ</translation>
+        <translation>自動セーブの設定を開く</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/cheats/CheatCodesSettingsNavigation.qml" line="88"/>
@@ -3578,6 +4463,84 @@ Please ensure your graphics drivers are up to date.</source>
     </message>
 </context>
 <context>
+    <name>ControlsSettings</name>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Keyboard</source>
+        <translation>キーボード</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Mouse</source>
+        <translation>マウス</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Lightgun</source>
+        <translation>ライトガン</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Up</source>
+        <translation>十字キー 上</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Left</source>
+        <translation>十字キー 左</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Down</source>
+        <translation>十字キー 下</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>Dpad-Right</source>
+        <translation>十字キー 右</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Up</source>
+        <translation>Cボタン 上</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Left</source>
+        <translation>Cボタン 左</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Down</source>
+        <translation>Cボタン 下</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Right</source>
+        <translation>Cボタン 右</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>Analog-Up</source>
+        <translation>スティック 上</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Left</source>
+        <translation>スティック 左</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Down</source>
+        <translation>スティック 下</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Right</source>
+        <translation>スティック 右</translation>
+    </message>
+</context>
+<context>
     <name>ControlsSettingsRow</name>
     <message>
         <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="16"/>
@@ -3613,7 +4576,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>カスタムコアの対応機能は確認できません。</translation>
+        <translation>カスタムCoreが対応しているシステムや機能の情報はありません。</translation>
     </message>
 </context>
 <context>
@@ -3654,7 +4617,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="12"/>
         <source>Core updates</source>
-        <translation>コアの更新</translation>
+        <translation>Coreの更新</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="13"/>
@@ -3706,7 +4669,7 @@ Please ensure your graphics drivers are up to date.</source>
         <source>Unable to start game.
 Please check core settings.</source>
         <translation>ゲームを起動できません。
-コアの設定を確認してください。</translation>
+Coreの設定を確認してください。</translation>
     </message>
 </context>
 <context>
@@ -3715,6 +4678,11 @@ Please check core settings.</source>
         <location filename="../src/qml/views/components/games/GameGallery.qml" line="32"/>
         <source>Screenshot %1</source>
         <translation>スクリーンショット %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/games/GameGallery.qml" line="67"/>
+        <source>%1–%2 of %3</source>
+        <translation>%1～%2 / %3</translation>
     </message>
 </context>
 <context>
@@ -3756,8 +4724,8 @@ Please check core settings.</source>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
-        <source>Navigate your whole game collection.</source>
-        <translation>ゲームコレクション全体を閲覧できます。</translation>
+        <source>Browse all your cartridges.</source>
+        <translation>お持ちのカートリッジを一覧で確認できます。</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -3778,6 +4746,11 @@ Please check core settings.</source>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="56"/>
         <source>Insert a cartridge to begin.</source>
         <translation>カートリッジを挿入して始めましょう。</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="78"/>
+        <source>Back</source>
+        <translation>戻る</translation>
     </message>
 </context>
 <context>
@@ -3820,7 +4793,7 @@ Please check core settings.</source>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="57"/>
         <source>Close achievements</source>
-        <translation>アチーブメントを閉じる</translation>
+        <translation>実績を閉じる</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="51"/>
@@ -3882,8 +4855,8 @@ Please check core settings.</source>
     </message>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
-        <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>このフィルターに一致するゲームはありません。「すべて」を選択するとコレクションを表示できます。</translation>
+        <source>No games match this filter. Choose All to see all your cartridges.</source>
+        <translation>この条件に一致するゲームはありません。「すべて」を選ぶと、すべてのカートリッジが表示されます。</translation>
     </message>
 </context>
 <context>
@@ -3914,7 +4887,7 @@ Please check core settings.</source>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="75"/>
         <source>%1 does not support RetroAchievements. Please choose another core in Settings.</source>
-        <translation>%1はRetroAchievementsに対応していません。設定で別のコアを選択してください。</translation>
+        <translation>%1はRetroAchievementsに対応していません。設定で別のCoreを選択してください。</translation>
     </message>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="74"/>
@@ -4158,17 +5131,17 @@ Please check core settings.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="119"/>
         <source>%1 update(s) available. Could not check %2 core(s).</source>
-        <translation>%1件の更新があります。%2個のコアを確認できませんでした。</translation>
+        <translation>更新が%1件あります。%2個のCoreを確認できませんでした。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="27"/>
         <source>Checking installed cores…</source>
-        <translation>インストール済みコアを確認中…</translation>
+        <translation>インストール済みCoreを確認中…</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="196"/>
         <source>Core updates cancelled. Completed downloads were kept.</source>
-        <translation>コアの更新をキャンセルしました。ダウンロード済みのファイルは保持されています。</translation>
+        <translation>Coreの更新をキャンセルしました。ダウンロード済みのファイルは保持されています。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="48"/>
@@ -4178,27 +5151,27 @@ Please check core settings.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="122"/>
         <source>Installed cores are up to date.</source>
-        <translation>インストール済みのコアは最新です。</translation>
+        <translation>インストール済みのCoreは最新です。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="23"/>
         <source>No downloaded cores are installed.</source>
-        <translation>ダウンロード済みのコアがインストールされていません。</translation>
+        <translation>ダウンロード済みのCoreがインストールされていません。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="189"/>
         <source>Updated %1 core(s).</source>
-        <translation>%1個のコアを更新しました。</translation>
+        <translation>%1個のCoreを更新しました。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="190"/>
         <source>Updated %1 core(s); %2 failed. Check for updates to retry.</source>
-        <translation>%1個のコアを更新し、%2個は失敗しました。更新を確認して再試行してください。</translation>
+        <translation>%1個のCoreを更新しました。%2個の更新に失敗しました。再試行するには、もう一度更新を確認してください。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="123"/>
         <source>Updates available for %1 core(s).</source>
-        <translation>%1個のコアに更新があります。</translation>
+        <translation>%1個のCoreに更新があります。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="147"/>
@@ -4387,27 +5360,27 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="312"/>
         <source>State deleted from slot %1.</source>
-        <translation>スロット%1のステートを削除しました。</translation>
+        <translation>スロット%1のステートセーブを削除しました。</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="311"/>
         <source>State loaded from slot %1.</source>
-        <translation>スロット%1のステートを読み込みました。</translation>
+        <translation>スロット%1のステートセーブを読み込みました。</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="310"/>
         <source>State saved to slot %1.</source>
-        <translation>スロット%1にステートを保存しました。</translation>
+        <translation>スロット%1にステートセーブを作成しました。</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="319"/>
         <source>State saved, but its screenshot could not be saved.</source>
-        <translation>ステートは保存されましたが、スクリーンショットを保存できませんでした。</translation>
+        <translation>ステートセーブを作成しましたが、スクリーンショットを保存できませんでした。</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="286"/>
         <source>The core could not complete the state operation.</source>
-        <translation>コアがステートの操作を完了できませんでした。</translation>
+        <translation>Coreがステートセーブの処理を完了できませんでした。</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="149"/>
@@ -4417,7 +5390,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="280"/>
         <source>This core does not support save states.</source>
-        <translation>このコアはステートセーブに対応していません。</translation>
+        <translation>このCoreはステートセーブに対応していません。</translation>
     </message>
 </context>
 <context>
@@ -4462,7 +5435,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="140"/>
         <source>Loading a state also reverts your game save. Your latest save is kept in the Vault.</source>
-        <translation>ステートを読み込むと、ゲームのセーブデータも以前の状態に戻ります。最新のセーブデータはVaultに保持されます。</translation>
+        <translation>ステートセーブを読み込むと、ゲーム内のセーブデータもその時点に戻ります。最新のセーブデータはVaultに残ります。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="86"/>
@@ -4594,6 +5567,11 @@ Check the pins are clean and it&apos;s seated securely.</source>
         <source>Hold for feedback</source>
         <translation>長押しでフィードバック</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="764"/>
+        <source>Continue</source>
+        <translation>続ける</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSShortcutOverlay</name>
@@ -4605,7 +5583,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="16"/>
         <source>Resetting</source>
-        <translation>リセット中</translation>
+        <translation>ゲームをリセット中</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="20"/>
@@ -4957,7 +5935,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="189"/>
         <source>Achievements</source>
-        <translation>アチーブメント</translation>
+        <translation>実績</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="230"/>
@@ -5012,12 +5990,12 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="136"/>
         <source>Your latest achievement</source>
-        <translation>最新のアチーブメント</translation>
+        <translation>最新の実績</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="145"/>
         <source>Your rarest achievement</source>
-        <translation>最もレアなアチーブメント</translation>
+        <translation>最もレアな実績</translation>
     </message>
 </context>
 <context>
@@ -5050,12 +6028,12 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsLogin.qml" line="58"/>
         <source>Signing in...</source>
-        <translation>ログイン中...</translation>
+        <translation>ログイン中…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="167"/>
         <source>Signing out...</source>
-        <translation>ログアウト中...</translation>
+        <translation>ログアウト中…</translation>
     </message>
 </context>
 <context>
@@ -5063,12 +6041,12 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsShowcase.qml" line="36"/>
         <source>Based on achievement history available in Playback.</source>
-        <translation>Playbackで確認できるアチーブメント履歴に基づいています。</translation>
+        <translation>Playbackで確認できる実績の履歴に基づいています。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsShowcase.qml" line="19"/>
         <source>Unlocked %1 at %2</source>
-        <translation>%1 %2にアンロック</translation>
+        <translation>%1 %2に解除</translation>
     </message>
 </context>
 <context>
@@ -5076,7 +6054,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/core/RetroCore.cpp" line="629"/>
         <source>link cable checkpoint failed</source>
-        <translation>通信ケーブルのチェックポイントに失敗しました</translation>
+        <translation>Link Cable のチェックポイントで同期に失敗しました</translation>
     </message>
 </context>
 <context>
@@ -5104,12 +6082,12 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="56"/>
         <source>No emulation cores are available for this Operator.</source>
-        <translation>このOperatorには利用可能なエミュレーションコアがありません。</translation>
+        <translation>このOperatorには利用可能なCoreがありません。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="50"/>
         <source>No emulator settings are available for the selected core.</source>
-        <translation>選択したコアには利用可能なエミュレーター設定がありません。</translation>
+        <translation>選択したCoreには利用可能なエミュレーター設定がありません。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="109"/>
@@ -5127,12 +6105,12 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="114"/>
         <source>%1 active</source>
-        <translation>%1 稼働中</translation>
+        <translation>有効 %1件</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="113"/>
         <source>%1 selected</source>
-        <translation>%1 選択中</translation>
+        <translation>選択中 %1件</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="17"/>
@@ -5240,6 +6218,11 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
         <source>Test controller</source>
         <translation>コントローラーをテスト</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="767"/>
+        <source>Cancel</source>
+        <translation>キャンセル</translation>
+    </message>
 </context>
 <context>
     <name>SettingsTabBar</name>
@@ -5332,7 +6315,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="211"/>
         <source>%1/%2 achievements · %3/%4 points</source>
-        <translation>アチーブメント %1/%2 · ポイント %3/%4</translation>
+        <translation>実績 %1/%2 · ポイント %3/%4</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="244"/>
@@ -5347,7 +6330,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="303"/>
         <source>Completed — all achievements earned · %1 points.</source>
-        <translation>コンプリート — すべてのアチーブメントを獲得 · %1ポイント。</translation>
+        <translation>コンプリート · すべての実績を解除 · %1 ポイント。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="426"/>
@@ -5357,7 +6340,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="312"/>
         <source>Game beaten — %1/%2 achievements earned.</source>
-        <translation>ゲームクリア — アチーブメント %1/%2を獲得。</translation>
+        <translation>ゲームクリア · 実績を %1/%2 個解除しました。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="224"/>
@@ -5377,13 +6360,13 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="299"/>
         <source>Mastered — all %1 achievements unlocked.</source>
-        <translation>マスター — 全%1個のアチーブメントをアンロック。</translation>
+        <translation>マスター達成！全%1個の実績を解除しました。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="201"/>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="324"/>
         <source>No achievements available</source>
-        <translation>アチーブメントはありません</translation>
+        <translation>実績はありません</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="225"/>
@@ -5465,12 +6448,12 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2062"/>
         <source>Connecting to host...</source>
-        <translation>ホストに接続中...</translation>
+        <translation>ホストに接続中…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2094"/>
         <source>Connection lost — recovering...</source>
-        <translation>接続が切れました — 復旧中...</translation>
+        <translation>接続が切れました。復旧中…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -5480,23 +6463,23 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2103"/>
         <source>Host disconnected — waiting for reconnection...</source>
-        <translation>ホストが切断しました — 再接続を待っています...</translation>
+        <translation>ホストが切断しました。再接続を待っています…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2079"/>
         <source>Joining session...</source>
-        <translation>セッションに参加中...</translation>
+        <translation>セッションに参加中…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2077"/>
         <source>Joining session... %1%</source>
-        <translation>セッションに参加中... %1%</translation>
+        <translation>セッションに参加中… %1%</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1273"/>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1281"/>
         <source>Link Trade requires exactly two players</source>
-        <translation>通信交換にはちょうど2人のプレイヤーが必要です</translation>
+        <translation>Link Cable での交換は2人でのみ行えます</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -5541,17 +6524,17 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2092"/>
         <source>Reconnecting to signaling...</source>
-        <translation>シグナリングに再接続中...</translation>
+        <translation>シグナリングに再接続中…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2089"/>
         <source>Reconnecting to signaling... (attempt %1/%2)</source>
-        <translation>シグナリングに再接続中...（試行 %1/%2）</translation>
+        <translation>シグナリングに再接続中…（試行 %1/%2）</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2046"/>
         <source>Reconnecting...</source>
-        <translation>再接続中...</translation>
+        <translation>再接続中…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2054"/>
@@ -5566,7 +6549,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2043"/>
         <source>Session ended — returning to your library in %1...</source>
-        <translation>セッションを終了しました — %1後にライブラリに戻ります...</translation>
+        <translation>セッションが終了しました。%1秒後にライブラリに戻ります…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2014"/>
@@ -5596,17 +6579,17 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="792"/>
         <source>core name mismatch: host=%1 local=%2</source>
-        <translation>コア名が一致しません: host=%1 local=%2</translation>
+        <translation>Core名が一致しません: host=%1 local=%2</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1657"/>
         <source>core rejected peer state during late-join/resync</source>
-        <translation>途中参加または再同期時に、コアが相手の状態を拒否しました</translation>
+        <translation>途中参加または再同期時に、Coreが相手の状態を拒否しました</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="827"/>
         <source>core version mismatch: host=%1 local=%2</source>
-        <translation>コアのバージョンが一致しません: host=%1 local=%2</translation>
+        <translation>Coreのバージョンが一致しません: host=%1 local=%2</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="746"/>
@@ -5647,17 +6630,32 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1295"/>
         <source>the loaded core does not support Link Trade</source>
-        <translation>読み込んだコアは通信交換に対応していません</translation>
+        <translation>読み込んだCoreはLink Cableでの交換に対応していません</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1294"/>
         <source>the loaded core does not support Wireless Adapter trading</source>
-        <translation>読み込んだコアはワイヤレスアダプターでの交換に対応していません</translation>
+        <translation>読み込んだCoreは Wireless Adapter での交換に対応していません</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="56"/>
         <source>waited too long for host to start the game</source>
         <translation>ホストがゲームを開始するまでの待機時間を超過しました</translation>
+    </message>
+    <message>
+        <location filename="../src/core/NetplayClient.cpp" line="1100"/>
+        <source>Shared core options exceed the 8 KiB limit.</source>
+        <translation>共有するCore設定が上限の 8 KiB を超えています。</translation>
+    </message>
+    <message>
+        <location filename="../src/core/NetplayClient.cpp" line="1696"/>
+        <source>Core option or state mismatch</source>
+        <translation>Core設定またはステートの不一致</translation>
+    </message>
+    <message>
+        <location filename="../src/core/NetplayClient.cpp" line="2369"/>
+        <source>The host initialized %1 with %2.</source>
+        <translation>ホストが%2を使って%1を初期化しました。</translation>
     </message>
 </context>
 <context>
@@ -5840,7 +6838,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseAchievementPanel.qml" line="15"/>
         <source>Achievements</source>
-        <translation>アチーブメント</translation>
+        <translation>実績</translation>
     </message>
 </context>
 <context>
@@ -5965,7 +6963,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
         <source>No recorded state</source>
-        <translation>状態の記録はありません</translation>
+        <translation>ステートセーブの記録はありません</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
@@ -5976,6 +6974,22 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="172"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="41"/>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="182"/>
+        <source>Save and exit</source>
+        <translation>セーブして終了</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="68"/>
+        <source>Save and exit writes your in-game save to the cartridge. Exit without saving leaves the cartridge unchanged.</source>
+        <translation>「セーブして終了」を選ぶと、ゲーム内のセーブデータをカートリッジに書き込みます。「セーブせずに終了」を選ぶと、カートリッジの内容は変わりません。</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="182"/>
+        <source>Hold to exit without saving</source>
+        <translation>長押しでセーブせずに終了</translation>
     </message>
 </context>
 <context>
@@ -5998,7 +7012,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseGame.qml" line="83"/>
         <source>%1h %2m</source>
-        <translation>%1時間%2分</translation>
+        <translation>%1時間 %2分</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseGame.qml" line="84"/>
@@ -6082,7 +7096,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="197"/>
         <source>Achievements</source>
-        <translation>アチーブメント</translation>
+        <translation>実績</translation>
     </message>
 </context>
 <context>
@@ -6090,7 +7104,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="19"/>
         <source>Achievements</source>
-        <translation>アチーブメント</translation>
+        <translation>実績</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="19"/>
@@ -6157,6 +7171,37 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="61"/>
         <source>Back</source>
         <translation>戻る</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="21"/>
+        <source>Save and exit</source>
+        <translation>セーブして終了</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="21"/>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>Take screenshot</source>
+        <translation>スクリーンショットを撮る</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="24"/>
+        <source>Saved</source>
+        <translation>保存済み</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>Select</source>
+        <translation>選択</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>View screenshot</source>
+        <translation>スクリーンショットを表示</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="69"/>
+        <source>Hold to exit without saving</source>
+        <translation>長押しでセーブせずに終了</translation>
     </message>
 </context>
 <context>
@@ -6305,6 +7350,1873 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="33"/>
         <source>Back</source>
         <translation>戻る</translation>
+    </message>
+</context>
+<context>
+    <name>AlertDialog</name>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="62"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="62"/>
+        <source>Cancel</source>
+        <translation>キャンセル</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="62"/>
+        <source>Yes</source>
+        <translation>はい</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="63"/>
+        <source>No</source>
+        <translation>いいえ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="63"/>
+        <source>Save</source>
+        <translation>保存</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="63"/>
+        <source>Discard</source>
+        <translation>破棄</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="64"/>
+        <source>Close</source>
+        <translation>閉じる</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="64"/>
+        <source>Retry</source>
+        <translation>再試行</translation>
+    </message>
+</context>
+<context>
+    <name>CaptionButton</name>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="66"/>
+        <source>Minimize</source>
+        <translation>最小化</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="68"/>
+        <source>Restore</source>
+        <translation>元のサイズに戻す</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="69"/>
+        <source>Maximize</source>
+        <translation>最大化</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="71"/>
+        <source>Close</source>
+        <translation>閉じる</translation>
+    </message>
+</context>
+<context>
+    <name>ControlBarBridge</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="101"/>
+        <source>Pause is unavailable during netplay</source>
+        <translation>ネットプレイ中は一時停止できません</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="102"/>
+        <source>Play</source>
+        <translation>再開</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="102"/>
+        <source>Pause</source>
+        <translation>一時停止</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="106"/>
+        <source>Rewind is unavailable during netplay</source>
+        <translation>ネットプレイ中は巻き戻せません</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="107"/>
+        <source>Rewind is disabled in hardcore mode</source>
+        <translation>ハードコアモードでは巻き戻しが無効です</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="108"/>
+        <source>Rewind</source>
+        <translation>巻き戻し</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="112"/>
+        <source>Fast-forward is unavailable during netplay</source>
+        <translation>ネットプレイ中は早送りできません</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="113"/>
+        <source>Fast-forward</source>
+        <translation>早送り</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="117"/>
+        <source>Unmute</source>
+        <translation>ミュートを解除</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="117"/>
+        <source>Mute</source>
+        <translation>ミュート</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="121"/>
+        <source>Options</source>
+        <translation>オプション</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="125"/>
+        <source>Exit fullscreen</source>
+        <translation>全画面表示を終了</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="125"/>
+        <source>Fullscreen</source>
+        <translation>全画面表示</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="129"/>
+        <source>Capture mouse</source>
+        <translation>マウスをキャプチャ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="133"/>
+        <source>Dithering patterns</source>
+        <translation>ディザリングパターン</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="157"/>
+        <source>DISPLAY</source>
+        <translation>画面</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="158"/>
+        <source>GAME</source>
+        <translation>ゲーム</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="159"/>
+        <source>SYSTEM</source>
+        <translation>システム</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="160"/>
+        <source>Filters</source>
+        <translation>フィルター</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="161"/>
+        <source>Achievements</source>
+        <translation>実績</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="162"/>
+        <source>Resume Points</source>
+        <translation>再開ポイント</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="163"/>
+        <source>Settings</source>
+        <translation>設定</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="164"/>
+        <source>Reset Game</source>
+        <translation>ゲームをリセット</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="168"/>
+        <source>End Multiplayer Session</source>
+        <translation>マルチプレイを終了</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="168"/>
+        <source>Leave Multiplayer Session</source>
+        <translation>マルチプレイから退出</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="170"/>
+        <source>Exit Game</source>
+        <translation>ゲームを終了</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="178"/>
+        <source>Link Cable Session</source>
+        <translation>Link Cable での通信</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="180"/>
+        <source>GBA Wireless Adapter Session</source>
+        <translation>GBA Wireless Adapter での通信</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="182"/>
+        <source>Online Multiplayer</source>
+        <translation>ネットプレイ</translation>
+    </message>
+</context>
+<context>
+    <name>CoreOptionProfiles</name>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="9"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="121"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="149"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="178"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="535"/>
+        <source>On</source>
+        <translation>オン</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="10"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="122"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="124"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="153"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="179"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="383"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="536"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="672"/>
+        <source>Off</source>
+        <translation>オフ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="14"/>
+        <source>System</source>
+        <translation>システム</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="15"/>
+        <source>Speed controls and the console hardware to emulate.</source>
+        <translation>ゲームの速度とエミュレートする本体の設定です。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="17"/>
+        <source>Controls</source>
+        <translation>操作</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="19"/>
+        <source>Rumble and how button presses reach the game.</source>
+        <translation>振動とゲームへのボタン入力の伝え方を設定します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="27"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="214"/>
+        <source>Video</source>
+        <translation>映像</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="28"/>
+        <source>Colors and borders for Game Boy games.</source>
+        <translation>Game Boy のゲームの色と枠を設定します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="30"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="223"/>
+        <source>Audio</source>
+        <translation>音声</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="31"/>
+        <source>How the handheld&apos;s sound is reproduced.</source>
+        <translation>携帯ゲーム機の音の再現方法を設定します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="40"/>
+        <source>Game Boy model</source>
+        <translation>Game Boy の機種</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="41"/>
+        <source>Which Game Boy to emulate for Game Boy and Game Boy Color games. Autodetect picks the best match for each game.</source>
+        <translation>Game Boy と Game Boy Color のソフトでエミュレートする Game Boy の機種を選びます。自動検出ではゲームごとに最適な機種を選びます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="45"/>
+        <source>Autodetect</source>
+        <translation>自動検出</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="49"/>
+        <source>Use BIOS file</source>
+        <translation>BIOSファイルを使用</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
+        <source>Boot with a BIOS file when one is in Playback&apos;s system folder. Games can also run without it.</source>
+        <translation>Playback のシステムフォルダーに BIOS ファイルがある場合は、起動時に使用します。ファイルがなくてもゲームは動作します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="59"/>
+        <source>Skip BIOS intro</source>
+        <translation>BIOSの起動画面をスキップ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="60"/>
+        <source>Go straight to the game instead of playing the console&apos;s startup animation. Only matters when a BIOS file is in use.</source>
+        <translation>本体の起動アニメーションを省いて、すぐにゲームを始めます。BIOSファイルを使用している場合のみ有効です。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="68"/>
+        <source>Needs Use BIOS file.</source>
+        <translation>「BIOSファイルを使用」をオンにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="72"/>
+        <source>Game Boy palette</source>
+        <translation>Game Boy のカラーパレット</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="73"/>
+        <source>Colors for original Game Boy games, which were made for a screen with four shades of green.</source>
+        <translation>緑の濃淡を4段階で表示する画面向けに作られた、初代 Game Boy のソフトの表示色です。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="77"/>
+        <source>Grayscale</source>
+        <translation>グレースケール</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="78"/>
+        <source>DMG Green</source>
+        <translation>DMG グリーン</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="79"/>
+        <source>GBC Brown ↑</source>
+        <translation>GBC 茶 ↑</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="80"/>
+        <source>GBC Red ↑A</source>
+        <translation>GBC 赤 ↑A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="81"/>
+        <source>GBC Dark Brown ↑B</source>
+        <translation>GBC こげ茶 ↑B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="82"/>
+        <source>GBC Pale Yellow ↓</source>
+        <translation>GBC 薄黄 ↓</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="83"/>
+        <source>GBC Orange ↓A</source>
+        <translation>GBC オレンジ ↓A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="84"/>
+        <source>GBC Yellow ↓B</source>
+        <translation>GBC 黄 ↓B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="85"/>
+        <source>GBC Blue ←</source>
+        <translation>GBC 青 ←</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="86"/>
+        <source>GBC Dark Blue ←A</source>
+        <translation>GBC 濃青 ←A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="87"/>
+        <source>GBC Gray ←B</source>
+        <translation>GBC グレー ←B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="88"/>
+        <source>GBC Green →</source>
+        <translation>GBC 緑 →</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="89"/>
+        <source>GBC Dark Green →A</source>
+        <translation>GBC 深緑 →A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="90"/>
+        <source>GBC Reverse →B</source>
+        <translation>GBC 反転 →B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="94"/>
+        <source>Super Game Boy borders</source>
+        <translation>Super Game Boy の枠</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="95"/>
+        <source>Show the decorative frame that Super Game Boy enhanced games draw around the picture.</source>
+        <translation>Super Game Boy 対応ソフトが画面の周囲に描く飾り枠を表示します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="103"/>
+        <source>Automatic palettes</source>
+        <translation>パレットの自動選択</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="104"/>
+        <source>Use the colors a Game Boy Color or Super Game Boy would choose for an original Game Boy game, when it has them.</source>
+        <translation>初代 Game Boy のソフトに Game Boy Color や Super Game Boy 用の配色がある場合、その色を使います。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="110"/>
+        <source>Default Game Boy preset</source>
+        <translation>Game Boy の標準パレット</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
+        <source>Game Boy Color presets only</source>
+        <translation>Game Boy Color のパレットのみ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="112"/>
+        <source>Super Game Boy presets only</source>
+        <translation>Super Game Boy のパレットのみ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="113"/>
+        <source>Any available presets</source>
+        <translation>利用可能なすべてのパレット</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="117"/>
+        <source>Low-pass filter</source>
+        <translation>ローパスフィルター</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="118"/>
+        <source>Softens harsh, high-pitched sound, closer to how the handheld&apos;s small speaker sounded. Stronger settings remove more treble.</source>
+        <translation>耳につく高音を抑え、携帯ゲーム機の小さなスピーカーの音に近づけます。強くするほど高音が抑えられます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="127"/>
+        <source>Light</source>
+        <translation>弱</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="131"/>
+        <source>Medium</source>
+        <translation>中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="135"/>
+        <source>Strong</source>
+        <translation>強</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="142"/>
+        <source>Rumble</source>
+        <translation>振動</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="143"/>
+        <source>Vibrates your controller in games that support rumble, including games that only rumble on a Game Boy Player.</source>
+        <translation>振動対応のゲームでコントローラーが振動します。Game Boy Player でのみ振動するゲームにも対応します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="161"/>
+        <source>Solar sensor level</source>
+        <translation>太陽センサーの明るさ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="163"/>
+        <source>Simulated sunlight for games with a light sensor in the cartridge, such as Boktai. 0 is darkness, 10 is full sun.</source>
+        <translation>Boktai など、カートリッジに光センサーを内蔵したゲームで日光を再現します。0 は暗闇、10 は直射日光です。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="167"/>
+        <source>Use device sensor if available</source>
+        <translation>本体のセンサーがあれば使用</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="171"/>
+        <source>Allow opposing directions</source>
+        <translation>反対方向の同時入力を許可</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="173"/>
+        <source>Lets Left and Right, or Up and Down, register at the same time. A real D-pad cannot do this, and some games glitch when it happens.</source>
+        <translation>左右または上下を同時に入力できるようにします。実機の十字ボタンではできない操作で、一部のゲームでは不具合が起こります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="183"/>
+        <source>Idle loop skipping</source>
+        <translation>待機ループをスキップ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="185"/>
+        <source>Skips the moments where a game only waits for the next frame, which lowers CPU and battery use. Remove Known does this only in games where it is known to be safe.</source>
+        <translation>次のフレームを待つだけの処理を省き、CPU 負荷とバッテリー消費を抑えます。「既知のループのみ」では、安全に省略できると分かっているループだけをスキップします。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="191"/>
+        <source>Remove Known</source>
+        <translation>既知のループのみ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="192"/>
+        <source>Detect and Remove</source>
+        <translation>自動検出してスキップ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="193"/>
+        <source>Don&apos;t Remove</source>
+        <translation>スキップしない</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="197"/>
+        <source>Frame skip</source>
+        <translation>フレームスキップ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="199"/>
+        <source>Draws fewer frames so the game keeps full speed on a slow computer. 0 draws every frame; higher values look choppier.</source>
+        <translation>描画するフレームを減らし、処理の遅いパソコンでも本来のゲーム速度を保ちます。0 は全フレームを描画します。値を上げるほど動きがぎこちなくなります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="207"/>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="208"/>
+        <source>%1% (Default)</source>
+        <translation>%1%（初期値）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="216"/>
+        <source>Picture shape, television effects and color.</source>
+        <translation>画面の縦横比、テレビの効果、色を設定します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="218"/>
+        <source>HD Mode 7</source>
+        <translation>HD Mode 7</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="219"/>
+        <source>Sharper rotating and scaling backgrounds, as seen in racing and flying games.</source>
+        <translation>レースゲームや飛行ゲームなどで、回転や拡大縮小をする背景を鮮明に表示します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="224"/>
+        <source>How the console&apos;s sound is reproduced.</source>
+        <translation>ゲーム機の音の再現方法を設定します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="233"/>
+        <source>Aspect ratio</source>
+        <translation>アスペクト比</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="235"/>
+        <source>Choose 4:3 for the shape of a traditional TV screen. Choose 1:1 to keep each pixel square.</source>
+        <translation>当時のテレビと同じ画面比率にするには「4:3」、ピクセルを正方形のまま表示するには「1:1」を選びます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="237"/>
+        <source>Auto</source>
+        <translation>自動</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="239"/>
+        <source>1:1 PAR (Pixel Perfect)</source>
+        <translation>1:1（正方画素）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="243"/>
+        <source>NTSC filter</source>
+        <translation>NTSCフィルター</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="244"/>
+        <source>Imitates an old television connection, from sharp RGB to fuzzy RF. None shows clean pixels.</source>
+        <translation>鮮明なRGBからぼやけたRFまで、昔のテレビの接続方式を再現します。「なし」ではフィルターをかけずに表示します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="247"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="458"/>
+        <source>None</source>
+        <translation>なし</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="249"/>
+        <source>NTSC (Composite)</source>
+        <translation>NTSC (コンポジット)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="253"/>
+        <source>CRT blur</source>
+        <translation>ブラウン管のぼかし</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="254"/>
+        <source>Blends neighboring pixels the way a CRT television did, so the transparency tricks some games rely on look right.</source>
+        <translation>ブラウン管テレビのように隣り合うピクセルをなじませ、一部のゲームで使われる半透明表現を正しく再現します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="261"/>
+        <source>Crop overscan</source>
+        <translation>オーバースキャン部分をカット</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="262"/>
+        <source>Trims the rows at the top and bottom edges of the picture, which old televisions hid.</source>
+        <translation>昔のテレビでは見えなかった画面の上下の行を切り取ります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="266"/>
+        <source>0 Lines</source>
+        <translation>0ライン</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="267"/>
+        <source>8 Lines</source>
+        <translation>8ライン</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="268"/>
+        <source>12 Lines</source>
+        <translation>12ライン</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="269"/>
+        <source>16 Lines</source>
+        <translation>16ライン</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="273"/>
+        <source>Brightness</source>
+        <translation>明るさ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="274"/>
+        <source>Overall brightness of the picture.</source>
+        <translation>画面全体の明るさです。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="280"/>
+        <source>Saturation</source>
+        <translation>彩度</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="281"/>
+        <source>How vivid the colors are.</source>
+        <translation>色の鮮やかさです。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="287"/>
+        <source>Gamma</source>
+        <translation>ガンマ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="288"/>
+        <source>Brightness of the mid-tones. Adjust it to imitate the darker picture of a CRT television.</source>
+        <translation>中間色の明るさです。調整するとブラウン管テレビの暗めの映像を再現できます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="296"/>
+        <source>Deinterlace</source>
+        <translation>インターレース解除</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="297"/>
+        <source>Steadies the few games that use the console&apos;s high-resolution interlaced mode, which otherwise flickers.</source>
+        <translation>本体の高解像度インターレースモードを使う一部のゲームで、画面のちらつきを抑えます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="304"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="316"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="326"/>
+        <source>Needs Fast video emulation.</source>
+        <translation>「映像の高速エミュレーション」をオンにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="308"/>
+        <source>Remove sprite limit</source>
+        <translation>スプライト数の制限を解除</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="309"/>
+        <source>Lifts the console&apos;s cap on sprites per line, which removes flicker in busy scenes. A few games rely on the limit.</source>
+        <translation>1行に表示できるスプライト数の上限をなくし、混み合った場面でのちらつきを防ぎます。この制限を利用するゲームもあります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="320"/>
+        <source>Resolution scale</source>
+        <translation>解像度の倍率</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="321"/>
+        <source>Renders Mode 7 scenes, such as racing tracks and world maps, at a higher resolution. 1x is the original.</source>
+        <translation>レースコースやワールドマップなど、Mode 7の場面を高解像度で描画します。1倍が本来の解像度です。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="330"/>
+        <source>Perspective correction</source>
+        <translation>遠近補正</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="331"/>
+        <source>Corrects the slight distortion Mode 7 scenes show at higher resolutions.</source>
+        <translation>Mode 7の場面を高解像度で表示したときに生じるわずかなゆがみを補正します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="337"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="350"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="363"/>
+        <source>Needs a resolution scale above 1x.</source>
+        <translation>解像度の倍率を1倍より大きくしてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="341"/>
+        <source>Supersampling</source>
+        <translation>スーパーサンプリング</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="343"/>
+        <source>Smooths shimmering in Mode 7 scenes by rendering them larger and scaling down. Demanding on the computer.</source>
+        <translation>Mode 7の場面を大きく描画してから縮小し、ちらつきを抑えます。パソコンの負荷が高くなります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="354"/>
+        <source>Keep mosaic effect</source>
+        <translation>モザイク効果を維持</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="356"/>
+        <source>Keeps the pixelated mosaic transitions in HD Mode 7 scenes as the games intended.</source>
+        <translation>HD Mode 7でも、画面切り替え時のモザイク効果をゲーム本来の見た目で再現します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="367"/>
+        <source>Sharper audio (cubic interpolation)</source>
+        <translation>クリアな音声（3次補間）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="369"/>
+        <source>Brighter, clearer sound than the original hardware produced. Off is authentic.</source>
+        <translation>実機よりも明るく澄んだ音にします。実機の音を再現するにはオフにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="376"/>
+        <source>Run-ahead</source>
+        <translation>先行実行（Run-Ahead）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="378"/>
+        <source>Reduces input lag by running the game ahead and showing a later frame. Each frame costs more CPU, and too many makes the picture jump.</source>
+        <translation>ゲームを先に進めて先のフレームを表示し、入力の遅れを減らします。フレーム数を増やすほどCPU負荷が高くなり、多すぎると映像が飛びます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="384"/>
+        <source>1 frame</source>
+        <translation>1フレーム</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="385"/>
+        <source>2 frames</source>
+        <translation>2フレーム</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="386"/>
+        <source>3 frames</source>
+        <translation>3フレーム</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="387"/>
+        <source>4 frames</source>
+        <translation>4フレーム</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="391"/>
+        <source>Fast video emulation</source>
+        <translation>映像の高速エミュレーション</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="393"/>
+        <source>Draws the picture a line at a time instead of dot by dot. Much faster, and required for HD Mode 7; a handful of games need it off.</source>
+        <translation>点単位ではなく1行ずつ描画します。大幅に高速化し、HD Mode 7に必要です。一部のゲームではオフにする必要があります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="401"/>
+        <source>Fast audio emulation</source>
+        <translation>音声の高速エミュレーション</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="403"/>
+        <source>Uses a quicker emulation of the sound chip. Inaudible in almost every game.</source>
+        <translation>サウンドチップをより高速に再現します。ほとんどのゲームで音の違いは分かりません。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="411"/>
+        <source>Fast coprocessor emulation</source>
+        <translation>補助プロセッサの高速エミュレーション</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="413"/>
+        <source>Synchronizes cartridge chips such as SuperFX less strictly. Faster, and rarely affects a game.</source>
+        <translation>SuperFX などのカートリッジ内のチップの同期精度を少し下げて高速化します。ゲームに影響することはほとんどありません。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="421"/>
+        <source>High-level coprocessor emulation (HLE)</source>
+        <translation>補助プロセッサの高レベルエミュレーション（HLE）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="422"/>
+        <source>Emulates cartridge chips such as the DSP-1 by imitating them instead of running their firmware, so no firmware files are needed.</source>
+        <translation>DSP-1 などのカートリッジ内のチップの動作を、ファームウェアを実行せずに再現します。ファームウェアファイルは不要です。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="430"/>
+        <source>CPU fast math</source>
+        <translation>CPUの高速演算</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="432"/>
+        <source>Returns multiplication and division results instantly instead of after the real delay. Slightly faster; can break games that depend on the timing.</source>
+        <translation>乗算と除算の結果を実機の待ち時間なしですぐに返します。少し高速になりますが、この待ち時間を利用するゲームでは不具合が起こることがあります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
+        <source>Compatibility fixes</source>
+        <translation>互換性の改善</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
+        <source>Adjusts emulation to work around known issues in some games, including issues that also occur on the original hardware.</source>
+        <translation>一部のゲームで起こる既知の不具合を回避するため、エミュレーションの動作を調整します。実機で起こる不具合にも対応します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
+        <source>Power-on memory randomization</source>
+        <translation>電源投入時のメモリのランダム化</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="451"/>
+        <source>How random memory is when the console powers on. Low matches real hardware; None helps the few games and homebrew that expect clean memory.</source>
+        <translation>電源を入れるたびにメモリの内容がどの程度変わるかを設定します。「低」が実機に最も近い設定です。「なし」では毎回同じ値で初期化するため、固定の初期値が必要なゲームや自作ソフトに適しています。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="456"/>
+        <source>Low</source>
+        <translation>低</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="457"/>
+        <source>High</source>
+        <translation>高</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="462"/>
+        <source>CPU overclock (%)</source>
+        <translation>CPUのオーバークロック（%）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="464"/>
+        <source>Speeds up the console&apos;s processor to remove slowdown in demanding games. 100% is the original speed; higher values can break timing.</source>
+        <translation>本体のCPUを高速化して負荷の高いゲームの処理落ちを減らします。100% が本来の速度です。高くしすぎるとタイミングがずれることがあります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="472"/>
+        <source>SA-1 overclock (%)</source>
+        <translation>SA-1のオーバークロック（%）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="474"/>
+        <source>Speeds up the SA-1 chip in cartridges that have one, such as Super Mario RPG. 100% is the original speed.</source>
+        <translation>Super Mario RPG などに搭載された SA-1 チップを高速化します。100% が本来の速度です。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="482"/>
+        <source>SuperFX overclock (%)</source>
+        <translation>SuperFXのオーバークロック（%）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="484"/>
+        <source>Speeds up the SuperFX chip for smoother 3D in games such as Star Fox. 100% is the original speed.</source>
+        <translation>SuperFX チップを高速化し、Star Fox などの3D表示を滑らかにします。100% が本来の速度です。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="492"/>
+        <source>Allow VRAM access during rendering</source>
+        <translation>描画中のVRAMアクセスを許可</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
+        <source>Leave this off unless an older homebrew game displays graphics incorrectly. It makes video emulation slower and less accurate.</source>
+        <translation>古い自作ゲームで映像が正しく表示されない場合にのみオンにしてください。映像のエミュレーションの速度と精度が低下します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
+        <source>Separate echo memory</source>
+        <translation>エコー用メモリを分離</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
+        <source>Some older homebrew games may need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>古い自作ゲームの中には、エコー処理用に別のメモリ領域が必要なものがあります。オフのままだとゲームがクラッシュする場合にのみオンにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="721"/>
+        <source>Accuracy</source>
+        <translation>精度優先</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="514"/>
+        <source>Emulates video, audio and cartridge chips cycle by cycle. Uses the most CPU and battery.</source>
+        <translation>映像、音声、カートリッジのチップを1サイクルごとに再現します。CPU負荷とバッテリー消費が最も大きくなります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="523"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="619"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="730"/>
+        <source>Balanced</source>
+        <translation>バランス</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="524"/>
+        <source>Uses the fast video, audio and coprocessor emulation. Recommended.</source>
+        <translation>映像、音声、補助プロセッサの高速エミュレーションを使います。推奨設定です。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="543"/>
+        <source>Picture</source>
+        <translation>映像</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="544"/>
+        <source>How the game looks</source>
+        <translation>ゲームの見え方</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="547"/>
+        <source>Console</source>
+        <translation>本体</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="548"/>
+        <source>Hardware and region</source>
+        <translation>ハードウェアと地域</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="556"/>
+        <source>Resolution</source>
+        <translation>解像度</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="558"/>
+        <source>Renders the game at a higher resolution for a sharper picture. Higher resolutions need a faster GPU.</source>
+        <translation>解像度を上げると映像が鮮明になります。高い解像度ほど高速なGPUが必要です。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="561"/>
+        <source>Original (240p)</source>
+        <translation>標準（240p）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="562"/>
+        <source>Sharper (480p)</source>
+        <translation>高精細（480p）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="564"/>
+        <source>Sharpest (960p)</source>
+        <translation>最高精細（960p）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="568"/>
+        <source>Pixel Sharpness</source>
+        <translation>ピクセルの鮮明さ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="569"/>
+        <source>Turn this on for crisp pixels. Leave it off for the softer picture of an original N64 on a TV.</source>
+        <translation>オンにするとピクセルがくっきり見えます。オフにすると、N64をテレビにつないだときのような柔らかい映像になります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="573"/>
+        <source>Soft (original)</source>
+        <translation>ソフト（実機相当）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="574"/>
+        <source>Sharp</source>
+        <translation>シャープ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="578"/>
+        <source>Color Smoothing</source>
+        <translation>色の平滑化</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="579"/>
+        <source>Blends the speckled colors of the original console into smooth gradients.</source>
+        <translation>実機の画面に見られる色の粒をなじませ、色の変化を滑らかにします。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="585"/>
+        <source>Graphics Mode</source>
+        <translation>描画モード</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="587"/>
+        <source>Steady avoids stutter. Fast runs quicker but can pause briefly the first time a new effect appears.</source>
+        <translation>「安定」では映像のカクつきを抑えます。「高速」では動作が速くなりますが、新しい効果が初めて表示されるときに一瞬止まることがあります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="590"/>
+        <source>Steady</source>
+        <translation>安定</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="591"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="631"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="704"/>
+        <source>Fast</source>
+        <translation>高速</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="595"/>
+        <source>Performance Boost</source>
+        <translation>処理速度の向上</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="597"/>
+        <source>Runs games faster at the cost of a little input lag. Leave this off for the most responsive controls.</source>
+        <translation>動作が速くなる代わりに、ボタンを押してから反応するまでの時間が少し長くなります。操作の応答性を重視する場合はオフにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="603"/>
+        <source>Power Saver</source>
+        <translation>省電力</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="604"/>
+        <source>Saves power by skipping duplicate frames. With color smoothing on, the faint grain stays still while a frame repeats.</source>
+        <translation>同じフレームの再描画を省いて消費電力を抑えます。色の平滑化がオンの場合、同じフレームが続く間は映像の細かな粒状感も変化しません。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="611"/>
+        <source>Emulation Mode</source>
+        <translation>エミュレーションモード</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="612"/>
+        <source>Accurate reproduces the original timing. Balanced trades a little accuracy for speed. Performance is fastest but can change how some games behave. Everyone must use the same mode for online play.</source>
+        <translation>「精度優先」は実機の動作タイミングを再現します。「バランス」は精度を少し下げて速度を上げます。「速度優先」が最も高速ですが、一部のゲームでは動作が変わることがあります。オンラインプレイでは全員が同じモードを選んでください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="618"/>
+        <source>Accurate</source>
+        <translation>精度優先</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="621"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="736"/>
+        <source>Performance</source>
+        <translation>速度優先</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="625"/>
+        <source>Processor Mode</source>
+        <translation>プロセッサーモード</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="627"/>
+        <source>Leave this on for faster emulation. Turn it off to try the slower compatibility mode if a game has problems.</source>
+        <translation>通常はオンにすると高速に動作します。ゲームに問題がある場合は、オフにして低速な互換モードをお試しください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="633"/>
+        <source>Compatibility</source>
+        <translation>互換性優先</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="637"/>
+        <source>Idle Skip</source>
+        <translation>待機ループを省略</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="638"/>
+        <source>Skips empty loops while the game waits, without changing the result.</source>
+        <translation>ゲームの待機中に何もしないループを省略します。処理の結果は変わりません。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="646"/>
+        <source>Region</source>
+        <translation>地域</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="648"/>
+        <source>Uses the cartridge region automatically. If you choose a different region, some games may not start.</source>
+        <translation>カートリッジの地域を自動で判別します。別の地域を選ぶと、起動しないゲームがあります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="651"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="673"/>
+        <source>Automatic</source>
+        <translation>自動</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="655"/>
+        <source>Expansion Pak</source>
+        <translation>Expansion Pak</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="657"/>
+        <source>Adds the extra memory required by games such as Donkey Kong 64. Leave this on for most games.</source>
+        <translation>Donkey Kong 64などで必要なメモリを追加します。通常はオンのままにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="664"/>
+        <source>Reduce Slowdown</source>
+        <translation>処理落ちを軽減</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="666"/>
+        <source>Reduces slowdown in busy scenes. Automatic adds only as much speed as each scene needs. Some games keep their own pace. Leave this off for online play.</source>
+        <translation>負荷の高い場面で処理落ちを抑えます。「自動」では場面ごとに必要な分だけ速度を上げます。ゲームによっては速度が変わりません。オンラインプレイではオフにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="674"/>
+        <source>Some (+25%)</source>
+        <translation>小（+25%）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="675"/>
+        <source>More (+50%)</source>
+        <translation>中（+50%）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="676"/>
+        <source>Even More (+100%)</source>
+        <translation>大（+100%）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="677"/>
+        <source>Maximum (+300%)</source>
+        <translation>最大（+300%）</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="681"/>
+        <source>Overclock Ceiling</source>
+        <translation>オーバークロック上限</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="682"/>
+        <source>Limits Automatic to the speed this device can sustain. With No Limit, only the game determines how far to overclock.</source>
+        <translation>「自動」での速度を、このデバイスが維持できる範囲に抑えます。「制限なし」ではゲーム側の負荷だけでクロックの上げ幅が決まります。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="686"/>
+        <source>This Device</source>
+        <translation>このデバイス</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="687"/>
+        <source>No Limit</source>
+        <translation>制限なし</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="690"/>
+        <source>Needs Reduce Slowdown set to Automatic.</source>
+        <translation>「処理落ちを軽減」を「自動」にしてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="695"/>
+        <source>PAL Bus Phase</source>
+        <translation>PALのバス位相</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="697"/>
+        <source>PAL consoles start with one of two timings between the CPU and the RCP. Fast shortens RCP register reads by about one RCP cycle. This has no effect on NTSC games.</source>
+        <translation>PAL本体の起動時にはCPUとRCPのクロックの位相関係が2通りあります。「高速」にすると、RCPのレジスターの読み取りがRCPの約1サイクル分早くなります。NTSCのゲームには影響しません。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="703"/>
+        <source>Slow</source>
+        <translation>低速</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="707"/>
+        <source>Only applies to PAL games.</source>
+        <translation>PAL方式のゲームにのみ適用されます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="711"/>
+        <source>Homebrew Mode</source>
+        <translation>自作ゲームモード</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="712"/>
+        <source>Lets you run homebrew games. Leave this off for retail cartridges.</source>
+        <translation>自作ゲームを起動できるようにします。市販のカートリッジではオフにしてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="723"/>
+        <source>Follows the console&apos;s timing in full, with the most responsive controls. Needs the fastest computer. Recommended.</source>
+        <translation>実機のタイミングを忠実に再現し、操作に最も素早く反応します。最も高い処理性能が必要です。推奨設定です。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="732"/>
+        <source>Simplifies some of the console&apos;s timing to run faster.</source>
+        <translation>本体のタイミング処理の一部を簡略化して高速化します。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="738"/>
+        <source>The fastest: simplifies the timing much more and adds a little button delay. A few games may act a little differently.</source>
+        <translation>最も高速な設定です。タイミング処理を大幅に簡略化するため、入力が少し遅れます。一部のゲームでは動作がわずかに変わる場合があります。</translation>
+    </message>
+</context>
+<context>
+    <name>DialogCatalog</name>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="10"/>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="84"/>
+        <source>Cancel</source>
+        <translation>キャンセル</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="14"/>
+        <source>Exit game?</source>
+        <translation>ゲームを終了しますか？</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="15"/>
+        <source>Any unsaved progress will be lost.</source>
+        <translation>セーブしていない進行状況は失われます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="17"/>
+        <source>Exit game</source>
+        <translation>ゲームを終了</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="22"/>
+        <source>Save before exiting?</source>
+        <translation>終了する前にセーブしますか？</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="23"/>
+        <source>Saving will overwrite the current save on your cartridge. Exiting without saving will discard your changes.</source>
+        <translation>セーブするとカートリッジの現在のセーブデータを上書きします。セーブせずに終了すると変更は失われます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="26"/>
+        <source>Exit without saving</source>
+        <translation>セーブせずに終了</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="30"/>
+        <source>Save and exit</source>
+        <translation>セーブして終了</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="35"/>
+        <source>Cartridge check failed</source>
+        <translation>カートリッジの確認に失敗しました</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="36"/>
+        <source>The game may not run or save correctly. Try cleaning the cartridge contacts and reinserting the cartridge.</source>
+        <translation>正常にプレイまたはセーブできない可能性があります。カートリッジの端子を掃除して、もう一度差し込んでください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="39"/>
+        <source>Play anyway</source>
+        <translation>このまま遊ぶ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="55"/>
+        <source>Proceed</source>
+        <translation>続ける</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="68"/>
+        <source>I Understand</source>
+        <translation>了解しました</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="73"/>
+        <source>Restore default settings?</source>
+        <translation>初期設定に戻しますか？</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="74"/>
+        <source>This resets only the settings on the %1 tab.</source>
+        <translation>「%1」タブの設定だけがリセットされます。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="76"/>
+        <source>Restore defaults</source>
+        <translation>初期設定に戻す</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="81"/>
+        <source>Delete all photos?</source>
+        <translation>すべての写真を削除しますか？</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="82"/>
+        <source>This resets the entire Game Boy Camera save, including all photos and settings. You can’t undo this.</source>
+        <translation>写真や設定を含む Game Boy Camera のセーブデータがすべて初期化されます。この操作は取り消せません。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="85"/>
+        <source>Delete all photos</source>
+        <translation>すべての写真を削除</translation>
+    </message>
+</context>
+<context>
+    <name>DitheringMenuModel</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="24"/>
+        <source>Standard</source>
+        <translation>標準</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="25"/>
+        <source>None</source>
+        <translation>なし</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="26"/>
+        <source>Blocks</source>
+        <translation>ブロック</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="27"/>
+        <source>Grid</source>
+        <translation>格子</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="28"/>
+        <source>Maze</source>
+        <translation>迷路</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="29"/>
+        <source>Nest</source>
+        <translation>入れ子</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="30"/>
+        <source>Fuzz</source>
+        <translation>ノイズ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="31"/>
+        <source>Vertical</source>
+        <translation>縦</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="32"/>
+        <source>Horizontal</source>
+        <translation>横</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="33"/>
+        <source>Diagonal</source>
+        <translation>斜め</translation>
+    </message>
+</context>
+<context>
+    <name>NavbarStatus</name>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="111"/>
+        <source>Release mouse</source>
+        <translation>マウスを解放</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="111"/>
+        <source>Exit game</source>
+        <translation>ゲームを終了</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="112"/>
+        <source>Tab</source>
+        <translation>Tab</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="112"/>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
+        <source>Backing up game</source>
+        <translation>ゲームをバックアップ中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
+        <source>Loading game</source>
+        <translation>ゲームを読み込み中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="118"/>
+        <source>Uploading homebrew</source>
+        <translation>自作ソフトを書き込み中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="118"/>
+        <source>Writing game</source>
+        <translation>ゲームを書き込み中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="122"/>
+        <source>Loading photos</source>
+        <translation>写真を読み込み中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
+        <source>Backing up save</source>
+        <translation>セーブをコピー中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
+        <source>Loading save</source>
+        <translation>セーブを読み込み中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="128"/>
+        <source>Deleting photos</source>
+        <translation>写真を削除中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
+        <source>Uploading save</source>
+        <translation>セーブを復元中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
+        <source>Writing save</source>
+        <translation>セーブを書き込み中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="133"/>
+        <source>Preparing</source>
+        <translation>準備中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="138"/>
+        <source>Preparing cartridge</source>
+        <translation>カートリッジを準備中</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="141"/>
+        <source>This may take a moment</source>
+        <translation>しばらくお待ちください</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="144"/>
+        <source>Finishing up</source>
+        <translation>最終処理中</translation>
+    </message>
+</context>
+<context>
+    <name>NetplayController</name>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="146"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="152"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="215"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="316"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
+        <source>Netplay unavailable</source>
+        <translation>ネットプレイを利用できません</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="147"/>
+        <source>No connected cartridge. Insert a cartridge before starting netplay.</source>
+        <translation>カートリッジが接続されていません。ネットプレイを始める前にカートリッジを差し込んでください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="152"/>
+        <source>Netplay subsystem unavailable. Restart Playback.</source>
+        <translation>ネットプレイ機能を利用できません。Playbackを再起動してください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="168"/>
+        <source>Creating room...</source>
+        <translation>ルームを作成中…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
+        <source>Netplay error</source>
+        <translation>ネットプレイエラー</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
+        <source>Netplay session was reset. Try again.</source>
+        <translation>ネットプレイのセッションがリセットされました。もう一度お試しください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="215"/>
+        <source>Insert a cartridge to start playing.</source>
+        <translation>カートリッジを差し込んでゲームを始めてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="222"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="339"/>
+        <source>Launching game...</source>
+        <translation>ゲームを起動中…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="264"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="345"/>
+        <source>Joining...</source>
+        <translation>参加中…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="310"/>
+        <source>The game did not start in time. Try again.</source>
+        <translation>時間内にゲームを起動できませんでした。もう一度お試しください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="322"/>
+        <source>Invalid room code</source>
+        <translation>ルームコードが無効です</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="322"/>
+        <source>Room codes are 8 characters.</source>
+        <translation>ルームコードは8文字です。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
+        <source>Insert a cartridge to join a netplay room.</source>
+        <translation>ネットプレイのルームに参加するにはカートリッジを差し込んでください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="371"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="453"/>
+        <source>Expires in %1</source>
+        <translation>あと%1で期限切れ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="395"/>
+        <source>Netplay version mismatch</source>
+        <translation>ネットプレイのバージョンが一致しません</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="400"/>
+        <source>Netplay desync</source>
+        <translation>ネットプレイの同期がずれました</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="449"/>
+        <source>Netplay room expired</source>
+        <translation>ルームの有効期限が切れました</translation>
+    </message>
+</context>
+<context>
+    <name>NetplayWindow</name>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
+        <source>Netplay</source>
+        <translation>ネットプレイ</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>
+        <source>Host game</source>
+        <translation>ゲームを主催</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="443"/>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="449"/>
+        <source>Join game</source>
+        <translation>ゲームに参加</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="444"/>
+        <source>Connect with a friend online to play together in real time</source>
+        <translation>オンラインで友達とつながり、リアルタイムで一緒にプレイできます</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="445"/>
+        <source>Share this code with your friend, then start playing</source>
+        <translation>このコードを友達に伝えてからゲームを始めてください</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="446"/>
+        <source>Start hosting</source>
+        <translation>ホストとして開始</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="447"/>
+        <source>Enter the code your friend shared with you to join their game</source>
+        <translation>友達から受け取ったコードを入力してゲームに参加してください</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="448"/>
+        <source>Enter Code</source>
+        <translation>コードを入力</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="450"/>
+        <source>Creating room...</source>
+        <translation>ルームを作成中…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
+        <source>Joining...</source>
+        <translation>参加中…</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoGrid</name>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="72"/>
+        <source>Hold %1 to select multiple photos</source>
+        <translation>%1 キーを押しながらクリックして複数選択</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="135"/>
+        <source>Photo %1</source>
+        <translation>写真 %1</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoPreview</name>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="247"/>
+        <source>Photo %1</source>
+        <translation>写真 %1</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="254"/>
+        <source>%1 × %2 px</source>
+        <translation>%1 × %2 px</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoScalePicker</name>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="22"/>
+        <source>Export size</source>
+        <translation>書き出しサイズ</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="23"/>
+        <source>Applies to exported photos and photos dragged to a folder.</source>
+        <translation>書き出す写真とフォルダーにドラッグする写真に適用されます。</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="181"/>
+        <source>%1 × %2 px</source>
+        <translation>%1 × %2 px</translation>
+    </message>
+</context>
+<context>
+    <name>ResumePointsModel</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="38"/>
+        <source>Slot %1 / %2</source>
+        <translation>スロット %1 / %2</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="68"/>
+        <source>MENU</source>
+        <translation>メニュー</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="69"/>
+        <source>Overwrite</source>
+        <translation>上書き</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="69"/>
+        <source>Write</source>
+        <translation>保存</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="70"/>
+        <source>Load</source>
+        <translation>読み込み</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="71"/>
+        <source>Delete</source>
+        <translation>削除</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="72"/>
+        <source>No Data</source>
+        <translation>データなし</translation>
+    </message>
+</context>
+<context>
+    <name>ShaderMenuModel</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="34"/>
+        <source>MENU</source>
+        <translation>メニュー</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="38"/>
+        <source>Install GLSLP shaders...</source>
+        <translation>GLSLPシェーダーを追加…</translation>
+    </message>
+</context>
+<context>
+    <name>LibraryDetailPageNavigation</name>
+    <message>
+        <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="43"/>
+        <source>View screenshot</source>
+        <translation>スクリーンショットを表示</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSDebugKeyboardHelp</name>
+    <message>
+        <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="69"/>
+        <source>Toggle Epilogue intro</source>
+        <translation>Epilogueのイントロのオン・オフ</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="71"/>
+        <source>Insert or remove demo cartridge</source>
+        <translation>デモ用カートリッジの抜き差し</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSScreenshotNavigation</name>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="29"/>
+        <source>Change shader</source>
+        <translation>シェーダーを変更</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="35"/>
+        <source>Hold to remove</source>
+        <translation>長押しで削除</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="43"/>
+        <source>Back</source>
+        <translation>戻る</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSScreenshotPreview</name>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="20"/>
+        <source>Less than a minute of play time</source>
+        <translation>1分未満</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="24"/>
+        <source>%n hours</source>
+        <translation>
+            <numerusform>%n時間</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="24"/>
+        <source>1 hour</source>
+        <translation>1時間</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="25"/>
+        <source>%n minutes</source>
+        <translation>
+            <numerusform>%n分</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="25"/>
+        <source>1 minute</source>
+        <translation>1分</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="26"/>
+        <source>%1 and %2</source>
+        <translation>%1%2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="27"/>
+        <source>%1 of play time</source>
+        <translation>%1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="32"/>
+        <source>Date unavailable</source>
+        <translation>日付を取得できません</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="37"/>
+        <source>Today at %1</source>
+        <translation>今日 %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="38"/>
+        <source>Yesterday at %1</source>
+        <translation>昨日 %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="39"/>
+        <source>On %1 at %2</source>
+        <translation>%1 %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="89"/>
+        <source>This screenshot is no longer available.</source>
+        <translation>このスクリーンショットはもう表示できません。</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="161"/>
+        <source>%1 of %2</source>
+        <translation>%1 / %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="161"/>
+        <source>Previewing memory</source>
+        <translation>スクリーンショット</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="163"/>
+        <source>Captured</source>
+        <translation>撮影日時</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="164"/>
+        <source>After</source>
+        <translation>撮影時のプレイ時間</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="165"/>
+        <source>Play time not recorded</source>
+        <translation>プレイ時間の記録なし</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="166"/>
+        <source>Shader</source>
+        <translation>シェーダー</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="167"/>
+        <source>Saved at</source>
+        <translation>保存先</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="235"/>
+        <source>Could not save the shader change.</source>
+        <translation>シェーダーの変更を保存できませんでした。</translation>
     </message>
 </context>
 </TS>

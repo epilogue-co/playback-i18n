@@ -21,7 +21,7 @@
     <message>
         <location filename="../src/platform/desktop/AboutWindow.cpp" line="169"/>
         <source>Serial</source>
-        <translation>Serial</translation>
+        <translation>Número de série</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AboutWindow.cpp" line="196"/>
@@ -48,22 +48,32 @@
         <source>™ and © 2020-2026 Epilogue. &lt;br&gt;All rights reserved. </source>
         <translation>™ e © 2020-2026 Epilogue. &lt;br&gt;Todos os direitos reservados. </translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/AboutWindow.cpp" line="224"/>
+        <source>Calibration</source>
+        <translation>Calibração</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/AboutWindow.cpp" line="225"/>
+        <source>View</source>
+        <translation>Ver</translation>
+    </message>
 </context>
 <context>
     <name>AppTour</name>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>Bem-vindo ao Tour do Playback!</translation>
+        <translation>Boas-vindas ao Playback!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
         <source>Let’s check out some of the app’s main features.
 
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
-        <translation>Vamos conferir alguns dos principais recursos do aplicativo.
+        <translation>Vamos conhecer os principais recursos do aplicativo.
 
-P.S. Se você optar por pular o tour agora, não será solicitado a fazê-lo novamente.</translation>
+Se você pular a apresentação agora, não vamos oferecê-la novamente.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -73,7 +83,7 @@ P.S. Se você optar por pular o tour agora, não será solicitado a fazê-lo nov
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
         <source>Skip Tour</source>
-        <translation>Pular Tour</translation>
+        <translation>Pular</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
@@ -83,7 +93,7 @@ P.S. Se você optar por pular o tour agora, não será solicitado a fazê-lo nov
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
         <source>End Tour</source>
-        <translation>Finalizar Tour</translation>
+        <translation>Concluir</translation>
     </message>
 </context>
 <context>
@@ -173,17 +183,17 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="131"/>
         <source>Cheat Codes</source>
-        <translation>Códigos de Trapaça</translation>
+        <translation>Trapaças</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
         <source>You have the option to use default or custom cheats to transform the way you experience the game. But cheats modify the game&apos;s RAM, so they can sometimes cause crashes or other forms of instability. Our cheats database draws information from multiple sources, but it is not completed with every existing cheat code. If anything is missing, please use the custom cheat code option. Disable Autosave so that the save on your cartridge is not corrupted while cheats are running.</source>
-        <translation>Você pode usar trapaças padrão ou personalizadas para transformar a forma como joga. Porém, as trapaças modificam a RAM do jogo, então podem causar travamentos ou outras formas de instabilidade. Nosso banco de dados de trapaças reúne informações de várias fontes, mas não cobre todos os códigos de trapaça existentes. Se algo estiver faltando, use a opção de código de trapaça personalizado. Desative o Salvamento Automático para que o save do seu cartucho não seja corrompido enquanto as trapaças estão em execução.</translation>
+        <translation>Você pode mudar o jeito de jogar com trapaças predefinidas ou próprias. Elas alteram a RAM do jogo e podem causar instabilidade ou travamentos. Nosso banco de dados reúne trapaças de várias fontes, mas não inclui todas. Se faltar alguma, adicione o código em “Trapaças próprias”. Desative o salvamento automático enquanto usar trapaças para evitar danos aos dados salvos no cartucho.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
         <source>Before you enable cheats...</source>
-        <translation>Antes de ativar trapaças...</translation>
+        <translation>Antes de ativar trapaças…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="158"/>
@@ -198,6 +208,121 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <source>Enable predefined cheats or use cheats from the internet to transform how you play, from abilities and mechanics to audio effects. Make sure you have autosave disabled so that your cartridge&apos;s save isn&apos;t overwritten while you&apos;re running cheats.</source>
         <translation type="vanished">Ative trapaças predefinidas ou use códigos da internet para transformar sua experiência de jogo, desde habilidades e mecânicas até efeitos sonoros. Certifique-se de desativar o salvamento automático para que o arquivo de salvamento do seu cartucho não seja sobrescrito enquanto você estiver usando trapaças.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="8"/>
+        <source>Cheats write to the game&apos;s memory and can crash it. Turn off Autosave before using them, so your cartridge&apos;s save stays safe. Turning off a database cheat stops future writes. Earlier changes may last until you reload.</source>
+        <translation>As trapaças alteram a memória do jogo e podem travá-lo. Antes de usá-las, desative o salvamento automático para proteger os dados salvos no cartucho. Ao desativar uma trapaça do banco de dados, ela para de gravar na memória. As alterações anteriores podem permanecer até você recarregar o jogo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="14"/>
+        <source>Cheat Database</source>
+        <translation>Banco de trapaças</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="18"/>
+        <source>Codes for %1. Not every cheat is here.</source>
+        <translation>Códigos para %1. A lista não inclui todas as trapaças.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="22"/>
+        <source>Search cheats</source>
+        <translation>Buscar trapaças</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="26"/>
+        <source>No cheats match “%1”.</source>
+        <translation>Nenhuma trapaça corresponde a “%1”.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="30"/>
+        <source>Previous</source>
+        <translation>Anterior</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="34"/>
+        <source>Next</source>
+        <translation>Próxima</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="38"/>
+        <source>%1–%2 of %3</source>
+        <translation>%1–%2 de %3</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="42"/>
+        <source>Cheats matching “%1”</source>
+        <translation>Trapaças para “%1”</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="46"/>
+        <source>Compatible</source>
+        <translation>Compatíveis</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="50"/>
+        <source>Untested</source>
+        <translation>Não testadas</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="54"/>
+        <source>Not yet tested with this version of the game. Some may not work.</source>
+        <translation>Ainda não foram testadas com esta versão do jogo. Algumas podem não funcionar.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="58"/>
+        <source>Untested cheats (%1)</source>
+        <translation>Trapaças não testadas (%1)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="62"/>
+        <source>Custom Cheats</source>
+        <translation>Trapaças próprias</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="66"/>
+        <source>Codes you add yourself, kept for this game. Only use codes from a source you trust.</source>
+        <translation>Os códigos que você adiciona ficam salvos para este jogo. Use apenas códigos de fontes confiáveis.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="70"/>
+        <source>+  Add cheat</source>
+        <translation>+  Nova trapaça</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="74"/>
+        <source>Name</source>
+        <translation>Nome</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="78"/>
+        <source>Code</source>
+        <translation>Código</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="82"/>
+        <source>Save</source>
+        <translation>Salvar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="86"/>
+        <source>Cancel</source>
+        <translation>Cancelar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="90"/>
+        <source>Edit</source>
+        <translation>Editar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="94"/>
+        <source>Remove</source>
+        <translation>Remover</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="98"/>
+        <source>On until the game is reloaded</source>
+        <translation>Ativa até o jogo ser recarregado</translation>
     </message>
 </context>
 <context>
@@ -234,12 +359,12 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="207"/>
         <source>Load Custom Core</source>
-        <translation>Carregar Core Personalizado</translation>
+        <translation>Carregar core personalizado</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
         <source>Cores (*%1)</source>
-        <translation>Cores (*%1)</translation>
+        <translation>Arquivo de core (*%1)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="287"/>
@@ -334,17 +459,17 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="114"/>
         <source>GBA Wireless Adapter</source>
-        <translation>Adaptador sem fio do GBA</translation>
+        <translation>GBA Wireless Adapter</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="112"/>
         <source>Link Cable</source>
-        <translation>Cabo Link</translation>
+        <translation>Link Cable</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
         <source>Online Multiplayer</source>
-        <translation>Multijogador online</translation>
+        <translation>Jogo online</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="108"/>
@@ -364,22 +489,22 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="74"/>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="264"/>
         <source>Alternative Core</source>
-        <translation>Core Alternativo</translation>
+        <translation>Core alternativo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="253"/>
         <source>Select Core</source>
-        <translation>Selecionar Core</translation>
+        <translation>Selecionar core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
-        <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Você pode alterar o core de emulação do seu dispositivo Operator. Baixe um core online ou forneça o seu próprio, mas lembre-se: apenas alguns cores são totalmente suportados pela Epilogue para garantir compatibilidade completa de recursos.</translation>
+        <source>Choose an emulation core for your Operator. Download one in Playback or use your own. Some features may be unavailable with cores that Epilogue doesn&apos;t fully support.</source>
+        <translation>Escolha o core de emulação para o seu Operator. Baixe um pelo Playback ou use o seu. Alguns recursos podem não estar disponíveis se o core não tiver suporte completo da Epilogue.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
         <source>Custom Core</source>
-        <translation>Core Personalizado</translation>
+        <translation>Core personalizado</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="260"/>
@@ -389,7 +514,7 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsDescriptions.qml" line="6"/>
         <source>You can change the emulation core for your Operator device.</source>
-        <translation>Você pode alterar o núcleo de emulação do seu dispositivo Operator.</translation>
+        <translation>Você pode alterar o core de emulação do seu dispositivo Operator.</translation>
     </message>
 </context>
 <context>
@@ -431,12 +556,12 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="182"/>
         <source>Custom Cheats</source>
-        <translation>Trapaças Personalizadas</translation>
+        <translation>Trapaças próprias</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>Adicione suas próprias trapaças...</translation>
+        <translation>Adicione suas próprias trapaças…</translation>
     </message>
     <message>
         <source>Description</source>
@@ -456,12 +581,12 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="282"/>
         <source>Description...</source>
-        <translation>Descrição...</translation>
+        <translation>Descrição…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="283"/>
         <source>Code...</source>
-        <translation>Código...</translation>
+        <translation>Código…</translation>
     </message>
 </context>
 <context>
@@ -490,7 +615,7 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/platform/desktop/DatabaseCheatCodesWidget.cpp" line="120"/>
         <source>Search...</source>
-        <translation>Pesquisar...</translation>
+        <translation>Pesquisar…</translation>
     </message>
 </context>
 <context>
@@ -539,7 +664,7 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="299"/>
         <source>The save data appears to be inconsistent between read cycles. Please clean the cartridge pins and try again.</source>
-        <translation>Os dados de salvamento parecem estar inconsistentes entre os ciclos de leitura. Por favor, limpe os pinos do cartucho e tente novamente.</translation>
+        <translation>Os dados salvos variam de uma leitura para outra. Limpe os contatos do cartucho e tente novamente.</translation>
     </message>
 </context>
 <context>
@@ -547,22 +672,22 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="150"/>
         <source>Static</source>
-        <translation>Estático</translation>
+        <translation>Fixa</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="152"/>
         <source>Dark</source>
-        <translation>Escuro</translation>
+        <translation>Desativado</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="154"/>
         <source>Pulse</source>
-        <translation>Pulso</translation>
+        <translation>Pulsar</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="156"/>
         <source>Strobe</source>
-        <translation>Estroboscópio</translation>
+        <translation>Piscar</translation>
     </message>
 </context>
 <context>
@@ -575,7 +700,7 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="71"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>O Playback detectou um problema de conexão de contato. Por favor, limpe os pinos do cartucho, reinsira o cartucho corretamente e tente novamente para melhorar a precisão.</translation>
+        <translation>O Playback detectou um mau contato. Limpe os contatos do cartucho, encaixe-o bem e tente novamente.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="126"/>
@@ -585,27 +710,27 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="127"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>O Playback detectou uma discrepância entre os dados esperados do jogo e os dados de backup. Por favor, limpe os pinos do cartucho e tente novamente para garantir a precisão.</translation>
+        <translation>O Playback detectou uma diferença entre os dados do backup e os dados esperados para este jogo. Limpe os contatos do cartucho e tente novamente.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
         <source>Empty File Was Provided!</source>
-        <translation>Arquivo Vazio Foi Fornecido!</translation>
+        <translation>O arquivo está vazio!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="160"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> Parece que o jogo homebrew que você está tentando enviar foi detectado pelo Playback como tendo 0 bytes. Por favor, verifique se os dados que você está tentando enviar estão corretos.</translation>
+        <translation> O Playback detectou que o arquivo do jogo homebrew tem 0 bytes. Confira se você selecionou o arquivo certo e se ele está completo.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="170"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Falha no Comando de Upload do Homebrew!</translation>
+        <translation>Não foi possível iniciar a gravação do jogo homebrew!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="171"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Ocorreu um erro ao tentar iniciar o comando de upload do homebrew. Por favor, reinicie o aplicativo e reconecte o dispositivo Operator. Se o problema persistir, entre em contato com nossa equipe de Suporte.</translation>
+        <translation>Não foi possível iniciar a gravação do jogo homebrew. Reinicie o aplicativo e reconecte o Operator. Se o problema persistir, entre em contato com a equipe de suporte.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="199"/>
@@ -615,7 +740,7 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="200"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>O Playback não conseguiu apagar o conteúdo do cartucho homebrew. Por favor, limpe os pinos do cartucho e tente novamente. Se o problema persistir, entre em contato com nossa equipe de Suporte.</translation>
+        <translation>O Playback não conseguiu apagar o conteúdo do cartucho homebrew. Limpe os contatos do cartucho e tente novamente. Se o problema persistir, entre em contato com o suporte.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="219"/>
@@ -626,6 +751,11 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="220"/>
         <source>The cartridge was erased successfully, but the data written does not match the data read back. This issue might occur with some homebrew cartridges. Make sure the game is playable, either by testing on an original console or in the Playback app.</source>
         <translation>O cartucho foi apagado com sucesso, mas os dados escritos não correspondem aos dados lidos de volta. Esse problema pode ocorrer com alguns cartuchos homebrew. Certifique-se de que o jogo é jogável, testando em um console original ou no aplicativo Playback.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
+        <source>Homebrew integrity check failed</source>
+        <translation>Falha na verificação de integridade do homebrew</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
@@ -640,22 +770,22 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Write save failed</source>
-        <translation>Falha ao escrever o salvamento</translation>
+        <translation>Falha ao gravar o save</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Failed to send write save command to device.</source>
-        <translation>Falha ao enviar comando de salvamento para o dispositivo.</translation>
+        <translation>Não foi possível enviar ao dispositivo o comando para gravar o save.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="416"/>
         <source>Save Data Integrity Check Failed!</source>
-        <translation>Falha na Verificação de Integridade dos Dados de Salvamento!</translation>
+        <translation>Falha na verificação de integridade dos dados salvos!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="417"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>Os dados de salvamento escritos no cartucho não correspondem aos dados lidos de volta. Por favor, limpe os pinos do cartucho e tente novamente para garantir a consistência.</translation>
+        <translation>Os dados lidos do cartucho não correspondem aos dados salvos que acabaram de ser gravados. Limpe os contatos do cartucho e tente novamente.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardware.cpp" line="198"/>
@@ -682,7 +812,7 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="79"/>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="283"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>O Playback detectou um problema de conexão de contato. Por favor, limpe os pinos do cartucho, reinsira o cartucho corretamente e tente novamente para melhorar a precisão.</translation>
+        <translation>O Playback detectou um mau contato. Limpe os contatos do cartucho, encaixe-o bem e tente novamente.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="134"/>
@@ -692,27 +822,27 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="135"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>O Playback detectou uma discrepância entre os dados esperados do jogo e os dados de backup. Por favor, limpe os pinos do cartucho e tente novamente para garantir a precisão.</translation>
+        <translation>O Playback detectou uma diferença entre os dados do backup e os dados esperados para este jogo. Limpe os contatos do cartucho e tente novamente.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
         <source>Empty File Was Provided!</source>
-        <translation>Arquivo Vazio Foi Fornecido!</translation>
+        <translation>O arquivo está vazio!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="161"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> Parece que o jogo homebrew que você está tentando enviar foi detectado pelo Playback como tendo 0 bytes. Por favor, verifique se os dados que você está tentando enviar estão corretos.</translation>
+        <translation> O Playback detectou que o arquivo do jogo homebrew tem 0 bytes. Confira se você selecionou o arquivo certo e se ele está completo.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="171"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Falha no Comando de Upload do Homebrew!</translation>
+        <translation>Não foi possível iniciar a gravação do jogo homebrew!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="172"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Ocorreu um erro ao tentar iniciar o comando de upload do homebrew. Por favor, reinicie o aplicativo e reconecte o dispositivo Operator. Se o problema persistir, entre em contato com nossa equipe de Suporte.</translation>
+        <translation>Não foi possível iniciar a gravação do jogo homebrew. Reinicie o aplicativo e reconecte o Operator. Se o problema persistir, entre em contato com a equipe de suporte.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="189"/>
@@ -722,27 +852,27 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="190"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>O Playback não conseguiu apagar o conteúdo do cartucho homebrew. Por favor, limpe os pinos do cartucho e tente novamente. Se o problema persistir, entre em contato com nossa equipe de Suporte.</translation>
+        <translation>O Playback não conseguiu apagar o conteúdo do cartucho homebrew. Limpe os contatos do cartucho e tente novamente. Se o problema persistir, entre em contato com o suporte.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Write save failed</source>
-        <translation>Falha ao escrever o salvamento</translation>
+        <translation>Falha ao gravar o save</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Failed to send write save command to device.</source>
-        <translation>Falha ao enviar comando de salvamento para o dispositivo.</translation>
+        <translation>Não foi possível enviar ao dispositivo o comando para gravar o save.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="409"/>
         <source>Save Data Integrity Check Failed!</source>
-        <translation>Falha na Verificação de Integridade dos Dados de Salvamento!</translation>
+        <translation>Falha na verificação de integridade dos dados salvos!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="410"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>Os dados de salvamento escritos no cartucho não correspondem aos dados lidos de volta. Por favor, limpe os pinos do cartucho e tente novamente para garantir a consistência.</translation>
+        <translation>Os dados lidos do cartucho não correspondem aos dados salvos que acabaram de ser gravados. Limpe os contatos do cartucho e tente novamente.</translation>
     </message>
 </context>
 <context>
@@ -755,27 +885,277 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="78"/>
         <source>Choose one of the options below to set the status of your device’s LED light. Select ‘Static’ to keep the light on or ‘Dark’ to shut it off. Pulse and Strobe coming soon.</source>
-        <translation>Escolha uma das opções abaixo para definir o status da luz LED do seu dispositivo. Selecione &apos;Estático&apos; para manter a luz acesa ou &apos;Escuro&apos; para desligá-la. Pulsação e Estroboscópio em breve.</translation>
+        <translation>Escolha um efeito para o LED do dispositivo. Com “Fixa”, a luz fica acesa. Com “Desativado”, ela se apaga. As opções “Pulsar” e “Piscar” estarão disponíveis em breve.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="18"/>
         <source>Dark</source>
-        <translation>Escuro</translation>
+        <translation>Desativado</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="20"/>
         <source>Pulse</source>
-        <translation>Pulso</translation>
+        <translation>Pulsar</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="16"/>
         <source>Static</source>
-        <translation>Estático</translation>
+        <translation>Fixa</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="22"/>
         <source>Strobe</source>
-        <translation>Estroboscópio</translation>
+        <translation>Piscar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="4"/>
+        <source>Status light</source>
+        <translation>Luz de status</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="8"/>
+        <source>Pick what the Operator is doing, then how its light looks while it does. Your Operator shows it as you go.</source>
+        <translation>Escolha uma atividade do Operator e defina como a luz deve se comportar durante essa atividade. O Operator mostra as mudanças na hora.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="15"/>
+        <source>Idle</source>
+        <translation>Em espera</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="17"/>
+        <source>Reading a game</source>
+        <translation>Leitura de jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="19"/>
+        <source>Uploading homebrew</source>
+        <translation>Gravação de homebrew</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="21"/>
+        <source>Reading a save</source>
+        <translation>Leitura de dados salvos</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="23"/>
+        <source>Writing a save</source>
+        <translation>Gravação de dados salvos</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="31"/>
+        <source>While the Operator is connected and waiting.</source>
+        <translation>Quando o Operator está conectado e em espera.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="33"/>
+        <source>While a game is read from the cartridge.</source>
+        <translation>Durante a leitura de um jogo do cartucho.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="35"/>
+        <source>While homebrew is uploaded to the cartridge.</source>
+        <translation>Durante a gravação de homebrew no cartucho.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="37"/>
+        <source>While a save is read from the cartridge.</source>
+        <translation>Durante a leitura de dados salvos do cartucho.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="39"/>
+        <source>While a save is written to the cartridge.</source>
+        <translation>Durante a gravação de dados salvos no cartucho.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="47"/>
+        <source>Off</source>
+        <translation>Desativado</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="49"/>
+        <source>Solid</source>
+        <translation>Fixa</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="51"/>
+        <source>Breathing</source>
+        <translation>Pulsar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="53"/>
+        <source>Blink</source>
+        <translation>Piscar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="55"/>
+        <source>Shift</source>
+        <translation>Transição</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="57"/>
+        <source>Swap</source>
+        <translation>Alternar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="65"/>
+        <source>No light.</source>
+        <translation>Luz apagada.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="67"/>
+        <source>One steady color.</source>
+        <translation>Uma única cor constante.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="69"/>
+        <source>Fades gently in and out.</source>
+        <translation>A luz aumenta e diminui suavemente.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="71"/>
+        <source>On and off in equal measure.</source>
+        <translation>A luz fica acesa e apagada por intervalos iguais.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="73"/>
+        <source>Glides between two colors.</source>
+        <translation>Transição suave entre duas cores.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="75"/>
+        <source>Jumps between two colors.</source>
+        <translation>Alternância imediata entre duas cores.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="81"/>
+        <source>Effect</source>
+        <translation>Efeito</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="85"/>
+        <source>Color</source>
+        <translation>Cor</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="89"/>
+        <source>Second color</source>
+        <translation>Segunda cor</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="93"/>
+        <source>Speed</source>
+        <translation>Velocidade</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="97"/>
+        <source>Orange</source>
+        <translation>Laranja</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="98"/>
+        <source>Amber</source>
+        <translation>Âmbar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="99"/>
+        <source>Yellow</source>
+        <translation>Amarelo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="100"/>
+        <source>Lime</source>
+        <translation>Verde-limão</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="101"/>
+        <source>Green</source>
+        <translation>Verde</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="102"/>
+        <source>Teal</source>
+        <translation>Verde-azulado</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="103"/>
+        <source>Cyan</source>
+        <translation>Ciano</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="104"/>
+        <source>Blue</source>
+        <translation>Azul</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="105"/>
+        <source>Lilac</source>
+        <translation>Lilás</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="106"/>
+        <source>Pink</source>
+        <translation>Rosa</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="107"/>
+        <source>White</source>
+        <translation>Branco</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="114"/>
+        <source>Low</source>
+        <translation>Baixo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="116"/>
+        <source>Medium</source>
+        <translation>Médio</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="118"/>
+        <source>High</source>
+        <translation>Alto</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="124"/>
+        <source>Brightness</source>
+        <translation>Brilho</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="128"/>
+        <source>Slow</source>
+        <translation>Lento</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="132"/>
+        <source>Fast</source>
+        <translation>Rápido</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="136"/>
+        <source>This Operator&apos;s firmware cannot report its lights, so changes here are shown on the device but not kept. Update the firmware to change them, or restore the defaults.</source>
+        <translation>O firmware deste Operator não informa as configurações das luzes. As alterações aparecem no dispositivo, mas não são salvas. Atualize o firmware para alterá-las ou restaure os padrões.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="141"/>
+        <source>Playback could not read this Operator&apos;s lights. Changes are shown on the device but not kept; open this tab again to retry.</source>
+        <translation>O Playback não conseguiu ler as configurações das luzes deste Operator. As alterações aparecem no dispositivo, mas não são salvas. Reabra esta aba para tentar de novo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="146"/>
+        <source>Playback could not save these lights to the Operator. Reopen this tab to retry.</source>
+        <translation>O Playback não conseguiu salvar as configurações das luzes no Operator. Reabra esta aba para tentar de novo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="150"/>
+        <source>Turn all lights off</source>
+        <translation>Apagar todas as luzes</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="150"/>
+        <source>Turn the lights back on</source>
+        <translation>Reacender as luzes</translation>
     </message>
 </context>
 <context>
@@ -788,8 +1168,8 @@ Compre em epilogue.co</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSwitcherDropdown.cpp" line="96"/>
-        <source>Expand your collection on epilogue.co</source>
-        <translation>Expanda sua coleção em epilogue.co</translation>
+        <source>Explore hardware at epilogue.co</source>
+        <translation>Conheça os dispositivos em epilogue.co</translation>
     </message>
 </context>
 <context>
@@ -846,22 +1226,22 @@ Por favor, certifique-se de que seus drivers gráficos estão atualizados.</tran
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">O core falhou ao carregar os dados de salvamento.</translation>
+        <translation type="vanished">O core não conseguiu carregar os dados salvos.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
-        <source>ROM integrity check failed. Do you want to continue loading?</source>
-        <translation>A verificação de integridade da ROM falhou. Deseja continuar carregando?</translation>
+        <source>Game data integrity check failed. Do you want to continue loading?</source>
+        <translation>Falha ao verificar a integridade dos dados do jogo. Quer continuar o carregamento?</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
         <source>Failed to load game! Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation>Falha ao carregar o jogo! Não foi possível iniciar o jogo; verifique se o cartucho está limpo.</translation>
+        <translation>Não foi possível iniciar o jogo. Confira se os contatos do cartucho estão limpos.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>Falha ao carregar os dados de salvamento! O core não conseguiu carregar os dados de salvamento.</translation>
+        <translation>O core não conseguiu carregar os dados salvos.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
@@ -884,6 +1264,11 @@ Detalhes do OpenGL:
 Versão: %2
 Renderizador: %3
 Fabricante: %4</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
+        <source>Game data integrity check failed</source>
+        <translation>Falha ao verificar a integridade dos dados do jogo</translation>
     </message>
 </context>
 <context>
@@ -932,6 +1317,42 @@ Fabricante: %4</translation>
         <source>State Deleted</source>
         <translation>Estado excluído</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
+        <source>End the session?</source>
+        <translation>Encerrar a sessão?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
+        <source>Leave the session?</source>
+        <translation>Sair da sessão?</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="438"/>
+        <source>The other %n player(s) will be disconnected. Your game keeps running.</source>
+        <translation>
+            <numerusform>Mais %n jogador será desconectado. Seu jogo continuará rodando.</numerusform>
+            <numerusform>Os outros %n jogadores serão desconectados. Seu jogo continuará rodando.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="439"/>
+        <source>You&apos;ll return to your own game. The host keeps playing.</source>
+        <translation>Você voltará ao seu próprio jogo. O anfitrião continuará jogando.</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="441"/>
+        <source>The match will end for the other %n player(s), and your game will close.</source>
+        <translation>
+            <numerusform>A partida terminará para mais %n jogador e seu jogo será fechado.</numerusform>
+            <numerusform>A partida terminará para os outros %n jogadores e seu jogo será fechado.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="442"/>
+        <source>The match will end, and your game will close.</source>
+        <translation>A partida terminará e seu jogo será fechado.</translation>
+    </message>
 </context>
 <context>
     <name>EmulatorControlsDropdownWidget</name>
@@ -939,7 +1360,7 @@ Fabricante: %4</translation>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="171"/>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="194"/>
         <source>  Install shaders...</source>
-        <translation>  Instalar shaders...</translation>
+        <translation>  Instalar shaders…</translation>
     </message>
 </context>
 <context>
@@ -1002,7 +1423,7 @@ Fabricante: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="273"/>
         <source>RTC Battery State Emulation</source>
-        <translation>Emulação do Estado da Bateria RTC</translation>
+        <translation>Seguir o estado da bateria do relógio do cartucho</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="274"/>
@@ -1012,12 +1433,12 @@ Fabricante: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="275"/>
         <source>In-game save verifications</source>
-        <translation>Verificações de salvamento em jogo</translation>
+        <translation>Verificar salvamentos no jogo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="281"/>
         <source>A fast-forward speed higher than 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature. You will need to disable and enable it by clicking the fast-forward button.</source>
-        <translation>Uma velocidade de avanço rápido superior a 2x pode causar bugs inesperados em combinação com o recurso &apos;Salvamento automático para o cartucho&apos;. Você precisará desativar e reativar clicando no botão de avanço rápido.</translation>
+        <translation>Em velocidades acima de 2×, o recurso “Salvamento automático para cartucho” pode falhar. Use o botão de avanço rápido para desativar e reativar o avanço rápido.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="286"/>
@@ -1042,17 +1463,17 @@ Fabricante: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="298"/>
         <source>With this setting Enabled, the in-app emulator will match the state of your cartridge’s battery (dry/not dry). Leave the option Disabled if your cartridge battery is dry, but you still want the emulated game to offer in-game time-based events.</source>
-        <translation>Com esta configuração Ativada, o emulador do aplicativo corresponderá ao estado da bateria do seu cartucho (descarregada/não descarregada). Deixe a opção Desativada se a bateria do seu cartucho estiver descarregada, mas você ainda quiser que o jogo emulado ofereça eventos baseados em tempo durante o jogo.</translation>
+        <translation>O relógio do jogo passa a funcionar como o do cartucho e para se a bateria do relógio em tempo real (RTC) estiver descarregada. Deixe a opção desativada para manter o ciclo de dia e noite e outros eventos programados mesmo sem bateria.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="303"/>
         <source>Enable rumble support for games that support it, for more compatibility make sure you also enable Game Boy Player Rumble.</source>
-        <translation>Ative o suporte de vibração para jogos que o suportam. Para maior compatibilidade, certifique-se de também ativar a Vibração do Game Boy Player.</translation>
+        <translation>Faz o controle vibrar em jogos compatíveis. Ative também a vibração do Game Boy Player para incluir mais jogos.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="306"/>
         <source>Enable in-game integrity checks for save data. This feature is still in beta and may not work with all games.</source>
-        <translation>Ativa verificações de integridade nos dados de salvamento durante o jogo. Este recurso ainda está em beta e pode não funcionar com todos os jogos.</translation>
+        <translation>Verifica a integridade dos dados salvos dentro do jogo. O recurso ainda está em beta e não funciona em todos os jogos.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="313"/>
@@ -1090,12 +1511,107 @@ Fabricante: %4</translation>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="31"/>
         <source>Controls fast-forward and rewind speed. Speeds above 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature; toggle fast-forward off and on after changing it.</source>
-        <translation>Controla a velocidade de avanço rápido e retrocesso. Velocidades acima de 2x podem causar erros inesperados com o salvamento automático no cartucho; desative e reative o avanço rápido após alterar a velocidade.</translation>
+        <translation>Velocidade do jogo ao avançar ou retroceder. Acima de 2×, pode haver problemas com “Salvamento automático para cartucho”. Desative e reative o avanço rápido após a alteração.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="22"/>
         <source>Fast-forward and rewind speed</source>
         <translation>Velocidade de avanço rápido e retrocesso</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="11"/>
+        <source>Performance</source>
+        <translation>Desempenho</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="12"/>
+        <source>Other</source>
+        <translation>Outros</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="20"/>
+        <source>Trade accuracy for speed. The defaults suit almost every game.</source>
+        <translation>Ganhe velocidade em troca de precisão. Os padrões atendem a quase todos os jogos.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="21"/>
+        <source>Options this core offers that are not grouped yet.</source>
+        <translation>Opções deste core que ainda não fazem parte de um grupo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="27"/>
+        <source>Match cartridge clock battery</source>
+        <translation>Seguir o estado da bateria do relógio do cartucho</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="28"/>
+        <source>Controller rumble</source>
+        <translation>Vibração do controle</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="29"/>
+        <source>Verify in-game saves</source>
+        <translation>Verificar salvamentos no jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="35"/>
+        <source>How fast the game runs while you fast-forward or rewind. Above 2x can cause problems with &apos;Autosave to cartridge&apos;. Turn fast-forward off and on again after changing this.</source>
+        <translation>Velocidade do jogo ao avançar ou retroceder. Acima de 2×, pode haver problemas com “Salvamento automático para cartucho”. Desative e reative o avanço rápido após a alteração.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="38"/>
+        <source>When on, the in-game clock behaves like your cartridge&apos;s: it stops if the cartridge&apos;s clock (RTC) battery is dead. Leave it off to keep day and night and other timed events working with a dead battery.</source>
+        <translation>O relógio do jogo passa a funcionar como o do cartucho e para se a bateria do relógio em tempo real (RTC) estiver descarregada. Deixe a opção desativada para manter o ciclo de dia e noite e outros eventos programados mesmo sem bateria.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="42"/>
+        <source>Vibrates your controller in games that support rumble. Turn on Game Boy Player rumble as well to cover more games.</source>
+        <translation>Faz o controle vibrar em jogos compatíveis. Ative também a vibração do Game Boy Player para incluir mais jogos.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="45"/>
+        <source>Checks that a save you make in the game is intact. Still in beta, and it does not work with every game.</source>
+        <translation>Verifica a integridade dos dados salvos dentro do jogo. O recurso ainda está em beta e não funciona em todos os jogos.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="51"/>
+        <source>Preset</source>
+        <translation>Predefinição</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="55"/>
+        <source>Your own choice of the advanced options. Kept while you try a preset.</source>
+        <translation>Suas escolhas de opções avançadas ficam salvas enquanto você testa uma predefinição.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="59"/>
+        <source>Custom</source>
+        <translation>Personalizada</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="63"/>
+        <source>Advanced options (%1)</source>
+        <translation>Opções avançadas (%1)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="67"/>
+        <source>Reset</source>
+        <translation>Redefinir</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="71"/>
+        <source>Restart the game to apply.</source>
+        <translation>Reinicie o jogo para aplicar a alteração.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="45"/>
+        <source>Set by the host</source>
+        <translation>Definido pelo anfitrião</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="46"/>
+        <source>Unavailable during netplay</source>
+        <translation>Indisponível durante o jogo online</translation>
     </message>
 </context>
 <context>
@@ -1108,7 +1624,7 @@ Fabricante: %4</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="181"/>
         <source>Please DO NOT disconnect or turn off your device during the update process. The LED will turn off during the update. Interruption will lead to your device becoming unusable and void warranty. By agreeing to this message box you confirm your understanding of these instructions.</source>
-        <translation>Por favor, NÃO desconecte ou desligue seu dispositivo durante o processo de atualização. O LED se apagará durante a atualização. A interrupção levará ao dispositivo se tornar inutilizável e perderá a garantia. Ao concordar com esta mensagem, você confirma sua compreensão destas instruções.</translation>
+        <translation>NÃO desconecte nem desligue o dispositivo durante a atualização. O LED vai se apagar durante o processo. Se a atualização for interrompida, o dispositivo ficará inutilizável e a garantia será anulada. Ao confirmar, você declara que entendeu estas instruções.</translation>
     </message>
 </context>
 <context>
@@ -1116,7 +1632,7 @@ Fabricante: %4</translation>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="68"/>
         <source>Updating...</source>
-        <translation>Atualizando...</translation>
+        <translation>Atualizando…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="69"/>
@@ -1138,7 +1654,7 @@ por favor, não desconecte o dispositivo.</translation>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="88"/>
         <source>Configuring...</source>
-        <translation>Configurando...</translation>
+        <translation>Configurando…</translation>
     </message>
 </context>
 <context>
@@ -1151,7 +1667,7 @@ por favor, não desconecte o dispositivo.</translation>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="47"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation>…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="57"/>
@@ -1175,7 +1691,7 @@ por favor, não desconecte o dispositivo.</translation>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="63"/>
         <source>Fast Forward</source>
-        <translation>Avanço Rápido</translation>
+        <translation>Avanço rápido</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="65"/>
@@ -1185,7 +1701,7 @@ por favor, não desconecte o dispositivo.</translation>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="67"/>
         <source>Fullscreen</source>
-        <translation>Tela Cheia</translation>
+        <translation>Tela cheia</translation>
     </message>
 </context>
 <context>
@@ -1195,33 +1711,38 @@ por favor, não desconecte o dispositivo.</translation>
         <source>None</source>
         <translation>Nenhum</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/HotkeyBindingWidget.cpp" line="19"/>
+        <source>Hotkeys</source>
+        <translation>Atalhos de teclado</translation>
+    </message>
 </context>
 <context>
     <name>InputBindingsScreen</name>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="238"/>
         <source>Mouse input uses pre-configured bindings. Move the mouse and use left/right click to test inputs. If inputs don&apos;t respond, make sure the game supports mouse controls.</source>
-        <translation>A entrada do mouse usa bindings pré-configurados. Mova o mouse e use clique esquerdo/direito para testar os inputs. Se os inputs não responderem, verifique se o jogo suporta controles de mouse.</translation>
+        <translation>Os comandos do mouse já estão configurados. Mova o mouse e clique com os botões esquerdo e direito para testar. Se o jogo não responder, verifique se ele aceita comandos do mouse.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="243"/>
         <source>Lightgun input uses pre-configured mouse bindings. Aim: move mouse. Trigger: left click. Cursor: right click. Pause: middle click. Turbo: left + right click. If inputs don&apos;t respond, make sure the game supports lightgun controls.</source>
-        <translation>A entrada de lightgun usa bindings de mouse pré-configurados. Mira: mover o mouse. Gatilho: clique esquerdo. Cursor: clique direito. Pausa: clique do meio. Turbo: esquerdo + direito. Se os inputs não responderem, verifique se o jogo suporta controles de lightgun.</translation>
+        <translation>O mouse já está configurado para simular uma pistola de luz. Mova o mouse para mirar. O botão esquerdo dispara, o direito controla o cursor e o do meio pausa o jogo. Pressione os botões esquerdo e direito juntos para ativar o turbo. Se o jogo não responder, verifique se ele é compatível com a pistola de luz.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="248"/>
         <source>The Playback software comes with pre-configured bindings for most gamepads. Try pressing buttons on your controller or keyboard to test them.</source>
-        <translation>O software Playback vem com configurações pré-definidas para a maioria dos controles. Tente pressionar botões no seu controle ou teclado para testá-los.</translation>
+        <translation>O Playback já vem configurado para a maioria dos controles. Pressione os botões do controle ou as teclas do teclado para testar os comandos.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="256"/>
         <source>Rebind keys</source>
-        <translation>Redefinir teclas</translation>
+        <translation>Remapear teclas</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="257"/>
         <source>Cancel rebind</source>
-        <translation>Cancelar redefinição</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="262"/>
@@ -1329,7 +1850,7 @@ por favor, não desconecte o dispositivo.</translation>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="268"/>
         <source>Disables cheats, rewind, save states and slow-motion. Achievements earned in hardcore mode are uniquely marked so that you can show others what you&apos;ve achieved without emulator assistance features.</source>
-        <translation>Desabilita trapaças, retroceder, save states e câmera lenta. Conquistas ganhas no modo hardcore são marcadas unicamente para que você possa mostrar aos outros o que conquistou sem recursos de assistência do emulador.</translation>
+        <translation>Desativa as trapaças, o retrocesso, os estados salvos e a câmera lenta. As conquistas do modo Hardcore recebem uma marca especial para mostrar o que você conseguiu sem a ajuda do emulador.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="271"/>
@@ -1383,8 +1904,8 @@ por favor, não desconecte o dispositivo.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
-        <source>Link Playback to your Discord account, and share the exact game you’re playing with your friends!</source>
-        <translation>Vincule o Playback à sua conta do Discord e compartilhe com seus amigos exatamente o jogo que você está jogando!</translation>
+        <source>Link Playback to your Discord account and show your friends which game you’re playing!</source>
+        <translation>Vincule o Playback à sua conta do Discord e mostre aos seus amigos o que você está jogando!</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/IntegrationsSettingsText.cpp" line="28"/>
@@ -1405,9 +1926,9 @@ por favor, não desconecte o dispositivo.</translation>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>Não foi possível confirmar a integridade deste cartucho. Deseja continuar mesmo assim? O jogo pode não funcionar ou salvar corretamente.
+        <translation>Não foi possível verificar a integridade dos dados do cartucho. Quer continuar mesmo assim? O jogo pode não funcionar direito ou não salvar seu progresso.
 
-Você pode tentar limpar e reinseri-lo no dispositivo.
+Tente limpar os contatos do cartucho e inseri-lo novamente no dispositivo.
 </translation>
     </message>
 </context>
@@ -1436,7 +1957,7 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>para configurar seu dispositivo Operator.</translation>
+        <translation>para configurar seu Operator.</translation>
     </message>
 </context>
 <context>
@@ -1479,7 +2000,7 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>Backup Concluído</translation>
+        <translation>Backup do jogo concluído</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -1494,18 +2015,18 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="192"/>
-        <source>Game was written: %1</source>
-        <translation>Jogo gravado: %1</translation>
+        <source>Homebrew uploaded: %1</source>
+        <translation>Homebrew gravado: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
         <source>Save Backup Complete</source>
-        <translation>Backup do Save Concluído</translation>
+        <translation>Backup do save concluído</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="199"/>
         <source>Save Restored</source>
-        <translation>Save Restaurado</translation>
+        <translation>Save restaurado</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="200"/>
@@ -1520,7 +2041,7 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>Falha no Backup</translation>
+        <translation>Falha no backup do jogo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -1534,13 +2055,13 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="245"/>
-        <source>Failed to write game data to the cartridge.</source>
-        <translation>Falha ao gravar dados do jogo no cartucho.</translation>
+        <source>Failed to upload homebrew to the cartridge.</source>
+        <translation>Falha ao gravar o homebrew no cartucho.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
         <source>Save Backup Failed</source>
-        <translation>Falha no Backup do Save</translation>
+        <translation>Falha no backup do save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="249"/>
@@ -1550,7 +2071,7 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="252"/>
         <source>Save Restore Failed</source>
-        <translation>Falha na Restauração do Save</translation>
+        <translation>Falha ao restaurar o save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="253"/>
@@ -1578,7 +2099,7 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="377"/>
         <source>The file you have selected is %0, while the memory on the device is reported as %1. Would you like to proceed?</source>
-        <translation>O arquivo selecionado é %0, enquanto a memória no dispositivo é relatada como %1. Deseja continuar?</translation>
+        <translation>O arquivo selecionado ocupa %0. A capacidade informada pelo dispositivo é de %1. Quer continuar?</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="140"/>
@@ -1603,12 +2124,12 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>Múltiplas instâncias detectadas!</translation>
+        <translation>O aplicativo já está aberto!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>Parece que há outra instância do software em execução neste computador. Fechando esta instância.</translation>
+        <translation>O aplicativo já está aberto neste computador. Esta janela será fechada automaticamente.</translation>
     </message>
 </context>
 <context>
@@ -1622,44 +2143,44 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="234"/>
         <source>Loading game...</source>
-        <translation>Carregando jogo...</translation>
+        <translation>Carregando jogo…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="236"/>
         <source>Writing game...</source>
-        <translation>Gravando jogo...</translation>
+        <translation>Gravando jogo…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="238"/>
         <source>Loading save...</source>
-        <translation>Carregando salvamento...</translation>
+        <translation>Carregando salvamento…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="240"/>
         <source>Writing save...</source>
-        <translation>Gravando salvamento...</translation>
+        <translation>Gravando save…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="242"/>
         <location filename="../src/platform/desktop/Navbar.cpp" line="246"/>
         <location filename="../src/platform/desktop/Navbar.cpp" line="248"/>
         <source>Preparing cartridge...</source>
-        <translation>Preparando cartucho...</translation>
+        <translation>Preparando cartucho…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="244"/>
         <source>Preparing...</source>
-        <translation>Preparando...</translation>
+        <translation>Preparando…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="250"/>
         <source>Preparing cartridge... (this may take a moment)</source>
-        <translation>Preparando cartucho... (isso pode demorar um momento)</translation>
+        <translation>Preparando cartucho… (isso pode demorar um momento)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="252"/>
         <source>Finishing up...</source>
-        <translation>Finalizando...</translation>
+        <translation>Finalizando…</translation>
     </message>
     <message>
         <source>Erasing data...</source>
@@ -1762,17 +2283,41 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="167"/>
         <source>%1m ago</source>
-        <translation>%1m atrás</translation>
+        <translation>Há %1 min</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="168"/>
         <source>%1h ago</source>
-        <translation>%1h atrás</translation>
+        <translation>Há %1 h</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="169"/>
         <source>%1d ago</source>
-        <translation>%1d atrás</translation>
+        <translation>Há %1 d</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>Há %n min</numerusform>
+            <numerusform>Há %n min</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>Há %n h</numerusform>
+            <numerusform>Há %n h</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>Há %n dia</numerusform>
+            <numerusform>Há %n dias</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -1780,27 +2325,27 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>Backup do Jogo</translation>
+        <translation>Backup do jogo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
         <source>Upload Homebrew</source>
-        <translation>Enviar Homebrew</translation>
+        <translation>Gravar homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="468"/>
         <source>Backup Save</source>
-        <translation>Backup do Salvamento</translation>
+        <translation>Backup do save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="469"/>
         <source>Upload Save</source>
-        <translation>Enviar Salvamento</translation>
+        <translation>Restaurar save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="470"/>
         <source>Photo Gallery</source>
-        <translation>Galeria de Fotos</translation>
+        <translation>Galeria de fotos</translation>
     </message>
 </context>
 <context>
@@ -1850,7 +2395,7 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
         <source>Transfer your pics from your Game Boy Camera to your PC in just two clicks. The images are stored as PNGs of 128x112 pixels. You can scale this using the scaling function.
 
 If you&apos;d like to easily remove all the pictures from your camera, without having to manually delete them one by one in the camera software, you can use the delete button below.</source>
-        <translation>Transfira suas fotos da Game Boy Camera para o seu PC com apenas dois cliques. As imagens são armazenadas como PNGs de 128x112 pixels. Você pode escalá-las usando a função de escala.
+        <translation>Transfira suas fotos da Game Boy Camera para o seu PC com apenas dois cliques. As imagens são armazenadas como PNGs de 128 × 112 pixels. Você pode escalá-las usando a função de escala.
 
 Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar excluí-las manualmente uma por uma no software da câmera, você pode usar o botão de exclusão abaixo.</translation>
     </message>
@@ -1875,11 +2420,101 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="362"/>
         <source>Photo Gallery</source>
-        <translation>Galeria de Fotos</translation>
+        <translation>Galeria de fotos</translation>
     </message>
     <message>
         <source>Scaling factor:</source>
         <translation type="vanished">Fator de escala:</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="66"/>
+        <source>Couldn’t export photo</source>
+        <translation>Não foi possível exportar a foto</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="66"/>
+        <source>Couldn’t create a temporary PNG file.</source>
+        <translation>Não foi possível criar um arquivo PNG temporário.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="126"/>
+        <source>EXPORT ALL</source>
+        <translation>EXPORTAR TUDO</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="126"/>
+        <source>EXPORT</source>
+        <translation>EXPORTAR</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="132"/>
+        <source>Loading photos…</source>
+        <translation>Carregando fotos…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="136"/>
+        <source>Deleting photos…</source>
+        <translation>Excluindo fotos…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="139"/>
+        <source>Couldn’t load photos</source>
+        <translation>Não foi possível carregar as fotos</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="142"/>
+        <source>Couldn’t verify deletion</source>
+        <translation>Não foi possível confirmar a exclusão</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="146"/>
+        <source>%1 selected</source>
+        <translation>Seleção (%1)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="148"/>
+        <source>1 photo</source>
+        <translation>1 foto</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="148"/>
+        <source>%1 photos</source>
+        <translation>%1 fotos</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="151"/>
+        <source>No photos on this camera</source>
+        <translation>Não há fotos nesta câmera</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="163"/>
+        <source>Choose a folder for exported photos</source>
+        <translation>Escolha uma pasta para as fotos exportadas</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="167"/>
+        <source>Export</source>
+        <translation>Exportar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="176"/>
+        <source>Couldn’t export photos</source>
+        <translation>Não foi possível exportar as fotos</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="177"/>
+        <source>Check the destination folder and try again. Existing files won’t be overwritten.</source>
+        <translation>Verifique a pasta de destino e tente novamente. Os arquivos existentes não serão substituídos.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="185"/>
+        <source>Delete all photos…</source>
+        <translation>Excluir todas as fotos…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="187"/>
+        <source>Retry loading photos</source>
+        <translation>Recarregar fotos</translation>
     </message>
 </context>
 <context>
@@ -1887,7 +2522,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/PlaybackApp.cpp" line="195"/>
         <source>Firmware Updated</source>
-        <translation>Firmware Atualizado</translation>
+        <translation>Firmware atualizado</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackApp.cpp" line="196"/>
@@ -1918,22 +2553,22 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="93"/>
         <source>Customize general settings to offer a personalized experience.</source>
-        <translation>Personalize as configurações gerais para oferecer uma experiência personalizada.</translation>
+        <translation>Ajuste o aplicativo às suas preferências.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="95"/>
         <source>Configure how transfers are handled in the Data section of Playback.</source>
-        <translation>Configure como as transferências são tratadas na seção de Dados do Playback.</translation>
+        <translation>Escolha como o Playback faz as transferências na seção “Dados”.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="100"/>
         <source>Preferred Language</source>
-        <translation>Idioma Preferido</translation>
+        <translation>Idioma</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="101"/>
         <source>Replay App Tour</source>
-        <translation>Reiniciar Tour do App</translation>
+        <translation>Rever a apresentação do aplicativo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="102"/>
@@ -1953,32 +2588,32 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="105"/>
         <source>Pixel Perfect Mode</source>
-        <translation>Modo Pixel Perfeito</translation>
+        <translation>Escala inteira</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="106"/>
         <source>RTC data in save file</source>
-        <translation>Dados RTC no arquivo de salvamento</translation>
+        <translation>Dados do relógio nos arquivos de salvamento</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="108"/>
         <source>Verify Save After Writing Process</source>
-        <translation>Verificar Salvamento Após Processo de Escrita</translation>
+        <translation>Verificar o salvamento após a gravação</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="109"/>
         <source>Verify Save is Read Properly</source>
-        <translation>Verificar se o Salvamento é Lido Corretamente</translation>
+        <translation>Verificar a leitura do salvamento</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="111"/>
         <source>Verify Homebrew File Integrity</source>
-        <translation>Verificar Integridade do Arquivo Homebrew</translation>
+        <translation>Verificar gravação de homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="113"/>
         <source>Enable verbose debug logs (requires restart)</source>
-        <translation>Ativar logs de depuração detalhados (requer reinicialização)</translation>
+        <translation>Registros detalhados (requer reinicialização)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="114"/>
@@ -2003,22 +2638,22 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="118"/>
         <source>Enable Save States</source>
-        <translation>Habilitar Save States</translation>
+        <translation>Ativar estados salvos</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="119"/>
         <source>Emulator Controls Visibility</source>
-        <translation>Visibilidade dos Controles do Emulador</translation>
+        <translation>Barra de controles</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="120"/>
         <source>Hide Navigation Bar in Emulation</source>
-        <translation>Ocultar Barra de Navegação na Emulação</translation>
+        <translation>Ocultar barra de navegação durante o jogo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="183"/>
         <source>Controls how the emulation control bar behaves during gameplay. &quot;Always On&quot; keeps it visible at all times, &quot;Auto-Hide&quot; lets it fade out after a few seconds of inactivity, and &quot;Always Off&quot; keeps it hidden regardless of activity.</source>
-        <translation>Controla o comportamento da barra de controle do emulador durante o jogo. &quot;Sempre Visível&quot; a mantém visível o tempo todo, &quot;Ocultar Automaticamente&quot; faz com que desapareça após alguns segundos de inatividade, e &quot;Sempre Oculta&quot; a mantém oculta independentemente da atividade.</translation>
+        <translation>Controla o comportamento da barra de controle do emulador durante o jogo. “Sempre Visível” a mantém visível o tempo todo, “Ocultar Automaticamente” faz com que desapareça após alguns segundos de inatividade, e “Sempre Oculta” a mantém oculta independentemente da atividade.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="187"/>
@@ -2047,17 +2682,17 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="133"/>
         <source>When enabled, the app tour will be shown the next time you start the application. After the tour completes, this setting will be automatically disabled.</source>
-        <translation>Quando habilitado, o tour do app será exibido na próxima vez que você iniciar o aplicativo. Após o tour ser concluído, esta configuração será automaticamente desabilitada.</translation>
+        <translation>A apresentação será exibida na próxima vez que você abrir o aplicativo. Quando ela terminar, esta opção será desativada automaticamente.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="136"/>
         <source>Once you save in-game, or the game modifies the save internally, your Operator device will automatically write the save to the cartridge. This feature is still in development.</source>
-        <translation>Quando você salvar no jogo, ou o jogo modificar o salvamento internamente, seu dispositivo Operator gravará automaticamente o salvamento no cartucho. Este recurso ainda está em desenvolvimento.</translation>
+        <translation>Quando você salva no jogo ou o jogo altera os dados salvos, o Operator grava os dados automaticamente no cartucho. Este recurso ainda está em desenvolvimento.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="140"/>
         <source>Displays the current frames per second (FPS) of the game being played.</source>
-        <translation>Exibe os quadros por segundo (FPS) atuais do jogo sendo jogado.</translation>
+        <translation>Mostra quantos quadros por segundo o jogo está exibindo.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="142"/>
@@ -2067,32 +2702,32 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="146"/>
         <source>When enabled, games are displayed with integer scaling to ensure pixels are displayed at exact multiples of their original size. This eliminates graphical artifacts and preserves the authentic look of retro games at the expense of some screen space.</source>
-        <translation>Quando ativado, os jogos são exibidos com escala de números inteiros para garantir que os pixels sejam exibidos em múltiplos exatos de seu tamanho original. Isso elimina artefatos gráficos e preserva a aparência autêntica dos jogos retrô, à custa de algum espaço na tela.</translation>
+        <translation>Amplia a imagem apenas em múltiplos inteiros. Assim, todos os pixels ficam do mesmo tamanho e a imagem fica mais nítida, mas parte da tela pode ficar vazia.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="151"/>
         <source>When enabled and supported by the game, Playback adds real-time clock (RTC) data to the save file. This ensures accurate preservation of time-based events. Note that this will increase the file size and might make it incompatible with other software.</source>
-        <translation>Quando ativado e suportado pelo jogo, o Playback adiciona dados de relógio em tempo real (RTC) ao arquivo de salvamento. Isso garante a preservação precisa de eventos baseados em tempo. Note que isso aumentará o tamanho do arquivo e pode torná-lo incompatível com outros softwares.</translation>
+        <translation>Nos jogos compatíveis, o Playback inclui os dados do relógio de tempo real (RTC) no arquivo de salvamento para preservar os eventos que dependem do horário. O arquivo fica maior e talvez outros programas não consigam abri-lo.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="155"/>
         <source>Activating this setting prompts Playback to check that the save file remains uncorrupted after being written to the cartridge. It ensures your game progress has been safely stored.</source>
-        <translation>Ativar esta configuração faz com que o Playback verifique se o arquivo de salvamento permanece não corrompido após ser gravado no cartucho. Isso garante que seu progresso no jogo foi armazenado com segurança.</translation>
+        <translation>O Playback verifica se o salvamento continua intacto depois de gravá-lo no cartucho.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="158"/>
         <source>When this setting is enabled, Playback reads the save file from the cartridge multiple times and reviews any discrepancies to prevent data corruption.</source>
-        <translation>Quando esta configuração está ativada, o Playback lê o arquivo de salvamento do cartucho várias vezes e revisa quaisquer discrepâncias para evitar corrupção de dados.</translation>
+        <translation>O Playback lê o salvamento do cartucho várias vezes e compara os resultados para detectar erros de leitura.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="161"/>
         <source>This setting enables Playback to confirm the integrity of a homebrew game after transferring it to the cartridge, making sure there are no issues affecting your work.</source>
-        <translation>Esta configuração permite que o Playback confirme a integridade de um jogo homebrew após transferí-lo para o cartucho, garantindo que não haja problemas que afetem seu trabalho.</translation>
+        <translation>O Playback verifica se o jogo homebrew foi transferido para o cartucho sem erros.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="164"/>
         <source>When enabled, the Playback software will output more detailed logs to help diagnose issues. This setting is useful for troubleshooting and should be disabled when not needed.</source>
-        <translation>Quando ativado, o software Playback produzirá logs mais detalhados para ajudar a diagnosticar problemas. Esta configuração é útil para solução de problemas e deve ser desativada quando não for necessária.</translation>
+        <translation>O Playback registra mais detalhes para ajudar a identificar problemas. Desative esta opção quando terminar.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="167"/>
@@ -2117,7 +2752,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="180"/>
         <source>Enables save states, allowing you to save and load your game progress at any point. This is useful for preserving your progress or quickly retrying difficult sections.</source>
-        <translation>Habilita save states, permitindo salvar e carregar seu progresso no jogo a qualquer momento. Isso é útil para preservar seu progresso ou tentar rapidamente seções difíceis novamente.</translation>
+        <translation>Permite salvar e carregar o estado do jogo a qualquer momento. Assim, você pode retomar a partida de onde parou ou tentar de novo uma parte difícil.</translation>
     </message>
     <message>
         <source>When enabled, the emulation control bar remains visible at all times during gameplay. When disabled, the controls will automatically hide after a few seconds of inactivity.</source>
@@ -2136,7 +2771,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
         <source>Allows you to change the language in which the Playback software is presented.</source>
-        <translation>Permite alterar o idioma de exibição do Playback.</translation>
+        <translation>O idioma da interface do Playback.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="104"/>
@@ -2156,7 +2791,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="39"/>
         <source>Confirm Before Exiting Emulation</source>
-        <translation>Confirmar antes de sair da emulação</translation>
+        <translation>Pedir confirmação antes de sair do jogo</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="101"/>
@@ -2171,22 +2806,198 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="113"/>
         <source>Open Log Directory</source>
-        <translation>Abrir Diretório de Logs</translation>
+        <translation>Abrir pasta de registros</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="41"/>
         <source>Start Emulator in Fullscreen</source>
-        <translation>Iniciar emulador em tela cheia</translation>
+        <translation>Iniciar jogos em tela cheia</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="88"/>
         <source>When enabled, leaving a game asks for confirmation first. A game with unsaved changes always asks, regardless of this setting.</source>
-        <translation>Quando ativado, uma confirmação é solicitada antes de sair de um jogo. Um jogo com alterações não salvas sempre pede confirmação, independentemente desta configuração.</translation>
+        <translation>Pede confirmação antes de sair do jogo. Se houver alterações não salvas, sempre pede confirmação.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="91"/>
         <source>When enabled, starting a game puts the window into fullscreen automatically. Exiting emulation restores the previous window size.</source>
-        <translation>Quando ativado, iniciar um jogo coloca a janela automaticamente em tela cheia. Sair da emulação restaura o tamanho anterior da janela.</translation>
+        <translation>Entra em tela cheia ao iniciar o jogo e restaura a janela ao sair.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="6"/>
+        <source>Interface</source>
+        <translation>Interface</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="7"/>
+        <source>Playing</source>
+        <translation>Partida</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="8"/>
+        <source>Saves and cartridge</source>
+        <translation>Salvamentos e cartucho</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="9"/>
+        <source>Help and troubleshooting</source>
+        <translation>Ajuda e solução de problemas</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="15"/>
+        <source>Language, and which bars stay on screen during a game.</source>
+        <translation>Idioma e barras que ficam na tela durante o jogo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="16"/>
+        <source>How a game starts, ends and is shown.</source>
+        <translation>Como o jogo inicia, termina e aparece na tela.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="18"/>
+        <source>See the introduction again, or gather details for a bug report.</source>
+        <translation>Reveja a apresentação ou reúna informações para relatar um erro.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="20"/>
+        <source>How Playback reads from and writes to your cartridge.</source>
+        <translation>Como o Playback lê e grava dados no cartucho.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="25"/>
+        <source>Language</source>
+        <translation>Idioma</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="26"/>
+        <source>Replay app tour</source>
+        <translation>Rever a apresentação do aplicativo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="28"/>
+        <source>FPS counter</source>
+        <translation>Contador de FPS</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="29"/>
+        <source>Integer scaling</source>
+        <translation>Escala inteira</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="30"/>
+        <source>Clock data in save files</source>
+        <translation>Dados do relógio nos arquivos de salvamento</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="31"/>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="32"/>
+        <source>Verify saves</source>
+        <translation>Verificar salvamentos</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="34"/>
+        <source>Verify homebrew uploads</source>
+        <translation>Verificar gravação de homebrew</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="35"/>
+        <source>Detailed logs</source>
+        <translation>Registros detalhados</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="36"/>
+        <source>Control bar</source>
+        <translation>Barra de controles</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="38"/>
+        <source>Hide navigation bar while playing</source>
+        <translation>Ocultar barra de navegação durante o jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="40"/>
+        <source>Confirm before exiting a game</source>
+        <translation>Pedir confirmação antes de sair do jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="42"/>
+        <source>Start games in fullscreen</source>
+        <translation>Iniciar jogos em tela cheia</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="47"/>
+        <source>The language Playback is shown in.</source>
+        <translation>O idioma da interface do Playback.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
+        <source>Shows the app tour the next time Playback starts, then turns itself off.</source>
+        <translation>Mostra a apresentação na próxima vez que o Playback for aberto e depois se desativa.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="51"/>
+        <source>Writes your save to the cartridge whenever the game saves, so the cartridge is always up to date.</source>
+        <translation>Grava os dados no cartucho sempre que o jogo salva, mantendo o cartucho atualizado.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="53"/>
+        <source>Shows how many frames per second the game is running at.</source>
+        <translation>Mostra quantos quadros por segundo o jogo está exibindo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="55"/>
+        <source>Scales the picture by whole numbers only, so every pixel is the same size. Sharper, at the cost of some screen space.</source>
+        <translation>Amplia a imagem apenas por fatores inteiros para manter todos os pixels do mesmo tamanho. A imagem fica mais nítida, mas usa menos espaço da tela.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="58"/>
+        <source>Adds the cartridge&apos;s real-time clock (RTC) to save files, so time-based events carry over. The file is larger and other software may not open it.</source>
+        <translation>Inclui os dados do relógio em tempo real (RTC) do cartucho nos arquivos de salvamento para preservar os eventos que dependem do tempo. Os arquivos ficam maiores e podem não abrir em outros programas.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="62"/>
+        <source>Reads a save more than once and checks it again after writing, so a bad cartridge connection cannot corrupt it. Transfers take a little longer.</source>
+        <translation>Lê os dados salvos mais de uma vez e os verifica de novo após a gravação para evitar danos causados por mau contato do cartucho. As transferências demoram um pouco mais.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="65"/>
+        <source>Checks a homebrew game after writing it to the cartridge.</source>
+        <translation>Verifica o jogo homebrew depois de gravá-lo no cartucho.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="67"/>
+        <source>Records more detail to help diagnose a problem. Restart Playback to apply, and turn it off when you are done.</source>
+        <translation>Registra mais detalhes para ajudar a diagnosticar problemas. Reinicie o Playback para aplicar a mudança e desative a opção quando terminar.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="70"/>
+        <source>The bar of game controls: always shown, hidden after a few seconds without input, or never shown. The mouse pointer hides with it.</source>
+        <translation>A barra de controles do jogo pode ficar sempre visível, sumir após alguns segundos de inatividade ou nunca aparecer. O ponteiro do mouse é ocultado junto com ela.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="73"/>
+        <source>Keeps the top navigation bar out of the way while a game is running.</source>
+        <translation>Oculta a barra de navegação superior durante o jogo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="75"/>
+        <source>Asks before leaving a game. A game with unsaved changes always asks.</source>
+        <translation>Pede confirmação antes de sair do jogo. Se houver alterações não salvas, sempre pede confirmação.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="77"/>
+        <source>Goes fullscreen when a game starts and restores the window when you leave it.</source>
+        <translation>Entra em tela cheia ao iniciar o jogo e restaura a janela ao sair.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="95"/>
+        <source>Mixed</source>
+        <translation>Misto</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="99"/>
+        <source>Open log folder</source>
+        <translation>Abrir pasta de registros</translation>
     </message>
 </context>
 <context>
@@ -2194,7 +3005,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="252"/>
         <source>Open Log Directory</source>
-        <translation>Abrir Diretório de Logs</translation>
+        <translation>Abrir pasta de registros</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="258"/>
@@ -2235,22 +3046,22 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="6"/>
         <source>Static</source>
-        <translation>Estático</translation>
+        <translation>Fixa</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="7"/>
         <source>Dark</source>
-        <translation>Escuro</translation>
+        <translation>Desativado</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="8"/>
         <source>Pulse</source>
-        <translation>Pulso</translation>
+        <translation>Pulsar</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="9"/>
         <source>Strobe</source>
-        <translation>Estroboscópio</translation>
+        <translation>Piscar</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="26"/>
@@ -2265,7 +3076,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>for cleaning your cartridge pins.</source>
-        <translation>para limpar os pinos do seu cartucho.</translation>
+        <translation>para limpar os contatos do cartucho.</translation>
     </message>
     <message>
         <source>Enabled</source>
@@ -2278,7 +3089,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="118"/>
         <source>Can&apos;t reach netplay</source>
-        <translation>Não foi possível acessar o jogo em rede</translation>
+        <translation>Não foi possível acessar o jogo online</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="128"/>
@@ -2288,7 +3099,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="106"/>
         <source>Cartridge was removed. Netplay session ended.</source>
-        <translation>O cartucho foi removido. A sessão de jogo em rede foi encerrada.</translation>
+        <translation>O cartucho foi removido. A sessão de jogo online foi encerrada.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="124"/>
@@ -2304,7 +3115,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="83"/>
         <source>Couldn&apos;t reach the netplay relay. Check your internet connection and try again.</source>
-        <translation>Não foi possível acessar o servidor de retransmissão do jogo em rede. Verifique sua conexão com a internet e tente novamente.</translation>
+        <translation>Não foi possível conectar ao servidor de retransmissão do jogo online. Verifique sua conexão com a internet e tente novamente.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="127"/>
@@ -2314,7 +3125,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="123"/>
         <source>Different core</source>
-        <translation>Núcleo diferente</translation>
+        <translation>Core diferente</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="122"/>
@@ -2339,7 +3150,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="64"/>
         <source>Netplay error</source>
-        <translation>Erro no jogo em rede</translation>
+        <translation>Erro no jogo online</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="126"/>
@@ -2374,12 +3185,12 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="114"/>
         <source>Something went wrong with netplay. Restart Playback and try again.</source>
-        <translation>Ocorreu um problema com o jogo em rede. Reinicie o Playback e tente novamente.</translation>
+        <translation>Ocorreu um problema com o jogo online. Reinicie o Playback e tente novamente.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="108"/>
         <source>The netplay relay responded but the message was malformed. Try again in a moment.</source>
-        <translation>O servidor de retransmissão do jogo em rede respondeu, mas a mensagem estava malformada. Tente novamente em instantes.</translation>
+        <translation>O servidor de retransmissão do jogo online enviou uma resposta inválida. Tente novamente em instantes.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="121"/>
@@ -2389,7 +3200,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="94"/>
         <source>You&apos;re using a different emulator core than the host. Open Settings &gt; Core and make sure you both selected the same core and have the same core version.</source>
-        <translation>Você está usando um núcleo de emulação diferente do anfitrião. Abra Configurações &gt; Núcleo e verifiquem se ambos selecionaram o mesmo núcleo e têm a mesma versão.</translation>
+        <translation>Seu core é diferente do usado pelo anfitrião. Em Configurações &gt; Selecionar core, confira se vocês usam o mesmo core e a mesma versão.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="91"/>
@@ -2399,12 +3210,42 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="110"/>
         <source>Your cartridge and your peer&apos;s cartridge appear to be different versions of the same game (different revision, region, or translation patch), so they set up the link cable differently. Try using cartridges from matching game revisions.</source>
-        <translation>Seu cartucho e o do outro jogador parecem ser versões diferentes do mesmo jogo (revisão, região ou patch de tradução diferente), por isso configuram o cabo Link de formas diferentes. Tentem usar cartuchos da mesma revisão do jogo.</translation>
+        <translation>Os cartuchos parecem conter versões diferentes do mesmo jogo. Diferenças de revisão, região ou patch de tradução podem mudar a configuração do Link Cable. Tente usar cartuchos da mesma revisão.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
         <source>Your peer is running a different netplay version. Please update Playback on both sides.</source>
-        <translation>O outro jogador está usando uma versão diferente do jogo em rede. Atualizem o Playback nos dois dispositivos.</translation>
+        <translation>O outro jogador usa uma versão diferente do jogo online. Atualizem o Playback nos dois dispositivos.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="102"/>
+        <source>The emulator couldn&apos;t load your peer&apos;s game state. Check that the core options and state format are compatible on both devices.</source>
+        <translation>O emulador não conseguiu carregar o estado do jogo do outro jogador. Verifique se as opções do core e o formato do estado são compatíveis nos dois dispositivos.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="105"/>
+        <source>Match the host&apos;s core settings and reopen the game before joining.</source>
+        <translation>Use as mesmas configurações de core do anfitrião e reabra o jogo antes de entrar.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="107"/>
+        <source>The shared core options exceed the 8 KiB netplay limit. The room could not start.</source>
+        <translation>As opções de core compartilhadas excedem o limite de 8 KiB para o jogo online. Não foi possível iniciar a sala.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="130"/>
+        <source>Core option or state mismatch</source>
+        <translation>Opções de core ou estado incompatíveis</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="131"/>
+        <source>Core options too large</source>
+        <translation>Opções de core grandes demais</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="132"/>
+        <source>Different startup options</source>
+        <translation>Opções de inicialização diferentes</translation>
     </message>
 </context>
 <context>
@@ -2412,12 +3253,12 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>Você está prestes a sair.</translation>
+        <translation>Você está prestes a sair do jogo.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
         <source>Are you sure you want to exit?</source>
-        <translation>Tem certeza que deseja sair?</translation>
+        <translation>Tem certeza de que deseja sair?</translation>
     </message>
 </context>
 <context>
@@ -2504,7 +3345,7 @@ O modo Hardcore está ativo - trapaças, rewind e câmera lenta estão desativad
         <source>
 Hardcore mode is active - cheats, rewind, save states and slow motion are disabled.</source>
         <translation>
-Modo hardcore está ativo - trapaças, retroceder, save states e câmera lenta estão desabilitados.</translation>
+O modo Hardcore está ativo. As trapaças, o retrocesso, os estados salvos e a câmera lenta estão desativados.</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="373"/>
@@ -2675,9 +3516,9 @@ Backups of the original save on the cartridge is made to the vault, however proc
 
 Would you like to proceed?
 </source>
-        <translation>O core do emulador está informando um tamanho de salvamento diferente do que detectamos no cartucho.
+        <translation>O tamanho do save informado pelo core do emulador é diferente do detectado no cartucho.
 
-Backups do salvamento original no cartucho são feitos no Vault; porém, continuar pode criar salvamentos inutilizáveis.
+O Vault mantém backups do save original do cartucho. Se você continuar, os próximos saves poderão ficar inutilizáveis.
 
 Deseja continuar?
 </translation>
@@ -2689,9 +3530,9 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">O core do emulador está relatando um tamanho de salvamento diferente do que detectamos no cartucho.
+        <translation type="vanished">O tamanho do save informado pelo core do emulador é diferente do detectado no cartucho.
 
-Você pode ler mais sobre este problema aqui. Backups do salvamento original no cartucho são feitos para o Vault, no entanto, prosseguir pode criar salvamentos inutilizáveis.
+Veja aqui mais informações sobre esse problema. O Vault mantém backups do save original do cartucho. Se você continuar, os próximos saves poderão ficar inutilizáveis.
 
 Deseja continuar?
 </translation>
@@ -2747,7 +3588,7 @@ Deseja continuar?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="81"/>
         <source>Failed to create savestates directory</source>
-        <translation>Falha ao criar diretório de save states</translation>
+        <translation>Não foi possível criar a pasta de estados salvos</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="94"/>
@@ -2758,7 +3599,7 @@ Deseja continuar?
         <location filename="../src/core/SavestateManager.cpp" line="117"/>
         <location filename="../src/core/SavestateManager.cpp" line="145"/>
         <source>No savestate in slot %1</source>
-        <translation>Nenhum save state no slot %1</translation>
+        <translation>Não há estado salvo no slot %1</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="127"/>
@@ -2773,12 +3614,12 @@ Deseja continuar?
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="289"/>
         <source>Core does not support savestates</source>
-        <translation>O núcleo não oferece suporte a estados salvos</translation>
+        <translation>O core não oferece suporte a estados salvos</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="304"/>
         <source>Core rejected the savestate (it may be from a different core version)</source>
-        <translation>O núcleo rejeitou o estado salvo (ele pode ser de uma versão diferente do núcleo)</translation>
+        <translation>O core rejeitou o estado salvo (ele pode ser de uma versão diferente do core)</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="273"/>
@@ -2793,7 +3634,7 @@ Deseja continuar?
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="303"/>
         <source>Savestate was created by a different core version and can&apos;t be loaded</source>
-        <translation>O estado salvo foi criado por uma versão diferente do núcleo e não pode ser carregado</translation>
+        <translation>O estado salvo foi criado por uma versão diferente do core e não pode ser carregado</translation>
     </message>
 </context>
 <context>
@@ -2839,7 +3680,7 @@ Deseja continuar?
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="69"/>
         <source>Searching...</source>
-        <translation>Buscando...</translation>
+        <translation>Buscando…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="70"/>
@@ -2871,12 +3712,12 @@ Certifique-se de que ele está conectado.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="389"/>
         <source>Core Load Failed</source>
-        <translation>Falha ao Carregar Core</translation>
+        <translation>Falha ao carregar o core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="389"/>
         <source>Failed to load core. Please load a valid core.</source>
-        <translation>Falha ao carregar core. Por favor, carregue um core válido.</translation>
+        <translation>Não foi possível carregar o core. Escolha um core válido.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="420"/>
@@ -2915,7 +3756,7 @@ Certifique-se de que ele está conectado.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="422"/>
         <source>Core Selector</source>
-        <translation>Seletor de Core</translation>
+        <translation>Selecionar core</translation>
     </message>
     <message>
         <source>Emulator Settings</source>
@@ -2936,7 +3777,32 @@ Certifique-se de que ele está conectado.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="427"/>
         <source>Cheat Codes</source>
-        <translation>Códigos de Trapaça</translation>
+        <translation>Trapaças</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="38"/>
+        <source>Restore defaults</source>
+        <translation>Restaurar padrões</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="42"/>
+        <source>Rebind keys</source>
+        <translation>Remapear teclas</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="46"/>
+        <source>Search</source>
+        <translation>Buscar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="50"/>
+        <source>No results</source>
+        <translation>Nenhum resultado</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/SettingsWindow.cpp" line="533"/>
+        <source>Cheats are suspended during netplay.</source>
+        <translation>As trapaças ficam inativas no jogo online.</translation>
     </message>
 </context>
 <context>
@@ -2954,7 +3820,7 @@ Certifique-se de que ele está conectado.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="133"/>
         <source>Rebind keys</source>
-        <translation>Reatribuir teclas</translation>
+        <translation>Remapear teclas</translation>
     </message>
 </context>
 <context>
@@ -2994,7 +3860,23 @@ Certifique-se de que ele está conectado.</translation>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="61"/>
         <source>Access the Vault for this game. The vault contains auto-saves created while playing the game.</source>
-        <translation>Acesse o Vault para este jogo. O Vault contém salvamentos automáticos criados durante a jogabilidade.</translation>
+        <translation>Abra o Vault deste jogo para acessar os saves automáticos criados enquanto você joga.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="23"/>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="62"/>
+        <source>Multiplayer — host or join a game</source>
+        <translation>Multijogador — hospede ou entre em uma partida</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="58"/>
+        <source>Link Cable — trade over the internet</source>
+        <translation>Link Cable — faça trocas pela internet</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="60"/>
+        <source>Wireless Adapter — connect over the internet</source>
+        <translation>Wireless Adapter — conecte-se pela internet</translation>
     </message>
 </context>
 <context>
@@ -3025,13 +3907,13 @@ Certifique-se de que ele está conectado.</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>Você está prestes a sair.</translation>
+        <translation>Você está prestes a sair do jogo.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
         <source>Do you want to overwrite the current save to your cartridge?
 </source>
-        <translation>Deseja sobrescrever o salvamento atual para o seu cartucho?
+        <translation>Deseja substituir os dados salvos no cartucho?
 </translation>
     </message>
 </context>
@@ -3039,31 +3921,31 @@ Certifique-se de que ele está conectado.</translation>
     <name>ViewRouter</name>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="137"/>
-        <source>Archive your game data securely on your computer, making a digital equivalent of your game collection. Game files are compatible with your chosen emulator.
+        <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. You can use the file with other emulators, software or hardware.
 
-Tip: Our app runs a Data Integrity Test to make sure that you are getting an accurate reproduction of the cartridge’s content.</source>
-        <translation>Arquive seus dados de jogo com segurança em seu computador, criando um equivalente digital da sua coleção de jogos. Os arquivos de jogo são compatíveis com o emulador de sua escolha.
+Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
+        <translation>Crie uma cópia de arquivamento de um cartucho que você possui e guarde-a em seu computador, para preservar o jogo caso o cartucho falhe. Você pode usar o arquivo com outros emuladores, de software ou de hardware.
 
-Dica: Nosso aplicativo executa um Teste de Integridade de Dados para garantir que você obtenha uma reprodução precisa do conteúdo do cartucho.</translation>
+Dica: O Playback executa um Teste de Integridade de Dados para confirmar que a cópia corresponde ao conteúdo do cartucho.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>Backup do Jogo</translation>
+        <translation>Backup do jogo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
-        <source>Overwrite the game data on your cartridge with a different file. Make sure the game file you’re writing is valid by testing it in an external emulator first.
+        <source>Write your homebrew game to a rewritable cartridge and play it on original hardware. This replaces the data already on the cartridge.
 
-Tip: Transfer your homebrew game to a cartridge and play it on original hardware.</source>
-        <translation>Substitua os dados do jogo em seu cartucho por um arquivo diferente. Certifique-se de que o arquivo de jogo que você está gravando é válido testando-o primeiro em um emulador externo.
+Tip: Test the file in an emulator first to make sure it works.</source>
+        <translation>Grave seu jogo homebrew em um cartucho regravável e jogue-o no hardware original. Isso substitui os dados que já estão no cartucho.
 
-Dica: Transfira seu jogo homebrew para um cartucho e jogue-o no hardware original.</translation>
+Dica: Teste o arquivo em um emulador primeiro para garantir que ele funciona.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
         <source>Upload Homebrew</source>
-        <translation>Enviar Homebrew</translation>
+        <translation>Gravar homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="151"/>
@@ -3077,7 +3959,7 @@ Dica: Transfira seu salvamento para o computador, substitua a bateria e transfir
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="156"/>
         <source>Backup Save</source>
-        <translation>Backup do Salvamento</translation>
+        <translation>Backup do save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="160"/>
@@ -3091,7 +3973,7 @@ Dica: Use programas externos para acionar eventos no jogo ou personalizar a joga
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="163"/>
         <source>Upload Save</source>
-        <translation>Enviar Salvamento</translation>
+        <translation>Restaurar save</translation>
     </message>
 </context>
 <context>
@@ -3201,12 +4083,12 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="687"/>
         <source>Save Vault</source>
-        <translation>Vault de Salvamentos</translation>
+        <translation>Save Vault</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="688"/>
         <source>Access and manage saves created automatically in the &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</source>
-        <translation>Acesse e gerencie salvamentos criados automaticamente no &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Vault de Salvamentos&lt;/a&gt;.</translation>
+        <translation>Acesse e gerencie os salvamentos automáticos no &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="697"/>
@@ -3235,13 +4117,13 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
-        <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>Faça backup, transferência e gerenciamento de jogos oficiais/homebrew e dados de salvamento.</translation>
+        <source>Back up your games and saves, upload homebrew, and manage your save data.</source>
+        <translation>Faça backup dos seus jogos e saves, grave homebrew e gerencie seus dados de salvamento.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
         <source>Backup Save</source>
-        <translation>Backup do Salvamento</translation>
+        <translation>Backup do save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="722"/>
@@ -3325,7 +4207,7 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="106"/>
         <source>Loading...</source>
-        <translation>Carregando...</translation>
+        <translation>Carregando…</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="96"/>
@@ -3355,7 +4237,7 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="115"/>
         <source>Please choose a compatible emulation core</source>
-        <translation>Escolha um núcleo de emulação compatível</translation>
+        <translation>Escolha um core de emulação compatível</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="76"/>
@@ -3376,6 +4258,15 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="28"/>
         <source>Yesterday</source>
         <translation>Ontem</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n ponto</numerusform>
+            <numerusform>+%n pontos</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -3578,6 +4469,84 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     </message>
 </context>
 <context>
+    <name>ControlsSettings</name>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Keyboard</source>
+        <translation>Teclado</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Mouse</source>
+        <translation>Mouse</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Lightgun</source>
+        <translation>Pistola de luz</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Up</source>
+        <translation>Direcional cima</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Left</source>
+        <translation>Direcional esquerda</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Down</source>
+        <translation>Direcional baixo</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>Dpad-Right</source>
+        <translation>Direcional direita</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Up</source>
+        <translation>C cima</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Left</source>
+        <translation>C esquerda</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Down</source>
+        <translation>C baixo</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Right</source>
+        <translation>C direita</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>Analog-Up</source>
+        <translation>Analógico cima</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Left</source>
+        <translation>Analógico esquerda</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Down</source>
+        <translation>Analógico baixo</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Right</source>
+        <translation>Analógico direita</translation>
+    </message>
+</context>
+<context>
     <name>ControlsSettingsRow</name>
     <message>
         <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="16"/>
@@ -3613,7 +4582,7 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Os recursos não estão disponíveis para núcleos personalizados.</translation>
+        <translation>Não há informações sobre os sistemas e recursos suportados por este core personalizado.</translation>
     </message>
 </context>
 <context>
@@ -3654,7 +4623,7 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="12"/>
         <source>Core updates</source>
-        <translation>Atualizações de núcleos</translation>
+        <translation>Atualizações de core</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="13"/>
@@ -3672,7 +4641,7 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CustomCheatEntry.qml" line="52"/>
         <source>Add custom cheat</source>
-        <translation>Adicionar trapaça personalizada</translation>
+        <translation>Adicionar trapaça própria</translation>
     </message>
 </context>
 <context>
@@ -3706,7 +4675,7 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
         <source>Unable to start game.
 Please check core settings.</source>
         <translation>Não foi possível iniciar o jogo.
-Verifique as configurações do núcleo.</translation>
+Verifique as configurações do core.</translation>
     </message>
 </context>
 <context>
@@ -3715,6 +4684,11 @@ Verifique as configurações do núcleo.</translation>
         <location filename="../src/qml/views/components/games/GameGallery.qml" line="32"/>
         <source>Screenshot %1</source>
         <translation>Captura de tela %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/games/GameGallery.qml" line="67"/>
+        <source>%1–%2 of %3</source>
+        <translation>%1–%2 de %3</translation>
     </message>
 </context>
 <context>
@@ -3756,8 +4730,8 @@ Verifique as configurações do núcleo.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
-        <source>Navigate your whole game collection.</source>
-        <translation>Navegue por toda a sua coleção de jogos.</translation>
+        <source>Browse all your cartridges.</source>
+        <translation>Veja todos os seus cartuchos.</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -3778,6 +4752,11 @@ Verifique as configurações do núcleo.</translation>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="56"/>
         <source>Insert a cartridge to begin.</source>
         <translation>Insira um cartucho para começar.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="78"/>
+        <source>Back</source>
+        <translation>Voltar</translation>
     </message>
 </context>
 <context>
@@ -3882,8 +4861,8 @@ Verifique as configurações do núcleo.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
-        <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>Nenhum jogo corresponde a este filtro. Escolha Todos para ver sua coleção.</translation>
+        <source>No games match this filter. Choose All to see all your cartridges.</source>
+        <translation>Nenhum jogo corresponde a este filtro. Escolha “Todos” para ver todos os seus cartuchos.</translation>
     </message>
 </context>
 <context>
@@ -3914,7 +4893,7 @@ Verifique as configurações do núcleo.</translation>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="75"/>
         <source>%1 does not support RetroAchievements. Please choose another core in Settings.</source>
-        <translation>%1 não oferece suporte ao RetroAchievements. Escolha outro núcleo nas configurações.</translation>
+        <translation>%1 não oferece suporte ao RetroAchievements. Escolha outro core nas configurações.</translation>
     </message>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="74"/>
@@ -4158,17 +5137,17 @@ Verifique as configurações do núcleo.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="119"/>
         <source>%1 update(s) available. Could not check %2 core(s).</source>
-        <translation>%1 atualização(ões) disponível(is). Não foi possível verificar %2 núcleo(s).</translation>
+        <translation>Atualizações de core disponíveis: %1. Falhas na verificação: %2.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="27"/>
         <source>Checking installed cores…</source>
-        <translation>Verificando os núcleos instalados…</translation>
+        <translation>Verificando cada core instalado…</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="196"/>
         <source>Core updates cancelled. Completed downloads were kept.</source>
-        <translation>Atualizações de núcleos canceladas. Os downloads concluídos foram mantidos.</translation>
+        <translation>Atualizações de core canceladas. Os downloads já concluídos foram mantidos.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="48"/>
@@ -4178,27 +5157,27 @@ Verifique as configurações do núcleo.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="122"/>
         <source>Installed cores are up to date.</source>
-        <translation>Os núcleos instalados estão atualizados.</translation>
+        <translation>Nenhum core instalado precisa de atualização.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="23"/>
         <source>No downloaded cores are installed.</source>
-        <translation>Nenhum núcleo baixado está instalado.</translation>
+        <translation>Nenhum core baixado foi instalado.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="189"/>
         <source>Updated %1 core(s).</source>
-        <translation>%1 núcleo(s) atualizado(s).</translation>
+        <translation>Atualizações de core concluídas: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="190"/>
         <source>Updated %1 core(s); %2 failed. Check for updates to retry.</source>
-        <translation>%1 núcleo(s) atualizado(s); %2 falharam. Verifique atualizações para tentar novamente.</translation>
+        <translation>Atualizações de core concluídas: %1. Falhas: %2. Para tentar de novo, busque atualizações.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="123"/>
         <source>Updates available for %1 core(s).</source>
-        <translation>Atualizações disponíveis para %1 núcleo(s).</translation>
+        <translation>Atualizações de core disponíveis: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="147"/>
@@ -4377,7 +5356,7 @@ Verifique se os contatos estão limpos e se ele está bem encaixado.</translatio
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="277"/>
         <source>Save states are unavailable during netplay.</source>
-        <translation>Os estados salvos estão indisponíveis durante o jogo em rede.</translation>
+        <translation>Os estados salvos não estão disponíveis durante o jogo online.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="275"/>
@@ -4407,7 +5386,7 @@ Verifique se os contatos estão limpos e se ele está bem encaixado.</translatio
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="286"/>
         <source>The core could not complete the state operation.</source>
-        <translation>O núcleo não conseguiu concluir a operação com o estado salvo.</translation>
+        <translation>O core não conseguiu concluir a operação com o estado salvo.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="149"/>
@@ -4417,7 +5396,7 @@ Verifique se os contatos estão limpos e se ele está bem encaixado.</translatio
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="280"/>
         <source>This core does not support save states.</source>
-        <translation>Este núcleo não oferece suporte a estados salvos.</translation>
+        <translation>Este core não oferece suporte a estados salvos.</translation>
     </message>
 </context>
 <context>
@@ -4595,6 +5574,11 @@ Verifique se os contatos estão limpos e se ele está bem encaixado.</translatio
         <source>Hold for feedback</source>
         <translation>Segure para enviar comentários</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="764"/>
+        <source>Continue</source>
+        <translation>Continuar</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSShortcutOverlay</name>
@@ -4606,7 +5590,7 @@ Verifique se os contatos estão limpos e se ele está bem encaixado.</translatio
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="16"/>
         <source>Resetting</source>
-        <translation>Redefinindo</translation>
+        <translation>Reiniciando o jogo</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="20"/>
@@ -5051,12 +6035,12 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsLogin.qml" line="58"/>
         <source>Signing in...</source>
-        <translation>Entrando...</translation>
+        <translation>Entrando…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="167"/>
         <source>Signing out...</source>
-        <translation>Saindo...</translation>
+        <translation>Saindo…</translation>
     </message>
 </context>
 <context>
@@ -5077,7 +6061,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../playback/src/core/RetroCore.cpp" line="629"/>
         <source>link cable checkpoint failed</source>
-        <translation>Falha no ponto de controle do cabo Link</translation>
+        <translation>Falha na sincronização no ponto de verificação do Link Cable</translation>
     </message>
 </context>
 <context>
@@ -5105,12 +6089,12 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="56"/>
         <source>No emulation cores are available for this Operator.</source>
-        <translation>Nenhum núcleo de emulação está disponível para este Operator.</translation>
+        <translation>Nenhum core de emulação está disponível para este Operator.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="50"/>
         <source>No emulator settings are available for the selected core.</source>
-        <translation>Nenhuma configuração de emulador está disponível para o núcleo selecionado.</translation>
+        <translation>Nenhuma configuração de emulador está disponível para o core selecionado.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="109"/>
@@ -5128,12 +6112,12 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="114"/>
         <source>%1 active</source>
-        <translation>%1 ativos</translation>
+        <translation>Ativos: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="113"/>
         <source>%1 selected</source>
-        <translation>%1 selecionados</translation>
+        <translation>Seleção: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="17"/>
@@ -5240,6 +6224,11 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
         <location filename="../src/qml/controllers/settings/controls/ControllerPreviewNavigation.qml" line="11"/>
         <source>Test controller</source>
         <translation>Testar controle</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="767"/>
+        <source>Cancel</source>
+        <translation>Cancelar</translation>
     </message>
 </context>
 <context>
@@ -5348,7 +6337,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="303"/>
         <source>Completed — all achievements earned · %1 points.</source>
-        <translation>Concluído — todas as conquistas obtidas · %1 pontos.</translation>
+        <translation>Concluído com todas as conquistas · %1 pontos.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="426"/>
@@ -5378,7 +6367,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="299"/>
         <source>Mastered — all %1 achievements unlocked.</source>
-        <translation>Dominado — todas as %1 conquistas desbloqueadas.</translation>
+        <translation>Dominado! Todas as %1 conquistas desbloqueadas.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="201"/>
@@ -5466,12 +6455,12 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2062"/>
         <source>Connecting to host...</source>
-        <translation>Conectando ao anfitrião...</translation>
+        <translation>Conectando ao anfitrião…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2094"/>
         <source>Connection lost — recovering...</source>
-        <translation>Conexão perdida — recuperando...</translation>
+        <translation>Conexão perdida — recuperando…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -5481,23 +6470,23 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2103"/>
         <source>Host disconnected — waiting for reconnection...</source>
-        <translation>Anfitrião desconectado — aguardando reconexão...</translation>
+        <translation>Anfitrião desconectado — aguardando reconexão…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2079"/>
         <source>Joining session...</source>
-        <translation>Entrando na sessão...</translation>
+        <translation>Entrando na sessão…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2077"/>
         <source>Joining session... %1%</source>
-        <translation>Entrando na sessão... %1%</translation>
+        <translation>Entrando na sessão… %1%</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1273"/>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1281"/>
         <source>Link Trade requires exactly two players</source>
-        <translation>As trocas por cabo Link exigem exatamente dois jogadores</translation>
+        <translation>As trocas por Link Cable exigem exatamente dois jogadores</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -5542,17 +6531,17 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2092"/>
         <source>Reconnecting to signaling...</source>
-        <translation>Reconectando ao serviço de sinalização...</translation>
+        <translation>Reconectando ao serviço de sinalização…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2089"/>
         <source>Reconnecting to signaling... (attempt %1/%2)</source>
-        <translation>Reconectando ao serviço de sinalização... (tentativa %1/%2)</translation>
+        <translation>Reconectando ao serviço de sinalização… (tentativa %1/%2)</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2046"/>
         <source>Reconnecting...</source>
-        <translation>Reconectando...</translation>
+        <translation>Reconectando…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2054"/>
@@ -5567,7 +6556,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2043"/>
         <source>Session ended — returning to your library in %1...</source>
-        <translation>Sessão encerrada — retornando à sua biblioteca em %1...</translation>
+        <translation>Sessão encerrada. Você voltará à biblioteca em %1 s…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2014"/>
@@ -5597,17 +6586,17 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="792"/>
         <source>core name mismatch: host=%1 local=%2</source>
-        <translation>Nome do núcleo divergente: host=%1 local=%2</translation>
+        <translation>Nome do core divergente: host=%1 local=%2</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1657"/>
         <source>core rejected peer state during late-join/resync</source>
-        <translation>O núcleo rejeitou o estado do outro jogador ao entrar na partida em andamento ou ressincronizar</translation>
+        <translation>O core rejeitou o estado do outro jogador ao entrar na partida em andamento ou ressincronizar</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="827"/>
         <source>core version mismatch: host=%1 local=%2</source>
-        <translation>Versão do núcleo divergente: host=%1 local=%2</translation>
+        <translation>Versão do core divergente: host=%1 local=%2</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="746"/>
@@ -5648,17 +6637,32 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1295"/>
         <source>the loaded core does not support Link Trade</source>
-        <translation>O núcleo carregado não oferece suporte a trocas por cabo Link</translation>
+        <translation>O core carregado não permite trocas por Link Cable</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1294"/>
         <source>the loaded core does not support Wireless Adapter trading</source>
-        <translation>O núcleo carregado não oferece suporte a trocas pelo adaptador sem fio</translation>
+        <translation>O core carregado não oferece suporte a trocas via Wireless Adapter</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="56"/>
         <source>waited too long for host to start the game</source>
         <translation>O anfitrião demorou demais para iniciar o jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/core/NetplayClient.cpp" line="1100"/>
+        <source>Shared core options exceed the 8 KiB limit.</source>
+        <translation>As opções de core compartilhadas excedem o limite de 8 KiB.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/NetplayClient.cpp" line="1696"/>
+        <source>Core option or state mismatch</source>
+        <translation>Opções de core ou estado incompatíveis</translation>
+    </message>
+    <message>
+        <location filename="../src/core/NetplayClient.cpp" line="2369"/>
+        <source>The host initialized %1 with %2.</source>
+        <translation>O anfitrião inicializou %1 com %2.</translation>
     </message>
 </context>
 <context>
@@ -5948,7 +6952,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="134"/>
         <source>None detected yet</source>
-        <translation>Nenhum salvamento detectado ainda</translation>
+        <translation>Nenhum salvamento detectado</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="142"/>
@@ -5979,6 +6983,22 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="172"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="41"/>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="182"/>
+        <source>Save and exit</source>
+        <translation>Salvar e sair</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="68"/>
+        <source>Save and exit writes your in-game save to the cartridge. Exit without saving leaves the cartridge unchanged.</source>
+        <translation>“Salvar e sair” grava no cartucho os dados salvos no jogo. Com “Sair sem salvar”, o conteúdo do cartucho não muda.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="182"/>
+        <source>Hold to exit without saving</source>
+        <translation>Segure para sair sem salvar</translation>
     </message>
 </context>
 <context>
@@ -6080,7 +7100,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="105"/>
         <source>None detected yet</source>
-        <translation>Nenhum salvamento detectado ainda</translation>
+        <translation>Nenhum salvamento detectado</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="197"/>
@@ -6160,6 +7180,37 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="61"/>
         <source>Back</source>
         <translation>Voltar</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="21"/>
+        <source>Save and exit</source>
+        <translation>Salvar e sair</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="21"/>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>Take screenshot</source>
+        <translation>Capturar tela</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="24"/>
+        <source>Saved</source>
+        <translation>Salva</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>Select</source>
+        <translation>Selecionar</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>View screenshot</source>
+        <translation>Ver captura de tela</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="69"/>
+        <source>Hold to exit without saving</source>
+        <translation>Segure para sair sem salvar</translation>
     </message>
 </context>
 <context>
@@ -6308,6 +7359,1875 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="33"/>
         <source>Back</source>
         <translation>Voltar</translation>
+    </message>
+</context>
+<context>
+    <name>AlertDialog</name>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="62"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="62"/>
+        <source>Cancel</source>
+        <translation>Cancelar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="62"/>
+        <source>Yes</source>
+        <translation>Sim</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="63"/>
+        <source>No</source>
+        <translation>Não</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="63"/>
+        <source>Save</source>
+        <translation>Salvar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="63"/>
+        <source>Discard</source>
+        <translation>Descartar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="64"/>
+        <source>Close</source>
+        <translation>Fechar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="64"/>
+        <source>Retry</source>
+        <translation>Tentar novamente</translation>
+    </message>
+</context>
+<context>
+    <name>CaptionButton</name>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="66"/>
+        <source>Minimize</source>
+        <translation>Minimizar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="68"/>
+        <source>Restore</source>
+        <translation>Restaurar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="69"/>
+        <source>Maximize</source>
+        <translation>Maximizar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="71"/>
+        <source>Close</source>
+        <translation>Fechar</translation>
+    </message>
+</context>
+<context>
+    <name>ControlBarBridge</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="101"/>
+        <source>Pause is unavailable during netplay</source>
+        <translation>Não é possível pausar durante o jogo online</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="102"/>
+        <source>Play</source>
+        <translation>Continuar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="102"/>
+        <source>Pause</source>
+        <translation>Pausar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="106"/>
+        <source>Rewind is unavailable during netplay</source>
+        <translation>Não é possível retroceder durante o jogo online</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="107"/>
+        <source>Rewind is disabled in hardcore mode</source>
+        <translation>O retrocesso está desativado no modo hardcore</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="108"/>
+        <source>Rewind</source>
+        <translation>Retroceder</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="112"/>
+        <source>Fast-forward is unavailable during netplay</source>
+        <translation>O avanço rápido não está disponível durante o jogo online</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="113"/>
+        <source>Fast-forward</source>
+        <translation>Avanço rápido</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="117"/>
+        <source>Unmute</source>
+        <translation>Ativar som</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="117"/>
+        <source>Mute</source>
+        <translation>Silenciar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="121"/>
+        <source>Options</source>
+        <translation>Opções</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="125"/>
+        <source>Exit fullscreen</source>
+        <translation>Sair da tela cheia</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="125"/>
+        <source>Fullscreen</source>
+        <translation>Tela cheia</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="129"/>
+        <source>Capture mouse</source>
+        <translation>Capturar mouse</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="133"/>
+        <source>Dithering patterns</source>
+        <translation>Padrões de pontilhamento</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="157"/>
+        <source>DISPLAY</source>
+        <translation>TELA</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="158"/>
+        <source>GAME</source>
+        <translation>JOGO</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="159"/>
+        <source>SYSTEM</source>
+        <translation>SISTEMA</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="160"/>
+        <source>Filters</source>
+        <translation>Filtros</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="161"/>
+        <source>Achievements</source>
+        <translation>Conquistas</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="162"/>
+        <source>Resume Points</source>
+        <translation>Pontos de retomada</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="163"/>
+        <source>Settings</source>
+        <translation>Configurações</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="164"/>
+        <source>Reset Game</source>
+        <translation>Reiniciar jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="168"/>
+        <source>End Multiplayer Session</source>
+        <translation>Encerrar sessão multijogador</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="168"/>
+        <source>Leave Multiplayer Session</source>
+        <translation>Sair da sessão multijogador</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="170"/>
+        <source>Exit Game</source>
+        <translation>Sair do jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="178"/>
+        <source>Link Cable Session</source>
+        <translation>Sessão com Link Cable</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="180"/>
+        <source>GBA Wireless Adapter Session</source>
+        <translation>Sessão com GBA Wireless Adapter</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="182"/>
+        <source>Online Multiplayer</source>
+        <translation>Jogo online</translation>
+    </message>
+</context>
+<context>
+    <name>CoreOptionProfiles</name>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="9"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="121"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="149"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="178"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="535"/>
+        <source>On</source>
+        <translation>Ativado</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="10"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="122"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="124"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="153"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="179"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="383"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="536"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="672"/>
+        <source>Off</source>
+        <translation>Desativado</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="14"/>
+        <source>System</source>
+        <translation>Sistema</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="15"/>
+        <source>Speed controls and the console hardware to emulate.</source>
+        <translation>Controles de velocidade e hardware do console a emular.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="17"/>
+        <source>Controls</source>
+        <translation>Controles</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="19"/>
+        <source>Rumble and how button presses reach the game.</source>
+        <translation>Vibração e como o jogo recebe os comandos dos botões.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="27"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="214"/>
+        <source>Video</source>
+        <translation>Vídeo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="28"/>
+        <source>Colors and borders for Game Boy games.</source>
+        <translation>Cores e bordas dos jogos de Game Boy.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="30"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="223"/>
+        <source>Audio</source>
+        <translation>Áudio</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="31"/>
+        <source>How the handheld&apos;s sound is reproduced.</source>
+        <translation>Como o som do console portátil é reproduzido.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="40"/>
+        <source>Game Boy model</source>
+        <translation>Modelo do Game Boy</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="41"/>
+        <source>Which Game Boy to emulate for Game Boy and Game Boy Color games. Autodetect picks the best match for each game.</source>
+        <translation>Modelo de Game Boy a emular nos jogos de Game Boy e Game Boy Color. A detecção automática escolhe o mais adequado para cada jogo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="45"/>
+        <source>Autodetect</source>
+        <translation>Detecção automática</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="49"/>
+        <source>Use BIOS file</source>
+        <translation>Usar arquivo de BIOS</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
+        <source>Boot with a BIOS file when one is in Playback&apos;s system folder. Games can also run without it.</source>
+        <translation>Usa um arquivo de BIOS na inicialização se houver um na pasta de sistema do Playback. Os jogos também funcionam sem ele.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="59"/>
+        <source>Skip BIOS intro</source>
+        <translation>Pular introdução da BIOS</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="60"/>
+        <source>Go straight to the game instead of playing the console&apos;s startup animation. Only matters when a BIOS file is in use.</source>
+        <translation>Vai direto ao jogo e pula a animação de inicialização do console. Só tem efeito quando um arquivo de BIOS está em uso.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="68"/>
+        <source>Needs Use BIOS file.</source>
+        <translation>Requer a opção “Usar arquivo de BIOS”.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="72"/>
+        <source>Game Boy palette</source>
+        <translation>Paleta do Game Boy</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="73"/>
+        <source>Colors for original Game Boy games, which were made for a screen with four shades of green.</source>
+        <translation>Cores dos jogos do Game Boy original, feitos para uma tela com quatro tons de verde.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="77"/>
+        <source>Grayscale</source>
+        <translation>Escala de cinza</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="78"/>
+        <source>DMG Green</source>
+        <translation>Verde DMG</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="79"/>
+        <source>GBC Brown ↑</source>
+        <translation>GBC Marrom ↑</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="80"/>
+        <source>GBC Red ↑A</source>
+        <translation>GBC Vermelho ↑A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="81"/>
+        <source>GBC Dark Brown ↑B</source>
+        <translation>GBC Marrom escuro ↑B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="82"/>
+        <source>GBC Pale Yellow ↓</source>
+        <translation>GBC Amarelo claro ↓</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="83"/>
+        <source>GBC Orange ↓A</source>
+        <translation>GBC Laranja ↓A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="84"/>
+        <source>GBC Yellow ↓B</source>
+        <translation>GBC Amarelo ↓B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="85"/>
+        <source>GBC Blue ←</source>
+        <translation>GBC Azul ←</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="86"/>
+        <source>GBC Dark Blue ←A</source>
+        <translation>GBC Azul escuro ←A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="87"/>
+        <source>GBC Gray ←B</source>
+        <translation>GBC Cinza ←B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="88"/>
+        <source>GBC Green →</source>
+        <translation>GBC Verde →</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="89"/>
+        <source>GBC Dark Green →A</source>
+        <translation>GBC Verde escuro →A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="90"/>
+        <source>GBC Reverse →B</source>
+        <translation>GBC Invertido →B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="94"/>
+        <source>Super Game Boy borders</source>
+        <translation>Bordas do Super Game Boy</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="95"/>
+        <source>Show the decorative frame that Super Game Boy enhanced games draw around the picture.</source>
+        <translation>Mostra a moldura decorativa que os jogos otimizados para o Super Game Boy desenham ao redor da imagem.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="103"/>
+        <source>Automatic palettes</source>
+        <translation>Paletas automáticas</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="104"/>
+        <source>Use the colors a Game Boy Color or Super Game Boy would choose for an original Game Boy game, when it has them.</source>
+        <translation>Usa as cores que um Game Boy Color ou Super Game Boy escolheria para um jogo do Game Boy original, quando disponíveis.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="110"/>
+        <source>Default Game Boy preset</source>
+        <translation>Paleta padrão do Game Boy</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
+        <source>Game Boy Color presets only</source>
+        <translation>Só paletas do Game Boy Color</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="112"/>
+        <source>Super Game Boy presets only</source>
+        <translation>Só paletas do Super Game Boy</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="113"/>
+        <source>Any available presets</source>
+        <translation>Todas as paletas disponíveis</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="117"/>
+        <source>Low-pass filter</source>
+        <translation>Filtro passa-baixas</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="118"/>
+        <source>Softens harsh, high-pitched sound, closer to how the handheld&apos;s small speaker sounded. Stronger settings remove more treble.</source>
+        <translation>Suaviza os sons agudos e estridentes para aproximá-los do som do pequeno alto-falante do portátil. Quanto maior a intensidade, mais agudos são removidos.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="127"/>
+        <source>Light</source>
+        <translation>Leve</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="131"/>
+        <source>Medium</source>
+        <translation>Médio</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="135"/>
+        <source>Strong</source>
+        <translation>Forte</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="142"/>
+        <source>Rumble</source>
+        <translation>Vibração</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="143"/>
+        <source>Vibrates your controller in games that support rumble, including games that only rumble on a Game Boy Player.</source>
+        <translation>Faz o controle vibrar em jogos compatíveis, inclusive nos que só vibram com o Game Boy Player.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="161"/>
+        <source>Solar sensor level</source>
+        <translation>Nível do sensor solar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="163"/>
+        <source>Simulated sunlight for games with a light sensor in the cartridge, such as Boktai. 0 is darkness, 10 is full sun.</source>
+        <translation>Simula a luz solar para jogos com sensor de luz no cartucho, como Boktai. 0 representa a escuridão e 10, o sol pleno.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="167"/>
+        <source>Use device sensor if available</source>
+        <translation>Sensor do dispositivo, se disponível</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="171"/>
+        <source>Allow opposing directions</source>
+        <translation>Permitir direções opostas</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="173"/>
+        <source>Lets Left and Right, or Up and Down, register at the same time. A real D-pad cannot do this, and some games glitch when it happens.</source>
+        <translation>Permite pressionar esquerda e direita ou cima e baixo ao mesmo tempo. Um direcional físico não permite isso e alguns jogos podem apresentar falhas.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="183"/>
+        <source>Idle loop skipping</source>
+        <translation>Pular ciclos de espera</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="185"/>
+        <source>Skips the moments where a game only waits for the next frame, which lowers CPU and battery use. Remove Known does this only in games where it is known to be safe.</source>
+        <translation>Pular os ciclos de espera entre quadros reduz o uso do processador e economiza bateria. Com “Só os conhecidos”, a otimização só é aplicada em jogos nos quais é segura.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="191"/>
+        <source>Remove Known</source>
+        <translation>Só os conhecidos</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="192"/>
+        <source>Detect and Remove</source>
+        <translation>Detectar e pular</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="193"/>
+        <source>Don&apos;t Remove</source>
+        <translation>Não pular</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="197"/>
+        <source>Frame skip</source>
+        <translation>Pular quadros</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="199"/>
+        <source>Draws fewer frames so the game keeps full speed on a slow computer. 0 draws every frame; higher values look choppier.</source>
+        <translation>Exibe menos quadros para manter a velocidade normal do jogo em computadores lentos. Com 0, exibe todos os quadros. Valores mais altos deixam o movimento menos fluido.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="207"/>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="208"/>
+        <source>%1% (Default)</source>
+        <translation>%1% (padrão)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="216"/>
+        <source>Picture shape, television effects and color.</source>
+        <translation>Formato da imagem, efeitos de TV e cores.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="218"/>
+        <source>HD Mode 7</source>
+        <translation>HD Mode 7</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="219"/>
+        <source>Sharper rotating and scaling backgrounds, as seen in racing and flying games.</source>
+        <translation>Fundos mais nítidos ao girar e mudar de escala, como nos jogos de corrida e de voo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="224"/>
+        <source>How the console&apos;s sound is reproduced.</source>
+        <translation>Como o som do console é reproduzido.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="233"/>
+        <source>Aspect ratio</source>
+        <translation>Proporção da tela</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="235"/>
+        <source>Choose 4:3 for the shape of a traditional TV screen. Choose 1:1 to keep each pixel square.</source>
+        <translation>Escolha 4:3 para ver a imagem como em uma TV antiga ou 1:1 para manter os pixels quadrados.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="237"/>
+        <source>Auto</source>
+        <translation>Automático</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="239"/>
+        <source>1:1 PAR (Pixel Perfect)</source>
+        <translation>1:1 (pixels quadrados)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="243"/>
+        <source>NTSC filter</source>
+        <translation>Filtro NTSC</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="244"/>
+        <source>Imitates an old television connection, from sharp RGB to fuzzy RF. None shows clean pixels.</source>
+        <translation>Simula antigas conexões de TV, da nitidez do RGB à imagem difusa do sinal de RF. “Nenhum” mostra os pixels sem filtros.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="247"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="458"/>
+        <source>None</source>
+        <translation>Nenhum</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="249"/>
+        <source>NTSC (Composite)</source>
+        <translation>NTSC (vídeo composto)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="253"/>
+        <source>CRT blur</source>
+        <translation>Desfoque de TV de tubo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="254"/>
+        <source>Blends neighboring pixels the way a CRT television did, so the transparency tricks some games rely on look right.</source>
+        <translation>Mistura pixels vizinhos como uma TV de tubo para reproduzir corretamente os efeitos de transparência de alguns jogos.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="261"/>
+        <source>Crop overscan</source>
+        <translation>Cortar bordas (overscan)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="262"/>
+        <source>Trims the rows at the top and bottom edges of the picture, which old televisions hid.</source>
+        <translation>Remove as linhas nas bordas superior e inferior da imagem que ficavam ocultas nas TVs antigas.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="266"/>
+        <source>0 Lines</source>
+        <translation>0 linhas</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="267"/>
+        <source>8 Lines</source>
+        <translation>8 linhas</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="268"/>
+        <source>12 Lines</source>
+        <translation>12 linhas</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="269"/>
+        <source>16 Lines</source>
+        <translation>16 linhas</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="273"/>
+        <source>Brightness</source>
+        <translation>Brilho</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="274"/>
+        <source>Overall brightness of the picture.</source>
+        <translation>Brilho geral da imagem.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="280"/>
+        <source>Saturation</source>
+        <translation>Saturação</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="281"/>
+        <source>How vivid the colors are.</source>
+        <translation>Intensidade das cores.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="287"/>
+        <source>Gamma</source>
+        <translation>Gama</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="288"/>
+        <source>Brightness of the mid-tones. Adjust it to imitate the darker picture of a CRT television.</source>
+        <translation>Brilho dos tons médios. Ajuste para simular a imagem mais escura de uma TV de tubo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="296"/>
+        <source>Deinterlace</source>
+        <translation>Desentrelaçamento</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="297"/>
+        <source>Steadies the few games that use the console&apos;s high-resolution interlaced mode, which otherwise flickers.</source>
+        <translation>Reduz a cintilação nos poucos jogos que usam o modo entrelaçado de alta resolução do console.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="304"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="316"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="326"/>
+        <source>Needs Fast video emulation.</source>
+        <translation>Requer a opção “Emulação rápida de vídeo”.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="308"/>
+        <source>Remove sprite limit</source>
+        <translation>Remover limite de sprites</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="309"/>
+        <source>Lifts the console&apos;s cap on sprites per line, which removes flicker in busy scenes. A few games rely on the limit.</source>
+        <translation>Remove o limite de sprites por linha do console para evitar que pisquem em cenas movimentadas. Alguns jogos dependem desse limite.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="320"/>
+        <source>Resolution scale</source>
+        <translation>Escala de resolução</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="321"/>
+        <source>Renders Mode 7 scenes, such as racing tracks and world maps, at a higher resolution. 1x is the original.</source>
+        <translation>Renderiza cenas em Mode 7, como pistas de corrida e mapas do mundo, em resolução mais alta. 1× é a resolução original.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="330"/>
+        <source>Perspective correction</source>
+        <translation>Correção de perspectiva</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="331"/>
+        <source>Corrects the slight distortion Mode 7 scenes show at higher resolutions.</source>
+        <translation>Corrige a leve distorção das cenas em Mode 7 em resoluções mais altas.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="337"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="350"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="363"/>
+        <source>Needs a resolution scale above 1x.</source>
+        <translation>Requer uma escala de resolução acima de 1×.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="341"/>
+        <source>Supersampling</source>
+        <translation>Superamostragem</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="343"/>
+        <source>Smooths shimmering in Mode 7 scenes by rendering them larger and scaling down. Demanding on the computer.</source>
+        <translation>Reduz a cintilação em cenas de Mode 7 ao renderizar uma imagem maior e depois reduzi-la. Exige mais do computador.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="354"/>
+        <source>Keep mosaic effect</source>
+        <translation>Manter efeito de mosaico</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="356"/>
+        <source>Keeps the pixelated mosaic transitions in HD Mode 7 scenes as the games intended.</source>
+        <translation>Mantém as transições em mosaico pixelado nas cenas de HD Mode 7, como previsto nos jogos.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="367"/>
+        <source>Sharper audio (cubic interpolation)</source>
+        <translation>Áudio mais nítido (interpolação cúbica)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="369"/>
+        <source>Brighter, clearer sound than the original hardware produced. Off is authentic.</source>
+        <translation>Produz um som mais claro e nítido que o do console original. Desative para ouvir o som original.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="376"/>
+        <source>Run-ahead</source>
+        <translation>Run-Ahead</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="378"/>
+        <source>Reduces input lag by running the game ahead and showing a later frame. Each frame costs more CPU, and too many makes the picture jump.</source>
+        <translation>Reduz o atraso dos comandos ao executar o jogo à frente e mostrar um quadro posterior. Cada quadro exige mais da CPU. Quadros demais fazem a imagem saltar.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="384"/>
+        <source>1 frame</source>
+        <translation>1 quadro</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="385"/>
+        <source>2 frames</source>
+        <translation>2 quadros</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="386"/>
+        <source>3 frames</source>
+        <translation>3 quadros</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="387"/>
+        <source>4 frames</source>
+        <translation>4 quadros</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="391"/>
+        <source>Fast video emulation</source>
+        <translation>Emulação rápida de vídeo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="393"/>
+        <source>Draws the picture a line at a time instead of dot by dot. Much faster, and required for HD Mode 7; a handful of games need it off.</source>
+        <translation>Desenha a imagem linha por linha em vez de ponto por ponto. É bem mais rápida e necessária para o HD Mode 7. Alguns jogos exigem que fique desativada.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="401"/>
+        <source>Fast audio emulation</source>
+        <translation>Emulação rápida de áudio</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="403"/>
+        <source>Uses a quicker emulation of the sound chip. Inaudible in almost every game.</source>
+        <translation>Usa uma emulação mais rápida do chip de som. Em quase todos os jogos, a diferença é imperceptível.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="411"/>
+        <source>Fast coprocessor emulation</source>
+        <translation>Emulação rápida de coprocessadores</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="413"/>
+        <source>Synchronizes cartridge chips such as SuperFX less strictly. Faster, and rarely affects a game.</source>
+        <translation>Sincroniza chips do cartucho, como o SuperFX, com menos rigor. É mais rápida e raramente afeta o jogo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="421"/>
+        <source>High-level coprocessor emulation (HLE)</source>
+        <translation>Emulação de alto nível dos coprocessadores (HLE)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="422"/>
+        <source>Emulates cartridge chips such as the DSP-1 by imitating them instead of running their firmware, so no firmware files are needed.</source>
+        <translation>Simula o comportamento de chips do cartucho, como o DSP-1, sem executar o firmware. Dispensa arquivos de firmware.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="430"/>
+        <source>CPU fast math</source>
+        <translation>Cálculos rápidos da CPU</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="432"/>
+        <source>Returns multiplication and division results instantly instead of after the real delay. Slightly faster; can break games that depend on the timing.</source>
+        <translation>Retorna o resultado de multiplicações e divisões imediatamente, sem o atraso real. É um pouco mais rápido, mas pode causar falhas em jogos que dependem desse tempo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
+        <source>Compatibility fixes</source>
+        <translation>Correções de compatibilidade</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
+        <source>Adjusts emulation to work around known issues in some games, including issues that also occur on the original hardware.</source>
+        <translation>Ajusta a emulação para contornar problemas conhecidos em alguns jogos, inclusive os que também ocorrem no console original.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
+        <source>Power-on memory randomization</source>
+        <translation>Nível de aleatoriedade da memória ao ligar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="451"/>
+        <source>How random memory is when the console powers on. Low matches real hardware; None helps the few games and homebrew that expect clean memory.</source>
+        <translation>Define quanto o conteúdo da memória varia ao ligar o console. “Baixo” é a opção mais fiel ao console original. “Nenhum” usa sempre os mesmos valores iniciais, como exigem alguns jogos e programas homebrew.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="456"/>
+        <source>Low</source>
+        <translation>Baixo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="457"/>
+        <source>High</source>
+        <translation>Alto</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="462"/>
+        <source>CPU overclock (%)</source>
+        <translation>Overclock da CPU (%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="464"/>
+        <source>Speeds up the console&apos;s processor to remove slowdown in demanding games. 100% is the original speed; higher values can break timing.</source>
+        <translation>Acelera o processador do console para evitar lentidão em jogos exigentes. 100% é a velocidade original. Valores mais altos podem prejudicar a sincronização.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="472"/>
+        <source>SA-1 overclock (%)</source>
+        <translation>Overclock do SA-1 (%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="474"/>
+        <source>Speeds up the SA-1 chip in cartridges that have one, such as Super Mario RPG. 100% is the original speed.</source>
+        <translation>Acelera o chip SA-1 nos cartuchos que o utilizam, como Super Mario RPG. 100% é a velocidade original.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="482"/>
+        <source>SuperFX overclock (%)</source>
+        <translation>Overclock do SuperFX (%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="484"/>
+        <source>Speeds up the SuperFX chip for smoother 3D in games such as Star Fox. 100% is the original speed.</source>
+        <translation>Acelera o chip SuperFX para deixar o 3D mais fluido em jogos como Star Fox. 100% é a velocidade original.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="492"/>
+        <source>Allow VRAM access during rendering</source>
+        <translation>Permitir acesso à VRAM durante a renderização</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
+        <source>Leave this off unless an older homebrew game displays graphics incorrectly. It makes video emulation slower and less accurate.</source>
+        <translation>Ative esta opção somente se um jogo homebrew antigo apresentar falhas gráficas. Ela deixa a emulação de vídeo mais lenta e menos precisa.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
+        <source>Separate echo memory</source>
+        <translation>Memória separada para o eco</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
+        <source>Some older homebrew games may need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>Alguns jogos homebrew antigos podem precisar de uma área de memória separada para o efeito de eco. Ative esta opção somente se o jogo travar sem ela.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="721"/>
+        <source>Accuracy</source>
+        <translation>Precisão</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="514"/>
+        <source>Emulates video, audio and cartridge chips cycle by cycle. Uses the most CPU and battery.</source>
+        <translation>Emula o vídeo, o áudio e os chips do cartucho ciclo a ciclo. É a opção que mais consome CPU e bateria.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="523"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="619"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="730"/>
+        <source>Balanced</source>
+        <translation>Equilibrado</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="524"/>
+        <source>Uses the fast video, audio and coprocessor emulation. Recommended.</source>
+        <translation>Usa a emulação rápida de vídeo, áudio e coprocessadores. Recomendado.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="543"/>
+        <source>Picture</source>
+        <translation>Imagem</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="544"/>
+        <source>How the game looks</source>
+        <translation>Aparência do jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="547"/>
+        <source>Console</source>
+        <translation>Console</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="548"/>
+        <source>Hardware and region</source>
+        <translation>Hardware e região</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="556"/>
+        <source>Resolution</source>
+        <translation>Resolução</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="558"/>
+        <source>Renders the game at a higher resolution for a sharper picture. Higher resolutions need a faster GPU.</source>
+        <translation>Uma resolução mais alta deixa a imagem mais nítida, mas exige uma GPU mais rápida.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="561"/>
+        <source>Original (240p)</source>
+        <translation>Original (240p)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="562"/>
+        <source>Sharper (480p)</source>
+        <translation>Mais nítida (480p)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="564"/>
+        <source>Sharpest (960p)</source>
+        <translation>Nitidez máxima (960p)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="568"/>
+        <source>Pixel Sharpness</source>
+        <translation>Nitidez dos pixels</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="569"/>
+        <source>Turn this on for crisp pixels. Leave it off for the softer picture of an original N64 on a TV.</source>
+        <translation>Ative esta opção para ver pixels bem definidos. Deixe-a desativada se preferir a imagem mais suave de um N64 ligado à TV.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="573"/>
+        <source>Soft (original)</source>
+        <translation>Suave (original)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="574"/>
+        <source>Sharp</source>
+        <translation>Nítida</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="578"/>
+        <source>Color Smoothing</source>
+        <translation>Suavização de cores</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="579"/>
+        <source>Blends the speckled colors of the original console into smooth gradients.</source>
+        <translation>Combina os pontos de cor da imagem do console original para suavizar a transição entre tons.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="585"/>
+        <source>Graphics Mode</source>
+        <translation>Modo gráfico</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="587"/>
+        <source>Steady avoids stutter. Fast runs quicker but can pause briefly the first time a new effect appears.</source>
+        <translation>O modo “Estável” evita engasgos. O modo “Rápido” é mais veloz, mas pode haver uma breve pausa na primeira vez que um efeito aparece.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="590"/>
+        <source>Steady</source>
+        <translation>Estável</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="591"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="631"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="704"/>
+        <source>Fast</source>
+        <translation>Rápido</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="595"/>
+        <source>Performance Boost</source>
+        <translation>Ganho de desempenho</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="597"/>
+        <source>Runs games faster at the cost of a little input lag. Leave this off for the most responsive controls.</source>
+        <translation>O jogo roda mais rápido, mas há um pequeno atraso na resposta aos comandos. Deixe esta opção desativada para obter a resposta mais rápida.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="603"/>
+        <source>Power Saver</source>
+        <translation>Economia de energia</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="604"/>
+        <source>Saves power by skipping duplicate frames. With color smoothing on, the faint grain stays still while a frame repeats.</source>
+        <translation>Economiza energia ao evitar que quadros idênticos sejam desenhados novamente. Com a suavização de cores ativada, a granulação da imagem fica parada enquanto o quadro se repete.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="611"/>
+        <source>Emulation Mode</source>
+        <translation>Modo de emulação</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="612"/>
+        <source>Accurate reproduces the original timing. Balanced trades a little accuracy for speed. Performance is fastest but can change how some games behave. Everyone must use the same mode for online play.</source>
+        <translation>O modo “Preciso” reproduz os tempos do console original. “Equilibrado” abre mão de um pouco de precisão para ganhar velocidade. “Desempenho” é o mais rápido, mas pode alterar o comportamento de alguns jogos. Para jogar online, todos devem usar o mesmo modo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="618"/>
+        <source>Accurate</source>
+        <translation>Preciso</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="621"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="736"/>
+        <source>Performance</source>
+        <translation>Desempenho</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="625"/>
+        <source>Processor Mode</source>
+        <translation>Modo do processador</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="627"/>
+        <source>Leave this on for faster emulation. Turn it off to try the slower compatibility mode if a game has problems.</source>
+        <translation>Deixe esta opção ativada para acelerar a emulação. Se um jogo apresentar problemas, desative-a para testar o modo de compatibilidade, que é mais lento.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="633"/>
+        <source>Compatibility</source>
+        <translation>Compatibilidade</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="637"/>
+        <source>Idle Skip</source>
+        <translation>Pular ciclos de espera</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="638"/>
+        <source>Skips empty loops while the game waits, without changing the result.</source>
+        <translation>Pula ciclos vazios enquanto o jogo espera, sem alterar o resultado.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="646"/>
+        <source>Region</source>
+        <translation>Região</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="648"/>
+        <source>Uses the cartridge region automatically. If you choose a different region, some games may not start.</source>
+        <translation>Detecta a região do cartucho automaticamente. Se você escolher outra região, alguns jogos podem não iniciar.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="651"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="673"/>
+        <source>Automatic</source>
+        <translation>Automático</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="655"/>
+        <source>Expansion Pak</source>
+        <translation>Expansion Pak</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="657"/>
+        <source>Adds the extra memory required by games such as Donkey Kong 64. Leave this on for most games.</source>
+        <translation>Adiciona a memória extra necessária para jogos como Donkey Kong 64. Deixe esta opção ativada na maioria dos jogos.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="664"/>
+        <source>Reduce Slowdown</source>
+        <translation>Reduzir lentidão</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="666"/>
+        <source>Reduces slowdown in busy scenes. Automatic adds only as much speed as each scene needs. Some games keep their own pace. Leave this off for online play.</source>
+        <translation>Reduz a lentidão em cenas movimentadas. O modo “Automático” aumenta a velocidade só o necessário em cada cena. Alguns jogos mantêm o próprio ritmo. Desative esta opção para jogar online.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="674"/>
+        <source>Some (+25%)</source>
+        <translation>Leve (+25%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="675"/>
+        <source>More (+50%)</source>
+        <translation>Moderada (+50%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="676"/>
+        <source>Even More (+100%)</source>
+        <translation>Alta (+100%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="677"/>
+        <source>Maximum (+300%)</source>
+        <translation>Máxima (+300%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="681"/>
+        <source>Overclock Ceiling</source>
+        <translation>Limite de overclock</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="682"/>
+        <source>Limits Automatic to the speed this device can sustain. With No Limit, only the game determines how far to overclock.</source>
+        <translation>Limita o modo “Automático” à velocidade que este dispositivo consegue manter. Com “Sem limite”, só o jogo determina quanto a frequência pode aumentar.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="686"/>
+        <source>This Device</source>
+        <translation>Este dispositivo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="687"/>
+        <source>No Limit</source>
+        <translation>Sem limite</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="690"/>
+        <source>Needs Reduce Slowdown set to Automatic.</source>
+        <translation>Requer que “Reduzir lentidão” esteja em “Automático”.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="695"/>
+        <source>PAL Bus Phase</source>
+        <translation>Fase do barramento PAL</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="697"/>
+        <source>PAL consoles start with one of two timings between the CPU and the RCP. Fast shortens RCP register reads by about one RCP cycle. This has no effect on NTSC games.</source>
+        <translation>Nos consoles PAL, os sinais de clock da CPU e do RCP podem se alinhar de duas formas ao ligar. Com “Rápido”, a leitura dos registradores do RCP leva cerca de um ciclo do RCP a menos. Esta opção não afeta jogos NTSC.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="703"/>
+        <source>Slow</source>
+        <translation>Lento</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="707"/>
+        <source>Only applies to PAL games.</source>
+        <translation>Só se aplica a jogos PAL.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="711"/>
+        <source>Homebrew Mode</source>
+        <translation>Modo homebrew</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="712"/>
+        <source>Lets you run homebrew games. Leave this off for retail cartridges.</source>
+        <translation>Permite rodar jogos homebrew. Deixe esta opção desativada para cartuchos comerciais.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="723"/>
+        <source>Follows the console&apos;s timing in full, with the most responsive controls. Needs the fastest computer. Recommended.</source>
+        <translation>Segue à risca os tempos do console e oferece a resposta mais rápida aos comandos. Exige um computador mais potente. Recomendado.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="732"/>
+        <source>Simplifies some of the console&apos;s timing to run faster.</source>
+        <translation>Simplifica parte da sincronização do console para aumentar a velocidade.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="738"/>
+        <source>The fastest: simplifies the timing much more and adds a little button delay. A few games may act a little differently.</source>
+        <translation>A opção mais rápida. Simplifica muito mais a sincronização e adiciona um pequeno atraso aos comandos. Alguns jogos podem se comportar de forma um pouco diferente.</translation>
+    </message>
+</context>
+<context>
+    <name>DialogCatalog</name>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="10"/>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="84"/>
+        <source>Cancel</source>
+        <translation>Cancelar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="14"/>
+        <source>Exit game?</source>
+        <translation>Sair do jogo?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="15"/>
+        <source>Any unsaved progress will be lost.</source>
+        <translation>Todo o progresso não salvo será perdido.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="17"/>
+        <source>Exit game</source>
+        <translation>Sair do jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="22"/>
+        <source>Save before exiting?</source>
+        <translation>Salvar antes de sair?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="23"/>
+        <source>Saving will overwrite the current save on your cartridge. Exiting without saving will discard your changes.</source>
+        <translation>Salvar substituirá os dados salvos no cartucho. Se sair sem salvar, você perderá as alterações.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="26"/>
+        <source>Exit without saving</source>
+        <translation>Sair sem salvar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="30"/>
+        <source>Save and exit</source>
+        <translation>Salvar e sair</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="35"/>
+        <source>Cartridge check failed</source>
+        <translation>Falha ao verificar o cartucho</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="36"/>
+        <source>The game may not run or save correctly. Try cleaning the cartridge contacts and reinserting the cartridge.</source>
+        <translation>O jogo pode não funcionar ou não salvar corretamente. Tente limpar os contatos do cartucho e inseri-lo novamente.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="39"/>
+        <source>Play anyway</source>
+        <translation>Jogar mesmo assim</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="55"/>
+        <source>Proceed</source>
+        <translation>Continuar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="68"/>
+        <source>I Understand</source>
+        <translation>Entendi</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="73"/>
+        <source>Restore default settings?</source>
+        <translation>Restaurar configurações padrão?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="74"/>
+        <source>This resets only the settings on the %1 tab.</source>
+        <translation>Isso restaura apenas as configurações da aba %1.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="76"/>
+        <source>Restore defaults</source>
+        <translation>Restaurar padrões</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="81"/>
+        <source>Delete all photos?</source>
+        <translation>Excluir todas as fotos?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="82"/>
+        <source>This resets the entire Game Boy Camera save, including all photos and settings. You can’t undo this.</source>
+        <translation>Isso redefine todos os dados salvos da Game Boy Camera, incluindo todas as fotos e configurações. Não é possível desfazer esta ação.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="85"/>
+        <source>Delete all photos</source>
+        <translation>Excluir todas as fotos</translation>
+    </message>
+</context>
+<context>
+    <name>DitheringMenuModel</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="24"/>
+        <source>Standard</source>
+        <translation>Padrão</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="25"/>
+        <source>None</source>
+        <translation>Nenhum</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="26"/>
+        <source>Blocks</source>
+        <translation>Blocos</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="27"/>
+        <source>Grid</source>
+        <translation>Grade</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="28"/>
+        <source>Maze</source>
+        <translation>Labirinto</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="29"/>
+        <source>Nest</source>
+        <translation>Ninho</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="30"/>
+        <source>Fuzz</source>
+        <translation>Ruído</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="31"/>
+        <source>Vertical</source>
+        <translation>Vertical</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="32"/>
+        <source>Horizontal</source>
+        <translation>Horizontal</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="33"/>
+        <source>Diagonal</source>
+        <translation>Diagonal</translation>
+    </message>
+</context>
+<context>
+    <name>NavbarStatus</name>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="111"/>
+        <source>Release mouse</source>
+        <translation>Liberar mouse</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="111"/>
+        <source>Exit game</source>
+        <translation>Sair do jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="112"/>
+        <source>Tab</source>
+        <translation>Tab</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="112"/>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
+        <source>Backing up game</source>
+        <translation>Fazendo backup do jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
+        <source>Loading game</source>
+        <translation>Carregando jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="118"/>
+        <source>Uploading homebrew</source>
+        <translation>Gravando homebrew</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="118"/>
+        <source>Writing game</source>
+        <translation>Gravando jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="122"/>
+        <source>Loading photos</source>
+        <translation>Carregando fotos</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
+        <source>Backing up save</source>
+        <translation>Copiando save</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
+        <source>Loading save</source>
+        <translation>Carregando save</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="128"/>
+        <source>Deleting photos</source>
+        <translation>Excluindo fotos</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
+        <source>Uploading save</source>
+        <translation>Restaurando save</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
+        <source>Writing save</source>
+        <translation>Gravando save</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="133"/>
+        <source>Preparing</source>
+        <translation>Preparando</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="138"/>
+        <source>Preparing cartridge</source>
+        <translation>Preparando cartucho</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="141"/>
+        <source>This may take a moment</source>
+        <translation>Isso pode levar um momento</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="144"/>
+        <source>Finishing up</source>
+        <translation>Finalizando</translation>
+    </message>
+</context>
+<context>
+    <name>NetplayController</name>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="146"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="152"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="215"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="316"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
+        <source>Netplay unavailable</source>
+        <translation>Jogo online indisponível</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="147"/>
+        <source>No connected cartridge. Insert a cartridge before starting netplay.</source>
+        <translation>Nenhum cartucho conectado. Insira um cartucho antes de iniciar o jogo online.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="152"/>
+        <source>Netplay subsystem unavailable. Restart Playback.</source>
+        <translation>O sistema de jogo online não está disponível. Reinicie o Playback.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="168"/>
+        <source>Creating room...</source>
+        <translation>Criando sala…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
+        <source>Netplay error</source>
+        <translation>Erro no jogo online</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
+        <source>Netplay session was reset. Try again.</source>
+        <translation>A sessão de jogo online foi reiniciada. Tente novamente.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="215"/>
+        <source>Insert a cartridge to start playing.</source>
+        <translation>Insira um cartucho para começar a jogar.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="222"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="339"/>
+        <source>Launching game...</source>
+        <translation>Iniciando jogo…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="264"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="345"/>
+        <source>Joining...</source>
+        <translation>Entrando…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="310"/>
+        <source>The game did not start in time. Try again.</source>
+        <translation>O jogo não iniciou a tempo. Tente novamente.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="322"/>
+        <source>Invalid room code</source>
+        <translation>Código de sala inválido</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="322"/>
+        <source>Room codes are 8 characters.</source>
+        <translation>Os códigos de sala têm 8 caracteres.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
+        <source>Insert a cartridge to join a netplay room.</source>
+        <translation>Insira um cartucho para entrar em uma sala de jogo online.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="371"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="453"/>
+        <source>Expires in %1</source>
+        <translation>Expira em %1</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="395"/>
+        <source>Netplay version mismatch</source>
+        <translation>Versões do jogo online incompatíveis</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="400"/>
+        <source>Netplay desync</source>
+        <translation>Jogo online fora de sincronia</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="449"/>
+        <source>Netplay room expired</source>
+        <translation>Sala de jogo online expirada</translation>
+    </message>
+</context>
+<context>
+    <name>NetplayWindow</name>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
+        <source>Netplay</source>
+        <translation>Jogo online</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>
+        <source>Host game</source>
+        <translation>Criar partida</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="443"/>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="449"/>
+        <source>Join game</source>
+        <translation>Entrar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="444"/>
+        <source>Connect with a friend online to play together in real time</source>
+        <translation>Jogue online com um amigo em tempo real</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="445"/>
+        <source>Share this code with your friend, then start playing</source>
+        <translation>Compartilhe este código com seu amigo e comece a jogar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="446"/>
+        <source>Start hosting</source>
+        <translation>Criar partida</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="447"/>
+        <source>Enter the code your friend shared with you to join their game</source>
+        <translation>Digite o código que seu amigo enviou para entrar na partida dele</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="448"/>
+        <source>Enter Code</source>
+        <translation>Insira o código</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="450"/>
+        <source>Creating room...</source>
+        <translation>Criando sala…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
+        <source>Joining...</source>
+        <translation>Entrando…</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoGrid</name>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="72"/>
+        <source>Hold %1 to select multiple photos</source>
+        <translation>Mantenha %1 pressionado para selecionar várias fotos</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="135"/>
+        <source>Photo %1</source>
+        <translation>Foto %1</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoPreview</name>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="247"/>
+        <source>Photo %1</source>
+        <translation>Foto %1</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="254"/>
+        <source>%1 × %2 px</source>
+        <translation>%1 × %2 px</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoScalePicker</name>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="22"/>
+        <source>Export size</source>
+        <translation>Tamanho de exportação</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="23"/>
+        <source>Applies to exported photos and photos dragged to a folder.</source>
+        <translation>Aplica-se às fotos exportadas ou arrastadas para uma pasta.</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="181"/>
+        <source>%1 × %2 px</source>
+        <translation>%1 × %2 px</translation>
+    </message>
+</context>
+<context>
+    <name>ResumePointsModel</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="38"/>
+        <source>Slot %1 / %2</source>
+        <translation>Slot %1 / %2</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="68"/>
+        <source>MENU</source>
+        <translation>MENU</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="69"/>
+        <source>Overwrite</source>
+        <translation>Sobrescrever</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="69"/>
+        <source>Write</source>
+        <translation>Salvar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="70"/>
+        <source>Load</source>
+        <translation>Carregar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="71"/>
+        <source>Delete</source>
+        <translation>Excluir</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="72"/>
+        <source>No Data</source>
+        <translation>Sem dados</translation>
+    </message>
+</context>
+<context>
+    <name>ShaderMenuModel</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="34"/>
+        <source>MENU</source>
+        <translation>MENU</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="38"/>
+        <source>Install GLSLP shaders...</source>
+        <translation>Instalar shaders GLSLP…</translation>
+    </message>
+</context>
+<context>
+    <name>LibraryDetailPageNavigation</name>
+    <message>
+        <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="43"/>
+        <source>View screenshot</source>
+        <translation>Ver captura de tela</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSDebugKeyboardHelp</name>
+    <message>
+        <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="69"/>
+        <source>Toggle Epilogue intro</source>
+        <translation>Ativar ou desativar a abertura da Epilogue</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="71"/>
+        <source>Insert or remove demo cartridge</source>
+        <translation>Inserir ou remover o cartucho de demonstração</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSScreenshotNavigation</name>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="29"/>
+        <source>Change shader</source>
+        <translation>Alterar shader</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="35"/>
+        <source>Hold to remove</source>
+        <translation>Segure para excluir</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="43"/>
+        <source>Back</source>
+        <translation>Voltar</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSScreenshotPreview</name>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="20"/>
+        <source>Less than a minute of play time</source>
+        <translation>Menos de um minuto de jogo</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="24"/>
+        <source>%n hours</source>
+        <translation>
+            <numerusform>%n hora</numerusform>
+            <numerusform>%n horas</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="24"/>
+        <source>1 hour</source>
+        <translation>1 hora</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="25"/>
+        <source>%n minutes</source>
+        <translation>
+            <numerusform>%n minuto</numerusform>
+            <numerusform>%n minutos</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="25"/>
+        <source>1 minute</source>
+        <translation>1 minuto</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="26"/>
+        <source>%1 and %2</source>
+        <translation>%1 e %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="27"/>
+        <source>%1 of play time</source>
+        <translation>%1 de jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="32"/>
+        <source>Date unavailable</source>
+        <translation>Data indisponível</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="37"/>
+        <source>Today at %1</source>
+        <translation>Hoje às %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="38"/>
+        <source>Yesterday at %1</source>
+        <translation>Ontem às %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="39"/>
+        <source>On %1 at %2</source>
+        <translation>Em %1 às %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="89"/>
+        <source>This screenshot is no longer available.</source>
+        <translation>Esta captura de tela não está mais disponível.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="161"/>
+        <source>%1 of %2</source>
+        <translation>%1 de %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="161"/>
+        <source>Previewing memory</source>
+        <translation>Captura de tela</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="163"/>
+        <source>Captured</source>
+        <translation>Data da captura</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="164"/>
+        <source>After</source>
+        <translation>Após</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="165"/>
+        <source>Play time not recorded</source>
+        <translation>Tempo de jogo não registrado</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="166"/>
+        <source>Shader</source>
+        <translation>Shader</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="167"/>
+        <source>Saved at</source>
+        <translation>Local do arquivo</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="235"/>
+        <source>Could not save the shader change.</source>
+        <translation>Não foi possível salvar a alteração do shader.</translation>
     </message>
 </context>
 </TS>
