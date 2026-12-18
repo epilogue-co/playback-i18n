@@ -1221,7 +1221,7 @@ OpenGL詳細:
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">コアがセーブデータのロードに失敗しました。</translation>
+        <translation type="vanished">Coreがセーブデータを読み込めませんでした。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
@@ -3499,9 +3499,9 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">エミュレータのコアは現在、カートリッジで検出されたものとは異なるセーブサイズを報告しています。
+        <translation type="vanished">Coreが報告しているセーブサイズが、カートリッジで検出したものと異なります。
 
-	この問題についてはこちらをご覧ください。カートリッジ上のオリジナルセーブはVaultにバックアップされますが、バックアップを進めると使用できないセーブが作成される可能性があります。
+この問題の詳細はこちらで確認できます。カートリッジ上の元のセーブはVaultにバックアップされますが、続行すると使用できないセーブが作成される可能性があります。
 
 続行しますか？
 </translation>

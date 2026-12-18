@@ -1221,7 +1221,7 @@ Por favor, certifique-se de que seus drivers gráficos estão atualizados.</tran
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">O core falhou ao carregar os dados de salvamento.</translation>
+        <translation type="vanished">O core não conseguiu carregar os dados salvos.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
@@ -3501,9 +3501,9 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">O core do emulador está relatando um tamanho de salvamento diferente do que detectamos no cartucho.
+        <translation type="vanished">O tamanho do save informado pelo core do emulador é diferente do detectado no cartucho.
 
-Você pode ler mais sobre este problema aqui. Backups do salvamento original no cartucho são feitos para o Vault, no entanto, prosseguir pode criar salvamentos inutilizáveis.
+Veja aqui mais informações sobre esse problema. O Vault mantém backups do save original do cartucho. Se você continuar, os próximos saves poderão ficar inutilizáveis.
 
 Deseja continuar?
 </translation>

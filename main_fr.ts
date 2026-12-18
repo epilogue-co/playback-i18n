@@ -1221,7 +1221,7 @@ Assurez-vous que vos pilotes graphiques sont à jour.</translation>
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">Le cœur n&apos;a pas réussi à charger les données de sauvegarde.</translation>
+        <translation type="vanished">Le core n’a pas pu charger la sauvegarde.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
@@ -3501,11 +3501,11 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">Le cœur de l&apos;émulateur signale actuellement une taille de sauvegarde différente de celle que nous avons détectée sur la cartouche.
+        <translation type="vanished">La taille de la sauvegarde indiquée par le core de l’émulateur diffère de celle détectée sur la cartouche.
 
-Vous pouvez en savoir plus sur ce problème ici. Des copies de la sauvegarde originale sur la cartouche sont effectuées dans le coffre-fort, mais continuer pourrait créer des sauvegardes inutilisables.
+Vous trouverez ici plus de détails sur ce problème. Des copies de la sauvegarde originale de la cartouche sont conservées dans le Vault. Si vous continuez, vous risquez de créer des sauvegardes inutilisables.
 
-Souhaitez-vous tout de même continuer ?
+Voulez-vous continuer ?
 </translation>
     </message>
 </context>

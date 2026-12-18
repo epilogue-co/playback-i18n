@@ -1221,7 +1221,7 @@ OpenGL 详情:
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">内核加载存档失败。</translation>
+        <translation type="vanished">Core 无法加载存档。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
@@ -3499,11 +3499,11 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">模拟器内核当前报告的保存大小与我们在卡带上检测到的不同。
+        <translation type="vanished">Core 报告的存档大小与在卡带上检测到的大小不同。
 
-	你可以在此处阅读有关该问题的更多信息。卡带上原始存档的备份已保存到Vault中，但继续操作可能会创建无法使用的存档。
+你可以在这里了解详情。卡带上的原始存档会备份到 Vault，但继续操作可能会导致新存档无法使用。
 
-你要继续吗？
+是否继续？
 </translation>
     </message>
 </context>

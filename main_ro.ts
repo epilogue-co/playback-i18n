@@ -1221,7 +1221,7 @@ Te rugăm să te asiguri că driverele grafice sunt actualizate.</translation>
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">Core-ul nu a reușit să încarce salvearea.</translation>
+        <translation type="vanished">Core-ul nu a putut încărca salvarea.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
@@ -3503,9 +3503,9 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">În prezent, core-ul emulatorului raportează o dimensiune de salvare diferită de cea detectată pe casetă.
+        <translation type="vanished">Core-ul indică o altă dimensiune a salvării decât cea detectată pe casetă.
 
-Poți citi mai multe despre această problemă aici. Arhivele salvării originale de pe casetă sunt făcute în Vault, însă procedura poate crea salvări inutilizabile.
+Poți afla aici mai multe despre această problemă. În Vault se păstrează copii de rezervă ale salvării originale de pe casetă. Dacă alegi să continui, e posibil ca noile salvări să nu poată fi folosite.
 
 Vrei să continui?
 </translation>

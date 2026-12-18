@@ -1221,7 +1221,7 @@ Assicurati che i tuoi driver grafici siano aggiornati.</translation>
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">Il nucleo non è riuscito a caricare i dati di salvataggio.</translation>
+        <translation type="vanished">Il core non è riuscito a caricare il salvataggio.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
@@ -3501,11 +3501,11 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">Il core dell&apos;emulatore riporta attualmente una dimensione di salvataggio diversa da quella rilevata sulla cartuccia.
+        <translation type="vanished">Il core dell’emulatore riporta attualmente una dimensione di salvataggio diversa da quella rilevata sulla cartuccia.
 
-Potete leggere qui ulteriori informazioni su questo problema. Il backup dei salvataggi originali sulla cartuccia viene effettuato nel vault, ma procedere potrebbe creare salvataggi inutilizzabili.
+Qui trovi maggiori informazioni sul problema. I backup del salvataggio originale sulla cartuccia vengono salvati nel Vault, ma procedere potrebbe creare salvataggi inutilizzabili.
 
-Volete procedere?
+Vuoi procedere?
 </translation>
     </message>
 </context>

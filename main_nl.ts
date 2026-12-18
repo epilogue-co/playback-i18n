@@ -1221,7 +1221,7 @@ Zorg ervoor dat uw grafische stuurprogramma&apos;s up-to-date zijn.</translation
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">De kern heeft de opgeslagen gegevens niet geladen.</translation>
+        <translation type="vanished">De core kon het savebestand niet laden.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
@@ -3501,11 +3501,11 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">De emulator core meldt momenteel een andere opslaggrootte dan we op de cartridge hebben gedetecteerd.
+        <translation type="vanished">De core meldt een andere grootte voor het savebestand dan op de cartridge is gedetecteerd.
 
-Je kunt hier meer lezen over dit probleem. Er worden back-ups van de originele opslag op de cartridge gemaakt in de Vault, maar door het proces kunnen er onbruikbare saves ontstaan.
+Hier lees je meer over dit probleem. De Vault bewaart een back-up van het oorspronkelijke savebestand op de cartridge. Als je doorgaat, kunnen nieuwe savebestanden onbruikbaar zijn.
 
-Wilt u doorgaan?
+Wil je doorgaan?
 </translation>
     </message>
 </context>

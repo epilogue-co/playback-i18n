@@ -1221,7 +1221,7 @@ Asegúrate de que tus controladores gráficos estén actualizados.</translation>
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">El Core no ha podido cargar los datos guardados.</translation>
+        <translation type="vanished">El core no ha podido cargar la partida guardada.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
@@ -3501,11 +3501,11 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">El núcleo del emulador está informando actualmente de un tamaño de guardado diferente al que detectamos en el cartucho.
+        <translation type="vanished">El core del emulador indica un tamaño de partida guardada distinto al detectado en el cartucho.
 
-Puedes leer más sobre este problema aquí. Las copias de seguridad de los archivos guardados originales en el cartucho se realizan en el almacén, pero esto puede crear archivos inutilizables.
+Aquí puedes consultar más información sobre este problema. Se guardan copias de seguridad de la partida original del cartucho en Vault. Si continúas, las partidas que guardes podrían quedar inutilizables.
 
-¿Desea continuar?
+¿Quieres continuar?
 </translation>
     </message>
 </context>

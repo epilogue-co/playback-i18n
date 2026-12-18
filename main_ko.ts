@@ -1221,7 +1221,7 @@ OpenGL 세부 정보:
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">코어가 저장 데이터를 로드하지 못했습니다.</translation>
+        <translation type="vanished">Core가 저장 데이터를 불러오지 못했습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
@@ -3499,11 +3499,11 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">에뮬레이터 코어가 현재 카트리지에서 감지한 것과 다른 저장 크기를 보고하고 있습니다.
+        <translation type="vanished">Core가 보고한 저장 데이터 크기가 카트리지에서 확인한 크기와 다릅니다.
 
-이 문제에 대한 자세한 내용은 여기에서 확인할 수 있습니다. 카트리지에 저장된 원본 세이브는 볼트에 백업되지만, 계속 진행하면 사용할 수 없는 세이브가 생성될 수 있습니다.
+이 문제에 대한 자세한 내용은 여기에서 확인할 수 있습니다. 카트리지의 원본 저장 데이터는 Vault에 백업됩니다. 계속 진행하면 새로 저장한 데이터를 사용하지 못할 수 있습니다.
 
-계속 진행하시겠습니까?
+계속 진행할까요?
 </translation>
     </message>
 </context>

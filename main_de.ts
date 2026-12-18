@@ -207,7 +207,7 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     </message>
     <message>
         <source>Enable predefined cheats or use cheats from the internet to transform how you play, from abilities and mechanics to audio effects. Make sure you have autosave disabled so that your cartridge&apos;s save isn&apos;t overwritten while you&apos;re running cheats.</source>
-        <translation type="vanished">Aktivieren Sie vordefinierte Cheats oder verwenden Sie Cheats aus dem Internet, um Ihr Spielerlebnis zu verändern, von Fähigkeiten und Spielmechaniken bis hin zu Audioeffekten. Stellen Sie sicher, dass Sie die automatische Speicherung deaktiviert haben, damit der Speicherstand Ihres Moduls beim Ausführen von Cheats nicht überschrieben wird.</translation>
+        <translation type="vanished">Nutze vorgegebene Cheats oder Codes aus dem Internet, um Fähigkeiten, Spielabläufe oder Soundeffekte zu verändern. Deaktiviere das automatische Speichern, damit dein Spielstand auf dem Modul beim Spielen mit Cheats erhalten bleibt.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="8"/>
@@ -601,7 +601,7 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     <name>DatabaseCheatCodesWidget</name>
     <message>
         <source>Search cheats</source>
-        <translation type="vanished">Cheats suchen...</translation>
+        <translation type="vanished">Cheats suchen</translation>
     </message>
     <message>
         <source> Default Cheats</source>
@@ -1179,7 +1179,7 @@ Jetzt auf epilogue.co</translation>
     <name>Emulator</name>
     <message>
         <source>Graphics Hardware Not Supported</source>
-        <translation type="vanished">Ihre Grafikhardware wird nicht unterstützt.</translation>
+        <translation type="vanished">Grafikhardware nicht unterstützt</translation>
     </message>
     <message>
         <source>Your graphics hardware does not meet the minimum requirements.
@@ -1190,14 +1190,14 @@ Renderer: %2
 Vendor: %3
 
 Please ensure your graphics drivers are up to date.</source>
-        <translation type="vanished">Ihre Grafikhardware erfüllt nicht die Mindestanforderungen.
+        <translation type="vanished">Deine Grafikhardware erfüllt die Mindestanforderungen nicht.
 
-OpenGL Details:
+OpenGL-Details:
 Version: %1
 Renderer: %2
 Anbieter: %3
 
-Bitte prüfen Sie ob Ihre Grafiktreiber aktuell sind.</translation>
+Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     </message>
     <message>
         <source>OpenGL Initialization Error</source>
@@ -1205,7 +1205,7 @@ Bitte prüfen Sie ob Ihre Grafiktreiber aktuell sind.</translation>
     </message>
     <message>
         <source>Failed to initialize OpenGL context. This application requires OpenGL 3.2 or higher (or OpenGL ES 2.0+). Please ensure your graphics drivers are up to date.</source>
-        <translation type="vanished">OpenGL konnte nicht initialisiert werden. Diese Anwendung erfordert OpenGL 3.2 oder höher (oder OpenGL ES 2.0+). Bitte stellen Sie sicher, dass Ihre Grafiktreiber aktuell sind.</translation>
+        <translation type="vanished">Der OpenGL-Kontext konnte nicht initialisiert werden. Die App benötigt mindestens OpenGL 3.2 oder OpenGL ES 2.0. Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     </message>
     <message>
         <source>Failed to load game!</source>
@@ -1213,7 +1213,7 @@ Bitte prüfen Sie ob Ihre Grafiktreiber aktuell sind.</translation>
     </message>
     <message>
         <source>Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation type="vanished">Das Spiel kann nicht gestartet werden. Vergewissern Sie sich, dass Ihr Modul sauber ist.</translation>
+        <translation type="vanished">Das Spiel konnte nicht gestartet werden. Prüfe, ob die Kontakte des Moduls sauber sind.</translation>
     </message>
     <message>
         <source>Failed to load save data!</source>
@@ -1221,7 +1221,7 @@ Bitte prüfen Sie ob Ihre Grafiktreiber aktuell sind.</translation>
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">Ihr GB Operator konnte den Spielstand nicht laden.</translation>
+        <translation type="vanished">Der Core konnte den Spielstand nicht laden.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
@@ -1840,7 +1840,7 @@ Lass das Gerät währenddessen angeschlossen.</translation>
     </message>
     <message>
         <source>Disables cheats, pausing and slow-motion. Achievements earned in hardcore mode are uniquely marked so that you can show others what you&apos;ve achieved without emulator assistance features.</source>
-        <translation type="vanished">Deaktiviert Cheats, Pausieren und Zeitlupe. Im Hardcore-Modus erzielte Achievements werden eindeutig markiert, damit Sie anderen zeigen können, was Sie ohne Emulator-Hilfsfeatures erreicht haben.</translation>
+        <translation type="vanished">Deaktiviert Cheats, die Pausenfunktion und die Zeitlupe. Erfolge aus dem Hardcore-Modus sind besonders gekennzeichnet. So kannst du anderen zeigen, was du ohne die Hilfsfunktionen des Emulators erreicht hast.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="268"/>
@@ -2506,7 +2506,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     </message>
     <message>
         <source>The firmware update could not be completed. Please try again.</source>
-        <translation type="vanished">Das Firmware-Update konnte nicht abgeschlossen werden. Bitte versuchen Sie es erneut.</translation>
+        <translation type="vanished">Das Firmware-Update konnte nicht abgeschlossen werden. Versuche es erneut.</translation>
     </message>
 </context>
 <context>
@@ -3348,7 +3348,7 @@ Der Hardcore-Modus ist aktiv. Cheats, Zurückspulen, Speicherzustände und Zeitl
     </message>
     <message>
         <source>Adding achievements to retro games since 2012</source>
-        <translation type="vanished">Fügt seit 2012 Achievements zu Retro-Spielen hinzu</translation>
+        <translation type="vanished">Erfolge für Retro-Spiele seit 2012</translation>
     </message>
 </context>
 <context>
@@ -3385,11 +3385,11 @@ Der Hardcore-Modus ist aktiv. Cheats, Zurückspulen, Speicherzustände und Zeitl
     <name>RASettingsScreen</name>
     <message>
         <source>Achievements</source>
-        <translation type="vanished">Achievements</translation>
+        <translation type="vanished">Erfolge</translation>
     </message>
     <message>
         <source>Earn and track achievements in classic games. We add custom challenges to retro titles, letting you revisit old favorites in new ways.</source>
-        <translation type="vanished">Verdienen und verfolgen Sie Achievements in klassischen Spielen. Wir fügen benutzerdefinierte Herausforderungen zu Retro-Titeln hinzu, damit Sie alte Favoriten auf neue Weise erleben können.</translation>
+        <translation type="vanished">Schalte Erfolge in Spieleklassikern frei und verfolge deinen Fortschritt. Mit neuen Herausforderungen kannst du deine Lieblingsspiele neu entdecken.</translation>
     </message>
     <message>
         <source>Hardcore Mode (needs emulator restart)</source>
@@ -3417,11 +3417,11 @@ Der Hardcore-Modus ist aktiv. Cheats, Zurückspulen, Speicherzustände und Zeitl
     </message>
     <message>
         <source>Disables cheats, pausing and slow-motion. Achievements earned in hardcore mode are uniquely marked so that you can show others what you&apos;ve achieved without emulator assistance features.</source>
-        <translation type="vanished">Deaktiviert Cheats, Pausieren und Zeitlupe. Im Hardcore-Modus erzielte Achievements werden eindeutig markiert, damit Sie anderen zeigen können, was Sie ohne Emulator-Hilfsfeatures erreicht haben.</translation>
+        <translation type="vanished">Deaktiviert Cheats, die Pausenfunktion und die Zeitlupe. Erfolge aus dem Hardcore-Modus sind besonders gekennzeichnet. So kannst du anderen zeigen, was du ohne die Hilfsfunktionen des Emulators erreicht hast.</translation>
     </message>
     <message>
         <source>Re-activate previously earned achievements to experience them again. Note: Points are not re-awarded.</source>
-        <translation type="vanished">Reaktivieren Sie bereits verdiente Achievements, um sie erneut zu erleben. Hinweis: Punkte werden nicht erneut vergeben.</translation>
+        <translation type="vanished">Schalte bereits erreichte Erfolge erneut frei. Dafür erhältst du keine weiteren Punkte.</translation>
     </message>
     <message>
         <source>Show leaderboards related notifications in the notification area.</source>
@@ -3433,11 +3433,11 @@ Der Hardcore-Modus ist aktiv. Cheats, Zurückspulen, Speicherzustände und Zeitl
     </message>
     <message>
         <source>Show progress indicator in the notification area when an achievement is being tracked.</source>
-        <translation type="vanished">Zeigt eine Fortschrittsanzeige im Benachrichtigungsbereich an, wenn ein Achievement verfolgt wird.</translation>
+        <translation type="vanished">Zeigt den Fortschritt im Benachrichtigungsbereich an, wenn du einen Erfolg verfolgst.</translation>
     </message>
     <message>
         <source>Show challenge indicators in the notification area when an achievement is being tracked.</source>
-        <translation type="vanished">Zeigt Herausforderungs-Anzeigen im Benachrichtigungsbereich an, wenn ein Achievement verfolgt wird.</translation>
+        <translation type="vanished">Zeigt laufende Herausforderungen im Benachrichtigungsbereich an, wenn du einen Erfolg verfolgst.</translation>
     </message>
     <message>
         <source>Authentication Failed</source>
@@ -3445,7 +3445,7 @@ Der Hardcore-Modus ist aktiv. Cheats, Zurückspulen, Speicherzustände und Zeitl
     </message>
     <message>
         <source>Invalid username or password. Please check your credentials and try again.</source>
-        <translation type="vanished">Ungültiger Benutzername oder Passwort. Bitte überprüfen Sie Ihre Anmeldedaten und versuchen Sie es erneut.</translation>
+        <translation type="vanished">Benutzername oder Passwort falsch. Prüfe deine Anmeldedaten und versuche es erneut.</translation>
     </message>
 </context>
 <context>
@@ -3497,11 +3497,11 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">Der Emulator meldet derzeit eine andere Spielstandsgröße als die, welche wir auf dem Modul festgestellt haben.
+        <translation type="vanished">Der Emulator-Core meldet für den Spielstand eine andere Größe als die auf dem Modul erkannte.
 
-Sie können hier mehr über dieses Problem lesen. Sicherungen des ursprünglichen Spielstands des Moduls wurden im Vault gespeichert, allerdings kann das Fortfahren zu unbrauchbaren Spielständen führen.
+Hier findest du weitere Informationen dazu. Im Vault werden Sicherungskopien des ursprünglichen Spielstands auf dem Modul abgelegt. Wenn du fortfährst, können unbrauchbare Spielstände entstehen.
 
-Möchten Sie fortfahren?
+Möchtest du fortfahren?
 </translation>
     </message>
 </context>
@@ -3735,7 +3735,7 @@ Prüfe, ob er angeschlossen ist.</translation>
     </message>
     <message>
         <source>Achievements</source>
-        <translation type="vanished">Achievements</translation>
+        <translation type="vanished">Erfolge</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="427"/>
