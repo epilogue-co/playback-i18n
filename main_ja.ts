@@ -4493,7 +4493,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>カスタムCoreの対応機能は確認できません。</translation>
+        <translation>カスタムCoreが対応しているシステムや機能の情報はありません。</translation>
     </message>
 </context>
 <context>

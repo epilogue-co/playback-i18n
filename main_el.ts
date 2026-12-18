@@ -1585,7 +1585,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="61"/>
         <source>Soft Reset</source>
-        <translation>Soft Reset</translation>
+        <translation>Επανεκκίνηση παιχνιδιού</translation>
     </message>
     <message>
         <source>Restart</source>
@@ -2029,7 +2029,7 @@ You can try cleaning then re-inserting the cartridge into the device.
         <location filename="../src/platform/desktop/Navbar.cpp" line="232"/>
         <location filename="../src/platform/desktop/Navbar.cpp" line="276"/>
         <source>Press ESC to exit emulation</source>
-        <translation>Πατήστε ESC για έξοδο από το emulation</translation>
+        <translation>Πατήστε ESC για έξοδο από την εξομοίωση</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="234"/>
@@ -2454,7 +2454,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="104"/>
         <source>Soft Reset Counter</source>
-        <translation>Μετρητής Soft Reset</translation>
+        <translation>Μετρητής επανεκκινήσεων παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="105"/>
@@ -2499,7 +2499,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="116"/>
         <source>Enable Soft Reset</source>
-        <translation>Ενεργοποίηση soft reset</translation>
+        <translation>Ενεργοποίηση επανεκκίνησης παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="117"/>
@@ -2524,7 +2524,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="183"/>
         <source>Controls how the emulation control bar behaves during gameplay. &quot;Always On&quot; keeps it visible at all times, &quot;Auto-Hide&quot; lets it fade out after a few seconds of inactivity, and &quot;Always Off&quot; keeps it hidden regardless of activity.</source>
-        <translation>Ελέγχει τη συμπεριφορά της μπάρας ελέγχου του emulator κατά τη διάρκεια του παιχνιδιού. Το «Πάντα ενεργή» την κρατά ορατή ανά πάσα στιγμή, το «Αυτόματη απόκρυψη» την εξαφανίζει μετά από λίγα δευτερόλεπτα αδράνειας, και το «Πάντα ανενεργή» την κρατά κρυφή ανεξάρτητα από τη δραστηριότητα.</translation>
+        <translation>Καθορίζει πότε εμφανίζεται η γραμμή ελέγχου του εξομοιωτή κατά το παιχνίδι. Με την επιλογή «Πάντα ενεργή» παραμένει ορατή. Με την «Αυτόματη απόκρυψη» εξαφανίζεται σταδιακά μετά από λίγα δευτερόλεπτα αδράνειας. Με την επιλογή «Πάντα ανενεργή» παραμένει κρυφή.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="187"/>
@@ -2568,7 +2568,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="142"/>
         <source>Displays the number of soft resets performed during the current emulation session. Only resets triggered through Playback&apos;s soft reset controls are counted, such as the on-screen button, a keyboard hotkey, or a controller binding.</source>
-        <translation>Εμφανίζει τον αριθμό των soft resets που πραγματοποιήθηκαν κατά τη διάρκεια της τρέχουσας συνεδρίας emulation. Μετρώνται μόνο τα resets που ενεργοποιήθηκαν μέσω των soft reset controls του Playback, όπως το κουμπί στην οθόνη, ένα πλήκτρο συντόμευσης ή ένα κουμπί χειριστηρίου.</translation>
+        <translation>Δείχνει πόσες φορές επανεκκινήσατε το παιχνίδι από την αρχή αυτής της συνεδρίας εξομοίωσης. Υπολογίζονται μόνο οι επανεκκινήσεις μέσω του Playback, με το κουμπί στην οθόνη, τη συντόμευση πληκτρολογίου ή το αντίστοιχο κουμπί στο χειριστήριο.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="146"/>
@@ -2613,7 +2613,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="173"/>
         <source>Enables the soft reset feature, allowing you to quickly reset the game without turning off the emulation. This is useful for quickly restarting a game or returning to the main menu.</source>
-        <translation>Ενεργοποιεί το soft reset, επιτρέποντάς σας να κάνετε γρήγορη επανεκκίνηση του παιχνιδιού χωρίς να κλείσετε το emulation. Χρήσιμο για επανεκκίνηση του παιχνιδιού ή για γρήγορη επιστροφή στο βασικό μενού.</translation>
+        <translation>Μπορείτε να επανεκκινήσετε το παιχνίδι χωρίς να διακόψετε την εξομοίωση. Έτσι μπορείτε να ξεκινήσετε γρήγορα από την αρχή ή να επιστρέψετε στο κύριο μενού.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="177"/>
@@ -3230,7 +3230,7 @@ Hardcore mode is active - cheats, rewind, save states and slow motion are disabl
         <location filename="../src/platform/desktop/ResetCounterWidget.cpp" line="17"/>
         <location filename="../src/platform/desktop/ResetCounterWidget.cpp" line="32"/>
         <source>Soft Resets: %1</source>
-        <translation>Soft Resets: %1</translation>
+        <translation>Επανεκκινήσεις παιχνιδιού: %1</translation>
     </message>
 </context>
 <context>
@@ -4175,7 +4175,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Δεν υπάρχουν στοιχεία συμβατότητας για αυτό το προσαρμοσμένο core.</translation>
+        <translation>Δεν υπάρχουν στοιχεία για τα συστήματα και τις λειτουργίες που υποστηρίζει αυτό το προσαρμοσμένο core.</translation>
     </message>
 </context>
 <context>
@@ -8388,7 +8388,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
         <source>Backing up save</source>
-        <translation>Αντιγραφή προόδου</translation>
+        <translation>Αντίγραφο ασφαλείας</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
@@ -8403,7 +8403,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
         <source>Uploading save</source>
-        <translation>Επαναφορά προόδου</translation>
+        <translation>Επαναφορά</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>

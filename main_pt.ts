@@ -469,7 +469,7 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
         <source>Online Multiplayer</source>
-        <translation>Multijogador online</translation>
+        <translation>Jogo online</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="108"/>
@@ -3084,7 +3084,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="118"/>
         <source>Can&apos;t reach netplay</source>
-        <translation>Não foi possível acessar o jogo em rede</translation>
+        <translation>Não foi possível acessar o jogo online</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="128"/>
@@ -3094,7 +3094,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="106"/>
         <source>Cartridge was removed. Netplay session ended.</source>
-        <translation>O cartucho foi removido. A sessão de jogo em rede foi encerrada.</translation>
+        <translation>O cartucho foi removido. A sessão de jogo online foi encerrada.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="124"/>
@@ -3110,7 +3110,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="83"/>
         <source>Couldn&apos;t reach the netplay relay. Check your internet connection and try again.</source>
-        <translation>Não foi possível acessar o servidor de retransmissão do jogo em rede. Verifique sua conexão com a internet e tente novamente.</translation>
+        <translation>Não foi possível conectar ao servidor de retransmissão do jogo online. Verifique sua conexão com a internet e tente novamente.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="127"/>
@@ -3180,12 +3180,12 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="114"/>
         <source>Something went wrong with netplay. Restart Playback and try again.</source>
-        <translation>Ocorreu um problema com o jogo em rede. Reinicie o Playback e tente novamente.</translation>
+        <translation>Ocorreu um problema com o jogo online. Reinicie o Playback e tente novamente.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="108"/>
         <source>The netplay relay responded but the message was malformed. Try again in a moment.</source>
-        <translation>O servidor de retransmissão do jogo em rede respondeu, mas a mensagem estava malformada. Tente novamente em instantes.</translation>
+        <translation>O servidor de retransmissão do jogo online enviou uma resposta inválida. Tente novamente em instantes.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="121"/>
@@ -3210,7 +3210,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
         <source>Your peer is running a different netplay version. Please update Playback on both sides.</source>
-        <translation>O outro jogador está usando uma versão diferente do jogo em rede. Atualizem o Playback nos dois dispositivos.</translation>
+        <translation>O outro jogador usa uma versão diferente do jogo online. Atualizem o Playback nos dois dispositivos.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="102"/>
@@ -4499,7 +4499,7 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Não há informações de compatibilidade para este core personalizado.</translation>
+        <translation>Não há informações sobre os sistemas e recursos suportados por este core personalizado.</translation>
     </message>
 </context>
 <context>
@@ -5273,7 +5273,7 @@ Verifique se os contatos estão limpos e se ele está bem encaixado.</translatio
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="277"/>
         <source>Save states are unavailable during netplay.</source>
-        <translation>Os estados salvos estão indisponíveis durante o jogo em rede.</translation>
+        <translation>Os estados salvos não estão disponíveis durante o jogo online.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="275"/>
@@ -7489,7 +7489,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="182"/>
         <source>Online Multiplayer</source>
-        <translation>Multijogador online</translation>
+        <translation>Jogo online</translation>
     </message>
 </context>
 <context>
@@ -8855,7 +8855,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
         <source>Netplay</source>
-        <translation>Multijogador online</translation>
+        <translation>Jogo online</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>

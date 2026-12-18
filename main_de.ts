@@ -4495,7 +4495,7 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Für benutzerdefinierte Cores sind keine Funktionsangaben verfügbar.</translation>
+        <translation>Für eigene Cores fehlen Angaben zu unterstützten Systemen und Funktionen.</translation>
     </message>
 </context>
 <context>

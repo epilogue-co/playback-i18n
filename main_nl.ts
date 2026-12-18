@@ -4499,7 +4499,7 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Functiegegevens zijn niet beschikbaar voor aangepaste cores.</translation>
+        <translation>Voor een eigen core is er geen informatie over de ondersteunde systemen en functies.</translation>
     </message>
 </context>
 <context>

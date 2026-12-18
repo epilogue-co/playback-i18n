@@ -4151,7 +4151,7 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Information om vilka funktioner som stöds saknas för egna cores.</translation>
+        <translation>Det saknas information om vilka system och funktioner din egen core stöder.</translation>
     </message>
 </context>
 <context>

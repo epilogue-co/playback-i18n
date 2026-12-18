@@ -469,7 +469,7 @@ No retires el cartucho mientras haya una operación en curso.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
         <source>Online Multiplayer</source>
-        <translation>Multijugador en línea</translation>
+        <translation>Juego en línea</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="108"/>
@@ -4499,7 +4499,7 @@ Por favor, asegúrate de que tus drivers gráficos estén actualizados.</transla
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>No hay datos de compatibilidad para este core personalizado.</translation>
+        <translation>No hay información sobre los sistemas y las funciones que admite este core personalizado.</translation>
     </message>
 </context>
 <context>
@@ -7489,7 +7489,7 @@ Recomendamos reiniciar Playback OS desde tu biblioteca de Steam para usar Steam 
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="182"/>
         <source>Online Multiplayer</source>
-        <translation>Multijugador en línea</translation>
+        <translation>Juego en línea</translation>
     </message>
 </context>
 <context>
@@ -8855,7 +8855,7 @@ Recomendamos reiniciar Playback OS desde tu biblioteca de Steam para usar Steam 
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
         <source>Netplay</source>
-        <translation>Multijugador en línea</translation>
+        <translation>Juego en línea</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>

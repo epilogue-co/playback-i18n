@@ -469,7 +469,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
         <source>Online Multiplayer</source>
-        <translation>Multiplayer online</translation>
+        <translation>Joc în rețea</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="108"/>
@@ -4505,7 +4505,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Nu sunt disponibile date de compatibilitate pentru acest core personalizat.</translation>
+        <translation>Nu avem informații despre sistemele și funcțiile pe care le acceptă acest core personalizat.</translation>
     </message>
 </context>
 <context>
@@ -7498,7 +7498,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="182"/>
         <source>Online Multiplayer</source>
-        <translation>Multiplayer online</translation>
+        <translation>Joc în rețea</translation>
     </message>
 </context>
 <context>
@@ -8864,7 +8864,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
         <source>Netplay</source>
-        <translation>Multiplayer online</translation>
+        <translation>Joc în rețea</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>
