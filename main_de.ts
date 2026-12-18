@@ -7663,17 +7663,17 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="110"/>
         <source>Default Game Boy preset</source>
-        <translation>Game Boy (Standard)</translation>
+        <translation>Game Boy-Standardpalette</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
         <source>Game Boy Color presets only</source>
-        <translation>Nur Game Boy Color</translation>
+        <translation>Nur Game Boy Color-Paletten</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="112"/>
         <source>Super Game Boy presets only</source>
-        <translation>Nur Super Game Boy</translation>
+        <translation>Nur Super Game Boy-Paletten</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="113"/>

@@ -7667,17 +7667,17 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="110"/>
         <source>Default Game Boy preset</source>
-        <translation>Game Boy padrão</translation>
+        <translation>Paleta padrão do Game Boy</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
         <source>Game Boy Color presets only</source>
-        <translation>Só Game Boy Color</translation>
+        <translation>Só paletas do Game Boy Color</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="112"/>
         <source>Super Game Boy presets only</source>
-        <translation>Só Super Game Boy</translation>
+        <translation>Só paletas do Super Game Boy</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="113"/>

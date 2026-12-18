@@ -7667,12 +7667,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
         <source>Game Boy Color presets only</source>
-        <translation>仅 Game Boy Color</translation>
+        <translation>仅限 Game Boy Color 调色板</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="112"/>
         <source>Super Game Boy presets only</source>
-        <translation>仅 Super Game Boy</translation>
+        <translation>仅限 Super Game Boy 调色板</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="113"/>

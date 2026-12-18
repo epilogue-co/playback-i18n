@@ -7667,12 +7667,12 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
         <source>Game Boy Color presets only</source>
-        <translation>Game Boy Color만</translation>
+        <translation>Game Boy Color 팔레트만</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="112"/>
         <source>Super Game Boy presets only</source>
-        <translation>Super Game Boy만</translation>
+        <translation>Super Game Boy 팔레트만</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="113"/>

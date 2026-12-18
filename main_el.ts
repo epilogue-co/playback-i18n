@@ -7343,17 +7343,17 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="110"/>
         <source>Default Game Boy preset</source>
-        <translation>Προεπιλογή Game Boy</translation>
+        <translation>Προεπιλεγμένη παλέτα Game Boy</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
         <source>Game Boy Color presets only</source>
-        <translation>Μόνο Game Boy Color</translation>
+        <translation>Μόνο παλέτες Game Boy Color</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="112"/>
         <source>Super Game Boy presets only</source>
-        <translation>Μόνο Super Game Boy</translation>
+        <translation>Μόνο παλέτες Super Game Boy</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="113"/>

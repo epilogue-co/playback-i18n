@@ -7667,12 +7667,12 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
         <source>Game Boy Color presets only</source>
-        <translation>Game Boy Color のみ</translation>
+        <translation>Game Boy Color のパレットのみ</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="112"/>
         <source>Super Game Boy presets only</source>
-        <translation>Super Game Boy のみ</translation>
+        <translation>Super Game Boy のパレットのみ</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="113"/>

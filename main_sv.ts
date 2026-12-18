@@ -7319,17 +7319,17 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="110"/>
         <source>Default Game Boy preset</source>
-        <translation>Game Boy (standard)</translation>
+        <translation>Standardpalett för Game Boy</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
         <source>Game Boy Color presets only</source>
-        <translation>Endast Game Boy Color</translation>
+        <translation>Endast paletter för Game Boy Color</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="112"/>
         <source>Super Game Boy presets only</source>
-        <translation>Endast Super Game Boy</translation>
+        <translation>Endast paletter för Super Game Boy</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="113"/>

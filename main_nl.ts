@@ -7667,17 +7667,17 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="110"/>
         <source>Default Game Boy preset</source>
-        <translation>Game Boy (standaard)</translation>
+        <translation>Standaardpalet van de Game Boy</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
         <source>Game Boy Color presets only</source>
-        <translation>Alleen Game Boy Color</translation>
+        <translation>Alleen Game Boy Color-paletten</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="112"/>
         <source>Super Game Boy presets only</source>
-        <translation>Alleen Super Game Boy</translation>
+        <translation>Alleen Super Game Boy-paletten</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="113"/>
