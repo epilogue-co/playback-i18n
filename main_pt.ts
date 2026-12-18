@@ -1260,6 +1260,11 @@ Versão: %2
 Renderizador: %3
 Fabricante: %4</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
+        <source>ROM integrity check failed</source>
+        <translation>Falha ao verificar a integridade da ROM</translation>
+    </message>
 </context>
 <context>
     <name>EmulatorContainer</name>
@@ -4564,6 +4569,11 @@ Verifique as configurações do core.</translation>
         <source>Screenshot %1</source>
         <translation>Captura de tela %1</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/components/games/GameGallery.qml" line="67"/>
+        <source>%1–%2 of %3</source>
+        <translation>%1–%2 de %3</translation>
+    </message>
 </context>
 <context>
     <name>GamesPage</name>
@@ -4626,6 +4636,11 @@ Verifique as configurações do core.</translation>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="56"/>
         <source>Insert a cartridge to begin.</source>
         <translation>Insira um cartucho para começar.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="78"/>
+        <source>Back</source>
+        <translation>Voltar</translation>
     </message>
 </context>
 <context>
@@ -5443,6 +5458,11 @@ Verifique se os contatos estão limpos e se ele está bem encaixado.</translatio
         <source>Hold for feedback</source>
         <translation>Segure para enviar comentários</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="764"/>
+        <source>Continue</source>
+        <translation>Continuar</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSShortcutOverlay</name>
@@ -6088,6 +6108,11 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
         <location filename="../src/qml/controllers/settings/controls/ControllerPreviewNavigation.qml" line="11"/>
         <source>Test controller</source>
         <translation>Testar controle</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="767"/>
+        <source>Cancel</source>
+        <translation>Cancelar</translation>
     </message>
 </context>
 <context>
@@ -6843,6 +6868,22 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
         <source>Cancel</source>
         <translation>Cancelar</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="41"/>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="182"/>
+        <source>Save and exit</source>
+        <translation>Salvar e sair</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="68"/>
+        <source>Save and exit writes your in-game save to the cartridge. Exit without saving leaves the cartridge unchanged.</source>
+        <translation>“Salvar e sair” grava no cartucho os dados salvos no jogo. Com “Sair sem salvar”, o conteúdo do cartucho não muda.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="182"/>
+        <source>Hold to exit without saving</source>
+        <translation>Segure para sair sem salvar</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSPauseGame</name>
@@ -7023,6 +7064,37 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="61"/>
         <source>Back</source>
         <translation>Voltar</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="21"/>
+        <source>Save and exit</source>
+        <translation>Salvar e sair</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="21"/>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>Take screenshot</source>
+        <translation>Capturar tela</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="24"/>
+        <source>Saved</source>
+        <translation>Salva</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>Select</source>
+        <translation>Selecionar</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>View screenshot</source>
+        <translation>Ver captura de tela</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="69"/>
+        <source>Hold to exit without saving</source>
+        <translation>Segure para sair sem salvar</translation>
     </message>
 </context>
 <context>
@@ -8892,6 +8964,154 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
         <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="38"/>
         <source>Install GLSLP shaders...</source>
         <translation>Instalar shaders GLSLP…</translation>
+    </message>
+</context>
+<context>
+    <name>LibraryDetailPageNavigation</name>
+    <message>
+        <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="43"/>
+        <source>View screenshot</source>
+        <translation>Ver captura de tela</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSDebugKeyboardHelp</name>
+    <message>
+        <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="69"/>
+        <source>Toggle Epilogue intro</source>
+        <translation>Ativar ou desativar a abertura da Epilogue</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="71"/>
+        <source>Insert or remove demo cartridge</source>
+        <translation>Inserir ou remover o cartucho de demonstração</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSScreenshotNavigation</name>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="29"/>
+        <source>Change shader</source>
+        <translation>Alterar shader</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="35"/>
+        <source>Hold to remove</source>
+        <translation>Segure para excluir</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="43"/>
+        <source>Back</source>
+        <translation>Voltar</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSScreenshotPreview</name>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="20"/>
+        <source>Less than a minute of play time</source>
+        <translation>Menos de um minuto de jogo</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="24"/>
+        <source>%n hours</source>
+        <translation>
+            <numerusform>%n hora</numerusform>
+            <numerusform>%n horas</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="24"/>
+        <source>1 hour</source>
+        <translation>1 hora</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="25"/>
+        <source>%n minutes</source>
+        <translation>
+            <numerusform>%n minuto</numerusform>
+            <numerusform>%n minutos</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="25"/>
+        <source>1 minute</source>
+        <translation>1 minuto</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="26"/>
+        <source>%1 and %2</source>
+        <translation>%1 e %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="27"/>
+        <source>%1 of play time</source>
+        <translation>%1 de jogo</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="32"/>
+        <source>Date unavailable</source>
+        <translation>Data indisponível</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="37"/>
+        <source>Today at %1</source>
+        <translation>Hoje às %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="38"/>
+        <source>Yesterday at %1</source>
+        <translation>Ontem às %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="39"/>
+        <source>On %1 at %2</source>
+        <translation>Em %1 às %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="89"/>
+        <source>This screenshot is no longer available.</source>
+        <translation>Esta captura de tela não está mais disponível.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="161"/>
+        <source>%1 of %2</source>
+        <translation>%1 de %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="161"/>
+        <source>Previewing memory</source>
+        <translation>Captura de tela</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="163"/>
+        <source>Captured</source>
+        <translation>Data da captura</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="164"/>
+        <source>After</source>
+        <translation>Após</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="165"/>
+        <source>Play time not recorded</source>
+        <translation>Tempo de jogo não registrado</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="166"/>
+        <source>Shader</source>
+        <translation>Shader</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="167"/>
+        <source>Saved at</source>
+        <translation>Local do arquivo</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="235"/>
+        <source>Could not save the shader change.</source>
+        <translation>Não foi possível salvar a alteração do shader.</translation>
     </message>
 </context>
 </TS>

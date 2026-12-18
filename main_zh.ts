@@ -1260,6 +1260,11 @@ OpenGL 详情:
 渲染器: %3
 供应商: %4</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
+        <source>ROM integrity check failed</source>
+        <translation>ROM 完整性校验失败</translation>
+    </message>
 </context>
 <context>
     <name>EmulatorContainer</name>
@@ -4562,6 +4567,11 @@ Please check core settings.</source>
         <source>Screenshot %1</source>
         <translation>截图 %1</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/components/games/GameGallery.qml" line="67"/>
+        <source>%1–%2 of %3</source>
+        <translation>%1–%2 / %3</translation>
+    </message>
 </context>
 <context>
     <name>GamesPage</name>
@@ -4624,6 +4634,11 @@ Please check core settings.</source>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="56"/>
         <source>Insert a cartridge to begin.</source>
         <translation>插入卡带即可开始。</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="78"/>
+        <source>Back</source>
+        <translation>返回</translation>
     </message>
 </context>
 <context>
@@ -5440,6 +5455,11 @@ Check the pins are clean and it&apos;s seated securely.</source>
         <source>Hold for feedback</source>
         <translation>长按提供反馈</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="764"/>
+        <source>Continue</source>
+        <translation>继续</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSShortcutOverlay</name>
@@ -6085,6 +6105,11 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/qml/controllers/settings/controls/ControllerPreviewNavigation.qml" line="11"/>
         <source>Test controller</source>
         <translation>测试手柄</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="767"/>
+        <source>Cancel</source>
+        <translation>取消</translation>
     </message>
 </context>
 <context>
@@ -6838,6 +6863,22 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="41"/>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="182"/>
+        <source>Save and exit</source>
+        <translation>保存并退出</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="68"/>
+        <source>Save and exit writes your in-game save to the cartridge. Exit without saving leaves the cartridge unchanged.</source>
+        <translation>选择“保存并退出”会将游戏内的存档写入卡带。选择“不保存并退出”不会更改卡带中的数据。</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="182"/>
+        <source>Hold to exit without saving</source>
+        <translation>长按即可不保存并退出</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSPauseGame</name>
@@ -7018,6 +7059,37 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="61"/>
         <source>Back</source>
         <translation>返回</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="21"/>
+        <source>Save and exit</source>
+        <translation>保存并退出</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="21"/>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>Take screenshot</source>
+        <translation>截取屏幕</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="24"/>
+        <source>Saved</source>
+        <translation>已保存</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>Select</source>
+        <translation>选择</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>View screenshot</source>
+        <translation>查看截图</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="69"/>
+        <source>Hold to exit without saving</source>
+        <translation>长按即可不保存并退出</translation>
     </message>
 </context>
 <context>
@@ -8887,6 +8959,152 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="38"/>
         <source>Install GLSLP shaders...</source>
         <translation>安装 GLSLP 着色器…</translation>
+    </message>
+</context>
+<context>
+    <name>LibraryDetailPageNavigation</name>
+    <message>
+        <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="43"/>
+        <source>View screenshot</source>
+        <translation>查看截图</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSDebugKeyboardHelp</name>
+    <message>
+        <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="69"/>
+        <source>Toggle Epilogue intro</source>
+        <translation>开启或关闭 Epilogue 片头</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="71"/>
+        <source>Insert or remove demo cartridge</source>
+        <translation>插入或取出演示卡带</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSScreenshotNavigation</name>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="29"/>
+        <source>Change shader</source>
+        <translation>更改着色器</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="35"/>
+        <source>Hold to remove</source>
+        <translation>长按删除</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="43"/>
+        <source>Back</source>
+        <translation>返回</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSScreenshotPreview</name>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="20"/>
+        <source>Less than a minute of play time</source>
+        <translation>不足一分钟</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="24"/>
+        <source>%n hours</source>
+        <translation>
+            <numerusform>%n 小时</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="24"/>
+        <source>1 hour</source>
+        <translation>1 小时</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="25"/>
+        <source>%n minutes</source>
+        <translation>
+            <numerusform>%n 分钟</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="25"/>
+        <source>1 minute</source>
+        <translation>1 分钟</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="26"/>
+        <source>%1 and %2</source>
+        <translation>%1%2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="27"/>
+        <source>%1 of play time</source>
+        <translation>%1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="32"/>
+        <source>Date unavailable</source>
+        <translation>日期不可用</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="37"/>
+        <source>Today at %1</source>
+        <translation>今天 %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="38"/>
+        <source>Yesterday at %1</source>
+        <translation>昨天 %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="39"/>
+        <source>On %1 at %2</source>
+        <translation>%1 %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="89"/>
+        <source>This screenshot is no longer available.</source>
+        <translation>这张截图已不可用。</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="161"/>
+        <source>%1 of %2</source>
+        <translation>第 %1 张，共 %2 张</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="161"/>
+        <source>Previewing memory</source>
+        <translation>截图</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="163"/>
+        <source>Captured</source>
+        <translation>截图时间</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="164"/>
+        <source>After</source>
+        <translation>截图时的游戏时长</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="165"/>
+        <source>Play time not recorded</source>
+        <translation>未记录游戏时长</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="166"/>
+        <source>Shader</source>
+        <translation>着色器</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="167"/>
+        <source>Saved at</source>
+        <translation>保存位置</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="235"/>
+        <source>Could not save the shader change.</source>
+        <translation>无法保存着色器更改。</translation>
     </message>
 </context>
 </TS>
