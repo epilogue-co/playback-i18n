@@ -486,8 +486,8 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
-        <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Μπορείτε να αλλάξετε το core του εξομοιωτή για τη συσκευή Operator. Κατεβάστε ένα core ή χρησιμοποιήστε το δικό σας. Η Epilogue υποστηρίζει όλες τις λειτουργίες μόνο σε ορισμένα core.</translation>
+        <source>Choose an emulation core for your Operator. Download one in Playback or use your own. Some features may be unavailable with cores that Epilogue doesn&apos;t fully support.</source>
+        <translation>Επιλέξτε το core εξομοίωσης για το Operator σας. Κατεβάστε ένα core μέσα από το Playback ή χρησιμοποιήστε το δικό σας. Αν η Epilogue δεν υποστηρίζει πλήρως το core, ορισμένες λειτουργίες ενδέχεται να μην είναι διαθέσιμες.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -728,6 +728,11 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
+        <source>Homebrew integrity check failed</source>
+        <translation>Ο έλεγχος ακεραιότητας του homebrew απέτυχε</translation>
+    </message>
+    <message>
+        <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
         <source>Written game data integrity check failed</source>
         <translation>Ο έλεγχος ακεραιότητας εγγεγραμμένων δεδομένων απέτυχε</translation>
     </message>
@@ -892,8 +897,8 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="19"/>
-        <source>Writing a game</source>
-        <translation>Εγγραφή παιχνιδιού</translation>
+        <source>Uploading homebrew</source>
+        <translation>Εγγραφή homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="21"/>
@@ -917,8 +922,8 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="35"/>
-        <source>While a game is written to the cartridge.</source>
-        <translation>Κατά την εγγραφή παιχνιδιού στην κασέτα.</translation>
+        <source>While homebrew is uploaded to the cartridge.</source>
+        <translation>Κατά την εγγραφή homebrew στην κασέτα.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="37"/>
@@ -1125,8 +1130,8 @@ Do not remove the cartridge while any operation is running.</source>
     <name>DeviceSwitcherDropdown</name>
     <message>
         <location filename="../src/platform/desktop/DeviceSwitcherDropdown.cpp" line="96"/>
-        <source>Expand your collection on epilogue.co</source>
-        <translation>Επεκτείνετε τη συλλογή σας στο epilogue.co</translation>
+        <source>Explore hardware at epilogue.co</source>
+        <translation>Δείτε τις συσκευές στο epilogue.co</translation>
     </message>
 </context>
 <context>
@@ -1141,8 +1146,8 @@ Do not remove the cartridge while any operation is running.</source>
     <name>Emulator</name>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
-        <source>ROM integrity check failed. Do you want to continue loading?</source>
-        <translation>Ο έλεγχος ακεραιότητας ROM απέτυχε. Θέλετε να συνεχίσετε τη φόρτωση;</translation>
+        <source>Game data integrity check failed. Do you want to continue loading?</source>
+        <translation>Ο έλεγχος ακεραιότητας των δεδομένων του παιχνιδιού απέτυχε. Θέλετε να συνεχίσετε τη φόρτωση;</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
@@ -1178,8 +1183,8 @@ Renderer: %3
     </message>
     <message>
         <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
-        <source>ROM integrity check failed</source>
-        <translation>Αποτυχία ελέγχου ακεραιότητας ROM</translation>
+        <source>Game data integrity check failed</source>
+        <translation>Αποτυχία ελέγχου ακεραιότητας των δεδομένων του παιχνιδιού</translation>
     </message>
 </context>
 <context>
@@ -1799,8 +1804,8 @@ please do not disconnect the device.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
-        <source>Link Playback to your Discord account, and share the exact game you’re playing with your friends!</source>
-        <translation>Συνδέστε το Playback με τον λογαριασμό σας στο Discord και μοιραστείτε το παιχνίδι που παίζετε με τους φίλους σας!</translation>
+        <source>Link Playback to your Discord account and show your friends which game you’re playing!</source>
+        <translation>Συνδέστε το Playback με τον λογαριασμό σας στο Discord για να βλέπουν οι φίλοι σας ποιο παιχνίδι παίζετε!</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/IntegrationsSettingsText.cpp" line="28"/>
@@ -1895,7 +1900,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>Η αντιγραφή του παιχνιδιού ολοκληρώθηκε</translation>
+        <translation>Η αρχειοθέτηση του παιχνιδιού ολοκληρώθηκε</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -1910,8 +1915,8 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="192"/>
-        <source>Game was written: %1</source>
-        <translation>Το παιχνίδι γράφτηκε: %1</translation>
+        <source>Homebrew uploaded: %1</source>
+        <translation>Το homebrew γράφτηκε: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
@@ -1936,7 +1941,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>Αποτυχία αντιγραφής του παιχνιδιού</translation>
+        <translation>Αποτυχία αρχειοθέτησης του παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -1950,8 +1955,8 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="245"/>
-        <source>Failed to write game data to the cartridge.</source>
-        <translation>Η εγγραφή δεδομένων παιχνιδιού στην κασέτα απέτυχε.</translation>
+        <source>Failed to upload homebrew to the cartridge.</source>
+        <translation>Η εγγραφή του homebrew στην κασέτα απέτυχε.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
@@ -2212,7 +2217,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>Αντιγραφή παιχνιδιού</translation>
+        <translation>Αρχειοθέτηση παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
@@ -3608,26 +3613,26 @@ Please make sure it&apos;s connected.</source>
     <name>ViewRouter</name>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="137"/>
-        <source>Archive your game data securely on your computer, making a digital equivalent of your game collection. Game files are compatible with your chosen emulator.
+        <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. You can use the file with other emulators, software or hardware.
 
-Tip: Our app runs a Data Integrity Test to make sure that you are getting an accurate reproduction of the cartridge’s content.</source>
-        <translation>Αντιγράψτε με ασφάλεια τα παιχνίδια στον υπολογιστή σας για να δημιουργήσετε μια ψηφιακή συλλογή. Μπορείτε να ανοίξετε τα αρχεία με τον εξομοιωτή της επιλογής σας.
+Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
+        <translation>Δημιουργήστε ένα αντίγραφο αρχειοθέτησης μιας κασέτας που σας ανήκει και φυλάξτε το στον υπολογιστή σας, ώστε το παιχνίδι να διατηρηθεί αν η κασέτα χαλάσει. Μπορείτε να χρησιμοποιήσετε το αρχείο με άλλους εξομοιωτές, λογισμικού ή υλικού.
 
-Συμβουλή: Η εφαρμογή ελέγχει την ακεραιότητα των δεδομένων για να διασφαλίσει ότι το αντίγραφο είναι πιστό στο περιεχόμενο της κασέτας.</translation>
+Συμβουλή: Το Playback ελέγχει την ακεραιότητα των δεδομένων για να επιβεβαιώσει ότι το αντίγραφο ταιριάζει με το περιεχόμενο της κασέτας.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>Αντιγραφή παιχνιδιού</translation>
+        <translation>Αρχειοθέτηση παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
-        <source>Overwrite the game data on your cartridge with a different file. Make sure the game file you’re writing is valid by testing it in an external emulator first.
+        <source>Write your homebrew game to a rewritable cartridge and play it on original hardware. This replaces the data already on the cartridge.
 
-Tip: Transfer your homebrew game to a cartridge and play it on original hardware.</source>
-        <translation>Αντικαταστήστε το παιχνίδι στην κασέτα με ένα άλλο αρχείο. Πριν το γράψετε στην κασέτα, δοκιμάστε το σε εξωτερικό εξομοιωτή για να βεβαιωθείτε ότι λειτουργεί.
+Tip: Test the file in an emulator first to make sure it works.</source>
+        <translation>Γράψτε το παιχνίδι homebrew σας σε μια επανεγγράψιμη κασέτα και παίξτε το στην αρχική κονσόλα. Τα δεδομένα που υπάρχουν ήδη στην κασέτα θα αντικατασταθούν.
 
-Συμβουλή: Γράψτε το παιχνίδι homebrew σε μια κασέτα για να το παίξετε στην αρχική κονσόλα.</translation>
+Συμβουλή: Δοκιμάστε πρώτα το αρχείο σε έναν εξομοιωτή για να βεβαιωθείτε ότι λειτουργεί.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
@@ -3788,8 +3793,8 @@ Please ensure your graphics drivers are up to date.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
-        <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>Δημιουργήστε αντίγραφα ασφαλείας, μεταφέρετε και διαχειριστείτε παιχνίδια και αποθηκευμένα δεδομένα από επίσημες κασέτες ή κασέτες homebrew.</translation>
+        <source>Back up your games and saves, upload homebrew, and manage your save data.</source>
+        <translation>Αρχειοθετήστε τα παιχνίδια σας, δημιουργήστε αντίγραφα των αποθηκεύσεών σας, γράψτε homebrew και διαχειριστείτε τα αποθηκευμένα δεδομένα σας.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
@@ -4323,8 +4328,8 @@ Please check core settings.</source>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
-        <source>Navigate your whole game collection.</source>
-        <translation>Περιηγηθείτε σε ολόκληρη τη συλλογή παιχνιδιών σας.</translation>
+        <source>Browse all your cartridges.</source>
+        <translation>Περιηγηθείτε σε όλες τις κασέτες σας.</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -4454,8 +4459,8 @@ Please check core settings.</source>
     </message>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
-        <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>Κανένα παιχνίδι δεν ταιριάζει με αυτό το φίλτρο. Επιλέξτε Όλα για να δείτε τη συλλογή σας.</translation>
+        <source>No games match this filter. Choose All to see all your cartridges.</source>
+        <translation>Κανένα παιχνίδι δεν ταιριάζει με αυτό το φίλτρο. Επιλέξτε «Όλα» για να δείτε όλες τις κασέτες σας.</translation>
     </message>
 </context>
 <context>
@@ -7255,8 +7260,8 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
-        <source>Boot with the console&apos;s real BIOS when one is in Playback&apos;s system folder. Games run the same without it.</source>
-        <translation>Εκκίνηση με το αυθεντικό BIOS της κονσόλας, αν υπάρχει στον φάκελο συστήματος του Playback. Τα παιχνίδια λειτουργούν το ίδιο και χωρίς αυτό.</translation>
+        <source>Boot with a BIOS file when one is in Playback&apos;s system folder. Games can also run without it.</source>
+        <translation>Κατά την εκκίνηση χρησιμοποιείται ένα αρχείο BIOS, αν υπάρχει στον φάκελο συστήματος του Playback. Τα παιχνίδια λειτουργούν και χωρίς αυτό.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="59"/>
@@ -7795,13 +7800,13 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
-        <source>Game hotfixes</source>
-        <translation>Διορθώσεις παιχνιδιών</translation>
+        <source>Compatibility fixes</source>
+        <translation>Διορθώσεις συμβατότητας</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
-        <source>Applies fixes for games that shipped with bugs, including a few that misbehaved on real hardware.</source>
-        <translation>Διορθώνει σφάλματα που υπήρχαν από την κυκλοφορία των παιχνιδιών, ακόμη και όσα εμφανίζονταν στην πραγματική κονσόλα.</translation>
+        <source>Adjusts emulation to work around known issues in some games, including issues that also occur on the original hardware.</source>
+        <translation>Προσαρμόζει την εξομοίωση για να παρακάμψει γνωστά προβλήματα ορισμένων παιχνιδιών. Μερικά από αυτά εμφανίζονται και στην αρχική κονσόλα.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
@@ -7860,8 +7865,8 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
-        <source>Some older ROM hacks need this to display graphics correctly. Leave it off for normal games. It makes video emulation slower and less accurate.</source>
-        <translation>Ορισμένα παλιότερα ROM hacks χρειάζονται αυτή τη ρύθμιση για να εμφανίζονται σωστά τα γραφικά. Αφήστε τη απενεργοποιημένη στα κανονικά παιχνίδια, γιατί κάνει την εξομοίωση των γραφικών πιο αργή και λιγότερο ακριβή.</translation>
+        <source>Leave this off unless an older homebrew game displays graphics incorrectly. It makes video emulation slower and less accurate.</source>
+        <translation>Ενεργοποιήστε αυτή την επιλογή μόνο αν τα γραφικά σε κάποιο παλιότερο παιχνίδι homebrew δεν εμφανίζονται σωστά. Η εξομοίωση των γραφικών γίνεται πιο αργή και λιγότερο ακριβής.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
@@ -7870,8 +7875,8 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
-        <source>Some older Super Mario World ROM hacks need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
-        <translation>Ορισμένα παλιότερα ROM hacks του Super Mario World χρειάζονται ξεχωριστή μνήμη για το εφέ της ηχούς. Ενεργοποιήστε τη ρύθμιση μόνο αν το παιχνίδι κλείνει απρόσμενα χωρίς αυτή.</translation>
+        <source>Some older homebrew games may need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>Ορισμένα παλιότερα παιχνίδια homebrew ενδέχεται να χρειάζονται ξεχωριστή μνήμη για το εφέ της ηχούς. Ενεργοποιήστε την επιλογή μόνο αν το παιχνίδι κολλάει χωρίς αυτήν.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>
@@ -8363,7 +8368,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
         <source>Backing up game</source>
-        <translation>Αντιγραφή παιχνιδιού</translation>
+        <translation>Αρχειοθέτηση παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>

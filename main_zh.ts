@@ -498,8 +498,8 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
-        <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>你可以更换 Operator 使用的 Core，既可以从网上下载，也可以使用已有的 Core。Epilogue 仅在部分 Core 上支持全部功能。</translation>
+        <source>Choose an emulation core for your Operator. Download one in Playback or use your own. Some features may be unavailable with cores that Epilogue doesn&apos;t fully support.</source>
+        <translation>选择 Operator 使用的模拟器 Core。你可以从 Playback 下载 Core，也可以使用已有的 Core。如果 Epilogue 未完全支持所选的 Core，部分功能可能无法使用。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -754,6 +754,11 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
+        <source>Homebrew integrity check failed</source>
+        <translation>自制软件完整性检查失败</translation>
+    </message>
+    <message>
+        <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
         <source>Written game data integrity check failed</source>
         <translation>写入游戏数据完整性检查失败</translation>
     </message>
@@ -924,8 +929,8 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="19"/>
-        <source>Writing a game</source>
-        <translation>写入游戏</translation>
+        <source>Uploading homebrew</source>
+        <translation>写入自制软件</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="21"/>
@@ -949,8 +954,8 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="35"/>
-        <source>While a game is written to the cartridge.</source>
-        <translation>向卡带写入游戏时。</translation>
+        <source>While homebrew is uploaded to the cartridge.</source>
+        <translation>向卡带写入自制软件时。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="37"/>
@@ -1163,8 +1168,8 @@ Get it on epilogue.co</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSwitcherDropdown.cpp" line="96"/>
-        <source>Expand your collection on epilogue.co</source>
-        <translation>来epilogue.co拓展你的收藏</translation>
+        <source>Explore hardware at epilogue.co</source>
+        <translation>在 epilogue.co 查看硬件产品</translation>
     </message>
 </context>
 <context>
@@ -1225,8 +1230,8 @@ OpenGL 详情:
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
-        <source>ROM integrity check failed. Do you want to continue loading?</source>
-        <translation>ROM 完整性校验失败。要继续加载吗？</translation>
+        <source>Game data integrity check failed. Do you want to continue loading?</source>
+        <translation>游戏数据完整性校验失败。要继续加载吗？</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
@@ -1262,8 +1267,8 @@ OpenGL 详情:
     </message>
     <message>
         <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
-        <source>ROM integrity check failed</source>
-        <translation>ROM 完整性校验失败</translation>
+        <source>Game data integrity check failed</source>
+        <translation>游戏数据完整性校验失败</translation>
     </message>
 </context>
 <context>
@@ -1897,8 +1902,8 @@ please do not disconnect the device.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
-        <source>Link Playback to your Discord account, and share the exact game you’re playing with your friends!</source>
-        <translation>将 Playback 与你的 Discord 账号关联，把你正在玩的游戏准确分享给朋友！</translation>
+        <source>Link Playback to your Discord account and show your friends which game you’re playing!</source>
+        <translation>将 Playback 关联到你的 Discord 账号，让好友看到你正在玩哪款游戏！</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/IntegrationsSettingsText.cpp" line="28"/>
@@ -2017,8 +2022,8 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="192"/>
-        <source>Game was written: %1</source>
-        <translation>游戏已写入: %1</translation>
+        <source>Homebrew uploaded: %1</source>
+        <translation>自制软件已写入: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
@@ -2057,8 +2062,8 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="245"/>
-        <source>Failed to write game data to the cartridge.</source>
-        <translation>无法将游戏数据写入卡带。</translation>
+        <source>Failed to upload homebrew to the cartridge.</source>
+        <translation>无法将自制软件写入卡带。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
@@ -3911,12 +3916,12 @@ Please make sure it&apos;s connected.</source>
     <name>ViewRouter</name>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="137"/>
-        <source>Archive your game data securely on your computer, making a digital equivalent of your game collection. Game files are compatible with your chosen emulator.
+        <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. You can use the file with other emulators, software or hardware.
 
-Tip: Our app runs a Data Integrity Test to make sure that you are getting an accurate reproduction of the cartridge’s content.</source>
-        <translation>将游戏数据安全地归档在电脑上，制作与游戏收藏等效的数字版本。游戏文件与你选择的模拟器兼容。
+Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
+        <translation>为你拥有的卡带制作归档副本并保存在电脑上，即使卡带损坏，游戏也能得以保存。该文件可用于其他模拟器，无论是软件还是硬件。
 
-提示：我们的应用会进行数据完整性检查，以确保卡带内容的精确复制。</translation>
+提示：Playback 会进行数据完整性检查，以确认副本与卡带内容一致。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
@@ -3925,12 +3930,12 @@ Tip: Our app runs a Data Integrity Test to make sure that you are getting an acc
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
-        <source>Overwrite the game data on your cartridge with a different file. Make sure the game file you’re writing is valid by testing it in an external emulator first.
+        <source>Write your homebrew game to a rewritable cartridge and play it on original hardware. This replaces the data already on the cartridge.
 
-Tip: Transfer your homebrew game to a cartridge and play it on original hardware.</source>
-        <translation>用不同的文件覆盖卡带上的游戏数据。请先在外部模拟器中测试并确保你要写入的游戏文件有效。
+Tip: Test the file in an emulator first to make sure it works.</source>
+        <translation>将你的自制软件写入可擦写卡带，并在原始硬件上运行。卡带上已有的数据将被替换。
 
-提示：将你的自制软件转移到卡带上，并在原始硬件上运行。</translation>
+提示：请先在模拟器中测试文件，确保其可以正常运行。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
@@ -4107,8 +4112,8 @@ Please ensure your graphics drivers are up to date.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
-        <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>备份、传输和管理正版游戏、自制游戏及其存档。</translation>
+        <source>Back up your games and saves, upload homebrew, and manage your save data.</source>
+        <translation>备份你的游戏和存档、写入自制软件并管理你的存档数据。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
@@ -4641,8 +4646,8 @@ Please check core settings.</source>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
-        <source>Navigate your whole game collection.</source>
-        <translation>浏览你的全部游戏收藏。</translation>
+        <source>Browse all your cartridges.</source>
+        <translation>浏览你的所有卡带。</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -4772,8 +4777,8 @@ Please check core settings.</source>
     </message>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
-        <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>没有符合此筛选条件的游戏。选择“全部”可查看你的游戏收藏。</translation>
+        <source>No games match this filter. Choose All to see all your cartridges.</source>
+        <translation>没有符合此筛选条件的游戏。选择“全部”即可查看你的所有卡带。</translation>
     </message>
 </context>
 <context>
@@ -7570,8 +7575,8 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
-        <source>Boot with the console&apos;s real BIOS when one is in Playback&apos;s system folder. Games run the same without it.</source>
-        <translation>如果 Playback 系统文件夹中有主机原版 BIOS，则使用它启动。即使没有 BIOS，游戏也能照常运行。</translation>
+        <source>Boot with a BIOS file when one is in Playback&apos;s system folder. Games can also run without it.</source>
+        <translation>如果 Playback 的系统文件夹中有 BIOS 文件，启动时就会使用该文件。没有 BIOS 文件也能运行游戏。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="59"/>
@@ -8110,13 +8115,13 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
-        <source>Game hotfixes</source>
-        <translation>游戏修复</translation>
+        <source>Compatibility fixes</source>
+        <translation>兼容性修复</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
-        <source>Applies fixes for games that shipped with bugs, including a few that misbehaved on real hardware.</source>
-        <translation>修复游戏发行时已有的错误，包括某些在实机上也会出现的问题。</translation>
+        <source>Adjusts emulation to work around known issues in some games, including issues that also occur on the original hardware.</source>
+        <translation>调整模拟方式，避开部分游戏的已知问题。其中一些问题在原版主机上也会出现。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
@@ -8175,8 +8180,8 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
-        <source>Some older ROM hacks need this to display graphics correctly. Leave it off for normal games. It makes video emulation slower and less accurate.</source>
-        <translation>部分早期的 ROM 改版游戏需要开启此选项才能正常显示画面。开启后图形模拟会变慢，准确性也会降低。运行普通游戏时请关闭。</translation>
+        <source>Leave this off unless an older homebrew game displays graphics incorrectly. It makes video emulation slower and less accurate.</source>
+        <translation>仅当较早的自制游戏出现画面异常时才启用此选项。启用后，视频模拟的速度和精度都会降低。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
@@ -8185,8 +8190,8 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
-        <source>Some older Super Mario World ROM hacks need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
-        <translation>部分早期的 Super Mario World 改版 ROM 需要为回声效果单独分配内存。仅当关闭此选项会导致游戏崩溃时才开启。</translation>
+        <source>Some older homebrew games may need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>部分较早的自制游戏可能需要单独的内存来处理回声效果。仅当关闭此选项会导致游戏崩溃时才启用。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>

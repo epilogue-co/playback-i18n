@@ -498,8 +498,8 @@ Non rimuoverla durante le operazioni.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
-        <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Puoi cambiare il core di emulazione del tuo Operator. Scarica un core da Internet o usane uno tuo. Epilogue supporta tutte le funzioni solo con alcuni core.</translation>
+        <source>Choose an emulation core for your Operator. Download one in Playback or use your own. Some features may be unavailable with cores that Epilogue doesn&apos;t fully support.</source>
+        <translation>Scegli il core di emulazione per il tuo Operator. Scaricane uno da Playback o usa il tuo. Se Epilogue non offre supporto completo per il core scelto, alcune funzioni potrebbero non essere disponibili.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -710,7 +710,7 @@ Non rimuoverla durante le operazioni.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="127"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback ha rilevato delle differenze tra i dati di gioco previsti e quelli della copia. Pulisci i contatti della cartuccia e riprova.</translation>
+        <translation>Playback ha rilevato una differenza tra i dati del backup e quelli previsti per questo gioco. Pulisci i contatti della cartuccia e riprova.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
@@ -751,6 +751,11 @@ Non rimuoverla durante le operazioni.</translation>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="220"/>
         <source>The cartridge was erased successfully, but the data written does not match the data read back. This issue might occur with some homebrew cartridges. Make sure the game is playable, either by testing on an original console or in the Playback app.</source>
         <translation>La cartuccia è stata cancellata, ma i dati riletti durante la verifica non corrispondono a quelli scritti. Può succedere con alcune cartucce homebrew. Prova il gioco su una console originale o in Playback per verificare che funzioni.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
+        <source>Homebrew integrity check failed</source>
+        <translation>Verifica dell’integrità dell’homebrew non riuscita</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
@@ -817,7 +822,7 @@ Non rimuoverla durante le operazioni.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="135"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback ha rilevato delle differenze tra i dati di gioco previsti e quelli della copia. Pulisci i contatti della cartuccia e riprova.</translation>
+        <translation>Playback ha rilevato una differenza tra i dati del backup e quelli previsti per questo gioco. Pulisci i contatti della cartuccia e riprova.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
@@ -924,8 +929,8 @@ Non rimuoverla durante le operazioni.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="19"/>
-        <source>Writing a game</source>
-        <translation>Scrittura del gioco</translation>
+        <source>Uploading homebrew</source>
+        <translation>Scrittura homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="21"/>
@@ -949,8 +954,8 @@ Non rimuoverla durante le operazioni.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="35"/>
-        <source>While a game is written to the cartridge.</source>
-        <translation>Durante la scrittura di un gioco sulla cartuccia.</translation>
+        <source>While homebrew is uploaded to the cartridge.</source>
+        <translation>Durante la scrittura di un homebrew sulla cartuccia.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="37"/>
@@ -1163,8 +1168,8 @@ Lo trovi su epilogue.co</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSwitcherDropdown.cpp" line="96"/>
-        <source>Expand your collection on epilogue.co</source>
-        <translation>Espandi la tua collezione su epilogue.co</translation>
+        <source>Explore hardware at epilogue.co</source>
+        <translation>Scopri i dispositivi su epilogue.co</translation>
     </message>
 </context>
 <context>
@@ -1225,8 +1230,8 @@ Assicurati che i tuoi driver grafici siano aggiornati.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
-        <source>ROM integrity check failed. Do you want to continue loading?</source>
-        <translation>Controllo di integrità della ROM non riuscito. Vuoi continuare il caricamento?</translation>
+        <source>Game data integrity check failed. Do you want to continue loading?</source>
+        <translation>La verifica dell’integrità dei dati di gioco non è riuscita. Vuoi continuare il caricamento?</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
@@ -1262,8 +1267,8 @@ Fornitore: %4</translation>
     </message>
     <message>
         <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
-        <source>ROM integrity check failed</source>
-        <translation>Verifica dell’integrità della ROM non riuscita</translation>
+        <source>Game data integrity check failed</source>
+        <translation>Verifica dell’integrità dei dati di gioco non riuscita</translation>
     </message>
 </context>
 <context>
@@ -1899,7 +1904,7 @@ non scollegare il dispositivo.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
-        <source>Link Playback to your Discord account, and share the exact game you’re playing with your friends!</source>
+        <source>Link Playback to your Discord account and show your friends which game you’re playing!</source>
         <translation>Collega Playback al tuo account Discord e mostra agli amici a cosa stai giocando!</translation>
     </message>
     <message>
@@ -2004,7 +2009,7 @@ Prova a pulire i contatti della cartuccia e a reinserirla nel dispositivo.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>Copia del gioco completata</translation>
+        <translation>Archiviazione del gioco completata</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -2019,8 +2024,8 @@ Prova a pulire i contatti della cartuccia e a reinserirla nel dispositivo.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="192"/>
-        <source>Game was written: %1</source>
-        <translation>Gioco scritto: %1</translation>
+        <source>Homebrew uploaded: %1</source>
+        <translation>Homebrew scritto: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
@@ -2045,7 +2050,7 @@ Prova a pulire i contatti della cartuccia e a reinserirla nel dispositivo.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>Copia del gioco non riuscita</translation>
+        <translation>Archiviazione del gioco non riuscita</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -2059,8 +2064,8 @@ Prova a pulire i contatti della cartuccia e a reinserirla nel dispositivo.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="245"/>
-        <source>Failed to write game data to the cartridge.</source>
-        <translation>Scrittura dei dati di gioco sulla cartuccia non riuscita.</translation>
+        <source>Failed to upload homebrew to the cartridge.</source>
+        <translation>Scrittura dell’homebrew sulla cartuccia non riuscita.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
@@ -2320,7 +2325,7 @@ Prova a pulire i contatti della cartuccia e a reinserirla nel dispositivo.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>Copia gioco</translation>
+        <translation>Archivia gioco</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
@@ -3916,26 +3921,26 @@ Verifica che sia collegato.</translation>
     <name>ViewRouter</name>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="137"/>
-        <source>Archive your game data securely on your computer, making a digital equivalent of your game collection. Game files are compatible with your chosen emulator.
+        <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. You can use the file with other emulators, software or hardware.
 
-Tip: Our app runs a Data Integrity Test to make sure that you are getting an accurate reproduction of the cartridge’s content.</source>
-        <translation>Archivia i tuoi giochi sul computer per creare una copia digitale della tua collezione. Puoi usare i file con l’emulatore che preferisci.
+Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
+        <translation>Crea una copia d’archivio di una cartuccia di tua proprietà e conservala sul computer, così il gioco è al sicuro se la cartuccia si guasta. Puoi usare il file con altri emulatori, software o hardware.
 
-Nota: l’app verifica l’integrità dei dati per assicurarsi che la copia corrisponda esattamente al contenuto della cartuccia.</translation>
+Suggerimento: Playback verifica l’integrità dei dati per confermare che la copia corrisponda al contenuto della cartuccia.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>Copia gioco</translation>
+        <translation>Archivia gioco</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
-        <source>Overwrite the game data on your cartridge with a different file. Make sure the game file you’re writing is valid by testing it in an external emulator first.
+        <source>Write your homebrew game to a rewritable cartridge and play it on original hardware. This replaces the data already on the cartridge.
 
-Tip: Transfer your homebrew game to a cartridge and play it on original hardware.</source>
-        <translation>Sovrascrivi il gioco sulla cartuccia con un altro file. Prima di procedere, prova il file in un emulatore esterno per verificare che funzioni.
+Tip: Test the file in an emulator first to make sure it works.</source>
+        <translation>Scrivi il tuo gioco homebrew su una cartuccia riscrivibile e giocaci sulla console originale. I dati già presenti sulla cartuccia verranno sostituiti.
 
-Suggerimento: scrivi il tuo gioco homebrew su una cartuccia per giocarci sulla console originale.</translation>
+Suggerimento: prova prima il file in un emulatore per verificare che funzioni.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
@@ -4112,8 +4117,8 @@ Assicurati che i driver grafici siano aggiornati.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
-        <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>Effettua backup, trasferisci e gestisci giochi ufficiali/homebrew e dati di salvataggio.</translation>
+        <source>Back up your games and saves, upload homebrew, and manage your save data.</source>
+        <translation>Archivia i tuoi giochi, copia i salvataggi, scrivi homebrew e gestisci i tuoi dati di salvataggio.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
@@ -4647,8 +4652,8 @@ Controlla le impostazioni del core.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
-        <source>Navigate your whole game collection.</source>
-        <translation>Esplora tutta la tua collezione di giochi.</translation>
+        <source>Browse all your cartridges.</source>
+        <translation>Sfoglia tutte le tue cartucce.</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -4778,8 +4783,8 @@ Controlla le impostazioni del core.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
-        <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>Nessun gioco corrisponde a questo filtro. Scegli Tutti per vedere la tua raccolta.</translation>
+        <source>No games match this filter. Choose All to see all your cartridges.</source>
+        <translation>Nessun gioco corrisponde a questo filtro. Scegli «Tutti» per vedere tutte le tue cartucce.</translation>
     </message>
 </context>
 <context>
@@ -7579,8 +7584,8 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
-        <source>Boot with the console&apos;s real BIOS when one is in Playback&apos;s system folder. Games run the same without it.</source>
-        <translation>Avvia la console con il BIOS originale se è presente nella cartella di sistema di Playback. I giochi funzionano allo stesso modo anche senza.</translation>
+        <source>Boot with a BIOS file when one is in Playback&apos;s system folder. Games can also run without it.</source>
+        <translation>All’avvio usa un file BIOS, se presente nella cartella di sistema di Playback. I giochi funzionano anche senza.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="59"/>
@@ -8119,13 +8124,13 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
-        <source>Game hotfixes</source>
-        <translation>Correzioni per i giochi</translation>
+        <source>Compatibility fixes</source>
+        <translation>Correzioni di compatibilità</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
-        <source>Applies fixes for games that shipped with bugs, including a few that misbehaved on real hardware.</source>
-        <translation>Corregge errori presenti nei giochi pubblicati, inclusi alcuni che si verificavano anche sulla console originale.</translation>
+        <source>Adjusts emulation to work around known issues in some games, including issues that also occur on the original hardware.</source>
+        <translation>Adatta l’emulazione per aggirare alcuni problemi noti dei giochi, compresi quelli che si presentano anche sulla console originale.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
@@ -8184,8 +8189,8 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
-        <source>Some older ROM hacks need this to display graphics correctly. Leave it off for normal games. It makes video emulation slower and less accurate.</source>
-        <translation>Alcune vecchie ROM modificate richiedono questa opzione per visualizzare correttamente la grafica. Lasciala disattivata per i giochi normali, perché rende l’emulazione video più lenta e meno precisa.</translation>
+        <source>Leave this off unless an older homebrew game displays graphics incorrectly. It makes video emulation slower and less accurate.</source>
+        <translation>Attiva questa opzione solo se un vecchio gioco homebrew presenta difetti grafici. Rende l’emulazione video più lenta e meno precisa.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
@@ -8194,8 +8199,8 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
-        <source>Some older Super Mario World ROM hacks need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
-        <translation>Alcune vecchie ROM modificate di Super Mario World richiedono una memoria separata per l’eco. Attiva questa opzione solo se altrimenti il gioco si blocca.</translation>
+        <source>Some older homebrew games may need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>Alcuni vecchi giochi homebrew possono richiedere un’area di memoria separata per l’effetto eco. Attiva questa opzione solo se il gioco si blocca senza di essa.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>
@@ -8687,7 +8692,7 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
         <source>Backing up game</source>
-        <translation>Copia del gioco</translation>
+        <translation>Archiviazione del gioco</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>

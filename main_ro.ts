@@ -498,8 +498,8 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
-        <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Alege core-ul de emulare pentru dispozitivul Operator. Poți descărca un core sau poți folosi unul pe care îl ai deja. Epilogue oferă suport complet doar pentru anumite core-uri.</translation>
+        <source>Choose an emulation core for your Operator. Download one in Playback or use your own. Some features may be unavailable with cores that Epilogue doesn&apos;t fully support.</source>
+        <translation>Alege core-ul de emulare pentru dispozitivul Operator. Poți descărca un core din Playback sau poți folosi unul pe care îl ai deja. Dacă Epilogue nu oferă suport complet pentru el, unele funcții pot lipsi.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -730,7 +730,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="171"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>A apărut o eroare la pornirea operațiunii de scriere. Repornește aplicația și reconectează dispozitivul Operator. Dacă problema persistă, contactează echipa de asistență.</translation>
+        <translation>Nu s-a putut începe scrierea jocului homebrew pe casetă. Repornește aplicația și reconectează dispozitivul Operator. Dacă problema persistă, contactează echipa de asistență.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="199"/>
@@ -751,6 +751,11 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="220"/>
         <source>The cartridge was erased successfully, but the data written does not match the data read back. This issue might occur with some homebrew cartridges. Make sure the game is playable, either by testing on an original console or in the Playback app.</source>
         <translation>Conținutul casetei a fost șters, dar datele citite la verificare nu corespund celor scrise. Se poate întâmpla cu unele casete homebrew. Verifică dacă jocul funcționează pe o consolă originală sau în Playback.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
+        <source>Homebrew integrity check failed</source>
+        <translation>Verificarea jocului homebrew a eșuat</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
@@ -837,7 +842,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="172"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>A apărut o eroare la pornirea operațiunii de scriere. Repornește aplicația și reconectează dispozitivul Operator. Dacă problema persistă, contactează echipa de asistență.</translation>
+        <translation>Nu s-a putut începe scrierea jocului homebrew pe casetă. Repornește aplicația și reconectează dispozitivul Operator. Dacă problema persistă, contactează echipa de asistență.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="189"/>
@@ -924,8 +929,8 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="19"/>
-        <source>Writing a game</source>
-        <translation>Scrierea jocului</translation>
+        <source>Uploading homebrew</source>
+        <translation>Scrierea jocului homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="21"/>
@@ -949,8 +954,8 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="35"/>
-        <source>While a game is written to the cartridge.</source>
-        <translation>Se scrie jocul pe casetă.</translation>
+        <source>While homebrew is uploaded to the cartridge.</source>
+        <translation>Se scrie jocul homebrew pe casetă.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="37"/>
@@ -1163,8 +1168,8 @@ Disponibil pe epilogue.co</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSwitcherDropdown.cpp" line="96"/>
-        <source>Expand your collection on epilogue.co</source>
-        <translation>Extinde-ți colecția pe epilogue.co</translation>
+        <source>Explore hardware at epilogue.co</source>
+        <translation>Descoperă dispozitivele pe epilogue.co</translation>
     </message>
 </context>
 <context>
@@ -1225,8 +1230,8 @@ Te rugăm să te asiguri că driverele grafice sunt actualizate.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
-        <source>ROM integrity check failed. Do you want to continue loading?</source>
-        <translation>Verificarea integrității ROM-ului a eșuat. Vrei să continui încărcarea?</translation>
+        <source>Game data integrity check failed. Do you want to continue loading?</source>
+        <translation>Verificarea integrității datelor jocului a eșuat. Vrei să continui încărcarea?</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
@@ -1262,8 +1267,8 @@ Vendor: %4</translation>
     </message>
     <message>
         <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
-        <source>ROM integrity check failed</source>
-        <translation>Verificarea integrității ROM-ului a eșuat</translation>
+        <source>Game data integrity check failed</source>
+        <translation>Verificarea integrității datelor jocului a eșuat</translation>
     </message>
 </context>
 <context>
@@ -1901,8 +1906,8 @@ Nu deconecta dispozitivul.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
-        <source>Link Playback to your Discord account, and share the exact game you’re playing with your friends!</source>
-        <translation>Conectează Playback la contul tău Discord ca să le arăți prietenilor ce joci!</translation>
+        <source>Link Playback to your Discord account and show your friends which game you’re playing!</source>
+        <translation>Conectează Playback la contul tău de Discord ca să le arăți prietenilor ce joci acum!</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/IntegrationsSettingsText.cpp" line="28"/>
@@ -2006,7 +2011,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>Joc copiat</translation>
+        <translation>Joc arhivat</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -2021,8 +2026,8 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="192"/>
-        <source>Game was written: %1</source>
-        <translation>Joc scris pe casetă: %1</translation>
+        <source>Homebrew uploaded: %1</source>
+        <translation>Joc homebrew scris pe casetă: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
@@ -2047,7 +2052,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>Copierea jocului a eșuat</translation>
+        <translation>Arhivarea jocului a eșuat</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -2061,8 +2066,8 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="245"/>
-        <source>Failed to write game data to the cartridge.</source>
-        <translation>Nu s-a putut scrie jocul pe casetă.</translation>
+        <source>Failed to upload homebrew to the cartridge.</source>
+        <translation>Nu s-a putut scrie jocul homebrew pe casetă.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
@@ -2325,7 +2330,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>Copiază jocul</translation>
+        <translation>Arhivează jocul</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
@@ -3921,26 +3926,26 @@ Verifică dacă este conectat.</translation>
     <name>ViewRouter</name>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="137"/>
-        <source>Archive your game data securely on your computer, making a digital equivalent of your game collection. Game files are compatible with your chosen emulator.
+        <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. You can use the file with other emulators, software or hardware.
 
-Tip: Our app runs a Data Integrity Test to make sure that you are getting an accurate reproduction of the cartridge’s content.</source>
-        <translation>Păstrează pe calculator o copie digitală a colecției tale de jocuri. Poți folosi fișierele cu emulatorul preferat.
+Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
+        <translation>Fă o copie de arhivă a unei casete care îți aparține și păstreaz-o pe calculator, ca jocul să nu se piardă dacă se strică caseta. Poți folosi fișierul cu alte emulatoare, software sau hardware.
 
-Aplicația verifică integritatea datelor ca să ai o copie exactă a conținutului de pe casetă.</translation>
+Sfat: Playback verifică integritatea datelor ca să confirme că această copie corespunde conținutului de pe casetă.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>Copiază jocul</translation>
+        <translation>Arhivează jocul</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
-        <source>Overwrite the game data on your cartridge with a different file. Make sure the game file you’re writing is valid by testing it in an external emulator first.
+        <source>Write your homebrew game to a rewritable cartridge and play it on original hardware. This replaces the data already on the cartridge.
 
-Tip: Transfer your homebrew game to a cartridge and play it on original hardware.</source>
-        <translation>Înlocuiește jocul de pe casetă cu cel din fișierul ales. Înainte de a-l scrie pe casetă, verifică dacă jocul funcționează într-un alt emulator.
+Tip: Test the file in an emulator first to make sure it works.</source>
+        <translation>Scrie-ți jocul homebrew pe o casetă reinscriptibilă și joacă-l pe consola originală. Datele aflate deja pe casetă vor fi înlocuite.
 
-Sfat: Poți scrie propriul joc homebrew pe o casetă ca să îl joci pe consola originală.</translation>
+Sfat: Testează mai întâi fișierul într-un emulator ca să te asiguri că funcționează.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
@@ -4117,8 +4122,8 @@ Verifică dacă driverele video sunt la zi.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
-        <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>Copiază, transferă și gestionează jocurile oficiale și homebrew, împreună cu salvările lor.</translation>
+        <source>Back up your games and saves, upload homebrew, and manage your save data.</source>
+        <translation>Arhivează-ți jocurile, copiază salvările, scrie jocuri homebrew și gestionează-ți salvările.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
@@ -4653,8 +4658,8 @@ Verifică setările core-ului.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
-        <source>Navigate your whole game collection.</source>
-        <translation>Navighează prin întreaga colecție de jocuri.</translation>
+        <source>Browse all your cartridges.</source>
+        <translation>Vezi toate casetele tale.</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -4784,8 +4789,8 @@ Verifică setările core-ului.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
-        <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>Niciun joc nu corespunde acestui filtru. Alege Toate pentru a vedea colecția.</translation>
+        <source>No games match this filter. Choose All to see all your cartridges.</source>
+        <translation>Niciun joc nu corespunde acestui filtru. Alege „Toate” ca să vezi lista completă a casetelor tale.</translation>
     </message>
 </context>
 <context>
@@ -7588,8 +7593,8 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
-        <source>Boot with the console&apos;s real BIOS when one is in Playback&apos;s system folder. Games run the same without it.</source>
-        <translation>Dacă fișierul BIOS original al consolei se află în folderul de sistem al aplicației Playback, emulatorul îl folosește la pornire. Jocurile merg la fel și fără el.</translation>
+        <source>Boot with a BIOS file when one is in Playback&apos;s system folder. Games can also run without it.</source>
+        <translation>La pornire, emulatorul folosește un fișier BIOS dacă găsește unul în folderul de sistem al aplicației Playback. Jocurile funcționează și fără el.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="59"/>
@@ -8128,13 +8133,13 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
-        <source>Game hotfixes</source>
-        <translation>Corecții pentru jocuri</translation>
+        <source>Compatibility fixes</source>
+        <translation>Corecții de compatibilitate</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
-        <source>Applies fixes for games that shipped with bugs, including a few that misbehaved on real hardware.</source>
-        <translation>Corectează erori prezente încă de la lansarea unor jocuri, inclusiv erori care apăreau și pe consola originală.</translation>
+        <source>Adjusts emulation to work around known issues in some games, including issues that also occur on the original hardware.</source>
+        <translation>Ajustează emularea pentru a evita probleme cunoscute ale unor jocuri. Unele apar și pe consola originală.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
@@ -8193,8 +8198,8 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
-        <source>Some older ROM hacks need this to display graphics correctly. Leave it off for normal games. It makes video emulation slower and less accurate.</source>
-        <translation>Unele modificări mai vechi de ROM au nevoie de această opțiune pentru a afișa corect imaginea. Las-o dezactivată pentru jocurile obișnuite. Încetinește emularea grafică și îi reduce precizia.</translation>
+        <source>Leave this off unless an older homebrew game displays graphics incorrectly. It makes video emulation slower and less accurate.</source>
+        <translation>Activează opțiunea doar dacă grafica unui joc homebrew mai vechi nu se afișează corect. Această opțiune încetinește emularea video și îi reduce precizia.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
@@ -8203,8 +8208,8 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
-        <source>Some older Super Mario World ROM hacks need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
-        <translation>Unele modificări mai vechi ale ROM-ului Super Mario World au nevoie de memorie separată pentru ecou. Activează opțiunea doar dacă jocul se blochează fără ea.</translation>
+        <source>Some older homebrew games may need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>Unele jocuri homebrew mai vechi pot avea nevoie de memorie separată pentru efectul de ecou. Activează opțiunea doar dacă jocul se blochează fără ea.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>
@@ -8696,7 +8701,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
         <source>Backing up game</source>
-        <translation>Se copiază jocul</translation>
+        <translation>Se arhivează jocul</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>

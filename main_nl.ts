@@ -498,8 +498,8 @@ Haal de cartridge er niet uit zolang er een bewerking bezig is.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
-        <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Je kunt een andere core voor je Operator kiezen. Download een core of gebruik je eigen core. Epilogue ondersteunt alleen bij bepaalde cores alle functies.</translation>
+        <source>Choose an emulation core for your Operator. Download one in Playback or use your own. Some features may be unavailable with cores that Epilogue doesn&apos;t fully support.</source>
+        <translation>Kies een core voor je Operator. Download er een via Playback of gebruik je eigen core. Als Epilogue de core niet volledig ondersteunt, zijn sommige functies mogelijk niet beschikbaar.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -754,6 +754,11 @@ Haal de cartridge er niet uit zolang er een bewerking bezig is.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
+        <source>Homebrew integrity check failed</source>
+        <translation>Integriteitscontrole van homebrew mislukt</translation>
+    </message>
+    <message>
+        <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
         <source>Written game data integrity check failed</source>
         <translation>Integriteitscontrole geschreven spelgegevens mislukt</translation>
     </message>
@@ -924,8 +929,8 @@ Haal de cartridge er niet uit zolang er een bewerking bezig is.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="19"/>
-        <source>Writing a game</source>
-        <translation>Spel schrijven</translation>
+        <source>Uploading homebrew</source>
+        <translation>Homebrew schrijven</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="21"/>
@@ -949,8 +954,8 @@ Haal de cartridge er niet uit zolang er een bewerking bezig is.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="35"/>
-        <source>While a game is written to the cartridge.</source>
-        <translation>Terwijl een spel naar de cartridge wordt geschreven.</translation>
+        <source>While homebrew is uploaded to the cartridge.</source>
+        <translation>Terwijl homebrew naar de cartridge wordt geschreven.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="37"/>
@@ -1163,8 +1168,8 @@ Te koop op epilogue.co</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSwitcherDropdown.cpp" line="96"/>
-        <source>Expand your collection on epilogue.co</source>
-        <translation>Breid je collectie uit op epilogue.co</translation>
+        <source>Explore hardware at epilogue.co</source>
+        <translation>Bekijk de apparaten op epilogue.co</translation>
     </message>
 </context>
 <context>
@@ -1225,8 +1230,8 @@ Zorg ervoor dat uw grafische stuurprogramma&apos;s up-to-date zijn.</translation
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
-        <source>ROM integrity check failed. Do you want to continue loading?</source>
-        <translation>ROM-integriteitscontrole mislukt. Wil je toch doorgaan met laden?</translation>
+        <source>Game data integrity check failed. Do you want to continue loading?</source>
+        <translation>De integriteitscontrole van de spelgegevens is mislukt. Wil je doorgaan met laden?</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
@@ -1262,8 +1267,8 @@ Fabrikant: %4</translation>
     </message>
     <message>
         <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
-        <source>ROM integrity check failed</source>
-        <translation>Integriteitscontrole van de ROM mislukt</translation>
+        <source>Game data integrity check failed</source>
+        <translation>Integriteitscontrole van de spelgegevens mislukt</translation>
     </message>
 </context>
 <context>
@@ -1899,8 +1904,8 @@ Koppel het apparaat niet los.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
-        <source>Link Playback to your Discord account, and share the exact game you’re playing with your friends!</source>
-        <translation>Koppel Playback aan je Discord-account en deel precies welk spel je speelt met je vrienden!</translation>
+        <source>Link Playback to your Discord account and show your friends which game you’re playing!</source>
+        <translation>Koppel Playback aan je Discord-account en laat je vrienden zien welk spel je speelt!</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/IntegrationsSettingsText.cpp" line="28"/>
@@ -2004,7 +2009,7 @@ Maak de contactpunten van de cartridge schoon en plaats de cartridge opnieuw in 
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>Spel gekopieerd</translation>
+        <translation>Spel gearchiveerd</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -2019,8 +2024,8 @@ Maak de contactpunten van de cartridge schoon en plaats de cartridge opnieuw in 
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="192"/>
-        <source>Game was written: %1</source>
-        <translation>Spel geschreven: %1</translation>
+        <source>Homebrew uploaded: %1</source>
+        <translation>Homebrew geschreven: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
@@ -2045,7 +2050,7 @@ Maak de contactpunten van de cartridge schoon en plaats de cartridge opnieuw in 
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>Spel kopiëren mislukt</translation>
+        <translation>Spel archiveren mislukt</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -2059,8 +2064,8 @@ Maak de contactpunten van de cartridge schoon en plaats de cartridge opnieuw in 
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="245"/>
-        <source>Failed to write game data to the cartridge.</source>
-        <translation>Schrijven van spelgegevens naar de cartridge mislukt.</translation>
+        <source>Failed to upload homebrew to the cartridge.</source>
+        <translation>Schrijven van homebrew naar de cartridge mislukt.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
@@ -2320,7 +2325,7 @@ Maak de contactpunten van de cartridge schoon en plaats de cartridge opnieuw in 
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>Spel kopiëren</translation>
+        <translation>Spel archiveren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
@@ -3916,26 +3921,26 @@ Controleer of hij is aangesloten.</translation>
     <name>ViewRouter</name>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="137"/>
-        <source>Archive your game data securely on your computer, making a digital equivalent of your game collection. Game files are compatible with your chosen emulator.
+        <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. You can use the file with other emulators, software or hardware.
 
-Tip: Our app runs a Data Integrity Test to make sure that you are getting an accurate reproduction of the cartridge’s content.</source>
-        <translation>Archiveer je spelgegevens veilig op je computer en maak een digitaal equivalent van je spelcollectie. Gamebestanden zijn compatibel met de emulator van je keuze.
+Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
+        <translation>Maak een archiefkopie van een cartridge die van jou is en bewaar die op je computer, zodat het spel behouden blijft als de cartridge het begeeft. Je kunt het bestand gebruiken met andere emulators, software of hardware.
 
-Tip: Onze app voert een Data Integrity Test uit om er zeker van te zijn dat je een accurate reproductie krijgt van de inhoud van de cartridge.</translation>
+Tip: Playback voert een gegevensintegriteitstest uit om te bevestigen dat de kopie overeenkomt met de inhoud van de cartridge.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>Spel kopiëren</translation>
+        <translation>Spel archiveren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
-        <source>Overwrite the game data on your cartridge with a different file. Make sure the game file you’re writing is valid by testing it in an external emulator first.
+        <source>Write your homebrew game to a rewritable cartridge and play it on original hardware. This replaces the data already on the cartridge.
 
-Tip: Transfer your homebrew game to a cartridge and play it on original hardware.</source>
-        <translation>Overschrijf de spelgegevens op je cartridge met een ander bestand. Zorg ervoor dat het spelbestand dat je schrijft geldig is door het eerst te testen in een externe emulator.
+Tip: Test the file in an emulator first to make sure it works.</source>
+        <translation>Schrijf je homebrewspel naar een herschrijfbare cartridge en speel het op originele hardware. De gegevens die al op de cartridge staan, worden vervangen.
 
-Tip: Zet je homebrew spel over op een cartridge en speel het op originele hardware.</translation>
+Tip: Test het bestand eerst in een emulator om zeker te weten dat het werkt.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
@@ -4112,8 +4117,8 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
-        <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>Maak back-ups van officiële spellen, homebrewspellen en savebestanden. Je kunt ze hier ook overzetten en beheren.</translation>
+        <source>Back up your games and saves, upload homebrew, and manage your save data.</source>
+        <translation>Archiveer je spellen, kopieer je saves, schrijf homebrew en beheer je savebestanden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
@@ -4647,8 +4652,8 @@ Controleer de core-instellingen.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
-        <source>Navigate your whole game collection.</source>
-        <translation>Blader door je volledige spelcollectie.</translation>
+        <source>Browse all your cartridges.</source>
+        <translation>Blader door al je cartridges.</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -4778,8 +4783,8 @@ Controleer de core-instellingen.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
-        <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>Geen spellen komen overeen met dit filter. Kies Alle om je collectie te bekijken.</translation>
+        <source>No games match this filter. Choose All to see all your cartridges.</source>
+        <translation>Geen enkel spel voldoet aan dit filter. Kies ‘Alle’ om al je cartridges te zien.</translation>
     </message>
 </context>
 <context>
@@ -7579,8 +7584,8 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
-        <source>Boot with the console&apos;s real BIOS when one is in Playback&apos;s system folder. Games run the same without it.</source>
-        <translation>Start met het originele BIOS van de console als dit in de systeemmap van Playback staat. Zonder BIOS werken de spellen hetzelfde.</translation>
+        <source>Boot with a BIOS file when one is in Playback&apos;s system folder. Games can also run without it.</source>
+        <translation>Gebruikt bij het opstarten een BIOS-bestand als dat in de systeemmap van Playback staat. Spellen werken ook zonder dit bestand.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="59"/>
@@ -8119,13 +8124,13 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
-        <source>Game hotfixes</source>
-        <translation>Spelcorrecties</translation>
+        <source>Compatibility fixes</source>
+        <translation>Compatibiliteitscorrecties</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
-        <source>Applies fixes for games that shipped with bugs, including a few that misbehaved on real hardware.</source>
-        <translation>Verhelpt fouten die bij de release al in het spel zaten, ook als ze op de oorspronkelijke hardware optraden.</translation>
+        <source>Adjusts emulation to work around known issues in some games, including issues that also occur on the original hardware.</source>
+        <translation>Past de emulatie aan om bekende problemen bij sommige spellen te omzeilen. Een aantal van die problemen doet zich ook voor op de oorspronkelijke hardware.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
@@ -8184,8 +8189,8 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
-        <source>Some older ROM hacks need this to display graphics correctly. Leave it off for normal games. It makes video emulation slower and less accurate.</source>
-        <translation>Sommige oudere ROM-hacks hebben deze optie nodig om het beeld goed weer te geven. Laat de optie bij gewone spellen uit. De beeldemulatie wordt er trager en minder nauwkeurig van.</translation>
+        <source>Leave this off unless an older homebrew game displays graphics incorrectly. It makes video emulation slower and less accurate.</source>
+        <translation>Schakel dit alleen in als een ouder homebrewspel de beelden niet goed weergeeft. De video-emulatie wordt hierdoor trager en minder nauwkeurig.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
@@ -8194,8 +8199,8 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
-        <source>Some older Super Mario World ROM hacks need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
-        <translation>Sommige oudere ROM-hacks van Super Mario World hebben apart geheugen nodig voor de echo. Zet deze optie alleen aan als het spel anders vastloopt.</translation>
+        <source>Some older homebrew games may need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>Sommige oudere homebrewspellen hebben apart geheugen nodig voor het echo-effect. Schakel dit alleen in als het spel anders vastloopt.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>
@@ -8687,7 +8692,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
         <source>Backing up game</source>
-        <translation>Spel kopiëren</translation>
+        <translation>Spel archiveren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>

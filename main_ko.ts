@@ -498,8 +498,8 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
-        <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Operator에서 사용할 에뮬레이션 Core를 바꿀 수 있습니다. Core를 내려받거나 가지고 있는 Core를 사용하세요. Epilogue는 일부 Core에서만 모든 기능을 지원합니다.</translation>
+        <source>Choose an emulation core for your Operator. Download one in Playback or use your own. Some features may be unavailable with cores that Epilogue doesn&apos;t fully support.</source>
+        <translation>Operator에서 사용할 에뮬레이션 Core를 선택하세요. Playback에서 내려받거나 보유한 Core를 사용할 수 있습니다. Epilogue에서 완전히 지원하지 않는 Core는 일부 기능이 제한될 수 있습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -754,6 +754,11 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
+        <source>Homebrew integrity check failed</source>
+        <translation>홈브루 무결성 검사 실패</translation>
+    </message>
+    <message>
+        <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
         <source>Written game data integrity check failed</source>
         <translation>기록된 게임 데이터 무결성 검사 실패</translation>
     </message>
@@ -924,8 +929,8 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="19"/>
-        <source>Writing a game</source>
-        <translation>게임 쓰기</translation>
+        <source>Uploading homebrew</source>
+        <translation>홈브루 쓰기</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="21"/>
@@ -949,8 +954,8 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="35"/>
-        <source>While a game is written to the cartridge.</source>
-        <translation>카트리지에 게임을 쓸 때입니다.</translation>
+        <source>While homebrew is uploaded to the cartridge.</source>
+        <translation>카트리지에 홈브루를 쓸 때입니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="37"/>
@@ -1163,8 +1168,8 @@ epilogue.co에서 확인하세요</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSwitcherDropdown.cpp" line="96"/>
-        <source>Expand your collection on epilogue.co</source>
-        <translation>epilogue.co에서 컬렉션 확장하기</translation>
+        <source>Explore hardware at epilogue.co</source>
+        <translation>epilogue.co에서 기기 살펴보기</translation>
     </message>
 </context>
 <context>
@@ -1225,8 +1230,8 @@ OpenGL 세부 정보:
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
-        <source>ROM integrity check failed. Do you want to continue loading?</source>
-        <translation>ROM 무결성 검사에 실패했습니다. 계속 로드할까요?</translation>
+        <source>Game data integrity check failed. Do you want to continue loading?</source>
+        <translation>게임 데이터 무결성 검사에 실패했습니다. 계속 불러올까요?</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
@@ -1262,8 +1267,8 @@ OpenGL 세부 정보:
     </message>
     <message>
         <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
-        <source>ROM integrity check failed</source>
-        <translation>ROM 무결성 검사 실패</translation>
+        <source>Game data integrity check failed</source>
+        <translation>게임 데이터 무결성 검사 실패</translation>
     </message>
 </context>
 <context>
@@ -1897,8 +1902,8 @@ please do not disconnect the device.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
-        <source>Link Playback to your Discord account, and share the exact game you’re playing with your friends!</source>
-        <translation>Playback을 Discord 계정과 연동해, 지금 플레이 중인 게임을 친구에게 공유하세요!</translation>
+        <source>Link Playback to your Discord account and show your friends which game you’re playing!</source>
+        <translation>Playback을 Discord 계정에 연결해 지금 어떤 게임을 플레이하고 있는지 친구들에게 보여 주세요!</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/IntegrationsSettingsText.cpp" line="28"/>
@@ -2017,8 +2022,8 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="192"/>
-        <source>Game was written: %1</source>
-        <translation>게임이 기록되었습니다: %1</translation>
+        <source>Homebrew uploaded: %1</source>
+        <translation>홈브루가 기록되었습니다: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
@@ -2057,8 +2062,8 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="245"/>
-        <source>Failed to write game data to the cartridge.</source>
-        <translation>카트리지에 게임 데이터를 쓰지 못했습니다.</translation>
+        <source>Failed to upload homebrew to the cartridge.</source>
+        <translation>카트리지에 홈브루를 쓰지 못했습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
@@ -3911,12 +3916,12 @@ Please make sure it&apos;s connected.</source>
     <name>ViewRouter</name>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="137"/>
-        <source>Archive your game data securely on your computer, making a digital equivalent of your game collection. Game files are compatible with your chosen emulator.
+        <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. You can use the file with other emulators, software or hardware.
 
-Tip: Our app runs a Data Integrity Test to make sure that you are getting an accurate reproduction of the cartridge’s content.</source>
-        <translation>게임 데이터를 컴퓨터에 안전하게 백업해 소장한 게임의 디지털 사본을 만드세요. 저장한 게임 파일은 원하는 에뮬레이터에서 사용할 수 있습니다.
+Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
+        <translation>소유한 카트리지의 보관용 사본을 만들어 컴퓨터에 보관하세요. 카트리지가 고장 나도 게임을 보존할 수 있습니다. 이 파일은 소프트웨어든 하드웨어든 다른 에뮬레이터에서도 사용할 수 있습니다.
 
-참고: 앱은 데이터 무결성 검사를 통해 복사한 데이터가 카트리지의 원본과 일치하는지 확인합니다.</translation>
+팁: Playback은 데이터 무결성 검사를 실행해 사본이 카트리지의 내용과 일치하는지 확인합니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
@@ -3925,12 +3930,12 @@ Tip: Our app runs a Data Integrity Test to make sure that you are getting an acc
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
-        <source>Overwrite the game data on your cartridge with a different file. Make sure the game file you’re writing is valid by testing it in an external emulator first.
+        <source>Write your homebrew game to a rewritable cartridge and play it on original hardware. This replaces the data already on the cartridge.
 
-Tip: Transfer your homebrew game to a cartridge and play it on original hardware.</source>
-        <translation>카트리지의 게임 데이터를 다른 파일로 덮어씁니다. 기록하기 전에 다른 에뮬레이터에서 게임 파일이 정상적으로 실행되는지 확인하세요.
+Tip: Test the file in an emulator first to make sure it works.</source>
+        <translation>내 홈브루 게임을 다시 쓸 수 있는 카트리지에 기록해 실제 게임기에서 플레이하세요. 카트리지에 있던 데이터는 교체됩니다.
 
-팁: 직접 만든 홈브루 게임을 카트리지에 옮기면 실제 게임기에서 플레이할 수 있습니다.</translation>
+팁: 먼저 에뮬레이터에서 파일이 제대로 실행되는지 확인하세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
@@ -4093,12 +4098,12 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="705"/>
         <source>Counterfeit Detection</source>
-        <translation>복제품 감지</translation>
+        <translation>위조품 감지</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="706"/>
         <source>Your cartridge has been analysed for some of the most common counterfeit markers.</source>
-        <translation>카트리지가 가장 일반적인 복제품 표시에 대해 분석되었습니다.</translation>
+        <translation>카트리지에 위조품에서 흔히 나타나는 특징이 있는지 확인했습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="713"/>
@@ -4107,8 +4112,8 @@ Please ensure your graphics drivers are up to date.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
-        <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>정식 게임과 홈브루 게임, 저장 데이터를 백업하고 전송하거나 관리하세요.</translation>
+        <source>Back up your games and saves, upload homebrew, and manage your save data.</source>
+        <translation>내 게임과 저장 데이터를 백업하고, 홈브루를 쓰고, 저장 데이터를 관리하세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
@@ -4641,8 +4646,8 @@ Core 설정을 확인하세요.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
-        <source>Navigate your whole game collection.</source>
-        <translation>전체 게임 컬렉션을 둘러보세요.</translation>
+        <source>Browse all your cartridges.</source>
+        <translation>보유한 카트리지를 모두 둘러보세요.</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -4772,8 +4777,8 @@ Core 설정을 확인하세요.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
-        <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>이 필터에 맞는 게임이 없습니다. 전체를 선택하면 컬렉션을 볼 수 있습니다.</translation>
+        <source>No games match this filter. Choose All to see all your cartridges.</source>
+        <translation>이 필터에 맞는 게임이 없습니다. ‘전체’를 선택하면 모든 카트리지를 볼 수 있습니다.</translation>
     </message>
 </context>
 <context>
@@ -7570,8 +7575,8 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
-        <source>Boot with the console&apos;s real BIOS when one is in Playback&apos;s system folder. Games run the same without it.</source>
-        <translation>Playback 시스템 폴더에 실제 콘솔의 BIOS가 있으면 해당 파일로 부팅합니다. 파일이 없어도 게임은 똑같이 실행됩니다.</translation>
+        <source>Boot with a BIOS file when one is in Playback&apos;s system folder. Games can also run without it.</source>
+        <translation>Playback의 시스템 폴더에 BIOS 파일이 있으면 시작할 때 사용합니다. BIOS 파일이 없어도 게임을 실행할 수 있습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="59"/>
@@ -8110,13 +8115,13 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
-        <source>Game hotfixes</source>
-        <translation>게임 오류 수정</translation>
+        <source>Compatibility fixes</source>
+        <translation>호환성 개선</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
-        <source>Applies fixes for games that shipped with bugs, including a few that misbehaved on real hardware.</source>
-        <translation>실제 하드웨어에서도 발생하던 문제를 포함해 게임 출시 당시부터 있던 오류를 수정합니다.</translation>
+        <source>Adjusts emulation to work around known issues in some games, including issues that also occur on the original hardware.</source>
+        <translation>일부 게임에서 알려진 문제를 피하도록 에뮬레이션 방식을 조정합니다. 실제 콘솔에서도 발생하는 문제가 포함됩니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
@@ -8175,8 +8180,8 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
-        <source>Some older ROM hacks need this to display graphics correctly. Leave it off for normal games. It makes video emulation slower and less accurate.</source>
-        <translation>일부 오래된 개조 ROM은 이 옵션을 켜야 그래픽이 제대로 표시됩니다. 그래픽 에뮬레이션이 느려지고 정확도가 떨어지므로 일반 게임에서는 꺼 두세요.</translation>
+        <source>Leave this off unless an older homebrew game displays graphics incorrectly. It makes video emulation slower and less accurate.</source>
+        <translation>오래된 홈브루 게임에서 그래픽이 제대로 표시되지 않을 때만 켜세요. 비디오 에뮬레이션 속도와 정확도가 떨어집니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
@@ -8185,8 +8190,8 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
-        <source>Some older Super Mario World ROM hacks need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
-        <translation>일부 오래된 Super Mario World 개조 ROM은 에코 효과에 별도 메모리가 필요합니다. 이 옵션을 껐을 때 게임이 비정상적으로 종료되는 경우에만 켜세요.</translation>
+        <source>Some older homebrew games may need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>일부 오래된 홈브루 게임은 에코 효과에 별도의 메모리가 필요할 수 있습니다. 이 옵션을 끄면 게임이 비정상 종료되는 경우에만 켜세요.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>

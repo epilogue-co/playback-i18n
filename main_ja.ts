@@ -498,8 +498,8 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
-        <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Operator で使うCoreは変更できます。インターネットからダウンロードしたCoreも、お手持ちのCoreも使えます。Epilogue がすべての機能をサポートしているのは一部のCoreのみです。</translation>
+        <source>Choose an emulation core for your Operator. Download one in Playback or use your own. Some features may be unavailable with cores that Epilogue doesn&apos;t fully support.</source>
+        <translation>Operator で使う Core を選びます。Playback からダウンロードするか、お手持ちの Core を使えます。Epilogue のサポートが限定されている Core では、一部の機能が使えない場合があります。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -754,6 +754,11 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
+        <source>Homebrew integrity check failed</source>
+        <translation>自作ソフトの整合性チェックに失敗</translation>
+    </message>
+    <message>
+        <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
         <source>Written game data integrity check failed</source>
         <translation>ゲームデータの整合性チェックに失敗</translation>
     </message>
@@ -924,8 +929,8 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="19"/>
-        <source>Writing a game</source>
-        <translation>ゲームの書き込み</translation>
+        <source>Uploading homebrew</source>
+        <translation>自作ソフトの書き込み</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="21"/>
@@ -949,8 +954,8 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="35"/>
-        <source>While a game is written to the cartridge.</source>
-        <translation>カートリッジにゲームを書き込んでいるとき。</translation>
+        <source>While homebrew is uploaded to the cartridge.</source>
+        <translation>カートリッジに自作ソフトを書き込んでいるとき。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="37"/>
@@ -1163,8 +1168,8 @@ epilogue.coで入手</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSwitcherDropdown.cpp" line="96"/>
-        <source>Expand your collection on epilogue.co</source>
-        <translation>epilogue.coでコレクションを広げよう</translation>
+        <source>Explore hardware at epilogue.co</source>
+        <translation>epilogue.co でハードウェアを見る</translation>
     </message>
 </context>
 <context>
@@ -1225,8 +1230,8 @@ OpenGL詳細:
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
-        <source>ROM integrity check failed. Do you want to continue loading?</source>
-        <translation>ROMの整合性チェックに失敗しました。読み込みを続行しますか？</translation>
+        <source>Game data integrity check failed. Do you want to continue loading?</source>
+        <translation>ゲームデータの整合性を確認できませんでした。読み込みを続けますか？</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
@@ -1262,8 +1267,8 @@ OpenGL詳細:
     </message>
     <message>
         <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
-        <source>ROM integrity check failed</source>
-        <translation>ROMの整合性チェックに失敗</translation>
+        <source>Game data integrity check failed</source>
+        <translation>ゲームデータの整合性チェックに失敗しました</translation>
     </message>
 </context>
 <context>
@@ -1897,8 +1902,8 @@ please do not disconnect the device.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
-        <source>Link Playback to your Discord account, and share the exact game you’re playing with your friends!</source>
-        <translation>PlaybackをDiscordアカウントに連携して、プレイ中のゲームを友だちに共有しましょう！</translation>
+        <source>Link Playback to your Discord account and show your friends which game you’re playing!</source>
+        <translation>Playback を Discord アカウントと連携して、今プレイしているゲームのタイトルをフレンドに表示しましょう！</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/IntegrationsSettingsText.cpp" line="28"/>
@@ -2002,7 +2007,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>ゲームのコピー完了</translation>
+        <translation>ゲームのバックアップ完了</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -2017,8 +2022,8 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="192"/>
-        <source>Game was written: %1</source>
-        <translation>ゲームを書き込みました: %1</translation>
+        <source>Homebrew uploaded: %1</source>
+        <translation>自作ソフトを書き込みました: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
@@ -2043,7 +2048,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>ゲームのコピー失敗</translation>
+        <translation>ゲームのバックアップ失敗</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -2057,8 +2062,8 @@ You can try cleaning then re-inserting the cartridge into the device.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="245"/>
-        <source>Failed to write game data to the cartridge.</source>
-        <translation>カートリッジにゲームデータを書き込めませんでした。</translation>
+        <source>Failed to upload homebrew to the cartridge.</source>
+        <translation>カートリッジに自作ソフトを書き込めませんでした。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
@@ -2315,7 +2320,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>ゲームをコピー</translation>
+        <translation>ゲームをバックアップ</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
@@ -3911,26 +3916,26 @@ Please make sure it&apos;s connected.</source>
     <name>ViewRouter</name>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="137"/>
-        <source>Archive your game data securely on your computer, making a digital equivalent of your game collection. Game files are compatible with your chosen emulator.
+        <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. You can use the file with other emulators, software or hardware.
 
-Tip: Our app runs a Data Integrity Test to make sure that you are getting an accurate reproduction of the cartridge’s content.</source>
-        <translation>ゲームデータをコンピュータに安全にアーカイブし、ゲームコレクションのデジタル版を作成できます。ゲームファイルは、選択したエミュレータと互換性があります。
+Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
+        <translation>お持ちのカートリッジのアーカイブコピーを作成してコンピュータに保管し、カートリッジが故障してもゲームを残せるようにします。ファイルは、他のエミュレーター（ソフトウェア、ハードウェア）でも使用できます。
 
-ヒント：当社のアプリは、カートリッジの内容を正確に再現していることを確認するために、データ完全性テストを実行します。</translation>
+ヒント：Playback はデータ整合性テストを実行し、コピーがカートリッジの内容と一致することを確認します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>ゲームをコピー</translation>
+        <translation>ゲームをバックアップ</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
-        <source>Overwrite the game data on your cartridge with a different file. Make sure the game file you’re writing is valid by testing it in an external emulator first.
+        <source>Write your homebrew game to a rewritable cartridge and play it on original hardware. This replaces the data already on the cartridge.
 
-Tip: Transfer your homebrew game to a cartridge and play it on original hardware.</source>
-        <translation>カートリッジのゲームデータを別のファイルで上書きします。外部エミュレーターでテストして、書き込むゲームファイルが有効であることを確認してください。
+Tip: Test the file in an emulator first to make sure it works.</source>
+        <translation>自作ソフトを書き換え可能なカートリッジに書き込み、実機でプレイできます。カートリッジ上の既存のデータは置き換えられます。
 
-ヒント：自作ゲームをカートリッジに移し、オリジナルのハードウェアでプレイします。</translation>
+ヒント：先にエミュレーターでファイルをテストし、正しく動作することを確認してください。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
@@ -4107,8 +4112,8 @@ Please ensure your graphics drivers are up to date.</source>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
-        <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>公式/ホームブリューゲームとセーブデータのバックアップ、転送、管理を行います。</translation>
+        <source>Back up your games and saves, upload homebrew, and manage your save data.</source>
+        <translation>ゲームとセーブデータのバックアップ、自作ソフトの書き込み、セーブデータの管理を行います。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
@@ -4641,8 +4646,8 @@ Coreの設定を確認してください。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
-        <source>Navigate your whole game collection.</source>
-        <translation>ゲームコレクション全体を閲覧できます。</translation>
+        <source>Browse all your cartridges.</source>
+        <translation>お持ちのカートリッジを一覧で確認できます。</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -4772,8 +4777,8 @@ Coreの設定を確認してください。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
-        <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>このフィルターに一致するゲームはありません。「すべて」を選択するとコレクションを表示できます。</translation>
+        <source>No games match this filter. Choose All to see all your cartridges.</source>
+        <translation>この条件に一致するゲームはありません。「すべて」を選ぶと、すべてのカートリッジが表示されます。</translation>
     </message>
 </context>
 <context>
@@ -7570,8 +7575,8 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
-        <source>Boot with the console&apos;s real BIOS when one is in Playback&apos;s system folder. Games run the same without it.</source>
-        <translation>Playbackのシステムフォルダーに実機のBIOSがあれば、それを使って起動します。BIOSがなくてもゲームの動作は変わりません。</translation>
+        <source>Boot with a BIOS file when one is in Playback&apos;s system folder. Games can also run without it.</source>
+        <translation>Playback のシステムフォルダーに BIOS ファイルがある場合は、起動時に使用します。ファイルがなくてもゲームは動作します。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="59"/>
@@ -8110,13 +8115,13 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
-        <source>Game hotfixes</source>
-        <translation>ゲームの不具合修正</translation>
+        <source>Compatibility fixes</source>
+        <translation>互換性の改善</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
-        <source>Applies fixes for games that shipped with bugs, including a few that misbehaved on real hardware.</source>
-        <translation>実機でも正しく動かないものを含め、発売時からゲームにあった不具合を修正します。</translation>
+        <source>Adjusts emulation to work around known issues in some games, including issues that also occur on the original hardware.</source>
+        <translation>一部のゲームで起こる既知の不具合を回避するため、エミュレーションの動作を調整します。実機で起こる不具合にも対応します。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
@@ -8175,8 +8180,8 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
-        <source>Some older ROM hacks need this to display graphics correctly. Leave it off for normal games. It makes video emulation slower and less accurate.</source>
-        <translation>古い改造ROMの一部で、グラフィックを正しく表示するために必要です。映像のエミュレーションが遅くなり精度も下がるため、通常のゲームではオフにしてください。</translation>
+        <source>Leave this off unless an older homebrew game displays graphics incorrectly. It makes video emulation slower and less accurate.</source>
+        <translation>古い自作ゲームで映像が正しく表示されない場合にのみオンにしてください。映像のエミュレーションの速度と精度が低下します。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
@@ -8185,8 +8190,8 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
-        <source>Some older Super Mario World ROM hacks need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
-        <translation>Super Mario Worldの古い改造ROMの中には、エコー専用のメモリが必要なものがあります。オフのままだとゲームが異常終了する場合に限り、オンにしてください。</translation>
+        <source>Some older homebrew games may need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>古い自作ゲームの中には、エコー処理用に別のメモリ領域が必要なものがあります。オフのままだとゲームがクラッシュする場合にのみオンにしてください。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>
@@ -8678,7 +8683,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
         <source>Backing up game</source>
-        <translation>ゲームをコピー中</translation>
+        <translation>ゲームをバックアップ中</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>

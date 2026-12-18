@@ -482,8 +482,8 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
-        <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Du kan byta core för din Operator. Ladda ner en core eller använd en egen. Epilogue ger bara fullt stöd för vissa cores. Med andra kan en del funktioner saknas.</translation>
+        <source>Choose an emulation core for your Operator. Download one in Playback or use your own. Some features may be unavailable with cores that Epilogue doesn&apos;t fully support.</source>
+        <translation>Välj en core för din Operator. Ladda ner en direkt i Playback eller använd en egen. Om Epilogue inte har fullt stöd för den core du väljer kan vissa funktioner saknas.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -724,6 +724,11 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
+        <source>Homebrew integrity check failed</source>
+        <translation>Integritetskontrollen av homebrew misslyckades</translation>
+    </message>
+    <message>
+        <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
         <source>Written game data integrity check failed</source>
         <translation>Integritetskontrollen av skrivna speldata misslyckades</translation>
     </message>
@@ -888,8 +893,8 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="19"/>
-        <source>Writing a game</source>
-        <translation>Skriver spel</translation>
+        <source>Uploading homebrew</source>
+        <translation>Skriver homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="21"/>
@@ -913,8 +918,8 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="35"/>
-        <source>While a game is written to the cartridge.</source>
-        <translation>När ett spel skrivs till kassetten.</translation>
+        <source>While homebrew is uploaded to the cartridge.</source>
+        <translation>När homebrew skrivs till kassetten.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="37"/>
@@ -1121,8 +1126,8 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <name>DeviceSwitcherDropdown</name>
     <message>
         <location filename="../src/platform/desktop/DeviceSwitcherDropdown.cpp" line="96"/>
-        <source>Expand your collection on epilogue.co</source>
-        <translation>Utöka din samling på epilogue.co</translation>
+        <source>Explore hardware at epilogue.co</source>
+        <translation>Se våra enheter på epilogue.co</translation>
     </message>
 </context>
 <context>
@@ -1137,8 +1142,8 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <name>Emulator</name>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
-        <source>ROM integrity check failed. Do you want to continue loading?</source>
-        <translation>Integritetskontrollen av ROM-filen misslyckades. Vill du fortsätta läsa in den?</translation>
+        <source>Game data integrity check failed. Do you want to continue loading?</source>
+        <translation>Det gick inte att verifiera att speldatan är intakt. Vill du fortsätta att läsa in spelet?</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
@@ -1174,8 +1179,8 @@ Tillverkare: %4</translation>
     </message>
     <message>
         <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
-        <source>ROM integrity check failed</source>
-        <translation>Integritetskontrollen av ROM-filen misslyckades</translation>
+        <source>Game data integrity check failed</source>
+        <translation>Det gick inte att verifiera speldatans integritet</translation>
     </message>
 </context>
 <context>
@@ -1791,8 +1796,8 @@ koppla inte från enheten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
-        <source>Link Playback to your Discord account, and share the exact game you’re playing with your friends!</source>
-        <translation>Koppla Playback till ditt Discord-konto och visa dina vänner exakt vilket spel du spelar!</translation>
+        <source>Link Playback to your Discord account and show your friends which game you’re playing!</source>
+        <translation>Koppla Playback till ditt Discord-konto och visa dina vänner vilket spel du spelar!</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/IntegrationsSettingsText.cpp" line="28"/>
@@ -1887,7 +1892,7 @@ Prova att rengöra kontakterna på kassetten och sätta tillbaka den i enheten.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>Spelet har kopierats</translation>
+        <translation>Spelet har arkiverats</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -1902,8 +1907,8 @@ Prova att rengöra kontakterna på kassetten och sätta tillbaka den i enheten.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="192"/>
-        <source>Game was written: %1</source>
-        <translation>Spelet skrevs: %1</translation>
+        <source>Homebrew uploaded: %1</source>
+        <translation>Homebrew skrevs: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
@@ -1928,7 +1933,7 @@ Prova att rengöra kontakterna på kassetten och sätta tillbaka den i enheten.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>Kunde inte kopiera spelet</translation>
+        <translation>Kunde inte arkivera spelet</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -1942,8 +1947,8 @@ Prova att rengöra kontakterna på kassetten och sätta tillbaka den i enheten.
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="245"/>
-        <source>Failed to write game data to the cartridge.</source>
-        <translation>Kunde inte skriva speldata till kassetten.</translation>
+        <source>Failed to upload homebrew to the cartridge.</source>
+        <translation>Kunde inte skriva homebrew till kassetten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
@@ -2204,7 +2209,7 @@ Prova att rengöra kontakterna på kassetten och sätta tillbaka den i enheten.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>Kopiera spel</translation>
+        <translation>Arkivera spel</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
@@ -3584,26 +3589,26 @@ Kontrollera att den är ansluten.</translation>
     <name>ViewRouter</name>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="137"/>
-        <source>Archive your game data securely on your computer, making a digital equivalent of your game collection. Game files are compatible with your chosen emulator.
+        <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. You can use the file with other emulators, software or hardware.
 
-Tip: Our app runs a Data Integrity Test to make sure that you are getting an accurate reproduction of the cartridge’s content.</source>
-        <translation>Arkivera dina speldata säkert på datorn och skapa en digital motsvarighet till din spelsamling. Spelfilerna är kompatibla med den emulator du väljer.
+Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
+        <translation>Gör en arkivkopia av en kassett du äger och spara den på datorn, så att spelet bevaras om kassetten går sönder. Du kan använda filen med andra emulatorer, både mjukvara och hårdvara.
 
-Tips: Vår app kör ett dataintegritetstest för att säkerställa att du får en korrekt återgivning av kassettens innehåll.</translation>
+Tips: Playback kör ett dataintegritetstest för att bekräfta att kopian stämmer med kassettens innehåll.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>Kopiera spel</translation>
+        <translation>Arkivera spel</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
-        <source>Overwrite the game data on your cartridge with a different file. Make sure the game file you’re writing is valid by testing it in an external emulator first.
+        <source>Write your homebrew game to a rewritable cartridge and play it on original hardware. This replaces the data already on the cartridge.
 
-Tip: Transfer your homebrew game to a cartridge and play it on original hardware.</source>
-        <translation>Skriv över speldata på din kassett med en annan fil. Kontrollera att spelfilen du skriver är giltig genom att först testa den i en extern emulator.
+Tip: Test the file in an emulator first to make sure it works.</source>
+        <translation>Skriv ditt homebrew-spel till en omskrivbar kassett och spela det på originalhårdvara. Data som redan finns på kassetten ersätts.
 
-Tips: Överför ditt homebrew-spel till en kassett och spela det på originalhårdvara.</translation>
+Tips: Testa filen i en emulator först för att se att den fungerar.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
@@ -3750,12 +3755,12 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="705"/>
         <source>Counterfeit Detection</source>
-        <translation>Piratkopiedetektering</translation>
+        <translation>Upptäck förfalskningar</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="706"/>
         <source>Your cartridge has been analysed for some of the most common counterfeit markers.</source>
-        <translation>Din kassett har analyserats för några av de vanligaste tecknen på förfalskning.</translation>
+        <translation>Din kassett har kontrollerats för några av de vanligaste tecknen på förfalskning.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="713"/>
@@ -3764,8 +3769,8 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
-        <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>Säkerhetskopiera, överför och hantera officiella spel, homebrew-spel och sparade data.</translation>
+        <source>Back up your games and saves, upload homebrew, and manage your save data.</source>
+        <translation>Arkivera dina spel, kopiera dina sparfiler, skriv homebrew och hantera dina sparade data.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
@@ -4299,8 +4304,8 @@ Kontrollera dina core-inställningar.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
-        <source>Navigate your whole game collection.</source>
-        <translation>Bläddra i hela din spelsamling.</translation>
+        <source>Browse all your cartridges.</source>
+        <translation>Bläddra bland alla dina kassetter.</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -4430,8 +4435,8 @@ Kontrollera dina core-inställningar.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
-        <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>Inga spel matchar det här filtret. Välj Alla för att se din samling.</translation>
+        <source>No games match this filter. Choose All to see all your cartridges.</source>
+        <translation>Inga spel matchar filtret. Välj ”Alla” för att se alla dina kassetter.</translation>
     </message>
 </context>
 <context>
@@ -7231,8 +7236,8 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
-        <source>Boot with the console&apos;s real BIOS when one is in Playback&apos;s system folder. Games run the same without it.</source>
-        <translation>Startar med konsolens riktiga BIOS om det finns i systemmappen för Playback. Spelen fungerar likadant utan den.</translation>
+        <source>Boot with a BIOS file when one is in Playback&apos;s system folder. Games can also run without it.</source>
+        <translation>Använder en BIOS-fil vid start om det finns en i systemmappen för Playback. Spelen fungerar även utan den.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="59"/>
@@ -7771,13 +7776,13 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
-        <source>Game hotfixes</source>
-        <translation>Spelkorrigeringar</translation>
+        <source>Compatibility fixes</source>
+        <translation>Kompatibilitetsfixar</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
-        <source>Applies fixes for games that shipped with bugs, including a few that misbehaved on real hardware.</source>
-        <translation>Rättar fel som fanns när spelen släpptes, även i några spel som fungerade fel på originalkonsolen.</translation>
+        <source>Adjusts emulation to work around known issues in some games, including issues that also occur on the original hardware.</source>
+        <translation>Anpassar emuleringen för att kringgå kända problem i vissa spel. En del av problemen uppstår även på originalkonsolen.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
@@ -7836,8 +7841,8 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
-        <source>Some older ROM hacks need this to display graphics correctly. Leave it off for normal games. It makes video emulation slower and less accurate.</source>
-        <translation>Vissa äldre ROM-hack behöver den här inställningen för att grafiken ska visas rätt. Låt den vara avstängd för vanliga spel. Den gör grafikemuleringen långsammare och mindre exakt.</translation>
+        <source>Leave this off unless an older homebrew game displays graphics incorrectly. It makes video emulation slower and less accurate.</source>
+        <translation>Aktivera bara det här alternativet om grafiken visas fel i ett äldre homebrew-spel. Videoemuleringen blir långsammare och mindre exakt.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
@@ -7846,8 +7851,8 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
-        <source>Some older Super Mario World ROM hacks need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
-        <translation>Vissa äldre ROM-hack av Super Mario World behöver separat minne för ekoeffekten. Slå bara på det här om spelet annars kraschar.</translation>
+        <source>Some older homebrew games may need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>Vissa äldre homebrew-spel kan behöva separat minne för ekoeffekten. Aktivera bara det här alternativet om spelet annars kraschar.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>
@@ -8339,7 +8344,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
         <source>Backing up game</source>
-        <translation>Kopierar spel</translation>
+        <translation>Arkiverar spel</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
