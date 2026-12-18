@@ -168,14 +168,14 @@ P.D. Si decides omitir el recorrido ahora, no se te volverá a solicitar.</trans
     <message>
         <location filename="../src/platform/desktop/CartSearchPage.cpp" line="54"/>
         <source>Please insert a cartridge</source>
-        <translation>Por favor, inserte un cartucho</translation>
+        <translation>Inserta un cartucho</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CartSearchPage.cpp" line="52"/>
         <source>Make sure your cartridge is properly inserted and its pins are clean.
 Do not remove the cartridge while any operation is running.</source>
-        <translation>Asegúrese de que el cartucho está correctamente insertado y de que sus patillas están limpias.
-No extraiga el cartucho mientras se esté realizando alguna operación.</translation>
+        <translation>Comprueba que el cartucho esté bien insertado y que los contactos estén limpios.
+No retires el cartucho mientras haya una operación en curso.</translation>
     </message>
 </context>
 <context>
@@ -664,7 +664,7 @@ No extraiga el cartucho mientras se esté realizando alguna operación.</transla
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="299"/>
         <source>The save data appears to be inconsistent between read cycles. Please clean the cartridge pins and try again.</source>
-        <translation>Los datos guardados parecen ser inconsistentes entre ciclos de lectura. Limpie las patillas del cartucho e inténtelo de nuevo.</translation>
+        <translation>La lectura de los datos de guardado ha dado resultados distintos en cada intento. Limpia los contactos del cartucho y vuelve a intentarlo.</translation>
     </message>
 </context>
 <context>
@@ -700,7 +700,7 @@ No extraiga el cartucho mientras se esté realizando alguna operación.</transla
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="71"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playback detectó un problema en la conexión. Por favor, limpia los pines del cartucho, reinsértalo correctamente y vuelve a intentarlo para mejorar la precisión.</translation>
+        <translation>Playback ha detectado un problema de contacto. Limpia los contactos del cartucho, vuelve a insertarlo correctamente e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="126"/>
@@ -780,7 +780,7 @@ No extraiga el cartucho mientras se esté realizando alguna operación.</transla
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="417"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>Los datos guardados escritos en el cartucho no coinciden con los datos leídos. Limpie los contactos del cartucho y vuelva a intentarlo para garantizar la coherencia.</translation>
+        <translation>Los datos de guardado leídos no coinciden con los que se escribieron en el cartucho. Limpia los contactos del cartucho y vuelve a intentarlo.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardware.cpp" line="198"/>
@@ -807,7 +807,7 @@ No extraiga el cartucho mientras se esté realizando alguna operación.</transla
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="79"/>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="283"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playback detectó un problema en la conexión. Por favor, limpia los pines del cartucho, reinsértalo correctamente y vuelve a intentarlo para mejorar la precisión.</translation>
+        <translation>Playback ha detectado un problema de contacto. Limpia los contactos del cartucho, vuelve a insertarlo correctamente e inténtalo de nuevo.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="134"/>
@@ -867,7 +867,7 @@ No extraiga el cartucho mientras se esté realizando alguna operación.</transla
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="410"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>Los datos guardados escritos en el cartucho no coinciden con los datos leídos. Limpie los contactos del cartucho y vuelva a intentarlo para garantizar la coherencia.</translation>
+        <translation>Los datos de guardado leídos no coinciden con los que se escribieron en el cartucho. Limpia los contactos del cartucho y vuelve a intentarlo.</translation>
     </message>
 </context>
 <context>
@@ -1164,7 +1164,7 @@ Consíguelo en epilogue.co</translation>
     <message>
         <location filename="../src/platform/desktop/DeviceSwitcherDropdown.cpp" line="96"/>
         <source>Expand your collection on epilogue.co</source>
-        <translation>Amplíe su colección en epilogue.co</translation>
+        <translation>Amplía tu colección en epilogue.co</translation>
     </message>
 </context>
 <context>
@@ -1401,7 +1401,7 @@ Proveedor: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="261"/>
         <source>Configure controller and controller rumble settings.</source>
-        <translation>Configure los ajustes del mando y de la vibración.</translation>
+        <translation>Configura el mando y la vibración.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="262"/>
@@ -1614,7 +1614,7 @@ Proveedor: %4</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="181"/>
         <source>Please DO NOT disconnect or turn off your device during the update process. The LED will turn off during the update. Interruption will lead to your device becoming unusable and void warranty. By agreeing to this message box you confirm your understanding of these instructions.</source>
-        <translation>NO desconecte ni apague el dispositivo durante el proceso de actualización. El LED se apagará durante la actualización. La interrupción provocará que su dispositivo quede inutilizable y anulará la garantía. Al aceptar este cuadro de mensaje confirma que ha entendido estas instrucciones.</translation>
+        <translation>NO desconectes ni apagues el dispositivo durante la actualización. El LED se apagará mientras se actualiza. Si interrumpes el proceso, el dispositivo quedará inutilizable y perderás la garantía. Al aceptar, confirmas que has entendido estas instrucciones.</translation>
     </message>
 </context>
 <context>
@@ -1628,8 +1628,8 @@ Proveedor: %4</translation>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="69"/>
         <source>This may take up to a minute,
 please do not disconnect the device.</source>
-        <translation>Esto puede tardar hasta un minuto,
-por favor, no desconecte el dispositivo.</translation>
+        <translation>Esto puede tardar hasta un minuto.
+No desconectes el dispositivo.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="70"/>
@@ -3652,8 +3652,8 @@ Puedes leer más sobre este problema aquí. Las copias de seguridad de los archi
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="70"/>
         <source>Looking for your Operator device.
 Please make sure it&apos;s connected.</source>
-        <translation>Buscando su dispositivo Operator.
-Por favor, asegúrese de que está conectado.</translation>
+        <translation>Buscando tu Operator.
+Comprueba que esté conectado.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="72"/>

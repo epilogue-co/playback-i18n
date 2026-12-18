@@ -1551,7 +1551,7 @@ Vendor: %4</translation>
     <message>
         <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="38"/>
         <source>When on, the in-game clock behaves like your cartridge&apos;s: it stops if the cartridge&apos;s clock (RTC) battery is dead. Leave it off to keep day and night and other timed events working with a dead battery.</source>
-        <translation>Die Uhr im Spiel verhält sich wie die des Moduls. Sie bleibt stehen, wenn die Batterie der Echtzeituhr (RTC) leer ist. Lass die Option aus, damit Tag, Nacht und andere zeitabhängige Ereignisse auch bei leerer Batterie funktionieren.</translation>
+        <translation>Ist die Batterie der Echtzeituhr (RTC) leer, bleibt die Uhr im Spiel genauso stehen wie auf dem Modul. Lass die Option aus, damit der Tag-Nacht-Wechsel und andere zeitabhängige Ereignisse auch bei leerer Batterie funktionieren.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="42"/>
@@ -3172,7 +3172,7 @@ Wenn Sie alle Bilder von Ihrer Kamera entfernen möchten, ohne diese einzeln in 
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="110"/>
         <source>Your cartridge and your peer&apos;s cartridge appear to be different versions of the same game (different revision, region, or translation patch), so they set up the link cable differently. Try using cartridges from matching game revisions.</source>
-        <translation>Ihr verwendet offenbar unterschiedliche Versionen desselben Spiels. Abweichungen bei Revision, Region oder Übersetzungspatch können dazu führen, dass das Spiel das Link-Kabel unterschiedlich einrichtet. Versucht es mit Modulen derselben Spielrevision.</translation>
+        <translation>Eure Module enthalten offenbar verschiedene Versionen desselben Spiels. Unterschiede bei Revision, Region oder Übersetzungspatch können dazu führen, dass das Spiel das Link-Kabel unterschiedlich einrichtet. Versucht es mit Modulen derselben Revision.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>

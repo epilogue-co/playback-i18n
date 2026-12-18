@@ -88,7 +88,7 @@ Dacă sari peste tur, nu ți-l vom mai propune la pornire.</translation>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
         <source>Next</source>
-        <translation>Mai departe</translation>
+        <translation>Înainte</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
@@ -965,7 +965,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="47"/>
         <source>Off</source>
-        <translation>Oprit</translation>
+        <translation>Dezactivat</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="49"/>
@@ -7400,7 +7400,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="149"/>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="178"/>
         <source>On</source>
-        <translation>Da</translation>
+        <translation>Activat</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="10"/>
@@ -7409,7 +7409,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="153"/>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="179"/>
         <source>Off</source>
-        <translation>Nu</translation>
+        <translation>Dezactivat</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="14"/>
@@ -7631,7 +7631,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="131"/>
         <source>Medium</source>
-        <translation>Moderată</translation>
+        <translation>Medie</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="135"/>
