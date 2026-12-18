@@ -193,12 +193,12 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
         <source>Before you enable cheats...</source>
-        <translation>Innan du aktiverar fusk ...</translation>
+        <translation>Innan du aktiverar fusk…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="158"/>
         <source>Disable the Autosave setting so that your save data is not accidentally overwritten.&lt;br&gt;&lt;br&gt;Backup your data before applying cheats because they write directly to the game&apos;s RAM and can cause an emulator crash or other system instability issues during this process.&lt;br&gt;&lt;br&gt;Check our database of default cheat codes. For anything else that is not already listed, use the custom cheat code option. Behaviours may differ across regions or versions of the same game, and some cheats may not be available. Double-check that your custom code is from a reputable source.&lt;br&gt;&lt;br&gt;If a cheat encounters issues, disable it and reload the game.</source>
-        <translation>Inaktivera inställningen Autospar så att dina sparade data inte skrivs över av misstag.&lt;br&gt;&lt;br&gt;Säkerhetskopiera dina data innan du använder fusk, eftersom de skriver direkt till spelets RAM-minne och kan orsaka att emulatorn kraschar eller andra systeminstabilitetsproblem under processen.&lt;br&gt;&lt;br&gt;Kolla in vår databas med färdiga fuskkoder. För allt annat som inte redan finns med i listan kan du använda alternativet för egna fuskkoder. Beteendet kan skilja sig mellan olika regioner eller versioner av samma spel, och vissa fusk kanske inte är tillgängliga. Dubbelkolla att din egna kod kommer från en pålitlig källa.&lt;br&gt;&lt;br&gt;Om ett fusk orsakar problem, inaktivera det och ladda om spelet.</translation>
+        <translation>Inaktivera inställningen Autospar så att dina sparade data inte skrivs över av misstag.&lt;br&gt;&lt;br&gt;Säkerhetskopiera dina data innan du använder fusk, eftersom de skriver direkt till spelets RAM-minne och kan orsaka att emulatorn kraschar eller andra systeminstabilitetsproblem under processen.&lt;br&gt;&lt;br&gt;Kolla in vår databas med färdiga fuskkoder. För allt annat som inte redan finns med i listan kan du använda alternativet för egna fuskkoder. Beteendet kan skilja sig mellan olika regioner eller versioner av samma spel, och vissa fusk kanske inte är tillgängliga. Dubbelkolla att din egen kod kommer från en pålitlig källa.&lt;br&gt;&lt;br&gt;Om ett fusk orsakar problem, inaktivera det och ladda om spelet.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="169"/>
@@ -347,12 +347,12 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="207"/>
         <source>Load Custom Core</source>
-        <translation>Läs in egen kärna</translation>
+        <translation>Läs in egen core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
         <source>Cores (*%1)</source>
-        <translation>Kärnor (*%1)</translation>
+        <translation>Cores (*%1)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="287"/>
@@ -385,7 +385,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="321"/>
         <source>Failed to download core</source>
-        <translation>Kunde inte ladda ner kärnan</translation>
+        <translation>Det gick inte att ladda ner vald core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="328"/>
@@ -473,32 +473,32 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="74"/>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="264"/>
         <source>Alternative Core</source>
-        <translation>Alternativ kärna</translation>
+        <translation>Alternativ core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="253"/>
         <source>Select Core</source>
-        <translation>Välj kärna</translation>
+        <translation>Välj core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
         <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Du kan byta emuleringskärna för din Operator. Ladda ner en kärna eller använd en egen. Epilogue stöder alla funktioner för ett urval av kärnor.</translation>
+        <translation>Du kan byta core för din Operator. Ladda ner en core eller använd en egen. Epilogue ger bara fullt stöd för vissa cores. Med andra kan en del funktioner saknas.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
         <source>Custom Core</source>
-        <translation>Anpassad kärna</translation>
+        <translation>Egen core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="260"/>
         <source>Your own core</source>
-        <translation>Din egen kärna</translation>
+        <translation>Din egen core</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsDescriptions.qml" line="6"/>
         <source>You can change the emulation core for your Operator device.</source>
-        <translation>Du kan ändra emuleringskärnan för din Operator.</translation>
+        <translation>Du kan byta core för din Operator.</translation>
     </message>
 </context>
 <context>
@@ -540,12 +540,12 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="182"/>
         <source>Custom Cheats</source>
-        <translation>Egna fusk</translation>
+        <translation>Egna fuskkoder</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>Lägg till dina egna fusk ...</translation>
+        <translation>Lägg till dina egna fusk…</translation>
     </message>
 </context>
 <context>
@@ -553,12 +553,12 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="282"/>
         <source>Description...</source>
-        <translation>Beskrivning ...</translation>
+        <translation>Beskrivning…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="283"/>
         <source>Code...</source>
-        <translation>Kod ...</translation>
+        <translation>Kod…</translation>
     </message>
 </context>
 <context>
@@ -579,7 +579,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/DatabaseCheatCodesWidget.cpp" line="120"/>
         <source>Search...</source>
-        <translation>Sök ...</translation>
+        <translation>Sök…</translation>
     </message>
 </context>
 <context>
@@ -628,7 +628,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="299"/>
         <source>The save data appears to be inconsistent between read cycles. Please clean the cartridge pins and try again.</source>
-        <translation>Sparade data verkar vara inkonsekventa mellan läscyklerna. Rengör kassettens kontaktstift och försök igen.</translation>
+        <translation>Sparade data skiljer sig åt mellan avläsningarna. Rengör kassettens kontakter och försök igen.</translation>
     </message>
 </context>
 <context>
@@ -636,22 +636,22 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="150"/>
         <source>Static</source>
-        <translation>Statisk</translation>
+        <translation>Fast sken</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="152"/>
         <source>Dark</source>
-        <translation>Mörk</translation>
+        <translation>Av</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="154"/>
         <source>Pulse</source>
-        <translation>Puls</translation>
+        <translation>Pulserande</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="156"/>
         <source>Strobe</source>
-        <translation>Blink</translation>
+        <translation>Blinkande</translation>
     </message>
 </context>
 <context>
@@ -670,7 +670,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="71"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playback upptäckte ett problem med kontaktanslutningen. Rengör kassettens kontaktstift, sätt i kassetten ordentligt igen och försök på nytt för bättre precision.</translation>
+        <translation>Playback upptäckte ett glapp i kontakten med kassetten. Rengör kassettens kontakter, sätt i kassetten ordentligt och försök igen.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="126"/>
@@ -680,7 +680,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="127"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback upptäckte en avvikelse mellan förväntade speldata och säkerhetskopierade data. Rengör kassettens kontaktstift och försök igen för att säkerställa korrekthet.</translation>
+        <translation>De speldata som Playback säkerhetskopierade stämmer inte med förväntade data. Rengör kassettens kontakter och försök igen.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
@@ -710,7 +710,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="200"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>Playback kunde inte radera innehållet på homebrew-kassetten. Rengör kassettens kontaktstift och försök igen. Om problemet kvarstår, kontakta vårt supportteam.</translation>
+        <translation>Playback kunde inte radera innehållet på homebrew-kassetten. Rengör kassettens kontakter och försök igen. Kontakta supporten om problemet kvarstår.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="219"/>
@@ -735,12 +735,12 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Write save failed</source>
-        <translation>Skrivning av sparfil misslyckades</translation>
+        <translation>Det gick inte att skriva sparfilen</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Failed to send write save command to device.</source>
-        <translation>Kunde inte skicka kommandot för att skriva sparfilen till enheten.</translation>
+        <translation>Det gick inte att skicka kommandot för att skriva sparfilen till enheten.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="416"/>
@@ -750,7 +750,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="417"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>Sparade data som skrevs till kassetten stämmer inte överens med de data som lästes tillbaka. Rengör kassettens kontaktstift och försök igen för att säkerställa överensstämmelse.</translation>
+        <translation>Sparade data som lästes tillbaka från kassetten stämmer inte med det som skrevs. Rengör kassettens kontakter och försök igen.</translation>
     </message>
 </context>
 <context>
@@ -771,7 +771,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="79"/>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="283"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playback upptäckte ett problem med kontaktanslutningen. Rengör kassettens kontaktstift, sätt i kassetten ordentligt igen och försök på nytt för bättre precision.</translation>
+        <translation>Playback upptäckte ett glapp i kontakten med kassetten. Rengör kassettens kontakter, sätt i kassetten ordentligt och försök igen.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="134"/>
@@ -781,7 +781,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="135"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback upptäckte en avvikelse mellan förväntade speldata och säkerhetskopierade data. Rengör kassettens kontaktstift och försök igen för att säkerställa korrekthet.</translation>
+        <translation>De speldata som Playback säkerhetskopierade stämmer inte med förväntade data. Rengör kassettens kontakter och försök igen.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
@@ -811,17 +811,17 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="190"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>Playback kunde inte radera innehållet på homebrew-kassetten. Rengör kassettens kontaktstift och försök igen. Om problemet kvarstår, kontakta vårt supportteam.</translation>
+        <translation>Playback kunde inte radera innehållet på homebrew-kassetten. Rengör kassettens kontakter och försök igen. Kontakta supporten om problemet kvarstår.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Write save failed</source>
-        <translation>Skrivning av sparfil misslyckades</translation>
+        <translation>Det gick inte att skriva sparfilen</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Failed to send write save command to device.</source>
-        <translation>Kunde inte skicka kommandot för att skriva sparfilen till enheten.</translation>
+        <translation>Det gick inte att skicka kommandot för att skriva sparfilen till enheten.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="409"/>
@@ -831,7 +831,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="410"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>Sparade data som skrevs till kassetten stämmer inte överens med de data som lästes tillbaka. Rengör kassettens kontaktstift och försök igen för att säkerställa överensstämmelse.</translation>
+        <translation>Sparade data som lästes tillbaka från kassetten stämmer inte med det som skrevs. Rengör kassettens kontakter och försök igen.</translation>
     </message>
 </context>
 <context>
@@ -844,27 +844,27 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="78"/>
         <source>Choose one of the options below to set the status of your device’s LED light. Select ‘Static’ to keep the light on or ‘Dark’ to shut it off. Pulse and Strobe coming soon.</source>
-        <translation>Välj ett av alternativen nedan för att ställa in status för enhetens LED-lampa. Välj ”Statisk” för att ha lampan tänd eller ”Mörk” för att släcka den. Puls och Blink kommer snart.</translation>
+        <translation>Välj hur enhetens lysdiod ska lysa. Med ”Fast sken” lyser den hela tiden och med ”Av” är den släckt. ”Pulserande” och ”Blinkande” kommer snart.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="18"/>
         <source>Dark</source>
-        <translation>Mörk</translation>
+        <translation>Av</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="20"/>
         <source>Pulse</source>
-        <translation>Puls</translation>
+        <translation>Pulserande</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="16"/>
         <source>Static</source>
-        <translation>Statisk</translation>
+        <translation>Fast sken</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="22"/>
         <source>Strobe</source>
-        <translation>Blink</translation>
+        <translation>Blinkande</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="4"/>
@@ -1094,7 +1094,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="136"/>
         <source>This Operator&apos;s firmware cannot report its lights, so changes here are shown on the device but not kept. Update the firmware to change them, or restore the defaults.</source>
-        <translation>Den fasta programvaran på denna Operator kan inte rapportera ljusinställningarna. Ändringar visas på enheten men sparas inte. Uppdatera den fasta programvaran för att ändra dem eller återställ standardinställningarna.</translation>
+        <translation>Med den här versionen av firmware kan din Operator inte rapportera ljusinställningarna. Ändringar visas på enheten men sparas inte. Uppdatera enhetens firmware för att spara ändringarna eller återställ standardinställningarna.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="141"/>
@@ -1148,7 +1148,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>Det gick inte att läsa in sparade data! Kärnan kunde inte läsa in sparade data.</translation>
+        <translation>Det gick inte att läsa in sparfilen med vald core.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
@@ -1262,7 +1262,7 @@ Tillverkare: %4</translation>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="171"/>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="194"/>
         <source>  Install shaders...</source>
-        <translation>  Installera shaders ...</translation>
+        <translation>  Installera shaders…</translation>
     </message>
 </context>
 <context>
@@ -1280,7 +1280,7 @@ Tillverkare: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="255"/>
         <source>Core</source>
-        <translation>Kärna</translation>
+        <translation>Core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="260"/>
@@ -1295,7 +1295,7 @@ Tillverkare: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="262"/>
         <source>Core settings</source>
-        <translation>Kärninställningar</translation>
+        <translation>Core-inställningar</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="268"/>
@@ -1325,22 +1325,22 @@ Tillverkare: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="273"/>
         <source>RTC Battery State Emulation</source>
-        <translation>Emulering av RTC-batteriets status</translation>
+        <translation>Följ kassettens klockbatteri</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="274"/>
         <source>Gamepad rumble</source>
-        <translation>Vibration i handkontrollen</translation>
+        <translation>Vibrationer i handkontrollen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="275"/>
         <source>In-game save verifications</source>
-        <translation>Verifiering av sparningar i spelet</translation>
+        <translation>Verifiera sparfiler i spelet</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="281"/>
         <source>A fast-forward speed higher than 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature. You will need to disable and enable it by clicking the fast-forward button.</source>
-        <translation>En snabbspolningshastighet högre än 2x kan orsaka oväntade fel i kombination med funktionen ”Autospar till kassett”. Du måste inaktivera och aktivera den genom att klicka på snabbspolningsknappen.</translation>
+        <translation>Vid hastigheter över 2× kan det uppstå problem med ”Autospar till kassett”. Stäng av och slå på snabbspolningen igen med snabbspolningsknappen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="286"/>
@@ -1365,17 +1365,17 @@ Tillverkare: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="298"/>
         <source>With this setting Enabled, the in-app emulator will match the state of your cartridge’s battery (dry/not dry). Leave the option Disabled if your cartridge battery is dry, but you still want the emulated game to offer in-game time-based events.</source>
-        <translation>När den här inställningen är aktiverad matchar emulatorn i appen tillståndet för kassettens batteri (urladdat/inte urladdat). Lämna alternativet inaktiverat om kassettens batteri är urladdat men du ändå vill att det emulerade spelet ska erbjuda tidsbaserade händelser i spelet.</translation>
+        <translation>När funktionen är på stannar spelets klocka om batteriet i kassettens realtidsklocka (RTC) är slut. Låt den vara avstängd om du vill att dag, natt och andra tidsstyrda händelser ska fungera även med tomt batteri.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="303"/>
         <source>Enable rumble support for games that support it, for more compatibility make sure you also enable Game Boy Player Rumble.</source>
-        <translation>Aktivera vibrationsstöd för spel som har stöd för det. För bättre kompatibilitet bör du även aktivera Game Boy Player Rumble.</translation>
+        <translation>Handkontrollen vibrerar i spel med vibrationsstöd. Aktivera även vibrationer för Game Boy Player för att få stöd i fler spel.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="306"/>
         <source>Enable in-game integrity checks for save data. This feature is still in beta and may not work with all games.</source>
-        <translation>Aktivera integritetskontroller av sparade data i spelet. Den här funktionen är fortfarande i beta och kanske inte fungerar med alla spel.</translation>
+        <translation>Kontrollerar att en sparfil du skapar i spelet är intakt. Funktionen är fortfarande i beta och fungerar inte i alla spel.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="313"/>
@@ -1405,7 +1405,7 @@ Tillverkare: %4</translation>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="31"/>
         <source>Controls fast-forward and rewind speed. Speeds above 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature; toggle fast-forward off and on after changing it.</source>
-        <translation>Styr hastigheten för snabbspolning och tillbakaspolning. Hastigheter över 2x kan orsaka oväntade fel tillsammans med funktionen &apos;Autospar till kassett&apos;; stäng av och slå på snabbspolningen efter en ändring.</translation>
+        <translation>Hur snabbt spelet körs när du spolar framåt eller bakåt. Över 2× kan ge problem med ”Autospar till kassett”. Stäng av och slå på snabbspolning igen efter ändringen.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="22"/>
@@ -1430,7 +1430,7 @@ Tillverkare: %4</translation>
     <message>
         <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="21"/>
         <source>Options this core offers that are not grouped yet.</source>
-        <translation>Alternativ för den här kärnan som ännu inte har grupperats.</translation>
+        <translation>Inställningar för vald core som ännu inte har någon kategori.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="27"/>
@@ -1450,7 +1450,7 @@ Tillverkare: %4</translation>
     <message>
         <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="35"/>
         <source>How fast the game runs while you fast-forward or rewind. Above 2x can cause problems with &apos;Autosave to cartridge&apos;. Turn fast-forward off and on again after changing this.</source>
-        <translation>Hur snabbt spelet körs när du spolar framåt eller bakåt. Över 2x kan ge problem med ”Autospar till kassett”. Stäng av och slå på snabbspolning igen efter ändringen.</translation>
+        <translation>Hur snabbt spelet körs när du spolar framåt eller bakåt. Över 2× kan ge problem med ”Autospar till kassett”. Stäng av och slå på snabbspolning igen efter ändringen.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="38"/>
@@ -1526,7 +1526,7 @@ Tillverkare: %4</translation>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="68"/>
         <source>Updating...</source>
-        <translation>Uppdaterar ...</translation>
+        <translation>Uppdaterar…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="69"/>
@@ -1543,12 +1543,12 @@ koppla inte från enheten.</translation>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="83"/>
         <source>Updating (%1%)</source>
-        <translation>Uppdaterar (%1%)</translation>
+        <translation>Uppdaterar (%1 %)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="88"/>
         <source>Configuring...</source>
-        <translation>Konfigurerar ...</translation>
+        <translation>Konfigurerar…</translation>
     </message>
 </context>
 <context>
@@ -1561,7 +1561,7 @@ koppla inte från enheten.</translation>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="47"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation>…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="57"/>
@@ -2021,44 +2021,44 @@ Du kan prova att rengöra kassetten och sätta i den i enheten igen.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="234"/>
         <source>Loading game...</source>
-        <translation>Läser in spelet ...</translation>
+        <translation>Läser in spel…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="236"/>
         <source>Writing game...</source>
-        <translation>Skriver spelet ...</translation>
+        <translation>Skriver spelet…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="238"/>
         <source>Loading save...</source>
-        <translation>Läser in sparfilen ...</translation>
+        <translation>Läser in sparfilen…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="240"/>
         <source>Writing save...</source>
-        <translation>Skriver sparfilen ...</translation>
+        <translation>Skriver sparfil…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="242"/>
         <location filename="../src/platform/desktop/Navbar.cpp" line="246"/>
         <location filename="../src/platform/desktop/Navbar.cpp" line="248"/>
         <source>Preparing cartridge...</source>
-        <translation>Förbereder kassetten ...</translation>
+        <translation>Förbereder kassetten…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="244"/>
         <source>Preparing...</source>
-        <translation>Förbereder ...</translation>
+        <translation>Förbereder…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="250"/>
         <source>Preparing cartridge... (this may take a moment)</source>
-        <translation>Förbereder kassetten ... (det kan ta en stund)</translation>
+        <translation>Förbereder kassetten… (det kan ta en stund)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="252"/>
         <source>Finishing up...</source>
-        <translation>Slutför ...</translation>
+        <translation>Slutför…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="275"/>
@@ -2379,22 +2379,22 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="93"/>
         <source>Customize general settings to offer a personalized experience.</source>
-        <translation>Anpassa allmänna inställningar för en personlig upplevelse.</translation>
+        <translation>Anpassa appen efter dina önskemål.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="95"/>
         <source>Configure how transfers are handled in the Data section of Playback.</source>
-        <translation>Konfigurera hur överföringar hanteras i Data-sektionen i Playback.</translation>
+        <translation>Välj hur Playback hanterar överföringar på fliken Data.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="100"/>
         <source>Preferred Language</source>
-        <translation>Önskat språk</translation>
+        <translation>Språk</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="101"/>
         <source>Replay App Tour</source>
-        <translation>Spela upp apptur igen</translation>
+        <translation>Visa introduktionen igen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="102"/>
@@ -2414,32 +2414,32 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="105"/>
         <source>Pixel Perfect Mode</source>
-        <translation>Pixel perfect-läge</translation>
+        <translation>Heltalsskalning</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="106"/>
         <source>RTC data in save file</source>
-        <translation>RTC-data i sparfilen</translation>
+        <translation>Klockdata i sparfiler</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="108"/>
         <source>Verify Save After Writing Process</source>
-        <translation>Verifiera sparfil efter skrivning</translation>
+        <translation>Verifiera sparfilen efter skrivning</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="109"/>
         <source>Verify Save is Read Properly</source>
-        <translation>Verifiera att sparfilen läses korrekt</translation>
+        <translation>Verifiera sparfilen vid läsning</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="111"/>
         <source>Verify Homebrew File Integrity</source>
-        <translation>Verifiera homebrew-filens integritet</translation>
+        <translation>Verifiera skriven homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="113"/>
         <source>Enable verbose debug logs (requires restart)</source>
-        <translation>Aktivera utförliga felsökningsloggar (kräver omstart)</translation>
+        <translation>Detaljerade loggar (kräver omstart)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="114"/>
@@ -2469,12 +2469,12 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="119"/>
         <source>Emulator Controls Visibility</source>
-        <translation>Synlighet för emulatorkontroller</translation>
+        <translation>Kontrollfält</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="120"/>
         <source>Hide Navigation Bar in Emulation</source>
-        <translation>Dölj navigeringsfältet under emulering</translation>
+        <translation>Dölj navigeringsfältet under spel</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="183"/>
@@ -2504,52 +2504,52 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="133"/>
         <source>When enabled, the app tour will be shown the next time you start the application. After the tour completes, this setting will be automatically disabled.</source>
-        <translation>När det här är aktiverat visas appturen nästa gång du startar programmet. När turen är slutförd inaktiveras inställningen automatiskt.</translation>
+        <translation>Nästa gång du öppnar appen visas genomgången igen. Sedan stängs alternativet av automatiskt.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="136"/>
         <source>Once you save in-game, or the game modifies the save internally, your Operator device will automatically write the save to the cartridge. This feature is still in development.</source>
-        <translation>När du sparar i spelet, eller när spelet ändrar sparfilen internt, skriver din Operator-enhet automatiskt sparfilen till kassetten. Den här funktionen är fortfarande under utveckling.</translation>
+        <translation>När du sparar i spelet eller när spelet ändrar sparfilen skriver din Operator automatiskt sparfilen till kassetten. Funktionen är fortfarande under utveckling.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="140"/>
         <source>Displays the current frames per second (FPS) of the game being played.</source>
-        <translation>Visar antalet bildrutor per sekund (FPS) i spelet som körs.</translation>
+        <translation>Visar hur många bildrutor per sekund spelet körs med.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="142"/>
         <source>Displays the number of soft resets performed during the current emulation session. Only resets triggered through Playback&apos;s soft reset controls are counted, such as the on-screen button, a keyboard hotkey, or a controller binding.</source>
-        <translation>Visar antalet mjuka återställningar som har utförts under den aktuella emuleringssessionen. Endast återställningar som utlösts via Playbacks kontroller för mjuk återställning räknas, till exempel knappen på skärmen, en snabbtangent eller en bindning på handkontrollen.</translation>
+        <translation>Visar antalet mjukvaruomstarter under den aktuella spelsessionen. Bara omstarter som du gör via Playback räknas, till exempel med knappen på skärmen, ett kortkommando eller en knapp på handkontrollen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="146"/>
         <source>When enabled, games are displayed with integer scaling to ensure pixels are displayed at exact multiples of their original size. This eliminates graphical artifacts and preserves the authentic look of retro games at the expense of some screen space.</source>
-        <translation>När det här är aktiverat visas spel med heltalsskalning så att pixlarna visas i exakta multiplar av sin ursprungliga storlek. Det eliminerar grafiska artefakter och bevarar retrospelens autentiska utseende, på bekostnad av lite skärmyta.</translation>
+        <translation>Förstorar bilden i hela steg så att alla pixlar blir lika stora. Bilden blir skarpare, men en del av skärmen kan bli oanvänd.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="151"/>
         <source>When enabled and supported by the game, Playback adds real-time clock (RTC) data to the save file. This ensures accurate preservation of time-based events. Note that this will increase the file size and might make it incompatible with other software.</source>
-        <translation>När det här är aktiverat och stöds av spelet lägger Playback till realtidsklockdata (RTC) i sparfilen. Det säkerställer att tidsbaserade händelser bevaras korrekt. Observera att filstorleken ökar, vilket kan göra filen inkompatibel med annan programvara.</translation>
+        <translation>Om spelet har stöd för det tar Playback med data från realtidsklockan (RTC) i sparfilen. Då följer tidsstyrda händelser med. Filen blir större och kanske inte går att öppna i andra program.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="155"/>
         <source>Activating this setting prompts Playback to check that the save file remains uncorrupted after being written to the cartridge. It ensures your game progress has been safely stored.</source>
-        <translation>När den här inställningen är aktiverad kontrollerar Playback att sparfilen inte har skadats efter att den skrivits till kassetten. Det säkerställer att dina spelframsteg har lagrats säkert.</translation>
+        <translation>Playback kontrollerar att sparfilen är intakt efter att den har skrivits till kassetten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="158"/>
         <source>When this setting is enabled, Playback reads the save file from the cartridge multiple times and reviews any discrepancies to prevent data corruption.</source>
-        <translation>När den här inställningen är aktiverad läser Playback sparfilen från kassetten flera gånger och granskar eventuella avvikelser för att förhindra att data skadas.</translation>
+        <translation>Playback läser sparfilen från kassetten flera gånger och jämför resultaten för att upptäcka läsfel.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="161"/>
         <source>This setting enables Playback to confirm the integrity of a homebrew game after transferring it to the cartridge, making sure there are no issues affecting your work.</source>
-        <translation>Den här inställningen gör att Playback kontrollerar ett homebrew-spels integritet efter att det har överförts till kassetten, så att inga problem påverkar ditt arbete.</translation>
+        <translation>Playback kontrollerar att homebrewspelet har förts över till kassetten utan fel.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="164"/>
         <source>When enabled, the Playback software will output more detailed logs to help diagnose issues. This setting is useful for troubleshooting and should be disabled when not needed.</source>
-        <translation>När det här är aktiverat skriver Playback-programvaran ut mer detaljerade loggar som hjälper till att diagnostisera problem. Inställningen är användbar vid felsökning och bör inaktiveras när den inte behövs.</translation>
+        <translation>Playback loggar fler detaljer för att underlätta felsökning. Stäng av alternativet när du är klar.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="167"/>
@@ -2589,7 +2589,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
         <source>Allows you to change the language in which the Playback software is presented.</source>
-        <translation>Låter dig ändra språket som Playback visas på.</translation>
+        <translation>Språket som Playback visas på.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="104"/>
@@ -2609,7 +2609,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="39"/>
         <source>Confirm Before Exiting Emulation</source>
-        <translation>Bekräfta innan emuleringen avslutas</translation>
+        <translation>Bekräfta innan spel avslutas</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="101"/>
@@ -2624,22 +2624,22 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="113"/>
         <source>Open Log Directory</source>
-        <translation>Öppna loggmapp</translation>
+        <translation>Öppna loggmappen</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="41"/>
         <source>Start Emulator in Fullscreen</source>
-        <translation>Starta emulatorn i helskärm</translation>
+        <translation>Starta spel i helskärm</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="88"/>
         <source>When enabled, leaving a game asks for confirmation first. A game with unsaved changes always asks, regardless of this setting.</source>
-        <translation>När detta är aktiverat krävs bekräftelse innan du lämnar ett spel. Vid osparade ändringar krävs alltid bekräftelse, oavsett inställningen.</translation>
+        <translation>Ber om bekräftelse innan du lämnar ett spel. Om du har osparade ändringar får du alltid frågan.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="91"/>
         <source>When enabled, starting a game puts the window into fullscreen automatically. Exiting emulation restores the previous window size.</source>
-        <translation>När detta är aktiverat växlar fönstret automatiskt till helskärm när ett spel startas. När emuleringen avslutas återställs den tidigare fönsterstorleken.</translation>
+        <translation>Växlar till helskärm när ett spel startas och återställer fönstret när du avslutar.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="6"/>
@@ -2823,7 +2823,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="252"/>
         <source>Open Log Directory</source>
-        <translation>Öppna loggmapp</translation>
+        <translation>Öppna loggmappen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="258"/>
@@ -2879,22 +2879,22 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="6"/>
         <source>Static</source>
-        <translation>Statisk</translation>
+        <translation>Fast sken</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="7"/>
         <source>Dark</source>
-        <translation>Mörk</translation>
+        <translation>Av</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="8"/>
         <source>Pulse</source>
-        <translation>Puls</translation>
+        <translation>Pulserande</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="9"/>
         <source>Strobe</source>
-        <translation>Blink</translation>
+        <translation>Blinkande</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="118"/>
@@ -2920,7 +2920,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="103"/>
         <source>Couldn&apos;t load the game state from your peer. You may be running different Playback versions — update both sides and try again.</source>
-        <translation>Kunde inte läsa in medspelarens speltillstånd. Ni kanske använder olika Playback-versioner — uppdatera på båda sidor och försök igen.</translation>
+        <translation>Kunde inte läsa in medspelarens speltillstånd. Ni kanske använder olika Playback-versioner – uppdatera på båda sidor och försök igen.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="83"/>
@@ -2935,7 +2935,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="123"/>
         <source>Different core</source>
-        <translation>Olika kärnor</translation>
+        <translation>Olika cores</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="122"/>
@@ -3010,7 +3010,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="94"/>
         <source>You&apos;re using a different emulator core than the host. Open Settings &gt; Core and make sure you both selected the same core and have the same core version.</source>
-        <translation>Du använder en annan emuleringskärna än värden. Öppna Inställningar &gt; Kärna och kontrollera att ni båda har valt samma kärna och har samma kärnversion.</translation>
+        <translation>Du och värden använder olika cores. Öppna Inställningar &gt; Välj core och kontrollera att du har samma core och version som värden.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="91"/>
@@ -3020,7 +3020,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="110"/>
         <source>Your cartridge and your peer&apos;s cartridge appear to be different versions of the same game (different revision, region, or translation patch), so they set up the link cable differently. Try using cartridges from matching game revisions.</source>
-        <translation>Din kassett och medspelarens kassett verkar vara olika versioner av samma spel (annan revision, region eller översättningspatch), så de konfigurerar länkkabeln olika. Försök använda kassetter med samma spelrevision.</translation>
+        <translation>Kassetterna verkar innehålla olika versioner av samma spel. Skillnader i revision, region eller översättningspatch kan göra att spelet ställer in Link Cable på olika sätt. Prova med kassetter av samma revision.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
@@ -3030,27 +3030,27 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/core/ErrorMessages.h" line="102"/>
         <source>The emulator couldn&apos;t load your peer&apos;s game state. Check that the core options and state format are compatible on both devices.</source>
-        <translation>Emulatorn kunde inte läsa in den andra spelarens speltillstånd. Kontrollera att kärnans alternativ och tillståndsformatet är kompatibla på båda enheterna.</translation>
+        <translation>Emulatorn kunde inte läsa in medspelarens speltillstånd. Kontrollera att era core-inställningar och format för sparade tillstånd är kompatibla.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="105"/>
         <source>Match the host&apos;s core settings and reopen the game before joining.</source>
-        <translation>Använd samma kärninställningar som värden och öppna spelet igen innan du går med.</translation>
+        <translation>Välj samma core-inställningar som värden och starta om spelet innan du går med.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="107"/>
         <source>The shared core options exceed the 8 KiB netplay limit. The room could not start.</source>
-        <translation>De delade kärnalternativen överskrider gränsen på 8 KiB för nätspel. Rummet kunde inte startas.</translation>
+        <translation>De delade core-inställningarna överskrider gränsen på 8 KiB för nätspel. Det gick inte att starta sessionen.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="130"/>
         <source>Core option or state mismatch</source>
-        <translation>Kärnalternativ eller tillstånd stämmer inte överens</translation>
+        <translation>Core-inställningarna eller speltillståndet stämmer inte överens</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="131"/>
         <source>Core options too large</source>
-        <translation>Kärnalternativen tar för stor plats</translation>
+        <translation>För stora core-inställningar</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="132"/>
@@ -3076,7 +3076,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="470"/>
         <source>%1% of players have this achievement</source>
-        <translation>%1 % av spelarna har den här prestationen</translation>
+        <translation>%1 % av spelarna har den här prestationen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="474"/>
@@ -3195,9 +3195,9 @@ Backups of the original save on the cartridge is made to the vault, however proc
 
 Would you like to proceed?
 </source>
-        <translation>Emulatorkärnan rapporterar för närvarande en sparfilsstorlek som skiljer sig från den vi upptäckte på kassetten.
+        <translation>Din core rapporterar en annan storlek på sparfilen än den som hittades på kassetten.
 
-Säkerhetskopior av den ursprungliga sparfilen på kassetten sparas i Vault, men om du fortsätter kan det skapa oanvändbara sparfiler.
+En säkerhetskopia av kassettens ursprungliga sparfil finns i Vault. Om du fortsätter kan nya sparfiler bli oanvändbara.
 
 Vill du fortsätta?
 </translation>
@@ -3279,12 +3279,12 @@ Vill du fortsätta?
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="289"/>
         <source>Core does not support savestates</source>
-        <translation>Kärnan stöder inte snabbsparningar</translation>
+        <translation>Den här core-versionen stöder inte snabbsparningar</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="304"/>
         <source>Core rejected the savestate (it may be from a different core version)</source>
-        <translation>Kärnan avvisade snabbsparningen (den kan komma från en annan kärnversion)</translation>
+        <translation>Din core avvisade snabbsparningen (den kan komma från en annan core-version)</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="273"/>
@@ -3299,7 +3299,7 @@ Vill du fortsätta?
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="303"/>
         <source>Savestate was created by a different core version and can&apos;t be loaded</source>
-        <translation>Snabbsparningen skapades med en annan kärnversion och kan inte läsas in</translation>
+        <translation>Snabbsparningen skapades med en annan core-version och kan inte läsas in</translation>
     </message>
 </context>
 <context>
@@ -3345,7 +3345,7 @@ Vill du fortsätta?
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="69"/>
         <source>Searching...</source>
-        <translation>Söker ...</translation>
+        <translation>Söker…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="70"/>
@@ -3377,12 +3377,12 @@ Kontrollera att den är ansluten.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="389"/>
         <source>Core Load Failed</source>
-        <translation>Kärnan kunde inte läsas in</translation>
+        <translation>Det gick inte att läsa in vald core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="389"/>
         <source>Failed to load core. Please load a valid core.</source>
-        <translation>Kärnan kunde inte läsas in. Läs in en giltig kärna.</translation>
+        <translation>Det gick inte att läsa in vald core. Välj en giltig core.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="420"/>
@@ -3397,7 +3397,7 @@ Kontrollera att den är ansluten.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="422"/>
         <source>Core Selector</source>
-        <translation>Kärnväljare</translation>
+        <translation>Välj core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="423"/>
@@ -3460,12 +3460,12 @@ Kontrollera att den är ansluten.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="132"/>
         <source>Restore defaults</source>
-        <translation>Återställ standardinställningar</translation>
+        <translation>Återställ standardvärden</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="133"/>
         <source>Rebind keys</source>
-        <translation>Ändra tangentbindningar</translation>
+        <translation>Ändra tangenter</translation>
     </message>
 </context>
 <context>
@@ -3500,17 +3500,17 @@ Kontrollera att den är ansluten.</translation>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="23"/>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="62"/>
         <source>Multiplayer — host or join a game</source>
-        <translation>Flera spelare — var värd eller gå med i ett spel</translation>
+        <translation>Flera spelare – var värd eller gå med i ett spel</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="58"/>
         <source>Link Cable — trade over the internet</source>
-        <translation>Link Cable — byt via internet</translation>
+        <translation>Link Cable – byt via internet</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="60"/>
         <source>Wireless Adapter — connect over the internet</source>
-        <translation>Wireless Adapter — anslut via internet</translation>
+        <translation>Wireless Adapter – anslut via internet</translation>
     </message>
 </context>
 <context>
@@ -3651,7 +3651,7 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="262"/>
         <source>A firmware update is available for your Operator device.</source>
-        <translation>En firmware-uppdatering är tillgänglig för din Operator-enhet.</translation>
+        <translation>Det finns en ny version av firmware för din Operator.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="263"/>
@@ -3825,7 +3825,7 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="106"/>
         <source>Loading...</source>
-        <translation>Läser in...</translation>
+        <translation>Läser in…</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="96"/>
@@ -3855,7 +3855,7 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="115"/>
         <source>Please choose a compatible emulation core</source>
-        <translation>Välj en kompatibel emuleringskärna</translation>
+        <translation>Välj en kompatibel core</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="76"/>
@@ -3883,12 +3883,12 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="336"/>
         <source>%1%</source>
-        <translation>%1%</translation>
+        <translation>%1 %</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="231"/>
         <source>(%1%)</source>
-        <translation>(%1%)</translation>
+        <translation>(%1 %)</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="241"/>
@@ -3955,7 +3955,7 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="179"/>
         <source>%1% unlocked</source>
-        <translation>%1% upplåsta</translation>
+        <translation>%1 % upplåsta</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="168"/>
@@ -3966,7 +3966,7 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="151"/>
         <source>(%1%)</source>
-        <translation>(%1%)</translation>
+        <translation>(%1 %)</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="29"/>
@@ -4031,7 +4031,7 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/qml/views/settings/controls/JoystickDeadzoneControl.qml" line="24"/>
         <source>%1%</source>
-        <translation>%1%</translation>
+        <translation>%1 %</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/controls/ControllerDeadzonePanel.qml" line="24"/>
@@ -4113,7 +4113,7 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Funktionsinformation saknas för egna kärnor.</translation>
+        <translation>Information om vilka funktioner som stöds saknas för egna cores.</translation>
     </message>
 </context>
 <context>
@@ -4154,7 +4154,7 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="12"/>
         <source>Core updates</source>
-        <translation>Kärnuppdateringar</translation>
+        <translation>Core-uppdateringar</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="13"/>
@@ -4206,7 +4206,7 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
         <source>Unable to start game.
 Please check core settings.</source>
         <translation>Det går inte att starta spelet.
-Kontrollera kärnans inställningar.</translation>
+Kontrollera dina core-inställningar.</translation>
     </message>
 </context>
 <context>
@@ -4222,7 +4222,7 @@ Kontrollera kärnans inställningar.</translation>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="34"/>
         <source>%1 h %2 m</source>
-        <translation>%1 t %2 m</translation>
+        <translation>%1 tim %2 min</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="111"/>
@@ -4414,7 +4414,7 @@ Kontrollera kärnans inställningar.</translation>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="75"/>
         <source>%1 does not support RetroAchievements. Please choose another core in Settings.</source>
-        <translation>%1 stöder inte RetroAchievements. Välj en annan kärna i inställningarna.</translation>
+        <translation>%1 stöder inte RetroAchievements. Välj en annan core i inställningarna.</translation>
     </message>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="74"/>
@@ -4658,17 +4658,17 @@ Kontrollera kärnans inställningar.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="119"/>
         <source>%1 update(s) available. Could not check %2 core(s).</source>
-        <translation>%1 uppdatering(ar) tillgängliga. Kunde inte kontrollera %2 kärna/kärnor.</translation>
+        <translation>Tillgängliga uppdateringar: %1. Antal cores som inte kunde kontrolleras: %2.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="27"/>
         <source>Checking installed cores…</source>
-        <translation>Kontrollerar installerade kärnor…</translation>
+        <translation>Kontrollerar installerade cores…</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="196"/>
         <source>Core updates cancelled. Completed downloads were kept.</source>
-        <translation>Kärnuppdateringarna avbröts. Slutförda nedladdningar behölls.</translation>
+        <translation>Core-uppdateringen avbröts. Färdiga nedladdningar sparades.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="48"/>
@@ -4678,27 +4678,27 @@ Kontrollera kärnans inställningar.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="122"/>
         <source>Installed cores are up to date.</source>
-        <translation>De installerade kärnorna är uppdaterade.</translation>
+        <translation>Alla installerade cores är uppdaterade.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="23"/>
         <source>No downloaded cores are installed.</source>
-        <translation>Inga nedladdade kärnor är installerade.</translation>
+        <translation>Inga nedladdade cores är installerade.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="189"/>
         <source>Updated %1 core(s).</source>
-        <translation>Uppdaterade %1 kärna/kärnor.</translation>
+        <translation>Uppdaterade cores: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="190"/>
         <source>Updated %1 core(s); %2 failed. Check for updates to retry.</source>
-        <translation>Uppdaterade %1 kärna/kärnor; %2 misslyckades. Sök efter uppdateringar för att försöka igen.</translation>
+        <translation>Uppdaterade cores: %1. Misslyckade uppdateringar: %2. Sök efter uppdateringar igen för att försöka på nytt.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="123"/>
         <source>Updates available for %1 core(s).</source>
-        <translation>Uppdateringar tillgängliga för %1 kärna/kärnor.</translation>
+        <translation>Cores med tillgängliga uppdateringar: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="147"/>
@@ -4721,7 +4721,7 @@ Kontrollera kärnans inställningar.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSDeviceSettings.cpp" line="90"/>
         <source>Stop the current game to change this Operator’s LED effect.</source>
-        <translation>Stoppa det aktuella spelet för att ändra denna Operators LED-effekt.</translation>
+        <translation>Avsluta spelet innan du ändrar lysdiodens effekt på din Operator.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSDeviceSettings.cpp" line="86"/>
@@ -4907,7 +4907,7 @@ Kontrollera att kontakterna är rena och att kassetten sitter ordentligt.</trans
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="286"/>
         <source>The core could not complete the state operation.</source>
-        <translation>Kärnan kunde inte slutföra åtgärden för snabbsparningen.</translation>
+        <translation>Din core kunde inte slutföra åtgärden för snabbsparningen.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="149"/>
@@ -4917,7 +4917,7 @@ Kontrollera att kontakterna är rena och att kassetten sitter ordentligt.</trans
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="280"/>
         <source>This core does not support save states.</source>
-        <translation>Den här kärnan stöder inte snabbsparningar.</translation>
+        <translation>Vald core stöder inte snabbsparningar.</translation>
     </message>
 </context>
 <context>
@@ -5106,7 +5106,7 @@ Kontrollera att kontakterna är rena och att kassetten sitter ordentligt.</trans
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="16"/>
         <source>Resetting</source>
-        <translation>Återställer</translation>
+        <translation>Startar om spelet</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="20"/>
@@ -5259,7 +5259,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="82"/>
         <source>The folder could not open. Please contact Epilogue support for help.</source>
-        <translation>Mappen kunde inte öppnas. Kontakta Epilogues support för hjälp.</translation>
+        <translation>Det gick inte att öppna mappen. Kontakta supporten hos Epilogue för att få hjälp.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="60"/>
@@ -5274,7 +5274,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="105"/>
         <source>Use the password for installing apps, not your Steam password.</source>
-        <translation>Använd lösenordet för att installera appar, inte ditt Steam-lösenord.</translation>
+        <translation>Ange det lösenord du brukar använda när du installerar appar, inte ditt Steam-lösenord.</translation>
     </message>
 </context>
 <context>
@@ -5390,7 +5390,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="163"/>
         <source>The Operator setup installer is missing. Verify Playback&apos;s installed files in Steam.</source>
-        <translation>Installationsprogrammet för Operator saknas. Verifiera Playbacks installerade filer i Steam.</translation>
+        <translation>Installationsprogrammet för Operator saknas. Kontrollera filerna för Playback i Steam.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="230"/>
@@ -5551,12 +5551,12 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsLogin.qml" line="58"/>
         <source>Signing in...</source>
-        <translation>Loggar in...</translation>
+        <translation>Loggar in…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="167"/>
         <source>Signing out...</source>
-        <translation>Loggar ut...</translation>
+        <translation>Loggar ut…</translation>
     </message>
 </context>
 <context>
@@ -5577,7 +5577,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../playback/src/core/RetroCore.cpp" line="629"/>
         <source>link cable checkpoint failed</source>
-        <translation>Kontrollpunkt för länkkabel misslyckades</translation>
+        <translation>Synkroniseringen vid kontrollpunkten för Link Cable misslyckades</translation>
     </message>
 </context>
 <context>
@@ -5605,12 +5605,12 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="56"/>
         <source>No emulation cores are available for this Operator.</source>
-        <translation>Inga emuleringskärnor är tillgängliga för denna Operator.</translation>
+        <translation>Det finns inga tillgängliga cores för din Operator.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="50"/>
         <source>No emulator settings are available for the selected core.</source>
-        <translation>Inga emulatorinställningar är tillgängliga för den valda kärnan.</translation>
+        <translation>Det finns inga emulatorinställningar för vald core.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="109"/>
@@ -5628,12 +5628,12 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="114"/>
         <source>%1 active</source>
-        <translation>%1 aktiva</translation>
+        <translation>Aktiva: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="113"/>
         <source>%1 selected</source>
-        <translation>%1 valda</translation>
+        <translation>Valda: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="17"/>
@@ -5848,7 +5848,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="303"/>
         <source>Completed — all achievements earned · %1 points.</source>
-        <translation>Slutfört — alla prestationer intjänade · %1 poäng.</translation>
+        <translation>Slutfört – alla prestationer intjänade · %1 poäng.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="426"/>
@@ -5858,7 +5858,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="312"/>
         <source>Game beaten — %1/%2 achievements earned.</source>
-        <translation>Spelet avklarat — %1/%2 prestationer intjänade.</translation>
+        <translation>Spelet avklarat – %1/%2 prestationer intjänade.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="224"/>
@@ -5878,7 +5878,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="299"/>
         <source>Mastered — all %1 achievements unlocked.</source>
-        <translation>Bemästrat — alla %1 prestationer upplåsta.</translation>
+        <translation>Bemästrat! Alla %1 prestationer upplåsta.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="201"/>
@@ -5966,12 +5966,12 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2062"/>
         <source>Connecting to host...</source>
-        <translation>Ansluter till värden...</translation>
+        <translation>Ansluter till värden…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2094"/>
         <source>Connection lost — recovering...</source>
-        <translation>Anslutningen bröts — återansluter...</translation>
+        <translation>Anslutningen bröts – återansluter…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -5981,23 +5981,23 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2103"/>
         <source>Host disconnected — waiting for reconnection...</source>
-        <translation>Värden kopplades från — väntar på återanslutning...</translation>
+        <translation>Värden kopplades från – väntar på återanslutning…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2079"/>
         <source>Joining session...</source>
-        <translation>Ansluter till sessionen...</translation>
+        <translation>Ansluter till sessionen…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2077"/>
         <source>Joining session... %1%</source>
-        <translation>Ansluter till sessionen... %1%</translation>
+        <translation>Ansluter till sessionen… %1 %</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1273"/>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1281"/>
         <source>Link Trade requires exactly two players</source>
-        <translation>Byte via länkkabel kräver exakt två spelare</translation>
+        <translation>Ett byte via Link Cable kräver exakt två spelare</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -6042,17 +6042,17 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2092"/>
         <source>Reconnecting to signaling...</source>
-        <translation>Återansluter till signaleringen...</translation>
+        <translation>Återansluter till signaleringen…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2089"/>
         <source>Reconnecting to signaling... (attempt %1/%2)</source>
-        <translation>Återansluter till signaleringen... (försök %1/%2)</translation>
+        <translation>Återansluter till signaleringen… (försök %1/%2)</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2046"/>
         <source>Reconnecting...</source>
-        <translation>Återansluter...</translation>
+        <translation>Återansluter…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2054"/>
@@ -6067,12 +6067,12 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2043"/>
         <source>Session ended — returning to your library in %1...</source>
-        <translation>Sessionen avslutades — återgår till ditt bibliotek om %1...</translation>
+        <translation>Sessionen är slut. Du kommer tillbaka till biblioteket om %1 s…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2014"/>
         <source>Tip: Player %1 has the best connection to everyone — they&apos;d make the smoothest host next time</source>
-        <translation>Tips: Spelare %1 har den bästa anslutningen till alla — som värd nästa gång kan den spelaren ge den jämnaste upplevelsen</translation>
+        <translation>Tips: Spelare %1 har den bästa anslutningen till alla – som värd nästa gång kan den spelaren ge den jämnaste upplevelsen</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2064"/>
@@ -6097,17 +6097,17 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="792"/>
         <source>core name mismatch: host=%1 local=%2</source>
-        <translation>Kärnnamnet stämmer inte: host=%1 local=%2</translation>
+        <translation>Olika namn på vald core: värd=%1 lokalt=%2</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1657"/>
         <source>core rejected peer state during late-join/resync</source>
-        <translation>Kärnan avvisade medspelarens tillstånd vid sen anslutning/omsynkronisering</translation>
+        <translation>Din core avvisade medspelarens speltillstånd vid sen anslutning eller omsynkronisering</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="827"/>
         <source>core version mismatch: host=%1 local=%2</source>
-        <translation>Kärnversionen stämmer inte: host=%1 local=%2</translation>
+        <translation>Olika core-versioner: värd=%1 lokalt=%2</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="746"/>
@@ -6148,12 +6148,12 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1295"/>
         <source>the loaded core does not support Link Trade</source>
-        <translation>Den inlästa kärnan stöder inte byte via länkkabel</translation>
+        <translation>Vald core stöder inte byte via Link Cable</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1294"/>
         <source>the loaded core does not support Wireless Adapter trading</source>
-        <translation>Den inlästa kärnan stöder inte byte via Wireless Adapter</translation>
+        <translation>Vald core stöder inte byte via Wireless Adapter</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="56"/>
@@ -6163,12 +6163,12 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/core/NetplayClient.cpp" line="1100"/>
         <source>Shared core options exceed the 8 KiB limit.</source>
-        <translation>De delade kärnalternativen överskrider gränsen på 8 KiB.</translation>
+        <translation>De delade core-inställningarna överskrider gränsen på 8 KiB.</translation>
     </message>
     <message>
         <location filename="../src/core/NetplayClient.cpp" line="1696"/>
         <source>Core option or state mismatch</source>
-        <translation>Kärnalternativ eller tillstånd stämmer inte överens</translation>
+        <translation>Core-inställningarna eller speltillståndet stämmer inte överens</translation>
     </message>
     <message>
         <location filename="../src/core/NetplayClient.cpp" line="2369"/>
@@ -6516,7 +6516,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseGame.qml" line="83"/>
         <source>%1h %2m</source>
-        <translation>%1 h %2 min</translation>
+        <translation>%1 tim %2 min</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseGame.qml" line="84"/>
@@ -6687,7 +6687,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseQuickPanel.qml" line="61"/>
         <source>%1%</source>
-        <translation>%1%</translation>
+        <translation>%1 %</translation>
     </message>
 </context>
 <context>
@@ -6773,7 +6773,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="18"/>
         <source>Mute</source>
-        <translation>Stäng av ljud</translation>
+        <translation>Stäng av ljudet</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="18"/>
@@ -6798,7 +6798,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="20"/>
         <source>%1%</source>
-        <translation>%1%</translation>
+        <translation>%1 %</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="20"/>
@@ -7108,7 +7108,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="41"/>
         <source>Which Game Boy to emulate for Game Boy and Game Boy Color games. Autodetect picks the best match for each game.</source>
-        <translation>Vilken Game Boy som emuleras för Game Boy- och Game Boy Color-spel. Automatisk identifiering väljer den modell som passar varje spel bäst.</translation>
+        <translation>Välj Game Boy-modell för Game Boy- och Game Boy Color-spel. Med ”Identifiera automatiskt” väljer emulatorn den modell som passar varje spel bäst.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="45"/>
@@ -7480,7 +7480,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="305"/>
         <source>Renders Mode 7 scenes, such as racing tracks and world maps, at a higher resolution. 1x is the original.</source>
-        <translation>Visar Mode 7-scener som tävlingsbanor och världskartor i högre upplösning. 1x är originalupplösningen.</translation>
+        <translation>Visar Mode 7-scener som tävlingsbanor och världskartor i högre upplösning. 1× är originalupplösningen.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="314"/>
@@ -7497,7 +7497,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="333"/>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="345"/>
         <source>Needs a resolution scale above 1x.</source>
-        <translation>Kräver en upplösningsskala över 1x.</translation>
+        <translation>Kräver en upplösningsskala över 1×.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="325"/>
@@ -7507,7 +7507,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="326"/>
         <source>Smooths shimmering in Mode 7 scenes by rendering them larger and scaling down. Demanding on the computer.</source>
-        <translation>Minskar skimmer i Mode 7-scener genom att rita dem större och sedan skala ned dem. Kräver mycket av datorn.</translation>
+        <translation>Minskar flimret i Mode 7-scener genom att rendera bilden i högre upplösning och sedan skala ned den. Kräver mycket av datorn.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="337"/>
@@ -7577,7 +7577,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="399"/>
         <source>Emulates cartridge chips such as the DSP-1 by imitating them instead of running their firmware, so no firmware files are needed.</source>
-        <translation>Efterliknar kretsar i kassetten som DSP-1 utan att köra deras fasta programvara. Inga firmwarefiler behövs.</translation>
+        <translation>Efterliknar kretsar på kassetten, som DSP-1, utan att köra deras firmware. Inga firmwarefiler behövs.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="407"/>
@@ -7617,7 +7617,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="438"/>
         <source>Speeds up the console&apos;s processor to remove slowdown in demanding games. 100% is the original speed; higher values can break timing.</source>
-        <translation>Gör konsolens processor snabbare för att minska avmattningar i krävande spel. 100% är originalhastigheten. Högre värden kan störa timingen.</translation>
+        <translation>Gör konsolens processor snabbare för att minska avmattningar i krävande spel. 100 % är originalhastigheten. Högre värden kan störa timingen.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="445"/>
@@ -7627,7 +7627,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="447"/>
         <source>Speeds up the SA-1 chip in cartridges that have one, such as Super Mario RPG. 100% is the original speed.</source>
-        <translation>Ökar hastigheten på SA-1-kretsen i kassetter som har en, till exempel Super Mario RPG. 100% är originalhastigheten.</translation>
+        <translation>Ökar hastigheten på SA-1-kretsen i kassetter som har en, till exempel Super Mario RPG. 100 % är originalhastigheten.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="454"/>
@@ -7637,7 +7637,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="456"/>
         <source>Speeds up the SuperFX chip for smoother 3D in games such as Star Fox. 100% is the original speed.</source>
-        <translation>Ökar hastigheten på SuperFX-kretsen för mjukare 3D i spel som Star Fox. 100% är originalhastigheten.</translation>
+        <translation>Ökar hastigheten på SuperFX-kretsen för mjukare 3D i spel som Star Fox. 100 % är originalhastigheten.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="464"/>
@@ -7961,7 +7961,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="168"/>
         <source>Creating room...</source>
-        <translation>Skapar rum...</translation>
+        <translation>Skapar rum…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
@@ -7982,13 +7982,13 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
         <location filename="../src/platform/desktop/NetplayController.cpp" line="222"/>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="339"/>
         <source>Launching game...</source>
-        <translation>Startar spelet...</translation>
+        <translation>Startar spelet…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="264"/>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="345"/>
         <source>Joining...</source>
-        <translation>Ansluter...</translation>
+        <translation>Ansluter…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="310"/>
@@ -8063,7 +8063,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="446"/>
         <source>Start hosting</source>
-        <translation>Starta spelet</translation>
+        <translation>Skapa spelrum</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="447"/>
@@ -8078,12 +8078,12 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="450"/>
         <source>Creating room...</source>
-        <translation>Skapar rum...</translation>
+        <translation>Skapar rum…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
         <source>Joining...</source>
-        <translation>Ansluter...</translation>
+        <translation>Ansluter…</translation>
     </message>
 </context>
 <context>
@@ -8178,7 +8178,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="38"/>
         <source>Install GLSLP shaders...</source>
-        <translation>Installera GLSLP-shaders...</translation>
+        <translation>Installera GLSLP-shaders…</translation>
     </message>
 </context>
 </TS>

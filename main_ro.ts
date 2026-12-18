@@ -174,7 +174,7 @@ Dacă sari peste tur, nu ți-l vom mai propune la pornire.</translation>
         <location filename="../src/platform/desktop/CartSearchPage.cpp" line="52"/>
         <source>Make sure your cartridge is properly inserted and its pins are clean.
 Do not remove the cartridge while any operation is running.</source>
-        <translation>Verifică dacă ai introdus bine caseta și dacă pinii sunt curați.
+        <translation>Verifică dacă ai introdus bine caseta și dacă contactele sunt curate.
 Nu scoate caseta în timpul unei operațiuni.</translation>
     </message>
 </context>
@@ -188,12 +188,12 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
         <source>You have the option to use default or custom cheats to transform the way you experience the game. But cheats modify the game&apos;s RAM, so they can sometimes cause crashes or other forms of instability. Our cheats database draws information from multiple sources, but it is not completed with every existing cheat code. If anything is missing, please use the custom cheat code option. Disable Autosave so that the save on your cartridge is not corrupted while cheats are running.</source>
-        <translation>Poți folosi coduri implicite sau personalizate pentru a schimba modul în care joci. Însă codurile modifică RAM-ul jocului, deci uneori pot cauza crash-uri sau alte forme de instabilitate. Baza noastră de date cu coduri preia informații din mai multe surse, dar nu conține toate codurile existente. Dacă lipsește ceva, folosește opțiunea de cod personalizat. Dezactivează Salvarea automată astfel încât salvarea de pe casetă să nu fie coruptă în timp ce rulezi coduri.</translation>
+        <translation>Poți folosi coduri predefinite sau personalizate ca să schimbi felul în care joci. Codurile modifică memoria RAM a jocului, așa că uneori jocul se poate bloca sau poate deveni instabil. Baza noastră de date reunește coduri din mai multe surse. Dacă nu găsești un cod, îl poți adăuga ca pe un cod personalizat. Dezactivează salvarea automată ca să protejezi salvarea de pe casetă cât timp folosești coduri.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
         <source>Before you enable cheats...</source>
-        <translation>Înainte de a activa codurile...</translation>
+        <translation>Înainte de a activa codurile…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="158"/>
@@ -514,7 +514,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsDescriptions.qml" line="6"/>
         <source>You can change the emulation core for your Operator device.</source>
-        <translation>Poți schimba nucleul de emulare pentru dispozitivul tău Operator.</translation>
+        <translation>Poți schimba core-ul de emulare pentru dispozitivul Operator.</translation>
     </message>
 </context>
 <context>
@@ -556,12 +556,12 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="182"/>
         <source>Custom Cheats</source>
-        <translation>Coduri customizabile</translation>
+        <translation>Coduri personalizate</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>Adăugați propriile coduri customizabile...</translation>
+        <translation>Adăugați propriile coduri customizabile…</translation>
     </message>
     <message>
         <source>Description</source>
@@ -581,12 +581,12 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="282"/>
         <source>Description...</source>
-        <translation>Descriere...</translation>
+        <translation>Descriere…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="283"/>
         <source>Code...</source>
-        <translation>Cod...</translation>
+        <translation>Cod…</translation>
     </message>
 </context>
 <context>
@@ -615,7 +615,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/platform/desktop/DatabaseCheatCodesWidget.cpp" line="120"/>
         <source>Search...</source>
-        <translation>Caută...</translation>
+        <translation>Caută…</translation>
     </message>
 </context>
 <context>
@@ -664,7 +664,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="299"/>
         <source>The save data appears to be inconsistent between read cycles. Please clean the cartridge pins and try again.</source>
-        <translation>Salvarea diferă de la o citire la alta. Curăță pinii casetei și încearcă din nou.</translation>
+        <translation>Salvarea diferă de la o citire la alta. Curăță contactele casetei și încearcă din nou.</translation>
     </message>
 </context>
 <context>
@@ -672,22 +672,22 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="150"/>
         <source>Static</source>
-        <translation>Static</translation>
+        <translation>Continuu</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="152"/>
         <source>Dark</source>
-        <translation>Stins</translation>
+        <translation>Dezactivat</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="154"/>
         <source>Pulse</source>
-        <translation>Puls</translation>
+        <translation>Pulsare</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="156"/>
         <source>Strobe</source>
-        <translation>Stroboscop</translation>
+        <translation>Clipire</translation>
     </message>
 </context>
 <context>
@@ -700,7 +700,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="71"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playback a detectat un contact imperfect. Curăță pinii casetei, introdu-o din nou și reîncearcă.</translation>
+        <translation>Playback a detectat un contact imperfect. Curăță contactele casetei, introdu-o din nou și reîncearcă.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="126"/>
@@ -710,7 +710,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="127"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback a detectat diferențe între copia de rezervă și datele așteptate pentru acest joc. Curăță pinii casetei și încearcă din nou.</translation>
+        <translation>Playback a detectat diferențe între copia de rezervă și datele așteptate pentru acest joc. Curăță contactele casetei și încearcă din nou.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
@@ -740,7 +740,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="200"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>Playback nu a putut șterge conținutul casetei homebrew. Curăță pinii casetei și încearcă din nou. Dacă problema persistă, contactează echipa de asistență.</translation>
+        <translation>Playback nu a putut șterge conținutul casetei homebrew. Curăță contactele casetei și încearcă din nou. Dacă problema persistă, contactează echipa de asistență.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="219"/>
@@ -780,7 +780,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="417"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>Datele citite la verificare nu corespund salvării scrise pe casetă. Curăță pinii casetei și încearcă din nou.</translation>
+        <translation>Datele citite la verificare nu corespund salvării scrise pe casetă. Curăță contactele casetei și încearcă din nou.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardware.cpp" line="198"/>
@@ -807,7 +807,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="79"/>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="283"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playback a detectat un contact imperfect. Curăță pinii casetei, introdu-o din nou și reîncearcă.</translation>
+        <translation>Playback a detectat un contact imperfect. Curăță contactele casetei, introdu-o din nou și reîncearcă.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="134"/>
@@ -817,7 +817,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="135"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback a detectat diferențe între copia de rezervă și datele așteptate pentru acest joc. Curăță pinii casetei și încearcă din nou.</translation>
+        <translation>Playback a detectat diferențe între copia de rezervă și datele așteptate pentru acest joc. Curăță contactele casetei și încearcă din nou.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
@@ -847,7 +847,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="190"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>Playback nu a putut șterge conținutul casetei homebrew. Curăță pinii casetei și încearcă din nou. Dacă problema persistă, contactează echipa de asistență.</translation>
+        <translation>Playback nu a putut șterge conținutul casetei homebrew. Curăță contactele casetei și încearcă din nou. Dacă problema persistă, contactează echipa de asistență.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
@@ -867,7 +867,7 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="410"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>Datele citite la verificare nu corespund salvării scrise pe casetă. Curăță pinii casetei și încearcă din nou.</translation>
+        <translation>Datele citite la verificare nu corespund salvării scrise pe casetă. Curăță contactele casetei și încearcă din nou.</translation>
     </message>
 </context>
 <context>
@@ -880,27 +880,27 @@ Nu scoate caseta în timpul unei operațiuni.</translation>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="78"/>
         <source>Choose one of the options below to set the status of your device’s LED light. Select ‘Static’ to keep the light on or ‘Dark’ to shut it off. Pulse and Strobe coming soon.</source>
-        <translation>Alege una dintre opțiunile de mai jos pentru a seta starea luminii LED a dispozitivului. Selectează &quot;Static&quot; pentru a menține lumina aprinsă sau &quot;Dark&quot; pentru a o opri. Puls și Strobe vin în curând.</translation>
+        <translation>Alege cum să lumineze indicatorul LED al dispozitivului. Cu „Continuu” rămâne aprins, iar cu „Dezactivat” se stinge. Opțiunile „Pulsare” și „Clipire” vor fi disponibile în curând.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="18"/>
         <source>Dark</source>
-        <translation>Stins</translation>
+        <translation>Dezactivat</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="20"/>
         <source>Pulse</source>
-        <translation>Puls</translation>
+        <translation>Pulsare</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="16"/>
         <source>Static</source>
-        <translation>Static</translation>
+        <translation>Continuu</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="22"/>
         <source>Strobe</source>
-        <translation>Stroboscop</translation>
+        <translation>Clipire</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="4"/>
@@ -1231,7 +1231,7 @@ Te rugăm să te asiguri că driverele grafice sunt actualizate.</translation>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
         <source>Failed to load game! Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation>Jocul nu a putut porni. Verifică dacă pinii casetei sunt curați.</translation>
+        <translation>Jocul nu a putut porni. Verifică dacă contactele casetei sunt curate.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
@@ -1266,24 +1266,24 @@ Vendor: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="219"/>
         <source>Save Failed</source>
-        <translation>Salvare eșuată</translation>
+        <translation>Salvarea a eșuat</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="219"/>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="227"/>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="235"/>
         <source>Slot %1: %2</source>
-        <translation>Slot %1: %2</translation>
+        <translation>Slotul %1: %2</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="227"/>
         <source>Load Failed</source>
-        <translation>Încărcare eșuată</translation>
+        <translation>Încărcarea a eșuat</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="235"/>
         <source>Delete Failed</source>
-        <translation>Ștergere eșuată</translation>
+        <translation>Ștergerea a eșuat</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
@@ -1295,7 +1295,7 @@ Vendor: %4</translation>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="387"/>
         <source>Slot %1</source>
-        <translation>Slot %1</translation>
+        <translation>Slotul %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
@@ -1352,7 +1352,7 @@ Vendor: %4</translation>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="171"/>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="194"/>
         <source>  Install shaders...</source>
-        <translation>  Instalează shadere...</translation>
+        <translation>  Instalează shadere…</translation>
     </message>
 </context>
 <context>
@@ -1365,7 +1365,7 @@ Vendor: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="281"/>
         <source>A fast-forward speed higher than 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature. You will need to disable and enable it by clicking the fast-forward button.</source>
-        <translation>O viteză de avansare rapidă mai mare de 2x poate cauza erori neașteptate în combinație cu funcția &quot;Autosave to cartridge&quot;. Va trebui să o dezactivezi și să o activezi din nou făcând clic pe butonul de avansare rapidă.</translation>
+        <translation>La viteze de peste 2× pot apărea probleme cu „Salvare automată pe casetă”. Folosește butonul de derulare înainte ca să oprești și să repornești derularea.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="272"/>
@@ -1405,57 +1405,57 @@ Vendor: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="269"/>
         <source>Rewind Buffer Size (MB)</source>
-        <translation>Dimensiunea bufferului de rewind (MB)</translation>
+        <translation>Memorie pentru derularea înapoi (MB)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="270"/>
         <source>Rewind Granularity</source>
-        <translation>Granularitatea rewind-ului</translation>
+        <translation>Precizia derulării înapoi</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="271"/>
         <source>Rewind Speed</source>
-        <translation>Viteza rewind-ului</translation>
+        <translation>Viteza de derulare înapoi</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="273"/>
         <source>RTC Battery State Emulation</source>
-        <translation>Emulare de stare a bateriei</translation>
+        <translation>Ține cont de bateria ceasului de pe casetă</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="286"/>
         <source>The amount of memory (in MB) to reserve for the rewind buffer. A larger buffer allows for a longer rewind history but might also cause system instability.</source>
-        <translation>Cantitatea de memorie (în MB) rezervată bufferului de rewind. Un buffer mai mare oferă un istoric de rewind mai lung, dar poate afecta stabilitatea sistemului.</translation>
+        <translation>Câtă memorie rezervi pentru derularea înapoi, în MB. Cu mai multă memorie poți derula mai departe în trecut, dar sistemul poate deveni instabil.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="289"/>
         <source>Saves a state every N frames. Higher values use less memory but result in a less precise rewind.</source>
-        <translation>Salvează o stare la fiecare N cadre. Valorile mai mari folosesc mai puțină memorie, dar oferă un rewind mai puțin precis.</translation>
+        <translation>Salvează starea jocului la fiecare N cadre. O valoare mai mare reduce consumul de memorie, dar și precizia derulării înapoi.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="291"/>
         <source>Controls the playback speed of the rewind animation. Higher values are faster.</source>
-        <translation>Controlează viteza de redare a animației de rewind. Valorile mai mari sunt mai rapide.</translation>
+        <translation>Alege cât de repede derulezi înapoi. Cu cât valoarea e mai mare, cu atât derulezi mai repede.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="293"/>
         <source>Enables high-fidelity mode, making audio and video run at rates close to what you would encounter on the original hardware. This will increase CPU usage, disable it if you notice low framerates.</source>
-        <translation>Activează modul de înaltă fidelitate, ceea ce face ca sunetul și imaginile audio și video să ruleze la rate apropiate de cele pe care le-ai întâlni pe hardware-ul original. Acest lucru va crește utilizarea procesorului; dezactivează-l dacă observi FPS scăzut.</translation>
+        <translation>Redă imaginea și sunetul într-un ritm cât mai apropiat de cel al consolei originale. Solicită mai mult procesorul. Dezactivează opțiunea dacă jocul începe să sacadeze.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="313"/>
         <source>Every 1 frame (Smoothest)</source>
-        <translation>La fiecare cadru (cea mai fluidă)</translation>
+        <translation>La fiecare cadru (derulare cât mai fluidă)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="314"/>
         <source>Every 6 frames (Least precise)</source>
-        <translation>La fiecare 6 cadre (cea mai puțin precisă)</translation>
+        <translation>La 6 cadre (precizie minimă)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="315"/>
         <source>Every %1 frames</source>
-        <translation>La fiecare %1 cadre</translation>
+        <translation>Interval în cadre: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="319"/>
@@ -1470,27 +1470,27 @@ Vendor: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="274"/>
         <source>Gamepad rumble</source>
-        <translation>Vibrații gamepad</translation>
+        <translation>Vibrațiile controlerului</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="298"/>
         <source>With this setting Enabled, the in-app emulator will match the state of your cartridge’s battery (dry/not dry). Leave the option Disabled if your cartridge battery is dry, but you still want the emulated game to offer in-game time-based events.</source>
-        <translation>Cu această setare activată, emulatorul din aplicație va corespunde stării bateriei casetei tale (epuizată/neepuizată). Lasă opțiunea dezactivată dacă bateria casetei tale este epuizată, dar dorești în continuare ca jocul emulat să ofere evenimente bazate pe timp.</translation>
+        <translation>Când activezi opțiunea, ceasul din joc se oprește dacă bateria ceasului de pe casetă (RTC) e descărcată. Las-o dezactivată dacă vrei ca ziua și noaptea să alterneze și evenimentele să aibă loc la timp chiar și fără baterie.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="303"/>
         <source>Enable rumble support for games that support it, for more compatibility make sure you also enable Game Boy Player Rumble.</source>
-        <translation>Activează suportul de vibrații pentru jocurile care îl acceptă, pentru mai multă compatibilitate, asigură-te că activezi și vibrațiile Game Boy Player.</translation>
+        <translation>Controlerul vibrează în jocurile compatibile. Pentru ca vibrațiile să funcționeze în mai multe jocuri, activează-le și pentru Game Boy Player.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="275"/>
         <source>In-game save verifications</source>
-        <translation>Verificarea salvării în timpul jocului</translation>
+        <translation>Verifică salvările din joc</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="306"/>
         <source>Enable in-game integrity checks for save data. This feature is still in beta and may not work with all games.</source>
-        <translation>Activează verificările de integritate în joc pentru datele de salvare. Această funcție este încă în versiune beta și este posibil să nu funcționeze cu toate jocurile.</translation>
+        <translation>Verifică dacă datele sunt intacte atunci când salvezi în joc. Funcția e încă în versiune beta și nu merge cu toate jocurile.</translation>
     </message>
     <message>
         <source>enabled</source>
@@ -1503,7 +1503,7 @@ Vendor: %4</translation>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="31"/>
         <source>Controls fast-forward and rewind speed. Speeds above 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature; toggle fast-forward off and on after changing it.</source>
-        <translation>Controlează viteza de derulare înainte și înapoi. Vitezele peste 2x pot provoca erori neașteptate împreună cu funcția „Salvare automată pe casetă”; dezactivează și reactivează derularea rapidă după modificare.</translation>
+        <translation>Alege viteza de derulare înainte și înapoi. Peste 2× pot apărea probleme cu „Salvare automată pe casetă”. După modificare, oprește și repornește derularea înainte.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="22"/>
@@ -1548,12 +1548,12 @@ Vendor: %4</translation>
     <message>
         <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="35"/>
         <source>How fast the game runs while you fast-forward or rewind. Above 2x can cause problems with &apos;Autosave to cartridge&apos;. Turn fast-forward off and on again after changing this.</source>
-        <translation>Alege viteza de derulare înainte și înapoi. Peste 2x pot apărea probleme cu „Salvare automată pe casetă”. După modificare, oprește și repornește derularea înainte.</translation>
+        <translation>Alege viteza de derulare înainte și înapoi. Peste 2× pot apărea probleme cu „Salvare automată pe casetă”. După modificare, oprește și repornește derularea înainte.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="38"/>
         <source>When on, the in-game clock behaves like your cartridge&apos;s: it stops if the cartridge&apos;s clock (RTC) battery is dead. Leave it off to keep day and night and other timed events working with a dead battery.</source>
-        <translation>Dacă bateria ceasului (RTC) de pe casetă e descărcată, se oprește și ceasul din joc. Lasă opțiunea dezactivată pentru ca ziua și noaptea să alterneze în continuare, iar evenimentele să aibă loc la ora potrivită.</translation>
+        <translation>Când activezi opțiunea, ceasul din joc se oprește dacă bateria ceasului de pe casetă (RTC) e descărcată. Las-o dezactivată dacă vrei ca ziua și noaptea să alterneze și evenimentele să aibă loc la timp chiar și fără baterie.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="42"/>
@@ -1624,7 +1624,7 @@ Vendor: %4</translation>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="68"/>
         <source>Updating...</source>
-        <translation>Se actualizează...</translation>
+        <translation>Se actualizează…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="69"/>
@@ -1646,7 +1646,7 @@ Nu deconecta dispozitivul.</translation>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="88"/>
         <source>Configuring...</source>
-        <translation>Se configurează...</translation>
+        <translation>Se configurează…</translation>
     </message>
 </context>
 <context>
@@ -1659,7 +1659,7 @@ Nu deconecta dispozitivul.</translation>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="47"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation>…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="57"/>
@@ -1934,7 +1934,7 @@ Poți încerca să cureți și apoi să reintroduci caseta în dispozitiv.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="164"/>
         <source>Please make sure you configure your Linux system to allow unprivileged access to serial ports.</source>
-        <translation>Te rugăm să te asiguri că ai configurat sistemul Linux pentru a permite accesul neprivilegiat la porturile seriale.</translation>
+        <translation>Configurează sistemul Linux astfel încât să poți accesa porturile seriale fără drepturi de administrator.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
@@ -1962,7 +1962,7 @@ Poți încerca să cureți și apoi să reintroduci caseta în dispozitiv.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="133"/>
         <source>Your Operator device did not manage to read your cartridge properly. Please make sure that the cartridge is clean and try again.</source>
-        <translation>Device-ul tău Operator nu a reușit să citească caseta. Te rugăm să te asiguri că acesta este curat și să încerci din nou.</translation>
+        <translation>Dispozitivul Operator nu a putut citi caseta. Verifică dacă sunt curate contactele casetei și încearcă din nou.</translation>
     </message>
 </context>
 <context>
@@ -2162,22 +2162,22 @@ Poți încerca să cureți și apoi să reintroduci caseta în dispozitiv.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="234"/>
         <source>Loading game...</source>
-        <translation>Se încarcă jocul...</translation>
+        <translation>Se încarcă jocul…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="236"/>
         <source>Writing game...</source>
-        <translation>Se scrie jocul...</translation>
+        <translation>Se scrie jocul…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="238"/>
         <source>Loading save...</source>
-        <translation>Se încarcă salvarea...</translation>
+        <translation>Se încarcă salvarea…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="240"/>
         <source>Writing save...</source>
-        <translation>Se scrie salvarea...</translation>
+        <translation>Se scrie salvarea…</translation>
     </message>
     <message>
         <source>Erasing data...</source>
@@ -2344,7 +2344,7 @@ Poți încerca să cureți și apoi să reintroduci caseta în dispozitiv.
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="198"/>
         <source>This will permanently delete all the pictures on your Game Boy Camera. Are you sure?</source>
-        <translation>Acest lucru va șterge definitiv toate imaginile de pe Game Boy Camera. Ești sigur?</translation>
+        <translation>Toate fotografiile de pe Game Boy Camera vor fi șterse definitiv. Vrei să continui?</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="327"/>
@@ -2382,9 +2382,9 @@ Poți încerca să cureți și apoi să reintroduci caseta în dispozitiv.
         <source>Transfer your pics from your Game Boy Camera to your PC in just two clicks. The images are stored as PNGs of 128x112 pixels. You can scale this using the scaling function.
 
 If you&apos;d like to easily remove all the pictures from your camera, without having to manually delete them one by one in the camera software, you can use the delete button below.</source>
-        <translation>Transferă-ți pozele de pe camera Game Boy pe PC cu doar două clicuri. Imaginile sunt stocate ca PNG-uri de 128x112 pixeli. Le poți mări folosind funcția de scalare.
+        <translation>Transferă fotografiile de pe Game Boy Camera pe calculator cu două clicuri. Fotografiile se salvează în format PNG, la 128 × 112 pixeli. Poți mări rezoluția la export.
 
-Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a fi nevoie să le ștergeți manual una câte una în software-ul camerei, puteți folosi butonul de ștergere de mai jos.</translation>
+Cu butonul de ștergere de mai jos poți șterge toate fotografiile de pe cameră dintr-o dată, fără să le ștergi una câte una din meniul camerei.</translation>
     </message>
     <message>
         <source>SAVE ALL</source>
@@ -2516,17 +2516,17 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="136"/>
         <source>Once you save in-game, or the game modifies the save internally, your Operator device will automatically write the save to the cartridge. This feature is still in development.</source>
-        <translation>O dată ce salvezi în timp ce joci, sau jocul modifică salvarea în mod intern, dispozitivul tău Operator o să scrie automat salvarea pe caseta. Acest feature este încă în dezvoltare.</translation>
+        <translation>Când salvezi sau când jocul modifică salvarea, dispozitivul Operator o scrie automat pe casetă. Funcția este încă în dezvoltare.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="103"/>
         <source>FPS Counter</source>
-        <translation>Display de FPS</translation>
+        <translation>Contor FPS</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="140"/>
         <source>Displays the current frames per second (FPS) of the game being played.</source>
-        <translation>Îți arată numărul de frame-uri pe secundă (FPS) al jocului pe care-l joci.</translation>
+        <translation>Arată câte cadre pe secundă redă jocul.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="102"/>
@@ -2541,42 +2541,42 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="104"/>
         <source>Soft Reset Counter</source>
-        <translation>Contor Soft Reset</translation>
+        <translation>Număr de reporniri din joc</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="105"/>
         <source>Pixel Perfect Mode</source>
-        <translation>Mod Pixel Perfect</translation>
+        <translation>Scalare cu factor întreg</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="106"/>
         <source>RTC data in save file</source>
-        <translation>Date RTC în salvare</translation>
+        <translation>Include datele ceasului în salvări</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="114"/>
         <source>Enable Rewind</source>
-        <translation>Activează rewind</translation>
+        <translation>Activează derularea înapoi</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="115"/>
         <source>Enable Fast Forward</source>
-        <translation>Activează Fast Forward</translation>
+        <translation>Activează derularea înainte</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="116"/>
         <source>Enable Soft Reset</source>
-        <translation>Activează Soft Reset</translation>
+        <translation>Activează repornirea din joc</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="117"/>
         <source>Enable Picture-in-Picture</source>
-        <translation>Activează Picture-in-Picture</translation>
+        <translation>Activează modul imagine în imagine</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="118"/>
         <source>Enable Save States</source>
-        <translation>Activează salvările rapide</translation>
+        <translation>Permite salvarea stării jocului</translation>
     </message>
     <message>
         <source>Always Show Controls</source>
@@ -2585,67 +2585,67 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="121"/>
         <source>Borderless Fullscreen</source>
-        <translation>Fullscreen fără margini</translation>
+        <translation>Ecran complet fără margini</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="122"/>
         <source>Photo Scaling</source>
-        <translation>Scalarea Fotografiilor</translation>
+        <translation>Redimensionarea fotografiilor</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="133"/>
         <source>When enabled, the app tour will be shown the next time you start the application. After the tour completes, this setting will be automatically disabled.</source>
-        <translation>Când este activată, turul aplicației va fi afișat la următoarea pornire a aplicației. După finalizarea turului, această setare va fi dezactivată automat.</translation>
+        <translation>La următoarea pornire a aplicației vei vedea din nou turul. La final, opțiunea se dezactivează automat.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="142"/>
         <source>Displays the number of soft resets performed during the current emulation session. Only resets triggered through Playback&apos;s soft reset controls are counted, such as the on-screen button, a keyboard hotkey, or a controller binding.</source>
-        <translation>Afișează numărul de soft reseturi efectuate în cadrul sesiunii curente de emulare. Sunt contorizate doar reseturile declanșate prin comenzile de soft reset ale Playback, cum ar fi butonul de pe ecran, o tastă rapidă sau o asociere pe controller.</translation>
+        <translation>Arată de câte ori ai repornit jocul în sesiunea curentă. Se numără doar repornirile făcute din Playback, cu butonul de pe ecran, o comandă rapidă de la tastatură sau un buton de pe controler.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="146"/>
         <source>When enabled, games are displayed with integer scaling to ensure pixels are displayed at exact multiples of their original size. This eliminates graphical artifacts and preserves the authentic look of retro games at the expense of some screen space.</source>
-        <translation>Când este activat, jocurile sunt afișate cu scalare întreagă, pentru a te asigura că pixelii sunt afișați la multipli exacți ai dimensiunii lor originale. Acest lucru elimină artefactele grafice și păstrează aspectul autentic al jocurilor retro, sacrificând o parte din spațiul ecranului.</translation>
+        <translation>Mărește imaginea de 2, 3, 4 ori și așa mai departe. Pixelii rămân egali, iar imaginea e clară, chiar dacă nu ocupă tot ecranul.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="151"/>
         <source>When enabled and supported by the game, Playback adds real-time clock (RTC) data to the save file. This ensures accurate preservation of time-based events. Note that this will increase the file size and might make it incompatible with other software.</source>
-        <translation>Atunci când această optiune este activată și suportată de joc, Playback adaugă datele din real-time clock (RTC) în fișierul de salvare. Acest lucru asigură un backup complet al jocului, împreună cu evenimentele bazate pe calendar. Notă: această funcționalitate va crește dimensiunea fișierului de salvare și s-ar putea sa-l facă incompatibil cu alte softuri.</translation>
+        <translation>Dacă jocul permite, Playback include în fișierul de salvare datele ceasului în timp real (RTC). Astfel se păstrează evenimentele care depind de oră. Fișierul va fi mai mare și s-ar putea să nu se deschidă în alte aplicații.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="167"/>
         <source>Enables the rewind feature, allowing you to go back in time during gameplay. This is useful for correcting mistakes or exploring different game paths without starting over.</source>
-        <translation>Activează funcția de rewind, care permite derularea înapoi în joc pentru a corecta greșeli sau a încerca alte trasee.</translation>
+        <translation>Poți derula jocul înapoi ca să corectezi o greșeală sau să încerci altă cale fără să o iei de la început.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="170"/>
         <source>When enabled, this feature allows you to speed up the game playback, making it easier to skip through slower sections or quickly navigate through menus.</source>
-        <translation>Când este activată, această funcție permite accelerarea jocului, facilitând trecerea peste secțiunile mai lente sau navigarea rapidă prin meniuri.</translation>
+        <translation>Poți accelera jocul ca să treci mai repede de secțiunile lente sau să navighezi prin meniuri.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="173"/>
         <source>Enables the soft reset feature, allowing you to quickly reset the game without turning off the emulation. This is useful for quickly restarting a game or returning to the main menu.</source>
-        <translation>Activează funcția de soft reset, permițând resetarea rapidă a jocului fără oprirea emulării. Poate fi folosită pentru repornirea rapidă a jocului sau revenirea la meniul principal.</translation>
+        <translation>Poți reporni jocul fără să închizi emulatorul. Astfel poți începe din nou sau reveni rapid la meniul principal.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="177"/>
         <source>Enables the Picture-in-Picture (PiP) mode, allowing you to view the game in a small window. This is useful for multitasking.</source>
-        <translation>Activează modul Picture-in-Picture (PiP), care afișează jocul într-o fereastră mică și permite multitasking.</translation>
+        <translation>Modul imagine în imagine (PiP) afișează jocul într-o fereastră mică, astfel încât să poți folosi și alte aplicații.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="180"/>
         <source>Enables save states, allowing you to save and load your game progress at any point. This is useful for preserving your progress or quickly retrying difficult sections.</source>
-        <translation>Activează salvările rapide, permițându-ți să salvezi și să încarci progresul jocului în orice moment. Este util pentru a-ți păstra progresul sau pentru a relua rapid secțiunile dificile.</translation>
+        <translation>Poți salva și încărca starea jocului în orice moment. Îți păstrezi progresul și poți reîncerca imediat secțiunile dificile.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="183"/>
         <source>Controls how the emulation control bar behaves during gameplay. &quot;Always On&quot; keeps it visible at all times, &quot;Auto-Hide&quot; lets it fade out after a few seconds of inactivity, and &quot;Always Off&quot; keeps it hidden regardless of activity.</source>
-        <translation>Controlează comportamentul barei de control a emulatorului în timpul jocului. &quot;Întotdeauna activă&quot; o menține vizibilă tot timpul, &quot;Ascundere automată&quot; o face să dispară după câteva secunde de inactivitate, iar &quot;Întotdeauna ascunsă&quot; o menține ascunsă indiferent de activitate.</translation>
+        <translation>Alege când apare bara de comenzi în joc. Cu „Mereu vizibilă”, bara rămâne pe ecran. Cu „Ascundere automată”, dispare după câteva secunde de inactivitate. Cu „Mereu ascunsă”, nu apare deloc.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="187"/>
         <source>When enabled, the top navigation bar stays hidden while a game is running. When disabled, it is shown unless the window is below its default size.</source>
-        <translation>Când este activată, bara de navigare de sus rămâne ascunsă în timp ce un joc rulează. Când este dezactivată, este afișată cu excepția cazului în care fereastra este mai mică decât dimensiunea implicită.</translation>
+        <translation>Ascunde bara de navigare de sus în timpul jocului. Dacă dezactivezi opțiunea, bara rămâne vizibilă cât timp fereastra are cel puțin dimensiunea implicită.</translation>
     </message>
     <message>
         <source>When enabled, the emulation control bar remains visible at all times during gameplay. When disabled, the controls will automatically hide after a few seconds of inactivity.</source>
@@ -2654,67 +2654,67 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="190"/>
         <source>When enabled, fullscreen uses a borderless window that fills your screen instead of exclusive fullscreen. This prevents the black screen flicker when switching between windows on multi-monitor setups.</source>
-        <translation>Când este activat, modul fullscreen folosește o fereastră fără margini care umple ecranul în loc de fullscreen exclusiv. Acest lucru previne pâlpâirea ecranului negru la comutarea între ferestre pe configurațiile cu monitoare multiple.</translation>
+        <translation>Folosește o fereastră fără margini care acoperă tot ecranul. Astfel, dacă ai mai multe monitoare, ecranul nu se mai înnegrește pentru o clipă când schimbi fereastra.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="194"/>
         <source>Scales GB Camera saved photos to the specified size.</source>
-        <translation>Redimensionează fotografiile salvate de GB Camera la dimensiunea aleasă.</translation>
+        <translation>Redimensionează fotografiile de pe GB Camera la dimensiunea aleasă.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="108"/>
         <source>Verify Save After Writing Process</source>
-        <translation>Verificarea salvării după scrierea ei</translation>
+        <translation>Verifică salvarea după scriere</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="100"/>
         <source>Preferred Language</source>
-        <translation>Limba preferată</translation>
+        <translation>Limbă</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="119"/>
         <source>Emulator Controls Visibility</source>
-        <translation>Vizibilitate controale emulator</translation>
+        <translation>Bara de comenzi</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="120"/>
         <source>Hide Navigation Bar in Emulation</source>
-        <translation>Ascunde bara de navigare în emulație</translation>
+        <translation>Ascunde bara de navigare în timpul jocului</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="155"/>
         <source>Activating this setting prompts Playback to check that the save file remains uncorrupted after being written to the cartridge. It ensures your game progress has been safely stored.</source>
-        <translation>Activarea acestei setări face ca Playback să verifice că salvarea nu este coruptă după ce a fost scrisă pe casetă. Ne asigurăm că progresul tău în joc este salvat și pe casetă în mod corect.</translation>
+        <translation>După ce scrie salvarea pe casetă, Playback verifică dacă aceasta a rămas intactă.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="109"/>
         <source>Verify Save is Read Properly</source>
-        <translation>Verificarea de citire a salvarii</translation>
+        <translation>Verifică salvarea la citire</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="158"/>
         <source>When this setting is enabled, Playback reads the save file from the cartridge multiple times and reviews any discrepancies to prevent data corruption.</source>
-        <translation>Când această setare este activată, Playback citeste salvarea de pe casetă de mai multe ori și caută orice discrepanță între citiri pentru a preveni pierderea datelor.</translation>
+        <translation>Playback citește salvarea de pe casetă de mai multe ori și compară rezultatele pentru a depista eventualele erori de citire.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="111"/>
         <source>Verify Homebrew File Integrity</source>
-        <translation>Verificarea fișierelor de joc</translation>
+        <translation>Verifică scrierea jocurilor homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="161"/>
         <source>This setting enables Playback to confirm the integrity of a homebrew game after transferring it to the cartridge, making sure there are no issues affecting your work.</source>
-        <translation>Această setare activează confirmarea de integritate a jocurilor homebrew încărcate pe casetă, asigurându-se că nu există inconsistențe în date.</translation>
+        <translation>Playback verifică dacă jocul homebrew a fost transferat pe casetă fără erori.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="113"/>
         <source>Enable verbose debug logs (requires restart)</source>
-        <translation>Activează log-urile de debug (necesită repornire)</translation>
+        <translation>Jurnale detaliate (necesită repornire)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="164"/>
         <source>When enabled, the Playback software will output more detailed logs to help diagnose issues. This setting is useful for troubleshooting and should be disabled when not needed.</source>
-        <translation>Atunci când este activat, Playback va emite log-uri mai detaliate pentru a ajuta la diagnosticarea problemelor. Această setare este utilă pentru depanare și trebuie dezactivată atunci când nu este necesară.</translation>
+        <translation>Playback înregistrează mai multe detalii pentru a te ajuta să identifici problemele. Dezactivează opțiunea când ai terminat.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="87"/>
@@ -2724,7 +2724,7 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="93"/>
         <source>Customize general settings to offer a personalized experience.</source>
-        <translation>Personalizează-ți experiența cu setările generale ale aplicației.</translation>
+        <translation>Alege cum vrei să funcționeze aplicația.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="88"/>
@@ -2734,12 +2734,12 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="95"/>
         <source>Configure how transfers are handled in the Data section of Playback.</source>
-        <translation>Configurează cum se fac transferurile de date în secțiunea de Date din Playback.</translation>
+        <translation>Alege cum transferă Playback datele din secțiunea „Date”.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
         <source>Allows you to change the language in which the Playback software is presented.</source>
-        <translation>Îți permite să schimbi limba în care este afișată aplicația Playback.</translation>
+        <translation>Limba interfeței Playback.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="104"/>
@@ -2759,7 +2759,7 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="39"/>
         <source>Confirm Before Exiting Emulation</source>
-        <translation>Confirmă înainte de ieșirea din emulare</translation>
+        <translation>Cere confirmare la ieșirea din joc</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="101"/>
@@ -2774,22 +2774,22 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="113"/>
         <source>Open Log Directory</source>
-        <translation>Deschide folderul jurnalelor</translation>
+        <translation>Deschide folderul cu jurnale</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="41"/>
         <source>Start Emulator in Fullscreen</source>
-        <translation>Pornește emulatorul pe ecran complet</translation>
+        <translation>Pornește jocurile pe tot ecranul</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="88"/>
         <source>When enabled, leaving a game asks for confirmation first. A game with unsaved changes always asks, regardless of this setting.</source>
-        <translation>Când este activată, ieșirea dintr-un joc cere mai întâi confirmare. Un joc cu modificări nesalvate cere întotdeauna confirmare, indiferent de această setare.</translation>
+        <translation>Îți cere confirmarea când ieși din joc. Dacă ai modificări nesalvate, îți cere întotdeauna confirmarea.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="91"/>
         <source>When enabled, starting a game puts the window into fullscreen automatically. Exiting emulation restores the previous window size.</source>
-        <translation>Când este activată, pornirea unui joc trece automat fereastra pe ecran complet. Ieșirea din emulare restabilește dimensiunea anterioară a ferestrei.</translation>
+        <translation>Jocul pornește pe tot ecranul. Când ieși din joc, fereastra revine la dimensiunea inițială.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="6"/>
@@ -2910,7 +2910,7 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="53"/>
         <source>Shows how many frames per second the game is running at.</source>
-        <translation>Arată câte cadre pe secundă afișează jocul.</translation>
+        <translation>Arată câte cadre pe secundă redă jocul.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="55"/>
@@ -2973,7 +2973,7 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="252"/>
         <source>Open Log Directory</source>
-        <translation>Deschide folder</translation>
+        <translation>Deschide folderul cu jurnale</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="258"/>
@@ -2988,7 +2988,7 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="260"/>
         <source>Always On</source>
-        <translation>Întotdeauna activă</translation>
+        <translation>Mereu vizibilă</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="261"/>
@@ -2998,7 +2998,7 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="262"/>
         <source>Always Off</source>
-        <translation>Întotdeauna ascunsă</translation>
+        <translation>Mereu ascunsă</translation>
     </message>
 </context>
 <context>
@@ -3014,22 +3014,22 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="6"/>
         <source>Static</source>
-        <translation>Static</translation>
+        <translation>Continuu</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="7"/>
         <source>Dark</source>
-        <translation>Stins</translation>
+        <translation>Dezactivat</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="8"/>
         <source>Pulse</source>
-        <translation>Puls</translation>
+        <translation>Pulsare</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="9"/>
         <source>Strobe</source>
-        <translation>Stroboscop</translation>
+        <translation>Clipire</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="26"/>
@@ -3044,7 +3044,7 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>for cleaning your cartridge pins.</source>
-        <translation>cum să cureți pinii casetei.</translation>
+        <translation>cum să cureți contactele casetei.</translation>
     </message>
     <message>
         <source>Enabled</source>
@@ -3078,7 +3078,7 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="103"/>
         <source>Couldn&apos;t load the game state from your peer. You may be running different Playback versions — update both sides and try again.</source>
-        <translation>Nu s-a putut încărca starea jocului de la celălalt jucător. Este posibil să folosiți versiuni diferite de Playback — actualizați ambele versiuni și încercați din nou.</translation>
+        <translation>Nu s-a putut încărca starea jocului de la celălalt jucător. Este posibil să folosiți versiuni diferite de Playback – actualizați ambele versiuni și încercați din nou.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="83"/>
@@ -3168,7 +3168,7 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="94"/>
         <source>You&apos;re using a different emulator core than the host. Open Settings &gt; Core and make sure you both selected the same core and have the same core version.</source>
-        <translation>Folosești un alt core decât gazda. Verificați în Setări &gt; Selector de core-uri dacă ați ales amândoi aceeași versiune a aceluiași core.</translation>
+        <translation>Folosești un alt core decât gazda. În Setări &gt; Selector de core-uri, verifică dacă ai ales același core și aceeași versiune ca gazda.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="91"/>
@@ -3178,12 +3178,12 @@ Dacă dorești să elimini cu ușurință toate imaginile din cameră, fără a 
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="110"/>
         <source>Your cartridge and your peer&apos;s cartridge appear to be different versions of the same game (different revision, region, or translation patch), so they set up the link cable differently. Try using cartridges from matching game revisions.</source>
-        <translation>Cele două casete par să conțină versiuni diferite ale jocului. Diferențele de revizie, regiune sau traducere pot schimba modul în care jocul configurează conexiunea prin cablu. Încercați cu două casete care au aceeași revizie a jocului.</translation>
+        <translation>Cele două casete par să conțină versiuni diferite ale aceluiași joc. Dacă diferă revizia, regiunea sau patch-ul de traducere, jocul poate configura diferit conexiunea prin Link Cable. Încearcă două casete cu aceeași revizie a jocului.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
         <source>Your peer is running a different netplay version. Please update Playback on both sides.</source>
-        <translation>Celălalt jucător folosește o altă versiune de Netplay. Actualizați Playback pe ambele dispozitive.</translation>
+        <translation>Celălalt jucător folosește o altă versiune de Netplay. Verifică dacă Playback e la zi pe ambele dispozitive.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="102"/>
@@ -3318,7 +3318,7 @@ Modul Hardcore este activ. Nu poți folosi coduri, derularea înapoi, salvarea s
     <message>
         <location filename="../src/core/RAController.cpp" line="373"/>
         <source>You have mastered %1 achievements and earned %2 points.</source>
-        <translation>Ai stăpânit %1 achievements și ai obținut %2 puncte.</translation>
+        <translation>Ai deblocat toate realizările (%1). Puncte obținute: %2.</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="400"/>
@@ -3466,7 +3466,7 @@ Modul Hardcore este activ. Nu poți folosi coduri, derularea înapoi, salvarea s
         <location filename="../src/platform/desktop/ResetCounterWidget.cpp" line="17"/>
         <location filename="../src/platform/desktop/ResetCounterWidget.cpp" line="32"/>
         <source>Soft Resets: %1</source>
-        <translation>Soft Reseturi: %1</translation>
+        <translation>Reporniri din joc: %1</translation>
     </message>
 </context>
 <context>
@@ -3529,7 +3529,7 @@ Vrei să continui?
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="265"/>
         <source>Slot %1</source>
-        <translation>Slot %1</translation>
+        <translation>Slotul %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="278"/>
@@ -3648,7 +3648,7 @@ Vrei să continui?
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="69"/>
         <source>Searching...</source>
-        <translation>Se caută...</translation>
+        <translation>Se caută…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="70"/>
@@ -3783,12 +3783,12 @@ Verifică dacă este conectat.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="132"/>
         <source>Restore defaults</source>
-        <translation>Restabilirea valorilor implicite</translation>
+        <translation>Restabilește setările implicite</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="133"/>
         <source>Rebind keys</source>
-        <translation>Reconfigurare taste</translation>
+        <translation>Schimbă tastele</translation>
     </message>
 </context>
 <context>
@@ -3834,17 +3834,17 @@ Verifică dacă este conectat.</translation>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="23"/>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="62"/>
         <source>Multiplayer — host or join a game</source>
-        <translation>Multiplayer — găzduiește un joc sau alătură-te altui jucător</translation>
+        <translation>Multiplayer – găzduiește un joc sau alătură-te altui jucător</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="58"/>
         <source>Link Cable — trade over the internet</source>
-        <translation>Link Cable — fă schimburi online</translation>
+        <translation>Link Cable – fă schimburi online</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="60"/>
         <source>Wireless Adapter — connect over the internet</source>
-        <translation>Wireless Adapter — conectează-te online</translation>
+        <translation>Wireless Adapter – conectează-te online</translation>
     </message>
 </context>
 <context>
@@ -4114,22 +4114,22 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="18"/>
         <source>%1 Casual point</source>
-        <translation>%1 punct Casual</translation>
+        <translation>%1 punct în modul Casual</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="19"/>
         <source>%1 Casual points</source>
-        <translation>%1 puncte Casual</translation>
+        <translation>%1 pct. în modul Casual</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="20"/>
         <source>%1 Hardcore point</source>
-        <translation>%1 punct Hardcore</translation>
+        <translation>%1 punct în modul Hardcore</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="21"/>
         <source>%1 Hardcore points</source>
-        <translation>%1 puncte Hardcore</translation>
+        <translation>%1 pct. în modul Hardcore</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="116"/>
@@ -4144,7 +4144,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="17"/>
         <source>+%1 points</source>
-        <translation>+%1 puncte</translation>
+        <translation>+%1 pct</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="39"/>
@@ -4155,7 +4155,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="168"/>
         <source>All by rarity</source>
-        <translation>Toate după raritate</translation>
+        <translation>Toate, în ordinea rarității</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="24"/>
@@ -4175,7 +4175,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="106"/>
         <source>Loading...</source>
-        <translation>Se încarcă...</translation>
+        <translation>Se încarcă…</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="96"/>
@@ -4205,7 +4205,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="115"/>
         <source>Please choose a compatible emulation core</source>
-        <translation>Alege un nucleu de emulare compatibil</translation>
+        <translation>Alege un core compatibil</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="76"/>
@@ -4215,7 +4215,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="86"/>
         <source>Sadly, this game has no RetroAchievements to unlock</source>
-        <translation>Din păcate, acest joc nu are realizări RetroAchievements de deblocat</translation>
+        <translation>Acest joc nu are realizări pe RetroAchievements</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="26"/>
@@ -4253,7 +4253,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="275"/>
         <source>You&apos;re part of %1 players who unlocked this!</source>
-        <translation>Te numeri printre cei %1 dintre jucători care au deblocat această realizare!</translation>
+        <translation>Ai deblocat această realizare, la fel ca %1 dintre jucători!</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="194"/>
@@ -4272,35 +4272,35 @@ Verifică dacă driverele video sunt la zi.</translation>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="32"/>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="272"/>
         <source>%1 Casual point</source>
-        <translation>%1 punct Casual</translation>
+        <translation>Puncte Casual: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="33"/>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="272"/>
         <source>%1 Casual points</source>
-        <translation>%1 puncte Casual</translation>
+        <translation>Puncte Casual: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="34"/>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="270"/>
         <source>%1 Hardcore point</source>
-        <translation>%1 punct Hardcore</translation>
+        <translation>Puncte Hardcore: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="35"/>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="270"/>
         <source>%1 Hardcore points</source>
-        <translation>%1 puncte Hardcore</translation>
+        <translation>Puncte Hardcore: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="289"/>
         <source>%1 point available</source>
-        <translation>%1 punct disponibil</translation>
+        <translation>Puncte disponibile: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="289"/>
         <source>%1 points available</source>
-        <translation>%1 puncte disponibile</translation>
+        <translation>Puncte disponibile: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="179"/>
@@ -4311,7 +4311,7 @@ Verifică dacă driverele video sunt la zi.</translation>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="168"/>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="169"/>
         <source>%1/%2 achievements</source>
-        <translation>%1/%2 realizări</translation>
+        <translation>Realizări: %1/%2</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="151"/>
@@ -4322,13 +4322,13 @@ Verifică dacă driverele video sunt la zi.</translation>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="29"/>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="241"/>
         <source>Out of %1 available point:</source>
-        <translation>Din %1 punct disponibil:</translation>
+        <translation>Din totalul de puncte disponibile (%1):</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="30"/>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="242"/>
         <source>Out of %1 available points:</source>
-        <translation>Din %1 puncte disponibile:</translation>
+        <translation>Din totalul de puncte disponibile (%1):</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="75"/>
@@ -4339,7 +4339,7 @@ Verifică dacă driverele video sunt la zi.</translation>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="27"/>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="142"/>
         <source>You&apos;ve unlocked %1/%2 achievements</source>
-        <translation>Ai deblocat %1/%2 realizări</translation>
+        <translation>Realizări deblocate: %1/%2</translation>
     </message>
 </context>
 <context>
@@ -4355,7 +4355,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/controllers/settings/cheats/CheatCodesSettingsNavigation.qml" line="36"/>
         <source>Go to Autosave settings</source>
-        <translation>Mergi la setările de salvare automată</translation>
+        <translation>Setări de salvare automată</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/cheats/CheatCodesSettingsNavigation.qml" line="88"/>
@@ -4373,7 +4373,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/views/settings/sections/CheatCodesSettingsView.qml" line="74"/>
         <source>Selected cheats stay inactive while Hardcore mode is enabled.</source>
-        <translation>Codurile de trișare selectate rămân inactive cât timp modul Hardcore este activat.</translation>
+        <translation>Codurile selectate rămân inactive cât timp joci în modul Hardcore.</translation>
     </message>
 </context>
 <context>
@@ -4419,7 +4419,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/views/settings/controls/ControlsSettingsGrid.qml" line="51"/>
         <source>Mappings</source>
-        <translation>Mapări</translation>
+        <translation>Comenzi</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/controls/ControlsSettingsGrid.qml" line="95"/>
@@ -4463,7 +4463,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Informațiile despre funcționalități nu sunt disponibile pentru nuclee personalizate.</translation>
+        <translation>Nu sunt disponibile informații despre funcțiile core-urilor personalizate.</translation>
     </message>
 </context>
 <context>
@@ -4504,7 +4504,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="12"/>
         <source>Core updates</source>
-        <translation>Actualizări de nuclee</translation>
+        <translation>Actualizări pentru core-uri</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="13"/>
@@ -4517,12 +4517,12 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CustomCheatEntry.qml" line="35"/>
         <source>Add cheat</source>
-        <translation>Adaugă cod de trișare</translation>
+        <translation>Adaugă un cod</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/CustomCheatEntry.qml" line="52"/>
         <source>Add custom cheat</source>
-        <translation>Adaugă cod de trișare personalizat</translation>
+        <translation>Adaugă un cod personalizat</translation>
     </message>
 </context>
 <context>
@@ -4530,7 +4530,7 @@ Verifică dacă driverele video sunt la zi.</translation>
     <message>
         <location filename="../src/qml/controllers/settings/cheats/CustomCheatEntryNavigation.qml" line="22"/>
         <source>Add cheat</source>
-        <translation>Adaugă cod de trișare</translation>
+        <translation>Adaugă un cod</translation>
     </message>
 </context>
 <context>
@@ -4555,8 +4555,8 @@ Verifică dacă driverele video sunt la zi.</translation>
         <location filename="../src/qml/views/components/games/GameArtwork.qml" line="149"/>
         <source>Unable to start game.
 Please check core settings.</source>
-        <translation>Jocul nu poate fi pornit.
-Verifică setările nucleului.</translation>
+        <translation>Jocul nu poate porni.
+Verifică setările core-ului.</translation>
     </message>
 </context>
 <context>
@@ -4622,12 +4622,12 @@ Verifică setările nucleului.</translation>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="53"/>
         <source>A place for your first cartridge.</source>
-        <translation>Un loc pentru primul tău cartuș.</translation>
+        <translation>Aici va apărea prima ta casetă.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="56"/>
         <source>Insert a cartridge to begin.</source>
-        <translation>Introdu un cartuș pentru a începe.</translation>
+        <translation>Introdu o casetă ca să începi.</translation>
     </message>
 </context>
 <context>
@@ -4670,7 +4670,7 @@ Verifică setările nucleului.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="57"/>
         <source>Close achievements</source>
-        <translation>Închide realizările</translation>
+        <translation>Închide lista de realizări</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="51"/>
@@ -4764,7 +4764,7 @@ Verifică setările nucleului.</translation>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="75"/>
         <source>%1 does not support RetroAchievements. Please choose another core in Settings.</source>
-        <translation>%1 nu acceptă RetroAchievements. Alege un alt nucleu din Setări.</translation>
+        <translation>%1 nu acceptă RetroAchievements. Alege alt core în Setări.</translation>
     </message>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="74"/>
@@ -4956,7 +4956,7 @@ Verifică setările nucleului.</translation>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSControllerStatus.qml" line="540"/>
         <source>Control request DENIED by P%1</source>
-        <translation>Cerere de control REFUZATĂ de P%1</translation>
+        <translation>P%1 a refuzat cererea de a prelua controlul</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSControllerStatus.qml" line="72"/>
@@ -5000,7 +5000,7 @@ Verifică setările nucleului.</translation>
     <message>
         <location filename="../src/settings/controls/PlaybackOSControllerBindings.cpp" line="101"/>
         <source>Press an input…</source>
-        <translation>Acționează o comandă…</translation>
+        <translation>Apasă un buton sau mișcă o manetă…</translation>
     </message>
 </context>
 <context>
@@ -5008,17 +5008,17 @@ Verifică setările nucleului.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="119"/>
         <source>%1 update(s) available. Could not check %2 core(s).</source>
-        <translation>%1 actualizări disponibile. Nu s-au putut verifica %2 nuclee.</translation>
+        <translation>Actualizări disponibile: %1. Core-uri care nu au putut fi verificate: %2.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="27"/>
         <source>Checking installed cores…</source>
-        <translation>Se verifică nucleele instalate…</translation>
+        <translation>Se verifică core-urile instalate…</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="196"/>
         <source>Core updates cancelled. Completed downloads were kept.</source>
-        <translation>Actualizările nucleelor au fost anulate. Descărcările finalizate au fost păstrate.</translation>
+        <translation>Actualizarea core-urilor a fost anulată. Fișierele deja descărcate au fost păstrate.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="48"/>
@@ -5028,27 +5028,27 @@ Verifică setările nucleului.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="122"/>
         <source>Installed cores are up to date.</source>
-        <translation>Nucleele instalate sunt la zi.</translation>
+        <translation>Toate core-urile instalate sunt la zi.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="23"/>
         <source>No downloaded cores are installed.</source>
-        <translation>Nu sunt instalate nuclee descărcate.</translation>
+        <translation>Nu există core-uri instalate prin descărcare.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="189"/>
         <source>Updated %1 core(s).</source>
-        <translation>%1 nuclee actualizate.</translation>
+        <translation>Core-uri actualizate: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="190"/>
         <source>Updated %1 core(s); %2 failed. Check for updates to retry.</source>
-        <translation>%1 nuclee actualizate; %2 au eșuat. Caută actualizări pentru a reîncerca.</translation>
+        <translation>Core-uri actualizate: %1. Actualizări eșuate: %2. Caută din nou actualizări pentru a reîncerca.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="123"/>
         <source>Updates available for %1 core(s).</source>
-        <translation>Sunt disponibile actualizări pentru %1 nuclee.</translation>
+        <translation>Core-uri cu actualizări disponibile: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="147"/>
@@ -5061,7 +5061,7 @@ Verifică setările nucleului.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSDeviceSettings.cpp" line="83"/>
         <source>Connect an Operator to customize its LED light.</source>
-        <translation>Conectează un Operator pentru a-i personaliza lumina LED.</translation>
+        <translation>Conectează un Operator ca să-i personalizezi indicatorul luminos.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSDeviceSettings.cpp" line="91"/>
@@ -5081,7 +5081,7 @@ Verifică setările nucleului.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSDeviceSettings.cpp" line="88"/>
         <source>Wait for the current device operation to finish before changing the LED effect.</source>
-        <translation>Așteaptă finalizarea operației curente a dispozitivului înainte de a schimba efectul LED.</translation>
+        <translation>Așteaptă să se încheie operația în curs înainte să schimbi efectul LED.</translation>
     </message>
 </context>
 <context>
@@ -5091,7 +5091,7 @@ Verifică setările nucleului.</translation>
         <source>Couldn&apos;t read the cartridge.
 Check the pins are clean and it&apos;s seated securely.</source>
         <translation>Nu s-a putut citi caseta.
-Verifică dacă pinii sunt curați și caseta este introdusă bine.</translation>
+Verifică dacă ai introdus-o bine și dacă are contactele curate.</translation>
     </message>
 </context>
 <context>
@@ -5194,32 +5194,32 @@ Verifică dacă pinii sunt curați și caseta este introdusă bine.</translation
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="67"/>
         <source>Checking cartridge save. Keep the cartridge connected.</source>
-        <translation>Se verifică salvarea de pe casetă. Lasă caseta conectată.</translation>
+        <translation>Se verifică salvarea de pe casetă. Nu scoate caseta.</translation>
     </message>
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="92"/>
         <source>Couldn&apos;t check the cartridge save. Keep the cartridge connected and try stopping again.</source>
-        <translation>Nu s-a putut verifica salvarea de pe casetă. Lasă caseta conectată și încearcă din nou oprirea.</translation>
+        <translation>Nu s-a putut verifica salvarea de pe casetă. Lasă caseta în dispozitiv și încearcă din nou să oprești jocul.</translation>
     </message>
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="115"/>
         <source>Couldn&apos;t save to the cartridge. Keep the cartridge connected and try stopping again.</source>
-        <translation>Nu s-a putut salva pe casetă. Lasă caseta conectată și încearcă din nou oprirea.</translation>
+        <translation>Nu s-a putut salva pe casetă. Lasă caseta în dispozitiv și încearcă din nou să oprești jocul.</translation>
     </message>
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="100"/>
         <source>Saving to cartridge timed out. Keep the cartridge connected and try stopping again.</source>
-        <translation>Timpul alocat salvării pe casetă a expirat. Lasă caseta conectată și încearcă din nou oprirea.</translation>
+        <translation>Salvarea pe casetă a durat prea mult. Lasă caseta în dispozitiv și încearcă din nou să oprești jocul.</translation>
     </message>
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="60"/>
         <source>Saving to cartridge. Keep the cartridge connected.</source>
-        <translation>Se salvează pe casetă. Lasă caseta conectată.</translation>
+        <translation>Se salvează pe casetă. Nu scoate caseta.</translation>
     </message>
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="50"/>
         <source>The Operator is busy. Keep the cartridge connected and try stopping again.</source>
-        <translation>Operatorul este ocupat. Lasă caseta conectată și încearcă din nou oprirea.</translation>
+        <translation>Dispozitivul Operator este ocupat. Lasă caseta în dispozitiv și încearcă din nou să oprești jocul.</translation>
     </message>
 </context>
 <context>
@@ -5252,12 +5252,12 @@ Verifică dacă pinii sunt curați și caseta este introdusă bine.</translation
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="319"/>
         <source>State saved, but its screenshot could not be saved.</source>
-        <translation>Starea a fost salvată, dar captura sa de ecran nu a putut fi salvată.</translation>
+        <translation>Starea jocului a fost salvată, dar captura de ecran nu a putut fi salvată.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="286"/>
         <source>The core could not complete the state operation.</source>
-        <translation>Nucleul nu a putut finaliza operația asupra stării salvate.</translation>
+        <translation>Core-ul nu a putut finaliza operația asupra stării salvate.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="149"/>
@@ -5267,7 +5267,7 @@ Verifică dacă pinii sunt curați și caseta este introdusă bine.</translation
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="280"/>
         <source>This core does not support save states.</source>
-        <translation>Acest nucleu nu acceptă stări salvate.</translation>
+        <translation>Acest core nu acceptă stări salvate.</translation>
     </message>
 </context>
 <context>
@@ -5383,7 +5383,7 @@ Verifică dacă pinii sunt curați și caseta este introdusă bine.</translation
         <location filename="../src/settings/PlaybackOSCheatSettings.cpp" line="172"/>
         <location filename="../src/settings/PlaybackOSCheatSettings.cpp" line="185"/>
         <source>Default Cheats</source>
-        <translation>Coduri de trișare predefinite</translation>
+        <translation>Coduri predefinite</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreSettings.cpp" line="403"/>
@@ -5393,12 +5393,12 @@ Verifică dacă pinii sunt curați și caseta este introdusă bine.</translation
     <message>
         <location filename="../src/settings/PlaybackOSCheatSettings.cpp" line="186"/>
         <source>No default cheats available</source>
-        <translation>Nu sunt disponibile coduri de trișare predefinite</translation>
+        <translation>Nu există coduri predefinite</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCheatSettings.cpp" line="187"/>
         <source>This game has no matching codes in the bundled database.</source>
-        <translation>Acest joc nu are coduri corespunzătoare în baza de date inclusă.</translation>
+        <translation>Baza de date inclusă nu conține coduri pentru acest joc.</translation>
     </message>
 </context>
 <context>
@@ -5452,12 +5452,12 @@ Verifică dacă pinii sunt curați și caseta este introdusă bine.</translation
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="18"/>
         <source>Fast forwarding</source>
-        <translation>Derulare rapidă înainte</translation>
+        <translation>Se derulează înainte</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="16"/>
         <source>Resetting</source>
-        <translation>Se resetează</translation>
+        <translation>Se repornește jocul</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="20"/>
@@ -5516,7 +5516,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="56"/>
         <source>Access is needed for reading your cartridges.</source>
-        <translation>Este necesar accesul pentru citirea casetelor tale.</translation>
+        <translation>Este nevoie de permisiunea ta pentru a citi casetele.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="44"/>
@@ -5531,7 +5531,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="55"/>
         <source>Update Steam and SteamOS (or your Linux system), restart, then reconnect your Operator.</source>
-        <translation>Actualizează Steam și SteamOS (sau sistemul Linux), repornește, apoi reconectează Operatorul.</translation>
+        <translation>Actualizează Steam și SteamOS (sau sistemul Linux), repornește sistemul, apoi reconectează dispozitivul Operator.</translation>
     </message>
 </context>
 <context>
@@ -5726,12 +5726,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="332"/>
         <source>Setup complete. Reconnect your Operator if it is still blocked.</source>
-        <translation>Configurare finalizată. Reconectează Operatorul dacă încă este blocat.</translation>
+        <translation>Configurarea s-a încheiat. Dacă accesul este în continuare blocat, reconectează dispozitivul Operator.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="366"/>
         <source>Setup timed out. Reconnect the Operator to check access, or try again.</source>
-        <translation>Timpul alocat configurării a expirat. Reconectează Operatorul pentru a verifica accesul sau încearcă din nou.</translation>
+        <translation>Configurarea a durat prea mult. Reconectează dispozitivul Operator ca să verifici accesul sau încearcă din nou.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="207"/>
@@ -5775,7 +5775,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="47"/>
         <source>Keyboard mappings</source>
-        <translation>Mapări ale tastaturii</translation>
+        <translation>Comenzi de la tastatură</translation>
     </message>
     <message>
         <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="144"/>
@@ -5824,7 +5824,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="302"/>
         <source>Could not load all account totals. You can retry from the account controls.</source>
-        <translation>Nu s-au putut încărca toate totalurile contului. Poți reîncerca din comenzile contului.</translation>
+        <translation>Nu s-au putut încărca toate statisticile contului. Încearcă din nou din meniul contului.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="190"/>
@@ -5839,7 +5839,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="301"/>
         <source>Loading account totals…</source>
-        <translation>Se încarcă totalurile contului…</translation>
+        <translation>Se încarcă statisticile contului…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="84"/>
@@ -5849,7 +5849,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="229"/>
         <source>Mastered</source>
-        <translation>Stăpânit</translation>
+        <translation>Maestru</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="153"/>
@@ -5877,7 +5877,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/settings/integrations/RetroAchievementsNavigation.qml" line="27"/>
         <source>Retry account totals</source>
-        <translation>Reîncarcă totalurile contului</translation>
+        <translation>Reîncarcă statisticile contului</translation>
     </message>
 </context>
 <context>
@@ -5902,12 +5902,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsLogin.qml" line="58"/>
         <source>Signing in...</source>
-        <translation>Autentificare...</translation>
+        <translation>Autentificare…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="167"/>
         <source>Signing out...</source>
-        <translation>Deconectare...</translation>
+        <translation>Deconectare…</translation>
     </message>
 </context>
 <context>
@@ -5920,7 +5920,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsShowcase.qml" line="19"/>
         <source>Unlocked %1 at %2</source>
-        <translation>Deblocat pe %1 la %2</translation>
+        <translation>Deblocată pe %1 la %2</translation>
     </message>
 </context>
 <context>
@@ -5928,7 +5928,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/RetroCore.cpp" line="629"/>
         <source>link cable checkpoint failed</source>
-        <translation>Sincronizarea prin cablul de legătură a eșuat</translation>
+        <translation>Sincronizarea a eșuat la punctul de control al conexiunii prin Link Cable</translation>
     </message>
 </context>
 <context>
@@ -5941,7 +5941,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="58"/>
         <source>Insert a cartridge into your Operator to see its cheat codes.</source>
-        <translation>Introdu o casetă în Operator pentru a-i vedea codurile de trișare.</translation>
+        <translation>Introdu o casetă în Operator ca să vezi codurile disponibile.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="54"/>
@@ -5956,22 +5956,22 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="56"/>
         <source>No emulation cores are available for this Operator.</source>
-        <translation>Nu sunt disponibile nuclee de emulare pentru acest Operator.</translation>
+        <translation>Nu există core-uri pentru acest Operator.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="50"/>
         <source>No emulator settings are available for the selected core.</source>
-        <translation>Nu sunt disponibile setări de emulator pentru nucleul selectat.</translation>
+        <translation>Core-ul ales nu are setări de emulare.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="109"/>
         <source>One connection away</source>
-        <translation>La o conectare distanță</translation>
+        <translation>Mai ai un singur pas</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="120"/>
         <source>Plug in your Operator to make these settings available.</source>
-        <translation>Conectează Operatorul pentru a face disponibile aceste setări.</translation>
+        <translation>Conectează dispozitivul Operator ca să ai acces la aceste setări.</translation>
     </message>
 </context>
 <context>
@@ -5979,12 +5979,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="114"/>
         <source>%1 active</source>
-        <translation>%1 active</translation>
+        <translation>Active: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="113"/>
         <source>%1 selected</source>
-        <translation>%1 selectate</translation>
+        <translation>Selectate: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="17"/>
@@ -6045,7 +6045,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/settings/controls/ControllerTestNavigation.qml" line="10"/>
         <source>Hold to set joystick deadzone</source>
-        <translation>Ține apăsat pentru a seta zona moartă a joystickului</translation>
+        <translation>Ține apăsat ca să reglezi zona moartă a manetei</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/controls/ControllerDeadzoneNavigation.qml" line="16"/>
@@ -6056,7 +6056,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/settings/controls/ControlsSettingsNavigation.qml" line="28"/>
         <source>Map all</source>
-        <translation>Mapează tot</translation>
+        <translation>Asociază toate butoanele</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/SettingsSectionRegistry.qml" line="20"/>
@@ -6066,7 +6066,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/settings/controls/ControllerRowsNavigation.qml" line="23"/>
         <source>Remap</source>
-        <translation>Remapează</translation>
+        <translation>Schimbă asocierea</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/SettingsPageNavigation.qml" line="22"/>
@@ -6080,7 +6080,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/qml/views/settings/sections/EmulatorSettingsView.qml" line="19"/>
         <location filename="../src/qml/views/settings/sections/SettingsSectionsView.qml" line="34"/>
         <source>Select Operator</source>
-        <translation>Selectează Operatorul</translation>
+        <translation>Alege dispozitivul Operator</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/ControlsSettingsView.qml" line="48"/>
@@ -6184,7 +6184,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="211"/>
         <source>%1/%2 achievements · %3/%4 points</source>
-        <translation>%1/%2 realizări · %3/%4 puncte</translation>
+        <translation>Realizări: %1/%2 · Puncte: %3/%4</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="244"/>
@@ -6199,7 +6199,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="303"/>
         <source>Completed — all achievements earned · %1 points.</source>
-        <translation>Toate realizările deblocate · Puncte: %1.</translation>
+        <translation>Joc finalizat! Ai toate realizările · %1 pct.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="426"/>
@@ -6229,7 +6229,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="299"/>
         <source>Mastered — all %1 achievements unlocked.</source>
-        <translation>Hardcore — ai deblocat toate realizările (%1).</translation>
+        <translation>Maestru! Ai deblocat toate realizările (%1).</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="201"/>
@@ -6317,12 +6317,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2062"/>
         <source>Connecting to host...</source>
-        <translation>Se conectează la gazdă...</translation>
+        <translation>Se conectează la gazdă…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2094"/>
         <source>Connection lost — recovering...</source>
-        <translation>S-a pierdut conexiunea. Se încearcă reconectarea...</translation>
+        <translation>S-a pierdut conexiunea. Se încearcă reconectarea…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -6332,23 +6332,23 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2103"/>
         <source>Host disconnected — waiting for reconnection...</source>
-        <translation>Gazda s-a deconectat. Se așteaptă reconectarea...</translation>
+        <translation>Gazda s-a deconectat. Se așteaptă reconectarea…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2079"/>
         <source>Joining session...</source>
-        <translation>Conectare la sesiune...</translation>
+        <translation>Conectare la sesiune…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2077"/>
         <source>Joining session... %1%</source>
-        <translation>Conectare la sesiune... %1%</translation>
+        <translation>Conectare la sesiune… %1%</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1273"/>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1281"/>
         <source>Link Trade requires exactly two players</source>
-        <translation>Pentru un schimb prin cablu e nevoie de exact doi jucători</translation>
+        <translation>Pentru un schimb prin Link Cable e nevoie de exact doi jucători</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -6393,17 +6393,17 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2092"/>
         <source>Reconnecting to signaling...</source>
-        <translation>Reconectare la serverul de semnalizare...</translation>
+        <translation>Reconectare la serverul de semnalizare…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2089"/>
         <source>Reconnecting to signaling... (attempt %1/%2)</source>
-        <translation>Reconectare la serverul de semnalizare... (încercarea %1/%2)</translation>
+        <translation>Reconectare la serverul de semnalizare… (încercarea %1/%2)</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2046"/>
         <source>Reconnecting...</source>
-        <translation>Se reconectează...</translation>
+        <translation>Se reconectează…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2054"/>
@@ -6418,7 +6418,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2043"/>
         <source>Session ended — returning to your library in %1...</source>
-        <translation>Sesiunea s-a încheiat. Revii la bibliotecă în %1...</translation>
+        <translation>Sesiunea s-a încheiat. Revii la bibliotecă în %1 s…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2014"/>
@@ -6453,7 +6453,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1657"/>
         <source>core rejected peer state during late-join/resync</source>
-        <translation>Nucleul a respins starea celuilalt jucător la alăturarea întârziată/resincronizare</translation>
+        <translation>Core-ul a respins starea jocului primită la intrarea în sesiunea în curs sau la resincronizare</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="827"/>
@@ -6499,7 +6499,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1295"/>
         <source>the loaded core does not support Link Trade</source>
-        <translation>Core-ul încărcat nu permite schimburi prin cablu</translation>
+        <translation>Core-ul încărcat nu permite schimburi prin Link Cable</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1294"/>
@@ -6532,7 +6532,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="78"/>
         <source>Exit</source>
-        <translation>Ieșire</translation>
+        <translation>Ieși</translation>
     </message>
 </context>
 <context>
@@ -6573,7 +6573,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSExitDrawer.qml" line="35"/>
         <source>Are you sure you want to exit?</source>
-        <translation>Ești sigur că vrei să ieși?</translation>
+        <translation>Sigur vrei să ieși din Playback OS?</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSExitDrawer.qml" line="63"/>
@@ -6619,7 +6619,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="35"/>
         <source>Checking cartridge…</source>
-        <translation>Se verifică cartușul…</translation>
+        <translation>Se verifică caseta…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="35"/>
@@ -6629,7 +6629,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="36"/>
         <source>Preparing cartridge…</source>
-        <translation>Se pregătește cartușul…</translation>
+        <translation>Se pregătește caseta…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="40"/>
@@ -6644,7 +6644,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="255"/>
         <source>Cartridge</source>
-        <translation>Cartuș</translation>
+        <translation>Casetă</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="255"/>
@@ -6664,7 +6664,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="281"/>
         <source>Identify cartridge</source>
-        <translation>Identifică cartușul</translation>
+        <translation>Identifică caseta</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="281"/>
@@ -6679,7 +6679,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="281"/>
         <source>Check cartridge</source>
-        <translation>Verifică cartușul</translation>
+        <translation>Verifică caseta</translation>
     </message>
 </context>
 <context>
@@ -6776,7 +6776,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="42"/>
         <source>Finish playing?</source>
-        <translation>Închei jocul?</translation>
+        <translation>Ieși din joc?</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="57"/>
@@ -6786,12 +6786,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="58"/>
         <source>Progress since your last in-game save or save state will be lost.</source>
-        <translation>Progresul de la ultima salvare din joc sau stare salvată se va pierde.</translation>
+        <translation>Vei pierde progresul de la ultima salvare din joc sau de la ultima stare salvată.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="68"/>
         <source>Cartridge saves will finish before the game closes.</source>
-        <translation>Salvarea pe cartuș se va încheia înainte de închiderea jocului.</translation>
+        <translation>Jocul se închide după ce se termină salvarea pe casetă.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="123"/>
@@ -6811,17 +6811,17 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="134"/>
         <source>No save state yet</source>
-        <translation>Încă nu există o stare salvată</translation>
+        <translation>Încă nu ai salvat nicio stare</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="134"/>
         <source>None detected yet</source>
-        <translation>Încă nu s-a detectat nicio salvare</translation>
+        <translation>Nu am găsit nicio salvare</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="142"/>
         <source>Slot %1</source>
-        <translation>Slot %1</translation>
+        <translation>Slotul %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="143"/>
@@ -6900,7 +6900,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseInfo.qml" line="157"/>
         <source>All achievements unlocked. Nicely played.</source>
-        <translation>Toate realizările deblocate. Bine jucat.</translation>
+        <translation>Bravo! Ai deblocat toate realizările.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseInfo.qml" line="157"/>
@@ -6923,7 +6923,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="80"/>
         <source>Save state · Slot %1</source>
-        <translation>Stare salvată · Slot %1</translation>
+        <translation>Stare salvată · Slotul %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="80"/>
@@ -6938,7 +6938,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="103"/>
         <source>No save state yet</source>
-        <translation>Încă nu există o stare salvată</translation>
+        <translation>Încă nu ai salvat nicio stare</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="104"/>
@@ -6948,7 +6948,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="105"/>
         <source>None detected yet</source>
-        <translation>Încă nu s-a detectat nicio salvare</translation>
+        <translation>Nu am găsit nicio salvare</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="197"/>
@@ -7001,7 +7001,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="26"/>
         <source>%1 / %2 · %3 pts</source>
-        <translation>%1 / %2 · %3 pct.</translation>
+        <translation>%1 / %2 · Puncte: %3</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="28"/>
@@ -7053,12 +7053,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="50"/>
         <source>Playback OS started, but ProcDump monitoring failed. See the diagnostic folder.</source>
-        <translation>Playback OS a pornit, dar monitorizarea ProcDump a eșuat. Consultă dosarul de diagnosticare.</translation>
+        <translation>Playback OS a pornit, dar monitorizarea ProcDump a eșuat. Consultă folderul de diagnosticare.</translation>
     </message>
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="64"/>
         <source>Could not create the Playback OS diagnostic folder.</source>
-        <translation>Nu s-a putut crea dosarul de diagnosticare Playback OS.</translation>
+        <translation>Nu s-a putut crea folderul de diagnosticare Playback OS.</translation>
     </message>
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="69"/>
@@ -7068,7 +7068,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="78"/>
         <source>ProcDump could not be downloaded or verified. See setup.log in the diagnostic folder.</source>
-        <translation>ProcDump nu a putut fi descărcat sau verificat. Consultă setup.log din dosarul de diagnosticare.</translation>
+        <translation>ProcDump nu a putut fi descărcat sau verificat. Consultă setup.log din folderul de diagnosticare.</translation>
     </message>
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="88"/>
@@ -7088,7 +7088,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="130"/>
         <source>ProcDump stopped with an error. Check procdump.log in the diagnostic folder after Playback OS exits.</source>
-        <translation>ProcDump s-a oprit cu o eroare. Verifică procdump.log din dosarul de diagnosticare după închiderea Playback OS.</translation>
+        <translation>ProcDump s-a oprit cu o eroare. Verifică procdump.log din folderul de diagnosticare după închiderea Playback OS.</translation>
     </message>
     <message>
         <location filename="../src/diagnostics/windows/PlaybackOSProcDump.cpp" line="162"/>
@@ -7136,7 +7136,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="19"/>
         <source>Fast forward speed</source>
-        <translation>Viteza de derulare rapidă</translation>
+        <translation>Viteza de derulare înainte</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="19"/>
@@ -7833,7 +7833,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="305"/>
         <source>Renders Mode 7 scenes, such as racing tracks and world maps, at a higher resolution. 1x is the original.</source>
-        <translation>Afișează la o rezoluție mai mare scenele Mode 7, de exemplu circuitele de curse și hărțile din joc. La 1x se folosește rezoluția originală.</translation>
+        <translation>Afișează la o rezoluție mai mare scenele Mode 7, de exemplu circuitele de curse și hărțile din joc. La 1× se folosește rezoluția originală.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="314"/>
@@ -7850,7 +7850,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="333"/>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="345"/>
         <source>Needs a resolution scale above 1x.</source>
-        <translation>Alege un factor de scalare mai mare de 1x.</translation>
+        <translation>Alege un factor de scalare mai mare de 1×.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="325"/>
@@ -8314,7 +8314,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="168"/>
         <source>Creating room...</source>
-        <translation>Se creează camera...</translation>
+        <translation>Se creează camera…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
@@ -8335,13 +8335,13 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/platform/desktop/NetplayController.cpp" line="222"/>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="339"/>
         <source>Launching game...</source>
-        <translation>Jocul pornește...</translation>
+        <translation>Jocul pornește…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="264"/>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="345"/>
         <source>Joining...</source>
-        <translation>Conectare...</translation>
+        <translation>Conectare…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="310"/>
@@ -8416,7 +8416,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="446"/>
         <source>Start hosting</source>
-        <translation>Pornește jocul</translation>
+        <translation>Găzduiește jocul</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="447"/>
@@ -8431,12 +8431,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="450"/>
         <source>Creating room...</source>
-        <translation>Se creează camera...</translation>
+        <translation>Se creează camera…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
         <source>Joining...</source>
-        <translation>Conectare...</translation>
+        <translation>Conectare…</translation>
     </message>
 </context>
 <context>
@@ -8531,7 +8531,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="38"/>
         <source>Install GLSLP shaders...</source>
-        <translation>Instalează shadere GLSLP...</translation>
+        <translation>Instalează shadere GLSLP…</translation>
     </message>
 </context>
 </TS>

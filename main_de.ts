@@ -193,7 +193,7 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
         <source>Before you enable cheats...</source>
-        <translation>Bevor du Cheats aktivierst...</translation>
+        <translation>Bevor du Cheats aktivierst…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="158"/>
@@ -556,12 +556,12 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="182"/>
         <source>Custom Cheats</source>
-        <translation>Benutzerdefinierte Cheats</translation>
+        <translation>Eigene Cheats</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>Eigene Cheats hinzufügen...</translation>
+        <translation>Eigene Cheats hinzufügen…</translation>
     </message>
     <message>
         <source>Description</source>
@@ -581,12 +581,12 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="282"/>
         <source>Description...</source>
-        <translation>Beschreibung...</translation>
+        <translation>Beschreibung…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="283"/>
         <source>Code...</source>
-        <translation>Code...</translation>
+        <translation>Code…</translation>
     </message>
 </context>
 <context>
@@ -615,7 +615,7 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     <message>
         <location filename="../src/platform/desktop/DatabaseCheatCodesWidget.cpp" line="120"/>
         <source>Search...</source>
-        <translation>Suchen...</translation>
+        <translation>Suchen…</translation>
     </message>
 </context>
 <context>
@@ -672,22 +672,22 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="150"/>
         <source>Static</source>
-        <translation>Statisch</translation>
+        <translation>Dauerlicht</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="152"/>
         <source>Dark</source>
-        <translation>Dunkel</translation>
+        <translation>Aus</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="154"/>
         <source>Pulse</source>
-        <translation>Pulsierend</translation>
+        <translation>Pulsieren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="156"/>
         <source>Strobe</source>
-        <translation>Stroboskop</translation>
+        <translation>Blinken</translation>
     </message>
 </context>
 <context>
@@ -765,17 +765,17 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Write save failed</source>
-        <translation>Schreiben des Spielstands fehlgeschlagen</translation>
+        <translation>Spielstand konnte nicht geschrieben werden</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Failed to send write save command to device.</source>
-        <translation>Der &quot;Spielstand schreiben&quot; - Befehl konnte nicht an das Gerät gesendet werden.</translation>
+        <translation>Der Befehl zum Schreiben des Spielstands konnte nicht an das Gerät gesendet werden.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="416"/>
         <source>Save Data Integrity Check Failed!</source>
-        <translation>Integritätsprüfung des Spielstands fehlgeschlagen!</translation>
+        <translation>Integritätsprüfung des Spielstands ist fehlgeschlagen!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="417"/>
@@ -852,17 +852,17 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Write save failed</source>
-        <translation>Schreiben des Spielstands fehlgeschlagen</translation>
+        <translation>Spielstand konnte nicht geschrieben werden</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Failed to send write save command to device.</source>
-        <translation>Der &quot;Spielstand schreiben&quot; - Befehl konnte nicht an das Gerät gesendet werden.</translation>
+        <translation>Der Befehl zum Schreiben des Spielstands konnte nicht an das Gerät gesendet werden.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="409"/>
         <source>Save Data Integrity Check Failed!</source>
-        <translation>Integritätsprüfung des Spielstands fehlgeschlagen!</translation>
+        <translation>Integritätsprüfung des Spielstands ist fehlgeschlagen!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="410"/>
@@ -880,27 +880,27 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="78"/>
         <source>Choose one of the options below to set the status of your device’s LED light. Select ‘Static’ to keep the light on or ‘Dark’ to shut it off. Pulse and Strobe coming soon.</source>
-        <translation>Wähle einen LED-Effekt für dein Gerät. Bei „Statisch“ leuchtet die LED dauerhaft, bei „Dunkel“ bleibt sie aus. „Pulsierend“ und „Stroboskop“ folgen in Kürze.</translation>
+        <translation>Wähle einen Effekt für die LED deines Geräts. Mit „Dauerlicht“ leuchtet sie durchgehend, mit „Aus“ bleibt sie aus. „Pulsieren“ und „Blinken“ folgen in Kürze.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="18"/>
         <source>Dark</source>
-        <translation>Dunkel</translation>
+        <translation>Aus</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="20"/>
         <source>Pulse</source>
-        <translation>Pulsierend</translation>
+        <translation>Pulsieren</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="16"/>
         <source>Static</source>
-        <translation>Statisch</translation>
+        <translation>Dauerlicht</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="22"/>
         <source>Strobe</source>
-        <translation>Stroboskop</translation>
+        <translation>Blinken</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="4"/>
@@ -1328,7 +1328,7 @@ Hersteller: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="439"/>
         <source>You&apos;ll return to your own game. The host keeps playing.</source>
-        <translation>Du kehrst zu deinem eigenen Spiel zurück. Der Gastgeber spielt weiter.</translation>
+        <translation>Du kehrst zu deinem eigenen Spiel zurück. Der Host spielt weiter.</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="441"/>
@@ -1350,7 +1350,7 @@ Hersteller: %4</translation>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="171"/>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="194"/>
         <source>  Install shaders...</source>
-        <translation>  Installiere Shader...</translation>
+        <translation>  Installiere Shader…</translation>
     </message>
 </context>
 <context>
@@ -1371,7 +1371,7 @@ Hersteller: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="281"/>
         <source>A fast-forward speed higher than 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature. You will need to disable and enable it by clicking the fast-forward button.</source>
-        <translation>Bei mehr als 2x können in Verbindung mit „Automatisch auf Modul speichern“ Fehler auftreten. Schalte den Schnellvorlauf über die Taste aus und wieder ein.</translation>
+        <translation>Über 2× kann es Probleme mit „Automatisch auf Modul speichern“ geben. Schalte den schnellen Vorlauf über die Taste aus und wieder ein.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="272"/>
@@ -1426,7 +1426,7 @@ Hersteller: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="273"/>
         <source>RTC Battery State Emulation</source>
-        <translation>RTC Batterie Emulation</translation>
+        <translation>Batteriestand der Moduluhr berücksichtigen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="286"/>
@@ -1476,32 +1476,32 @@ Hersteller: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="274"/>
         <source>Gamepad rumble</source>
-        <translation>Gamepad-Rumble</translation>
+        <translation>Controller-Vibration</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="298"/>
         <source>With this setting Enabled, the in-app emulator will match the state of your cartridge’s battery (dry/not dry). Leave the option Disabled if your cartridge battery is dry, but you still want the emulated game to offer in-game time-based events.</source>
-        <translation>Der Emulator übernimmt den Batteriestatus deines Moduls. Lass diese Option ausgeschaltet, wenn die Batterie leer ist und zeitabhängige Ereignisse im Spiel weiterhin funktionieren sollen.</translation>
+        <translation>Ist die Batterie der Echtzeituhr (RTC) leer, bleibt die Uhr im Spiel genauso stehen wie auf dem Modul. Lass die Option aus, damit der Tag-Nacht-Wechsel und andere zeitabhängige Ereignisse auch bei leerer Batterie funktionieren.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="303"/>
         <source>Enable rumble support for games that support it, for more compatibility make sure you also enable Game Boy Player Rumble.</source>
-        <translation>Aktiviert die Vibration in Spielen, die sie unterstützen. Schalte für eine bessere Kompatibilität auch die Vibration für den Game Boy Player ein.</translation>
+        <translation>Lässt deinen Controller in unterstützten Spielen vibrieren. Aktiviere zusätzlich die Vibration für den Game Boy Player, um weitere Spiele abzudecken.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="275"/>
         <source>In-game save verifications</source>
-        <translation>In-Game Spielstandüberprüfungen</translation>
+        <translation>Spielstände im Spiel prüfen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="306"/>
         <source>Enable in-game integrity checks for save data. This feature is still in beta and may not work with all games.</source>
-        <translation>Aktiviert In-Game-Integritätsprüfungen für Spielstände. Diese Funktion befindet sich noch in der Betaphase und funktioniert möglicherweise nicht mit allen Spielen.</translation>
+        <translation>Prüft, ob ein im Spiel angelegter Spielstand intakt ist. Diese Funktion ist noch in der Betaphase und funktioniert nicht bei allen Spielen.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="31"/>
         <source>Controls fast-forward and rewind speed. Speeds above 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature; toggle fast-forward off and on after changing it.</source>
-        <translation>Legt die Geschwindigkeit beim Vor- und Zurückspulen fest. Bei mehr als 2x können in Verbindung mit „Automatisch auf Modul speichern“ Fehler auftreten. Schalte den Schnellvorlauf nach der Änderung aus und wieder ein.</translation>
+        <translation>Geschwindigkeit beim Vor- und Zurückspulen. Über 2× kann es Probleme mit „Automatisch auf Modul speichern“ geben. Schalte nach einer Änderung das Vorspulen aus und wieder ein.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="22"/>
@@ -1596,7 +1596,7 @@ Hersteller: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="45"/>
         <source>Set by the host</source>
-        <translation>Vom Gastgeber festgelegt</translation>
+        <translation>Vom Host festgelegt</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="46"/>
@@ -1622,7 +1622,7 @@ Hersteller: %4</translation>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="68"/>
         <source>Updating...</source>
-        <translation>Aktualisierung...</translation>
+        <translation>Aktualisierung…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="69"/>
@@ -1639,12 +1639,12 @@ Lass das Gerät währenddessen angeschlossen.</translation>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="83"/>
         <source>Updating (%1%)</source>
-        <translation>Aktualisierung (%1%)</translation>
+        <translation>Aktualisierung (%1 %)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="88"/>
         <source>Configuring...</source>
-        <translation>Konfigurieren...</translation>
+        <translation>Konfigurieren…</translation>
     </message>
 </context>
 <context>
@@ -1657,7 +1657,7 @@ Lass das Gerät währenddessen angeschlossen.</translation>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="47"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation>…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="57"/>
@@ -2135,22 +2135,22 @@ Reinige die Kontakte des Moduls und stecke es erneut ein.
         <location filename="../src/platform/desktop/Navbar.cpp" line="246"/>
         <location filename="../src/platform/desktop/Navbar.cpp" line="248"/>
         <source>Preparing cartridge...</source>
-        <translation>Modul wird vorbereitet...</translation>
+        <translation>Modul wird vorbereitet…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="244"/>
         <source>Preparing...</source>
-        <translation>Vorbereiten...</translation>
+        <translation>Vorbereiten…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="250"/>
         <source>Preparing cartridge... (this may take a moment)</source>
-        <translation>Modul wird vorbereitet... (das kann einen Moment dauern)</translation>
+        <translation>Modul wird vorbereitet… (das kann einen Moment dauern)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="252"/>
         <source>Finishing up...</source>
-        <translation>Wird abgeschlossen...</translation>
+        <translation>Wird abgeschlossen…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="275"/>
@@ -2160,22 +2160,22 @@ Reinige die Kontakte des Moduls und stecke es erneut ein.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="234"/>
         <source>Loading game...</source>
-        <translation>Spiel wird geladen...</translation>
+        <translation>Spiel wird geladen…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="236"/>
         <source>Writing game...</source>
-        <translation>Spiel wird geschrieben...</translation>
+        <translation>Spiel wird geschrieben…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="238"/>
         <source>Loading save...</source>
-        <translation>Lade Spielstand...</translation>
+        <translation>Lade Spielstand…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="240"/>
         <source>Writing save...</source>
-        <translation>Spielstand schreiben...</translation>
+        <translation>Spielstand wird geschrieben…</translation>
     </message>
     <message>
         <source>Erasing data...</source>
@@ -2514,17 +2514,17 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="136"/>
         <source>Once you save in-game, or the game modifies the save internally, your Operator device will automatically write the save to the cartridge. This feature is still in development.</source>
-        <translation>Sobald du im Spiel speicherst oder das Spiel den Spielstand ändert, schreibt dein Operator den Spielstand automatisch auf das Modul. Diese Funktion ist noch in Entwicklung.</translation>
+        <translation>Wenn du speicherst oder das Spiel den Spielstand ändert, schreibt dein Operator ihn automatisch auf das Modul. Diese Funktion ist noch in Entwicklung.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="103"/>
         <source>FPS Counter</source>
-        <translation>FPS Anzeige</translation>
+        <translation>FPS-Anzeige</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="140"/>
         <source>Displays the current frames per second (FPS) of the game being played.</source>
-        <translation>Zeigt die aktuellen Bilder pro Sekunde (FPS) des gespielten Spiels an.</translation>
+        <translation>Zeigt an, wie viele Bilder pro Sekunde das Spiel ausgibt.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="102"/>
@@ -2534,7 +2534,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="101"/>
         <source>Replay App Tour</source>
-        <translation>App-Tour wiederholen</translation>
+        <translation>Einführung erneut anzeigen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="104"/>
@@ -2544,12 +2544,12 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="105"/>
         <source>Pixel Perfect Mode</source>
-        <translation>Pixel-Perfect Modus</translation>
+        <translation>Ganzzahlige Skalierung</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="106"/>
         <source>RTC data in save file</source>
-        <translation>RTC-Daten in Spielstand speichern</translation>
+        <translation>Uhrdaten in Spielstanddateien</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="114"/>
@@ -2593,7 +2593,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="133"/>
         <source>When enabled, the app tour will be shown the next time you start the application. After the tour completes, this setting will be automatically disabled.</source>
-        <translation>Wenn aktiviert, wird die App-Tour beim nächsten Start der Anwendung angezeigt. Nach Abschluss der Tour wird diese Einstellung automatisch deaktiviert.</translation>
+        <translation>Beim nächsten Start der App siehst du die Einführung erneut. Danach schaltet sich diese Option von selbst aus.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="142"/>
@@ -2603,12 +2603,12 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="146"/>
         <source>When enabled, games are displayed with integer scaling to ensure pixels are displayed at exact multiples of their original size. This eliminates graphical artifacts and preserves the authentic look of retro games at the expense of some screen space.</source>
-        <translation>Wenn diese Option aktiviert ist, werden Spiele mit ganzzahliger Skalierung angezeigt, um sicherzustellen, dass Pixel in genau einem Vielfachen ihrer Originalgröße angezeigt werden. Dadurch werden grafische Artefakte vermieden und das authentische Aussehen von Retro-Spielen bewahrt, allerdings auf Kosten von etwas Bildschirmfläche.</translation>
+        <translation>Vergrößert das Bild nur um ganze Faktoren. So bleiben alle Pixel gleich groß und das Bild scharf, auch wenn am Rand etwas Platz frei bleibt.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="151"/>
         <source>When enabled and supported by the game, Playback adds real-time clock (RTC) data to the save file. This ensures accurate preservation of time-based events. Note that this will increase the file size and might make it incompatible with other software.</source>
-        <translation>Wenn dein Spiel es unterstützt, speichert Playback auch die Daten der Echtzeituhr (RTC). So bleiben zeitabhängige Ereignisse erhalten. Die Speicherdatei wird dadurch größer und lässt sich mit anderer Software möglicherweise nicht mehr öffnen.</translation>
+        <translation>Wenn das Spiel es unterstützt, übernimmt Playback die Daten der Echtzeituhr (RTC) in die Spielstanddatei. So bleiben zeitabhängige Ereignisse erhalten. Die Datei wird größer und lässt sich mit anderen Programmen eventuell nicht öffnen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="167"/>
@@ -2638,7 +2638,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="183"/>
         <source>Controls how the emulation control bar behaves during gameplay. &quot;Always On&quot; keeps it visible at all times, &quot;Auto-Hide&quot; lets it fade out after a few seconds of inactivity, and &quot;Always Off&quot; keeps it hidden regardless of activity.</source>
-        <translation>Steuert das Verhalten der Emulationssteuerungsleiste während des Spiels. &quot;Immer an&quot; hält sie jederzeit sichtbar, &quot;Automatisch ausblenden&quot; lässt sie nach einigen Sekunden Inaktivität ausblenden, und &quot;Immer aus&quot; blendend sie immer aus unabhängig von der Aktivität.</translation>
+        <translation>Mit „Immer ein“ bleibt die Steuerleiste beim Spielen sichtbar. Mit „Automatisch ausblenden“ verschwindet sie nach einigen Sekunden ohne Eingabe. Mit „Immer aus“ bleibt sie ausgeblendet.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="187"/>
@@ -2662,57 +2662,57 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="108"/>
         <source>Verify Save After Writing Process</source>
-        <translation>Spielstand nach dem Schreibvorgang überprüfen</translation>
+        <translation>Spielstand nach dem Schreiben prüfen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="100"/>
         <source>Preferred Language</source>
-        <translation>Bevorzugte Sprache</translation>
+        <translation>Sprache</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="119"/>
         <source>Emulator Controls Visibility</source>
-        <translation>Sichtbarkeit der Emulatorsteuerung</translation>
+        <translation>Steuerleiste</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="120"/>
         <source>Hide Navigation Bar in Emulation</source>
-        <translation>Navigationsleiste während der Emulation ausblenden</translation>
+        <translation>Navigationsleiste beim Spielen ausblenden</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="155"/>
         <source>Activating this setting prompts Playback to check that the save file remains uncorrupted after being written to the cartridge. It ensures your game progress has been safely stored.</source>
-        <translation>Playback prüft nach dem Schreiben auf das Modul, ob dein Spielstand unversehrt ist.</translation>
+        <translation>Nach dem Schreiben auf das Modul prüft Playback, ob der Spielstand vollständig und fehlerfrei ist.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="109"/>
         <source>Verify Save is Read Properly</source>
-        <translation>Gelesenen Spielstand überprüfen</translation>
+        <translation>Spielstand beim Lesen prüfen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="158"/>
         <source>When this setting is enabled, Playback reads the save file from the cartridge multiple times and reviews any discrepancies to prevent data corruption.</source>
-        <translation>Wenn diese Einstellung aktiviert ist, liest die Playback-Software den Spielstand mehrmals von dem Modul und überprüft etwaige Unstimmigkeiten, um Datenbeschädigungen zu verhindern.</translation>
+        <translation>Playback liest den Spielstand mehrmals vom Modul und vergleicht die Ergebnisse, um Lesefehler zu erkennen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="111"/>
         <source>Verify Homebrew File Integrity</source>
-        <translation>Homebrew Integritätsprüfung</translation>
+        <translation>Homebrew-Übertragungen prüfen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="161"/>
         <source>This setting enables Playback to confirm the integrity of a homebrew game after transferring it to the cartridge, making sure there are no issues affecting your work.</source>
-        <translation>Playback prüft nach der Übertragung, ob dein Homebrew-Spiel vollständig und fehlerfrei auf dem Modul angekommen ist.</translation>
+        <translation>Playback prüft, ob das Homebrew-Spiel fehlerfrei auf das Modul übertragen wurde.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="113"/>
         <source>Enable verbose debug logs (requires restart)</source>
-        <translation>Ausführliche Debuglogs aktivieren (Neustart erforderlich)</translation>
+        <translation>Ausführliche Protokolle (Neustart erforderlich)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="164"/>
         <source>When enabled, the Playback software will output more detailed logs to help diagnose issues. This setting is useful for troubleshooting and should be disabled when not needed.</source>
-        <translation>Wenn diese Option aktiviert ist, gibt die Playback-Software detailliertere Logs aus, um die Diagnose von Problemen zu erleichtern. Diese Einstellung ist für die Fehlerbehebung nützlich und sollte deaktiviert werden, wenn sie nicht benötigt wird.</translation>
+        <translation>Playback zeichnet mehr Details für die Fehlersuche auf. Schalte die Option danach wieder aus.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="87"/>
@@ -2722,7 +2722,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="93"/>
         <source>Customize general settings to offer a personalized experience.</source>
-        <translation>Passe die allgemeinen Einstellungen an deine Wünsche an.</translation>
+        <translation>Passe die App an deine Wünsche an.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="88"/>
@@ -2737,7 +2737,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
         <source>Allows you to change the language in which the Playback software is presented.</source>
-        <translation>Wähle die Sprache für Playback.</translation>
+        <translation>Die Anzeigesprache von Playback.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="104"/>
@@ -2757,7 +2757,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="39"/>
         <source>Confirm Before Exiting Emulation</source>
-        <translation>Vor dem Beenden der Emulation bestätigen</translation>
+        <translation>Beenden eines Spiels bestätigen</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="101"/>
@@ -2772,22 +2772,22 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="113"/>
         <source>Open Log Directory</source>
-        <translation>Logverzeichnis öffnen</translation>
+        <translation>Protokollordner öffnen</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="41"/>
         <source>Start Emulator in Fullscreen</source>
-        <translation>Emulator im Vollbild starten</translation>
+        <translation>Spiele im Vollbild starten</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="88"/>
         <source>When enabled, leaving a game asks for confirmation first. A game with unsaved changes always asks, regardless of this setting.</source>
-        <translation>Wenn aktiviert, wird vor dem Verlassen eines Spiels eine Bestätigung angefordert. Bei ungespeicherten Änderungen wird unabhängig von dieser Einstellung immer nachgefragt.</translation>
+        <translation>Fragt vor dem Beenden eines Spiels nach. Bei ungespeicherten Änderungen erscheint die Frage immer.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="91"/>
         <source>When enabled, starting a game puts the window into fullscreen automatically. Exiting emulation restores the previous window size.</source>
-        <translation>Wenn aktiviert, wechselt das Fenster beim Start eines Spiels automatisch in den Vollbildmodus. Beim Beenden der Emulation wird die vorherige Fenstergröße wiederhergestellt.</translation>
+        <translation>Wechselt beim Spielstart ins Vollbild und stellt beim Beenden das Fenster wieder her.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="6"/>
@@ -2971,7 +2971,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="252"/>
         <source>Open Log Directory</source>
-        <translation>Logverzeichnis öffnen</translation>
+        <translation>Protokollordner öffnen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="258"/>
@@ -3012,22 +3012,22 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="6"/>
         <source>Static</source>
-        <translation>Statisch</translation>
+        <translation>Dauerlicht</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="7"/>
         <source>Dark</source>
-        <translation>Dunkel</translation>
+        <translation>Aus</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="8"/>
         <source>Pulse</source>
-        <translation>Pulsierend</translation>
+        <translation>Pulsieren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="9"/>
         <source>Strobe</source>
-        <translation>Stroboskop</translation>
+        <translation>Blinken</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="26"/>
@@ -3162,17 +3162,17 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="94"/>
         <source>You&apos;re using a different emulator core than the host. Open Settings &gt; Core and make sure you both selected the same core and have the same core version.</source>
-        <translation>Du verwendest einen anderen Emulator-Core als der Host. Prüft unter Einstellungen &gt; Core, ob ihr denselben Core und dieselbe Version ausgewählt habt.</translation>
+        <translation>Du verwendest einen anderen Core als der Host. Prüfe unter Einstellungen &gt; Core-Auswahl, ob du denselben Core und dieselbe Version wie der Host ausgewählt hast.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="91"/>
         <source>You&apos;re using a different game than the host. Please check that the cartridge, game region, and game revision match.</source>
-        <translation>Du verwendest ein anderes Spiel als der Host. Prüft, ob Modul, Region und Spielrevision übereinstimmen.</translation>
+        <translation>Du spielst ein anderes Spiel als der Host. Prüfe, ob ihr dasselbe Modul mit derselben Region und Spielversion verwendet.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="110"/>
         <source>Your cartridge and your peer&apos;s cartridge appear to be different versions of the same game (different revision, region, or translation patch), so they set up the link cable differently. Try using cartridges from matching game revisions.</source>
-        <translation>Eure Module enthalten offenbar verschiedene Versionen desselben Spiels. Unterschiede bei Revision, Region oder Übersetzungspatch können dazu führen, dass das Spiel das Link-Kabel unterschiedlich einrichtet. Versucht es mit Modulen derselben Revision.</translation>
+        <translation>Dein Modul und das deines Mitspielers scheinen unterschiedliche Versionen desselben Spiels zu enthalten. Eine andere Revision, Region oder Übersetzung kann dazu führen, dass die Spiele das Link Cable unterschiedlich einrichten. Versucht es mit Modulen derselben Revision.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
@@ -3187,7 +3187,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/core/ErrorMessages.h" line="105"/>
         <source>Match the host&apos;s core settings and reopen the game before joining.</source>
-        <translation>Übernimm die Core-Einstellungen des Gastgebers und öffne das Spiel vor dem Beitritt erneut.</translation>
+        <translation>Übernimm die Core-Einstellungen des Hosts und öffne das Spiel erneut, bevor du beitrittst.</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="107"/>
@@ -3228,7 +3228,7 @@ Mit der Löschtaste unten kannst du alle Fotos auf einmal entfernen. So musst du
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="470"/>
         <source>%1% of players have this achievement</source>
-        <translation>%1% der Spieler haben diesen Erfolg freigeschaltet</translation>
+        <translation>%1 % der Spieler haben diesen Erfolg freigeschaltet</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="474"/>
@@ -3642,7 +3642,7 @@ Möchten Sie fortfahren?
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="69"/>
         <source>Searching...</source>
-        <translation>Suche...</translation>
+        <translation>Suche…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="70"/>
@@ -3777,12 +3777,12 @@ Prüfe, ob er angeschlossen ist.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="132"/>
         <source>Restore defaults</source>
-        <translation>Standardwerte wiederherstellen</translation>
+        <translation>Auf Standard zurücksetzen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="133"/>
         <source>Rebind keys</source>
-        <translation>Tasten neu belegen</translation>
+        <translation>Tasten belegen</translation>
     </message>
 </context>
 <context>
@@ -3828,17 +3828,17 @@ Prüfe, ob er angeschlossen ist.</translation>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="23"/>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="62"/>
         <source>Multiplayer — host or join a game</source>
-        <translation>Mehrspieler — Spiel hosten oder beitreten</translation>
+        <translation>Mehrspieler – Spiel hosten oder beitreten</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="58"/>
         <source>Link Cable — trade over the internet</source>
-        <translation>Link Cable — über das Internet tauschen</translation>
+        <translation>Link Cable – über das Internet tauschen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="60"/>
         <source>Wireless Adapter — connect over the internet</source>
-        <translation>Wireless Adapter — über das Internet verbinden</translation>
+        <translation>Wireless Adapter – über das Internet verbinden</translation>
     </message>
 </context>
 <context>
@@ -4005,42 +4005,42 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="655"/>
         <source>Main Hub</source>
-        <translation>Main Hub</translation>
+        <translation>Hauptmenü</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="656"/>
         <source>Choose between playing the game, transferring data or accessing more info.</source>
-        <translation>Wähle zwischen spielen des Spiels, Datenübertragung oder Zugriff auf weiteren Informationen.</translation>
+        <translation>Hier kannst du spielen, Daten übertragen oder weitere Informationen aufrufen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="663"/>
         <source>Play Tab</source>
-        <translation>Spiel Tab</translation>
+        <translation>Tab „Spielen“</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="664"/>
         <source>Learn more about your game, or have a play session on the in-app emulator.</source>
-        <translation>Erfahre mehr über dein Spiel oder starte es im integrierten Emulator.</translation>
+        <translation>Hier erfährst du mehr über dein Spiel und kannst es im integrierten Emulator starten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="671"/>
         <source>Start Play Session</source>
-        <translation>Starte Spiel Session</translation>
+        <translation>Spiel starten</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="672"/>
         <source>Launch the in-app emulator for an authentic, accurate experience.</source>
-        <translation>Starte den In-App Emulator für ein authentisches, akkurates Erlebnis.</translation>
+        <translation>Starte den integrierten Emulator und erlebe das Spiel wie auf der Originalkonsole.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="679"/>
         <source>Playback Settings</source>
-        <translation>Playback Einstellungen</translation>
+        <translation>Playback-Einstellungen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="680"/>
         <source>Configure parameters to make the app your own.</source>
-        <translation>Passe die App an deine Bedürfnisse an.</translation>
+        <translation>Passe Playback an deine Bedürfnisse an.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="687"/>
@@ -4050,17 +4050,17 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="688"/>
         <source>Access and manage saves created automatically in the &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</source>
-        <translation>Zugriff und Verwaltung von automatisch im &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt; erstellten Spielständen.</translation>
+        <translation>Im &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt; kannst du automatisch erstellte Spielstände ansehen und verwalten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="697"/>
         <source>Device Switcher</source>
-        <translation>Geräte Auswahl</translation>
+        <translation>Geräteauswahl</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="698"/>
         <source>Select between multiple Operator devices connected to the same computer.</source>
-        <translation>Wähle zwischen mehreren verbundenen Operator Geräten.</translation>
+        <translation>Wenn mehrere Operator-Geräte an deinen Computer angeschlossen sind, kannst du hier zwischen ihnen wechseln.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="705"/>
@@ -4075,12 +4075,12 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="713"/>
         <source>Data Tab</source>
-        <translation>Daten Tab</translation>
+        <translation>Tab „Daten“</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
         <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>Sichere, übertrage und verwalte Spiele und Spielstände von offiziellen Modulen und Homebrew-Modulen.</translation>
+        <translation>Sichere, übertrage und verwalte Spiele und Spielstände von Original- und Homebrew-Modulen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
@@ -4095,12 +4095,12 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="729"/>
         <source>Start Backup Session</source>
-        <translation>Starte Backup</translation>
+        <translation>Sicherung starten</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="730"/>
         <source>Begin archiving the save data.</source>
-        <translation>Beginnt die Archivierung des Spielstands.</translation>
+        <translation>Hier startest du die Sicherung deines Spielstands.</translation>
     </message>
 </context>
 <context>
@@ -4169,7 +4169,7 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="106"/>
         <source>Loading...</source>
-        <translation>Wird geladen...</translation>
+        <translation>Wird geladen…</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="96"/>
@@ -4227,12 +4227,12 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="336"/>
         <source>%1%</source>
-        <translation>%1%</translation>
+        <translation>%1 %</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="231"/>
         <source>(%1%)</source>
-        <translation>(%1%)</translation>
+        <translation>(%1 %)</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="241"/>
@@ -4299,7 +4299,7 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="179"/>
         <source>%1% unlocked</source>
-        <translation>%1% freigeschaltet</translation>
+        <translation>%1 % freigeschaltet</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="168"/>
@@ -4310,7 +4310,7 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="151"/>
         <source>(%1%)</source>
-        <translation>(%1%)</translation>
+        <translation>(%1 %)</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="29"/>
@@ -4375,7 +4375,7 @@ Prüfe, ob deine Grafiktreiber aktuell sind.</translation>
     <message>
         <location filename="../src/qml/views/settings/controls/JoystickDeadzoneControl.qml" line="24"/>
         <source>%1%</source>
-        <translation>%1%</translation>
+        <translation>%1 %</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/controls/ControllerDeadzonePanel.qml" line="24"/>
@@ -4566,7 +4566,7 @@ Prüfe die Core-Einstellungen.</translation>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="34"/>
         <source>%1 h %2 m</source>
-        <translation>%1 Std. %2 Min.</translation>
+        <translation>%1 h %2 min</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="111"/>
@@ -5002,7 +5002,7 @@ Prüfe die Core-Einstellungen.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="119"/>
         <source>%1 update(s) available. Could not check %2 core(s).</source>
-        <translation>%1 Update(s) verfügbar. %2 Core(s) konnten nicht geprüft werden.</translation>
+        <translation>Verfügbare Updates: %1. Nicht überprüfte Cores: %2.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="27"/>
@@ -5032,17 +5032,17 @@ Prüfe die Core-Einstellungen.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="189"/>
         <source>Updated %1 core(s).</source>
-        <translation>%1 Core(s) aktualisiert.</translation>
+        <translation>Aktualisierte Cores: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="190"/>
         <source>Updated %1 core(s); %2 failed. Check for updates to retry.</source>
-        <translation>Cores aktualisiert: %1. Fehlgeschlagen: %2. Suche erneut nach Updates, um es noch einmal zu versuchen.</translation>
+        <translation>Aktualisierte Cores: %1. Fehlgeschlagene Updates: %2. Suche erneut nach Updates, um es noch einmal zu versuchen.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="123"/>
         <source>Updates available for %1 core(s).</source>
-        <translation>Updates für %1 Core(s) verfügbar.</translation>
+        <translation>Cores mit verfügbaren Updates: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="147"/>
@@ -5450,7 +5450,7 @@ Prüfe, ob die Kontakte sauber sind und das Modul richtig sitzt.</translation>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="16"/>
         <source>Resetting</source>
-        <translation>Wird zurückgesetzt</translation>
+        <translation>Spiel wird neu gestartet</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="20"/>
@@ -5895,12 +5895,12 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsLogin.qml" line="58"/>
         <source>Signing in...</source>
-        <translation>Anmeldung läuft...</translation>
+        <translation>Anmeldung läuft…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="167"/>
         <source>Signing out...</source>
-        <translation>Abmeldung läuft...</translation>
+        <translation>Abmeldung läuft…</translation>
     </message>
 </context>
 <context>
@@ -5921,7 +5921,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../playback/src/core/RetroCore.cpp" line="629"/>
         <source>link cable checkpoint failed</source>
-        <translation>Link-Kabel-Prüfpunkt fehlgeschlagen</translation>
+        <translation>Synchronisierung am Prüfpunkt für Link Cable fehlgeschlagen</translation>
     </message>
 </context>
 <context>
@@ -6192,7 +6192,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="303"/>
         <source>Completed — all achievements earned · %1 points.</source>
-        <translation>Abgeschlossen — alle Erfolge erzielt · %1 Punkte.</translation>
+        <translation>Abgeschlossen – alle Erfolge erzielt · %1 Punkte.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="426"/>
@@ -6202,7 +6202,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="312"/>
         <source>Game beaten — %1/%2 achievements earned.</source>
-        <translation>Spiel durchgespielt — %1/%2 Erfolge erzielt.</translation>
+        <translation>Spiel durchgespielt – %1/%2 Erfolge erzielt.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="224"/>
@@ -6222,7 +6222,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="299"/>
         <source>Mastered — all %1 achievements unlocked.</source>
-        <translation>Gemeistert — alle %1 Erfolge freigeschaltet.</translation>
+        <translation>Gemeistert – alle %1 Erfolge freigeschaltet.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="201"/>
@@ -6310,12 +6310,12 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2062"/>
         <source>Connecting to host...</source>
-        <translation>Verbindung zum Host wird hergestellt...</translation>
+        <translation>Verbindung zum Host wird hergestellt…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2094"/>
         <source>Connection lost — recovering...</source>
-        <translation>Verbindung verloren — Wiederherstellung läuft...</translation>
+        <translation>Verbindung verloren – Wiederherstellung läuft…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -6325,23 +6325,23 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2103"/>
         <source>Host disconnected — waiting for reconnection...</source>
-        <translation>Host-Verbindung unterbrochen — warte auf Wiederverbindung...</translation>
+        <translation>Host-Verbindung unterbrochen – warte auf Wiederverbindung…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2079"/>
         <source>Joining session...</source>
-        <translation>Sitzung wird beigetreten...</translation>
+        <translation>Du trittst der Sitzung bei…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2077"/>
         <source>Joining session... %1%</source>
-        <translation>Sitzung wird beigetreten... %1%</translation>
+        <translation>Du trittst der Sitzung bei… %1 %</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1273"/>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1281"/>
         <source>Link Trade requires exactly two players</source>
-        <translation>Tausch per Link-Kabel erfordert genau zwei Spieler</translation>
+        <translation>Zum Tauschen über Link Cable sind genau zwei Spieler erforderlich</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -6386,17 +6386,17 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2092"/>
         <source>Reconnecting to signaling...</source>
-        <translation>Signalisierungsverbindung wird wiederhergestellt...</translation>
+        <translation>Signalisierungsverbindung wird wiederhergestellt…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2089"/>
         <source>Reconnecting to signaling... (attempt %1/%2)</source>
-        <translation>Signalisierungsverbindung wird wiederhergestellt... (Versuch %1/%2)</translation>
+        <translation>Signalisierungsverbindung wird wiederhergestellt… (Versuch %1/%2)</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2046"/>
         <source>Reconnecting...</source>
-        <translation>Verbindung wird wiederhergestellt...</translation>
+        <translation>Verbindung wird wiederhergestellt…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2054"/>
@@ -6411,12 +6411,12 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2043"/>
         <source>Session ended — returning to your library in %1...</source>
-        <translation>Sitzung beendet. Zurück zu deiner Bibliothek in %1...</translation>
+        <translation>Sitzung beendet. Zurück zur Bibliothek in %1 s…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2014"/>
         <source>Tip: Player %1 has the best connection to everyone — they&apos;d make the smoothest host next time</source>
-        <translation>Tipp: Spieler %1 hat die beste Verbindung zu allen — beim nächsten Mal wäre er der Host für das flüssigste Spielerlebnis</translation>
+        <translation>Tipp: Spieler %1 hat die beste Verbindung zu allen anderen. Beim nächsten Mal läuft das Spiel mit diesem Host am flüssigsten</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2064"/>
@@ -6492,7 +6492,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1295"/>
         <source>the loaded core does not support Link Trade</source>
-        <translation>Der geladene Core unterstützt keinen Tausch per Link-Kabel</translation>
+        <translation>Der geladene Core unterstützt keinen Tausch über Link Cable</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1294"/>
@@ -6517,7 +6517,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/core/NetplayClient.cpp" line="2369"/>
         <source>The host initialized %1 with %2.</source>
-        <translation>Der Gastgeber hat %1 mit %2 initialisiert.</translation>
+        <translation>Der Host hat %1 mit %2 initialisiert.</translation>
     </message>
 </context>
 <context>
@@ -6525,7 +6525,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="78"/>
         <source>Exit</source>
-        <translation>Schließen</translation>
+        <translation>Beenden</translation>
     </message>
 </context>
 <context>
@@ -6860,12 +6860,12 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseGame.qml" line="83"/>
         <source>%1h %2m</source>
-        <translation>%1 Std. %2 Min.</translation>
+        <translation>%1 h %2 min</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseGame.qml" line="84"/>
         <source>%1m</source>
-        <translation>%1 Min.</translation>
+        <translation>%1 min</translation>
     </message>
 </context>
 <context>
@@ -6992,7 +6992,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="26"/>
         <source>%1 / %2 · %3 pts</source>
-        <translation>%1 / %2 · %3 Pkt.</translation>
+        <translation>%1 / %2 · %3 Punkte</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="28"/>
@@ -7031,7 +7031,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseQuickPanel.qml" line="61"/>
         <source>%1%</source>
-        <translation>%1%</translation>
+        <translation>%1 %</translation>
     </message>
 </context>
 <context>
@@ -7132,7 +7132,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="19"/>
         <source>FPS counter</source>
-        <translation>FPS-Zähler</translation>
+        <translation>FPS-Anzeige</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="19"/>
@@ -7142,7 +7142,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="20"/>
         <source>%1%</source>
-        <translation>%1%</translation>
+        <translation>%1 %</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="20"/>
@@ -7452,7 +7452,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="41"/>
         <source>Which Game Boy to emulate for Game Boy and Game Boy Color games. Autodetect picks the best match for each game.</source>
-        <translation>Welcher Game Boy für Game Boy- und Game Boy Color-Spiele emuliert wird. Die automatische Erkennung wählt für jedes Spiel das passende Modell.</translation>
+        <translation>Wähle das Game Boy-Modell für Game Boy- und Game Boy Color-Spiele. Mit „Automatisch erkennen“ wird für jedes Spiel das passende Modell gewählt.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="45"/>
@@ -7841,7 +7841,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="333"/>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="345"/>
         <source>Needs a resolution scale above 1x.</source>
-        <translation>Erfordert eine Auflösungsskalierung über 1x.</translation>
+        <translation>Erfordert eine Auflösungsskalierung über 1×.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="325"/>
@@ -8305,7 +8305,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="168"/>
         <source>Creating room...</source>
-        <translation>Raum wird erstellt...</translation>
+        <translation>Raum wird erstellt…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
@@ -8326,13 +8326,13 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
         <location filename="../src/platform/desktop/NetplayController.cpp" line="222"/>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="339"/>
         <source>Launching game...</source>
-        <translation>Spiel wird gestartet...</translation>
+        <translation>Spiel wird gestartet…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="264"/>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="345"/>
         <source>Joining...</source>
-        <translation>Beitritt...</translation>
+        <translation>Beitritt…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="310"/>
@@ -8407,7 +8407,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="446"/>
         <source>Start hosting</source>
-        <translation>Spiel starten</translation>
+        <translation>Spiel hosten</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="447"/>
@@ -8422,12 +8422,12 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="450"/>
         <source>Creating room...</source>
-        <translation>Raum wird erstellt...</translation>
+        <translation>Raum wird erstellt…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
         <source>Joining...</source>
-        <translation>Beitritt...</translation>
+        <translation>Beitritt…</translation>
     </message>
 </context>
 <context>
@@ -8522,7 +8522,7 @@ Starte Playback OS am besten über deine Steam-Bibliothek neu, um Steam Cloud zu
     <message>
         <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="38"/>
         <source>Install GLSLP shaders...</source>
-        <translation>GLSLP-Shader installieren...</translation>
+        <translation>GLSLP-Shader installieren…</translation>
     </message>
 </context>
 </TS>

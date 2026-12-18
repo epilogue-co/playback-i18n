@@ -193,7 +193,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
         <source>Before you enable cheats...</source>
-        <translation>启用作弊码之前...</translation>
+        <translation>启用作弊码之前…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="158"/>
@@ -359,12 +359,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="207"/>
         <source>Load Custom Core</source>
-        <translation>加载自定义内核</translation>
+        <translation>加载自定义 Core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
         <source>Cores (*%1)</source>
-        <translation>内核 (*%1)</translation>
+        <translation>Core (*%1)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="287"/>
@@ -397,7 +397,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="321"/>
         <source>Failed to download core</source>
-        <translation>下载内核失败</translation>
+        <translation>下载 Core 失败</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="328"/>
@@ -489,32 +489,32 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="74"/>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="264"/>
         <source>Alternative Core</source>
-        <translation>替代内核</translation>
+        <translation>替代 Core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="253"/>
         <source>Select Core</source>
-        <translation>选择内核</translation>
+        <translation>选择 Core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
         <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>你可以更换 Operator 使用的模拟器内核，既可以从网上下载，也可以使用已有的内核。Epilogue 仅在部分内核上支持全部功能。</translation>
+        <translation>你可以更换 Operator 使用的 Core，既可以从网上下载，也可以使用已有的 Core。Epilogue 仅在部分 Core 上支持全部功能。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
         <source>Custom Core</source>
-        <translation>自定义内核</translation>
+        <translation>自定义 Core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="260"/>
         <source>Your own core</source>
-        <translation>你自己的内核</translation>
+        <translation>你自己的 Core</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsDescriptions.qml" line="6"/>
         <source>You can change the emulation core for your Operator device.</source>
-        <translation>您可以更改 Operator 设备的模拟内核。</translation>
+        <translation>你可以更改 Operator 设备的 Core。</translation>
     </message>
 </context>
 <context>
@@ -561,7 +561,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>添加自定义作弊码...</translation>
+        <translation>添加自定义作弊码…</translation>
     </message>
     <message>
         <source>Description</source>
@@ -581,12 +581,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="282"/>
         <source>Description...</source>
-        <translation>描述...</translation>
+        <translation>描述…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="283"/>
         <source>Code...</source>
-        <translation>代码...</translation>
+        <translation>代码…</translation>
     </message>
 </context>
 <context>
@@ -615,7 +615,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DatabaseCheatCodesWidget.cpp" line="120"/>
         <source>Search...</source>
-        <translation>搜索...</translation>
+        <translation>搜索…</translation>
     </message>
 </context>
 <context>
@@ -664,7 +664,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="299"/>
         <source>The save data appears to be inconsistent between read cycles. Please clean the cartridge pins and try again.</source>
-        <translation>在读取周期之间，存档数据似乎不一致。请清洁游戏卡带的触点后重试。</translation>
+        <translation>多次读取的存档数据不一致。请清洁卡带触点后重试。</translation>
     </message>
 </context>
 <context>
@@ -677,17 +677,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="152"/>
         <source>Dark</source>
-        <translation>黑暗</translation>
+        <translation>关</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="154"/>
         <source>Pulse</source>
-        <translation>脉冲</translation>
+        <translation>呼吸</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="156"/>
         <source>Strobe</source>
-        <translation>频闪</translation>
+        <translation>闪烁</translation>
     </message>
 </context>
 <context>
@@ -700,7 +700,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="71"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playback检测到触点连接问题。请清洁卡带针脚，正确重新插入卡带，然后再次尝试以提高准确性。</translation>
+        <translation>Playback 检测到卡带接触不良。请清洁触点，重新插紧卡带后再试。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="126"/>
@@ -710,7 +710,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="127"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback发现预期游戏数据与备份数据不一致。请清洁游戏卡带的触点然后重试，以确保准确性。</translation>
+        <translation>Playback 备份的游戏数据与预期不符。请清洁卡带触点后重试。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
@@ -740,7 +740,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="200"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>Playback无法删除自制卡带的内容。请清洁卡带的触点并重试。如果问题仍然存在，请联系我们的支持团队。</translation>
+        <translation>Playback 无法清除自制卡带上的内容。请清洁卡带触点后重试。如果问题仍然存在，请联系我们的支持团队。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="219"/>
@@ -770,7 +770,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Failed to send write save command to device.</source>
-        <translation>无法向设备发送写入存档命令。</translation>
+        <translation>无法向设备发送写入存档的指令。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="416"/>
@@ -780,7 +780,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="417"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>写入的存档数据与读取的数据不一致。请清洁卡带的触点后重试，以确保数据的一致性。</translation>
+        <translation>写入卡带的存档数据与读回的数据不一致。请清洁卡带触点后重试。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardware.cpp" line="198"/>
@@ -807,7 +807,7 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="79"/>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="283"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playback检测到触点连接问题。请清洁卡带针脚，正确重新插入卡带，然后再次尝试以提高准确性。</translation>
+        <translation>Playback 检测到卡带接触不良。请清洁触点，重新插紧卡带后再试。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="134"/>
@@ -817,7 +817,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="135"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback发现预期游戏数据与备份数据不一致。请清洁游戏卡带的触点然后重试，以确保准确性。</translation>
+        <translation>Playback 备份的游戏数据与预期不符。请清洁卡带触点后重试。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
@@ -847,7 +847,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="190"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>Playback无法删除自制卡带的内容。请清洁卡带的触点并重试。如果问题仍然存在，请联系我们的支持团队。</translation>
+        <translation>Playback 无法清除自制卡带上的内容。请清洁卡带触点后重试。如果问题仍然存在，请联系我们的支持团队。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
@@ -857,7 +857,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Failed to send write save command to device.</source>
-        <translation>无法向设备发送写入存档命令。</translation>
+        <translation>无法向设备发送写入存档的指令。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="409"/>
@@ -867,7 +867,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="410"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>写入的存档数据与读取的数据不一致。请清洁卡带的触点后重试，以确保数据的一致性。</translation>
+        <translation>写入卡带的存档数据与读回的数据不一致。请清洁卡带触点后重试。</translation>
     </message>
 </context>
 <context>
@@ -880,17 +880,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="78"/>
         <source>Choose one of the options below to set the status of your device’s LED light. Select ‘Static’ to keep the light on or ‘Dark’ to shut it off. Pulse and Strobe coming soon.</source>
-        <translation>从以下选项中选择LED灯的状态。选择&quot;常亮&quot;以保持亮灯，或选择&quot;黑暗&quot;以关闭灯光。脉冲和闪烁模式将在之后推出。</translation>
+        <translation>选择设备的 LED 灯效。选择“常亮”可让指示灯保持点亮，选择“关”可将其熄灭。“呼吸”和“闪烁”即将推出。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="18"/>
         <source>Dark</source>
-        <translation>黑暗</translation>
+        <translation>关</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="20"/>
         <source>Pulse</source>
-        <translation>脉冲</translation>
+        <translation>呼吸</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="16"/>
@@ -900,7 +900,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="22"/>
         <source>Strobe</source>
-        <translation>频闪</translation>
+        <translation>闪烁</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="4"/>
@@ -1236,7 +1236,7 @@ OpenGL 详情:
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>存档加载失败！内核无法加载存档数据。</translation>
+        <translation>存档加载失败！Core 无法加载存档数据。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
@@ -1348,7 +1348,7 @@ OpenGL 详情:
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="171"/>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="194"/>
         <source>  Install shaders...</source>
-        <translation>  安装着色器...</translation>
+        <translation>  安装着色器…</translation>
     </message>
 </context>
 <context>
@@ -1369,7 +1369,7 @@ OpenGL 详情:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="281"/>
         <source>A fast-forward speed higher than 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature. You will need to disable and enable it by clicking the fast-forward button.</source>
-        <translation>快进速度大于2倍与“自动保存到卡带”功能结合使用时会导致意外的bug。通过单击快进按钮来禁用或启用它。</translation>
+        <translation>快进速度超过 2 倍时，“自动保存到卡带”功能可能会出现问题。请用快进按钮关闭快进，然后重新开启。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="272"/>
@@ -1389,7 +1389,7 @@ OpenGL 详情:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="255"/>
         <source>Core</source>
-        <translation>内核</translation>
+        <translation>Core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="260"/>
@@ -1399,12 +1399,12 @@ OpenGL 详情:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="261"/>
         <source>Configure controller and controller rumble settings.</source>
-        <translation>配置手柄与手柄震动设置。</translation>
+        <translation>设置手柄按键和振动。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="262"/>
         <source>Core settings</source>
-        <translation>内核设置</translation>
+        <translation>Core 设置</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="269"/>
@@ -1424,7 +1424,7 @@ OpenGL 详情:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="273"/>
         <source>RTC Battery State Emulation</source>
-        <translation>RTC电池状态模拟</translation>
+        <translation>同步卡带时钟电池状态</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="286"/>
@@ -1474,32 +1474,32 @@ OpenGL 详情:
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="274"/>
         <source>Gamepad rumble</source>
-        <translation>游戏手柄震动</translation>
+        <translation>手柄振动</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="298"/>
         <source>With this setting Enabled, the in-app emulator will match the state of your cartridge’s battery (dry/not dry). Leave the option Disabled if your cartridge battery is dry, but you still want the emulated game to offer in-game time-based events.</source>
-        <translation>启用此设置后，应用内模拟器将匹配你卡带电池的状态（耗尽/未耗尽）。如果你的卡带电池已耗尽，但你仍希望模拟游戏提供游戏内基于时间的事件，请保持此选项为禁用状态。</translation>
+        <translation>开启后，游戏内时钟与卡带时钟的行为一致。卡带的实时时钟（RTC）电池耗尽时，时钟也会停止。保持关闭可让昼夜变化和其他定时事件在电池耗尽后继续正常运行。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="303"/>
         <source>Enable rumble support for games that support it, for more compatibility make sure you also enable Game Boy Player Rumble.</source>
-        <translation>为支持震动功能的游戏启用震动支持。请确保也启用了Game Boy Player震动功能以获得更好的兼容性。</translation>
+        <translation>在支持振动的游戏中启用手柄振动。同时开启 Game Boy Player 振动可支持更多游戏。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="275"/>
         <source>In-game save verifications</source>
-        <translation>游戏内存档验证</translation>
+        <translation>验证游戏内存档</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="306"/>
         <source>Enable in-game integrity checks for save data. This feature is still in beta and may not work with all games.</source>
-        <translation>启用游戏内存档的完整性检查。这个功能仍处于测试阶段，可能无法适用于所有游戏。</translation>
+        <translation>检查在游戏中保存的存档是否完好。此功能仍在测试中，暂不支持所有游戏。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="31"/>
         <source>Controls fast-forward and rewind speed. Speeds above 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature; toggle fast-forward off and on after changing it.</source>
-        <translation>控制快进和倒带速度。超过 2 倍的速度与“自动保存到卡带”功能同时使用时可能出现意外错误；更改后请关闭快进再重新开启。</translation>
+        <translation>快进或倒带时游戏的运行速度。超过 2 倍速可能导致“自动保存到卡带”出现问题。更改后请关闭再重新开启快进。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="22"/>
@@ -1524,7 +1524,7 @@ OpenGL 详情:
     <message>
         <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="21"/>
         <source>Options this core offers that are not grouped yet.</source>
-        <translation>此内核提供的尚未分组的选项。</translation>
+        <translation>此 Core 提供的尚未分组的选项。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="27"/>
@@ -1620,7 +1620,7 @@ OpenGL 详情:
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="68"/>
         <source>Updating...</source>
-        <translation>更新中...</translation>
+        <translation>更新中…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="69"/>
@@ -1642,7 +1642,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="88"/>
         <source>Configuring...</source>
-        <translation>配置中...</translation>
+        <translation>配置中…</translation>
     </message>
 </context>
 <context>
@@ -1655,7 +1655,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="47"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation>…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="57"/>
@@ -1739,7 +1739,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="248"/>
         <source>The Playback software comes with pre-configured bindings for most gamepads. Try pressing buttons on your controller or keyboard to test them.</source>
-        <translation>Playback软件预设了大多数手柄的按键绑定。尝试按下手柄或键盘上的按钮来测试它们。</translation>
+        <translation>Playback 已为大多数手柄预设了按键。按下手柄或键盘上的按键即可测试。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="257"/>
@@ -1898,7 +1898,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../playback/src/platform/common/settings/IntegrationsSettingsText.cpp" line="28"/>
         <source>Log in with your %1 account.</source>
-        <translation>使用您的 %1 账户登录。</translation>
+        <translation>使用你的 %1 账户登录。</translation>
     </message>
 </context>
 <context>
@@ -1958,7 +1958,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="133"/>
         <source>Your Operator device did not manage to read your cartridge properly. Please make sure that the cartridge is clean and try again.</source>
-        <translation>你的设备未能正确读取卡带。 请确保卡带触点清洁后重试。</translation>
+        <translation>Operator 未能正确读取卡带。请确认卡带触点干净后重试。</translation>
     </message>
 </context>
 <context>
@@ -2133,22 +2133,22 @@ You can try cleaning then re-inserting the cartridge into the device.
         <location filename="../src/platform/desktop/Navbar.cpp" line="246"/>
         <location filename="../src/platform/desktop/Navbar.cpp" line="248"/>
         <source>Preparing cartridge...</source>
-        <translation>正在准备卡带...</translation>
+        <translation>正在准备卡带…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="244"/>
         <source>Preparing...</source>
-        <translation>正在准备...</translation>
+        <translation>正在准备…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="250"/>
         <source>Preparing cartridge... (this may take a moment)</source>
-        <translation>正在准备卡带...（这可能需要一些时间）</translation>
+        <translation>正在准备卡带…（这可能需要一些时间）</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="252"/>
         <source>Finishing up...</source>
-        <translation>正在完成...</translation>
+        <translation>正在完成…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="275"/>
@@ -2158,22 +2158,22 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="234"/>
         <source>Loading game...</source>
-        <translation>载入游戏中...</translation>
+        <translation>正在加载游戏…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="236"/>
         <source>Writing game...</source>
-        <translation>写入游戏中...</translation>
+        <translation>写入游戏中…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="238"/>
         <source>Loading save...</source>
-        <translation>载入存档中...</translation>
+        <translation>载入存档中…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="240"/>
         <source>Writing save...</source>
-        <translation>写入存档中...</translation>
+        <translation>正在写入存档…</translation>
     </message>
     <message>
         <source>Erasing data...</source>
@@ -2378,7 +2378,7 @@ You can try cleaning then re-inserting the cartridge into the device.
         <source>Transfer your pics from your Game Boy Camera to your PC in just two clicks. The images are stored as PNGs of 128x112 pixels. You can scale this using the scaling function.
 
 If you&apos;d like to easily remove all the pictures from your camera, without having to manually delete them one by one in the camera software, you can use the delete button below.</source>
-        <translation>双击将照片从Game Boy Camera中传输到电脑。图像会以128x112像素的PNG格式存储。你可以使用缩放功能对其进行缩放。
+        <translation>双击将照片从Game Boy Camera中传输到电脑。图像会以128×112像素的PNG格式存储。你可以使用缩放功能对其进行缩放。
 
 如果你想快速删除相机中的所有照片，而不是在软件中一张一张手动删除，可以使用下面的删除按钮。</translation>
     </message>
@@ -2512,7 +2512,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="136"/>
         <source>Once you save in-game, or the game modifies the save internally, your Operator device will automatically write the save to the cartridge. This feature is still in development.</source>
-        <translation>当你在游戏中存档，或游戏自行修改存档时，你的设备将自动将存档写入卡带。此功能仍在开发中。</translation>
+        <translation>你在游戏内存档或游戏更新存档时，Operator 会自动将存档写入卡带。此功能仍在开发中。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="103"/>
@@ -2522,7 +2522,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="140"/>
         <source>Displays the current frames per second (FPS) of the game being played.</source>
-        <translation>显示当前运行游戏的帧率（FPS）.</translation>
+        <translation>显示游戏每秒运行的帧数。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="102"/>
@@ -2532,7 +2532,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="101"/>
         <source>Replay App Tour</source>
-        <translation>重新播放应用导览</translation>
+        <translation>重新查看应用介绍</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="104"/>
@@ -2542,12 +2542,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="105"/>
         <source>Pixel Perfect Mode</source>
-        <translation>像素完美模式</translation>
+        <translation>整数倍缩放</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="106"/>
         <source>RTC data in save file</source>
-        <translation>在存档中包含RTC数据</translation>
+        <translation>在存档文件中包含时钟数据</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="114"/>
@@ -2591,7 +2591,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="133"/>
         <source>When enabled, the app tour will be shown the next time you start the application. After the tour completes, this setting will be automatically disabled.</source>
-        <translation>启用后，下次启动应用程序时将显示应用导览。导览完成后，此设置将自动禁用。</translation>
+        <translation>下次打开应用时会再次显示使用指南。看完后，此选项会自动关闭。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="142"/>
@@ -2601,12 +2601,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="146"/>
         <source>When enabled, games are displayed with integer scaling to ensure pixels are displayed at exact multiples of their original size. This eliminates graphical artifacts and preserves the authentic look of retro games at the expense of some screen space.</source>
-        <translation>启用后，游戏将使用整数缩放来确保像素以其原始大小的精确倍数显示。这消除了图形失真并保留了复古游戏的真实外观，但会牺牲一些屏幕空间。</translation>
+        <translation>按整数倍放大画面，使所有像素大小一致。画面更清晰，但屏幕边缘可能会留空。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="151"/>
         <source>When enabled and supported by the game, Playback adds real-time clock (RTC) data to the save file. This ensures accurate preservation of time-based events. Note that this will increase the file size and might make it incompatible with other software.</source>
-        <translation>当启用且游戏支持时，Playback软件会在存档中包含实时时钟（RTC）数据。这确保了时间事件的准确保存。请注意，这将增加文件大小，并可能导致与其他软件不兼容。</translation>
+        <translation>如果游戏支持，Playback 会将实时时钟（RTC）数据写入存档文件，以保留与时间相关的事件。存档文件会变大，其他软件可能无法打开。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="167"/>
@@ -2636,7 +2636,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="183"/>
         <source>Controls how the emulation control bar behaves during gameplay. &quot;Always On&quot; keeps it visible at all times, &quot;Auto-Hide&quot; lets it fade out after a few seconds of inactivity, and &quot;Always Off&quot; keeps it hidden regardless of activity.</source>
-        <translation>控制游戏中模拟器控制栏的显示方式。&quot;始终显示&quot;使其一直可见，&quot;自动隐藏&quot;使其在无操作几秒后淡出，&quot;始终隐藏&quot;无论是否有操作都保持隐藏。</translation>
+        <translation>控制游戏中模拟器控制栏的显示方式。“始终显示”使其一直可见，“自动隐藏”使其在无操作几秒后淡出，“始终隐藏”无论是否有操作都保持隐藏。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="187"/>
@@ -2660,57 +2660,57 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="108"/>
         <source>Verify Save After Writing Process</source>
-        <translation>写入存档后进行验证</translation>
+        <translation>写入后验证存档</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="100"/>
         <source>Preferred Language</source>
-        <translation>首选语言</translation>
+        <translation>语言</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="119"/>
         <source>Emulator Controls Visibility</source>
-        <translation>模拟器控制栏显示</translation>
+        <translation>控制栏</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="120"/>
         <source>Hide Navigation Bar in Emulation</source>
-        <translation>模拟器运行时隐藏导航栏</translation>
+        <translation>游戏时隐藏导航栏</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="155"/>
         <source>Activating this setting prompts Playback to check that the save file remains uncorrupted after being written to the cartridge. It ensures your game progress has been safely stored.</source>
-        <translation>启用此设置后，Playback会在每次将存档写入卡带后检查存档文件是否损坏。这可以确保你的游戏进度被安全存储。</translation>
+        <translation>Playback 将存档写入卡带后，会检查存档是否完好。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="109"/>
         <source>Verify Save is Read Properly</source>
-        <translation>验证存档是否正确读取</translation>
+        <translation>读取时验证存档</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="158"/>
         <source>When this setting is enabled, Playback reads the save file from the cartridge multiple times and reviews any discrepancies to prevent data corruption.</source>
-        <translation>启用此设置后，Playback会多次从卡带读取存档，并检查是否存在任何差异，以防数据损坏。</translation>
+        <translation>Playback 会多次读取卡带中的存档并比较结果，检查是否存在读取错误。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="111"/>
         <source>Verify Homebrew File Integrity</source>
-        <translation>检查自制软件完整性</translation>
+        <translation>验证写入的自制软件</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="161"/>
         <source>This setting enables Playback to confirm the integrity of a homebrew game after transferring it to the cartridge, making sure there are no issues affecting your work.</source>
-        <translation>启用此设置后，Playback能够在将自制软件传输到卡带后进行完整性检查，确保不会影响你的工作。</translation>
+        <translation>Playback 会检查自制游戏是否已正确传输到卡带。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="113"/>
         <source>Enable verbose debug logs (requires restart)</source>
-        <translation>启用详细调试日志（需要重启）</translation>
+        <translation>详细日志（需重启）</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="164"/>
         <source>When enabled, the Playback software will output more detailed logs to help diagnose issues. This setting is useful for troubleshooting and should be disabled when not needed.</source>
-        <translation>启用后，Playback软件将输出更详细的日志来帮助诊断问题。该设置对故障排除很有用，且应当在不需要时禁用。</translation>
+        <translation>Playback 会记录更多详细信息，方便你排查问题。排查完毕后，请关闭此选项。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="87"/>
@@ -2720,7 +2720,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="93"/>
         <source>Customize general settings to offer a personalized experience.</source>
-        <translation>自定义通用设置，以提供个性化体验。</translation>
+        <translation>按你的喜好调整应用设置。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="88"/>
@@ -2730,12 +2730,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="95"/>
         <source>Configure how transfers are handled in the Data section of Playback.</source>
-        <translation>在Playback的数据部分配置传输处理方式。</translation>
+        <translation>选择 Playback 在“数据”页中传输数据的方式。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
         <source>Allows you to change the language in which the Playback software is presented.</source>
-        <translation>可更改 Playback 软件的显示语言。</translation>
+        <translation>Playback 界面使用的语言。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="104"/>
@@ -2755,7 +2755,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="39"/>
         <source>Confirm Before Exiting Emulation</source>
-        <translation>退出模拟前确认</translation>
+        <translation>退出游戏前确认</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="101"/>
@@ -2770,22 +2770,22 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="113"/>
         <source>Open Log Directory</source>
-        <translation>打开日志目录</translation>
+        <translation>打开日志文件夹</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="41"/>
         <source>Start Emulator in Fullscreen</source>
-        <translation>以全屏模式启动模拟器</translation>
+        <translation>以全屏模式启动游戏</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="88"/>
         <source>When enabled, leaving a game asks for confirmation first. A game with unsaved changes always asks, regardless of this setting.</source>
-        <translation>启用后，退出游戏前会先要求确认。如果游戏存在未保存的更改，无论此设置如何，都将要求确认。</translation>
+        <translation>退出游戏前询问是否确认。有未保存的更改时总会询问。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="91"/>
         <source>When enabled, starting a game puts the window into fullscreen automatically. Exiting emulation restores the previous window size.</source>
-        <translation>启用后，启动游戏时窗口会自动进入全屏模式。退出模拟后将恢复之前的窗口大小。</translation>
+        <translation>启动游戏时切换至全屏，退出时恢复窗口。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="6"/>
@@ -2969,7 +2969,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="252"/>
         <source>Open Log Directory</source>
-        <translation>打开日志目录</translation>
+        <translation>打开日志文件夹</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="258"/>
@@ -3015,17 +3015,17 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="7"/>
         <source>Dark</source>
-        <translation>黑暗</translation>
+        <translation>关</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="8"/>
         <source>Pulse</source>
-        <translation>脉冲</translation>
+        <translation>呼吸</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="9"/>
         <source>Strobe</source>
-        <translation>频闪</translation>
+        <translation>闪烁</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="26"/>
@@ -3089,7 +3089,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="123"/>
         <source>Different core</source>
-        <translation>内核不同</translation>
+        <translation>Core 不同</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="122"/>
@@ -3104,7 +3104,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="99"/>
         <source>Direct peer connection failed. Your network may block WebRTC.</source>
-        <translation>与对方的直接连接失败。您的网络可能阻止了 WebRTC。</translation>
+        <translation>与对方的直接连接失败。你的网络可能阻止了 WebRTC。</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="101"/>
@@ -3129,7 +3129,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="87"/>
         <source>Room is full. Ask the host to create a new room with more slots.</source>
-        <translation>房间已满。请让主机创建一个人数上限更高的新房间。</translation>
+        <translation>房间已满。请让房主创建一个人数上限更高的新房间。</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="119"/>
@@ -3164,17 +3164,17 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="94"/>
         <source>You&apos;re using a different emulator core than the host. Open Settings &gt; Core and make sure you both selected the same core and have the same core version.</source>
-        <translation>您使用的模拟器内核与主机不同。请打开设置 &gt; 内核，确保双方选择了相同的内核并使用相同的内核版本。</translation>
+        <translation>你使用的 Core 与房主不同。请打开「设置 &gt; Core 选择器」，确认双方选择的 Core 和版本完全相同。</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="91"/>
         <source>You&apos;re using a different game than the host. Please check that the cartridge, game region, and game revision match.</source>
-        <translation>您使用的游戏与主机不同。请检查卡带、游戏地区和修订版本是否一致。</translation>
+        <translation>你和房主使用的游戏不同。请确认双方的卡带、游戏地区和版本一致。</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="110"/>
         <source>Your cartridge and your peer&apos;s cartridge appear to be different versions of the same game (different revision, region, or translation patch), so they set up the link cable differently. Try using cartridges from matching game revisions.</source>
-        <translation>您与对方的卡带似乎是同一游戏的不同版本（修订版本、地区或翻译补丁不同），因此联机线的配置方式不同。请尝试使用修订版本一致的游戏卡带。</translation>
+        <translation>两张卡带似乎是同一游戏的不同版本。修订版、发行地区或翻译补丁不同，可能导致 Link Cable 设置不一致。请尝试使用相同修订版的卡带。</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
@@ -3184,27 +3184,27 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/core/ErrorMessages.h" line="102"/>
         <source>The emulator couldn&apos;t load your peer&apos;s game state. Check that the core options and state format are compatible on both devices.</source>
-        <translation>模拟器无法加载对方的游戏状态。请确认两台设备的内核选项和状态格式兼容。</translation>
+        <translation>模拟器无法加载对方的游戏状态。请确认两台设备的 Core 选项和状态格式兼容。</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="105"/>
         <source>Match the host&apos;s core settings and reopen the game before joining.</source>
-        <translation>请使用与房主相同的内核设置，重新打开游戏后再加入。</translation>
+        <translation>请使用与房主相同的 Core 设置，重新打开游戏后再加入。</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="107"/>
         <source>The shared core options exceed the 8 KiB netplay limit. The room could not start.</source>
-        <translation>共享的内核选项超过了联机的 8 KiB 上限，无法启动房间。</translation>
+        <translation>共享的 Core 选项超过了联机的 8 KiB 上限，无法启动房间。</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="130"/>
         <source>Core option or state mismatch</source>
-        <translation>内核选项或状态不一致</translation>
+        <translation>Core 选项或状态不一致</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="131"/>
         <source>Core options too large</source>
-        <translation>内核选项过大</translation>
+        <translation>Core 选项过大</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="132"/>
@@ -3250,7 +3250,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="477"/>
         <source>points</source>
-        <translation>点数</translation>
+        <translation>积分</translation>
     </message>
 </context>
 <context>
@@ -3480,7 +3480,7 @@ Backups of the original save on the cartridge is made to the vault, however proc
 
 Would you like to proceed?
 </source>
-        <translation>模拟器内核报告的存档大小与在卡带上检测到的大小不同。
+        <translation>Core 报告的存档大小与在卡带上检测到的大小不同。
 
 卡带上的原始存档会备份到 Vault，但继续操作可能会导致新存档无法使用。
 
@@ -3508,19 +3508,19 @@ Would you like to proceed?
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="135"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="293"/>
         <source>Save State</source>
-        <translation>保存状态</translation>
+        <translation>即时存档</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="147"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="294"/>
         <source>Load State</source>
-        <translation>加载状态</translation>
+        <translation>读取即时存档</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="160"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="295"/>
         <source>Delete State</source>
-        <translation>删除状态</translation>
+        <translation>删除即时存档</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="265"/>
@@ -3578,12 +3578,12 @@ Would you like to proceed?
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="289"/>
         <source>Core does not support savestates</source>
-        <translation>内核不支持即时存档</translation>
+        <translation>Core 不支持即时存档</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="304"/>
         <source>Core rejected the savestate (it may be from a different core version)</source>
-        <translation>内核拒绝了即时存档（可能由其他版本的内核创建）</translation>
+        <translation>Core 拒绝了即时存档（可能由其他版本的 Core 创建）</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="273"/>
@@ -3598,7 +3598,7 @@ Would you like to proceed?
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="303"/>
         <source>Savestate was created by a different core version and can&apos;t be loaded</source>
-        <translation>即时存档由其他版本的内核创建，无法加载</translation>
+        <translation>即时存档由其他版本的 Core 创建，无法加载</translation>
     </message>
 </context>
 <context>
@@ -3644,7 +3644,7 @@ Would you like to proceed?
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="69"/>
         <source>Searching...</source>
-        <translation>搜索中...</translation>
+        <translation>搜索中…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="70"/>
@@ -3676,12 +3676,12 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="389"/>
         <source>Core Load Failed</source>
-        <translation>内核加载失败</translation>
+        <translation>Core 加载失败</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="389"/>
         <source>Failed to load core. Please load a valid core.</source>
-        <translation>无法加载内核。请加载有效的内核。</translation>
+        <translation>无法加载 Core。请加载有效的 Core。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="420"/>
@@ -3696,7 +3696,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="422"/>
         <source>Core Selector</source>
-        <translation>内核选择器</translation>
+        <translation>Core 选择器</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="423"/>
@@ -3784,7 +3784,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="133"/>
         <source>Rebind keys</source>
-        <translation>重新绑定按键</translation>
+        <translation>重设按键</translation>
     </message>
 </context>
 <context>
@@ -3830,17 +3830,17 @@ Please make sure it&apos;s connected.</source>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="23"/>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="62"/>
         <source>Multiplayer — host or join a game</source>
-        <translation>多人游戏 — 创建或加入游戏</translation>
+        <translation>多人游戏，创建或加入游戏</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="58"/>
         <source>Link Cable — trade over the internet</source>
-        <translation>Link Cable — 通过互联网交换</translation>
+        <translation>Link Cable，通过互联网交换</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="60"/>
         <source>Wireless Adapter — connect over the internet</source>
-        <translation>Wireless Adapter — 通过互联网连接</translation>
+        <translation>Wireless Adapter，通过互联网连接</translation>
     </message>
 </context>
 <context>
@@ -4012,37 +4012,37 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="656"/>
         <source>Choose between playing the game, transferring data or accessing more info.</source>
-        <translation>选择游戏、传输数据或访问更多信息。</translation>
+        <translation>你可以在这里玩游戏、传输数据或查看更多信息。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="663"/>
         <source>Play Tab</source>
-        <translation>游戏标签页</translation>
+        <translation>“游戏”标签页</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="664"/>
         <source>Learn more about your game, or have a play session on the in-app emulator.</source>
-        <translation>了解更多关于你的游戏，或在应用内模拟器中进行游戏。</translation>
+        <translation>查看游戏详情，或使用内置模拟器开始游戏。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="671"/>
         <source>Start Play Session</source>
-        <translation>开始游戏会话</translation>
+        <translation>开始游戏</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="672"/>
         <source>Launch the in-app emulator for an authentic, accurate experience.</source>
-        <translation>启动应用内模拟器，获得真实准确的体验。</translation>
+        <translation>启动内置模拟器，体验接近原机的游戏效果。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="679"/>
         <source>Playback Settings</source>
-        <translation>Playback软件设置</translation>
+        <translation>Playback 设置</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="680"/>
         <source>Configure parameters to make the app your own.</source>
-        <translation>配置参数使应用程序按照你的希望运行。</translation>
+        <translation>按你的喜好设置 Playback。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="687"/>
@@ -4052,37 +4052,37 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="688"/>
         <source>Access and manage saves created automatically in the &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</source>
-        <translation>访问和管理在 &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt; 中自动创建的存档。</translation>
+        <translation>在 &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt; 中查看和管理自动保存的存档。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="697"/>
         <source>Device Switcher</source>
-        <translation>设备切换器</translation>
+        <translation>切换设备</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="698"/>
         <source>Select between multiple Operator devices connected to the same computer.</source>
-        <translation>在连接到同一台电脑的多个Operator设备之间进行选择。</translation>
+        <translation>当电脑连接了多台 Operator 设备时，可在此切换。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="705"/>
         <source>Counterfeit Detection</source>
-        <translation>仙丁检测</translation>
+        <translation>仿冒卡带检测</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="706"/>
         <source>Your cartridge has been analysed for some of the most common counterfeit markers.</source>
-        <translation>你的卡带已被分析以检测一些最常见的仙丁标记。</translation>
+        <translation>已检查你的卡带是否存在常见的仿冒特征。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="713"/>
         <source>Data Tab</source>
-        <translation>数据标签页</translation>
+        <translation>“数据”标签页</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
         <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>备份、传输和管理官方/自制游戏和存档数据。</translation>
+        <translation>备份、传输和管理正版游戏、自制游戏及其存档。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
@@ -4092,17 +4092,17 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="722"/>
         <source>Create digital copies of your save data.</source>
-        <translation>创建存档数据的数字副本。</translation>
+        <translation>为游戏存档创建数字副本。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="729"/>
         <source>Start Backup Session</source>
-        <translation>开始备份会话</translation>
+        <translation>开始备份</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="730"/>
         <source>Begin archiving the save data.</source>
-        <translation>开始存档存档数据。</translation>
+        <translation>开始备份游戏存档。</translation>
     </message>
 </context>
 <context>
@@ -4171,12 +4171,12 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="106"/>
         <source>Loading...</source>
-        <translation>正在加载...</translation>
+        <translation>正在加载…</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="96"/>
         <source>Log in to view your achievements and track your progress.</source>
-        <translation>登录以查看成就并跟踪您的进度。</translation>
+        <translation>登录以查看成就并跟踪你的进度。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementList.qml" line="15"/>
@@ -4201,7 +4201,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="115"/>
         <source>Please choose a compatible emulation core</source>
-        <translation>请选择兼容的模拟内核</translation>
+        <translation>请选择兼容的 Core</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="76"/>
@@ -4244,12 +4244,12 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="178"/>
         <source>You gained</source>
-        <translation>您获得了</translation>
+        <translation>你获得了</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="275"/>
         <source>You&apos;re part of %1 players who unlocked this!</source>
-        <translation>您也是解锁此成就的 %1 玩家之一！</translation>
+        <translation>有 %1 的玩家解锁了这项成就，你也是其中之一！</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/AchievementRow.qml" line="194"/>
@@ -4335,7 +4335,7 @@ Please ensure your graphics drivers are up to date.</source>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="27"/>
         <location filename="../src/qml/views/components/games/AchievementSummary.qml" line="142"/>
         <source>You&apos;ve unlocked %1/%2 achievements</source>
-        <translation>您已解锁 %1/%2 项成就</translation>
+        <translation>你已解锁 %1/%2 项成就</translation>
     </message>
 </context>
 <context>
@@ -4395,7 +4395,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/settings/controls/ControllerSetupPanel.qml" line="55"/>
         <source>Choose controller</source>
-        <translation>选择控制器</translation>
+        <translation>选择手柄</translation>
     </message>
 </context>
 <context>
@@ -4404,13 +4404,13 @@ Please ensure your graphics drivers are up to date.</source>
         <location filename="../src/qml/views/settings/controls/ControlsSettingsGrid.qml" line="96"/>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="36"/>
         <source>Map controller buttons to Playback actions.</source>
-        <translation>将控制器按钮映射到 Playback 操作。</translation>
+        <translation>为 Playback 的各项操作分配手柄按键。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/controls/ControlsSettingsGrid.qml" line="52"/>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="35"/>
         <source>Map controller buttons to game controls.</source>
-        <translation>将控制器按钮映射到游戏操作。</translation>
+        <translation>为游戏中的各项操作分配手柄按键。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/controls/ControlsSettingsGrid.qml" line="51"/>
@@ -4459,7 +4459,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>无法查看自定义内核的支持功能。</translation>
+        <translation>无法查看自定义 Core 的支持功能。</translation>
     </message>
 </context>
 <context>
@@ -4500,7 +4500,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="12"/>
         <source>Core updates</source>
-        <translation>内核更新</translation>
+        <translation>Core 更新</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/coreselector/CoreUpdatesNavigation.qml" line="13"/>
@@ -4552,7 +4552,7 @@ Please ensure your graphics drivers are up to date.</source>
         <source>Unable to start game.
 Please check core settings.</source>
         <translation>无法启动游戏。
-请检查内核设置。</translation>
+请检查 Core 设置。</translation>
     </message>
 </context>
 <context>
@@ -4603,7 +4603,7 @@ Please check core settings.</source>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
         <source>Navigate your whole game collection.</source>
-        <translation>浏览您的全部游戏收藏。</translation>
+        <translation>浏览你的全部游戏收藏。</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -4618,7 +4618,7 @@ Please check core settings.</source>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="53"/>
         <source>A place for your first cartridge.</source>
-        <translation>为您的第一张卡带留一个位置。</translation>
+        <translation>为你的第一张卡带留一个位置。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="56"/>
@@ -4729,7 +4729,7 @@ Please check core settings.</source>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
         <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>没有符合此筛选条件的游戏。选择“全部”可查看您的游戏收藏。</translation>
+        <translation>没有符合此筛选条件的游戏。选择“全部”可查看你的游戏收藏。</translation>
     </message>
 </context>
 <context>
@@ -4760,7 +4760,7 @@ Please check core settings.</source>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="75"/>
         <source>%1 does not support RetroAchievements. Please choose another core in Settings.</source>
-        <translation>%1 不支持 RetroAchievements。请在设置中选择其他内核。</translation>
+        <translation>%1 不支持 RetroAchievements。请在设置中选择其他 Core。</translation>
     </message>
     <message>
         <location filename="../src/overlay/PlaybackOSAchievementOverlayModel.cpp" line="74"/>
@@ -4929,7 +4929,7 @@ Please check core settings.</source>
     <message>
         <location filename="../src/settings/controls/PlaybackOSControllerAssignments.cpp" line="69"/>
         <source>Disconnected controller</source>
-        <translation>已断开的控制器</translation>
+        <translation>已断开的手柄</translation>
     </message>
     <message>
         <location filename="../src/settings/controls/PlaybackOSControllerSelection.cpp" line="69"/>
@@ -4957,7 +4957,7 @@ Please check core settings.</source>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSControllerStatus.qml" line="72"/>
         <source>Controller</source>
-        <translation>控制器</translation>
+        <translation>手柄</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSControllerStatus.qml" line="473"/>
@@ -4973,7 +4973,7 @@ Please check core settings.</source>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSControllerStatus.qml" line="380"/>
         <source>Please connect controller</source>
-        <translation>请连接控制器</translation>
+        <translation>请连接手柄</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSControllerStatus.qml" line="490"/>
@@ -5004,17 +5004,17 @@ Please check core settings.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="119"/>
         <source>%1 update(s) available. Could not check %2 core(s).</source>
-        <translation>有 %1 项更新可用。无法检查 %2 个内核。</translation>
+        <translation>有 %1 项更新可用，无法检查 %2 个 Core。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="27"/>
         <source>Checking installed cores…</source>
-        <translation>正在检查已安装的内核…</translation>
+        <translation>正在检查已安装的 Core…</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="196"/>
         <source>Core updates cancelled. Completed downloads were kept.</source>
-        <translation>内核更新已取消。已完成的下载予以保留。</translation>
+        <translation>Core 更新已取消。已完成的下载予以保留。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="48"/>
@@ -5024,27 +5024,27 @@ Please check core settings.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="122"/>
         <source>Installed cores are up to date.</source>
-        <translation>已安装的内核均为最新版本。</translation>
+        <translation>已安装的 Core 均为最新版本。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="23"/>
         <source>No downloaded cores are installed.</source>
-        <translation>尚未安装任何下载的内核。</translation>
+        <translation>尚未安装任何下载的 Core。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="189"/>
         <source>Updated %1 core(s).</source>
-        <translation>已更新 %1 个内核。</translation>
+        <translation>已更新 %1 个 Core。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="190"/>
         <source>Updated %1 core(s); %2 failed. Check for updates to retry.</source>
-        <translation>已更新 %1 个内核；%2 个失败。请检查更新以重试。</translation>
+        <translation>已更新 %1 个 Core，另有 %2 个更新失败。请重新检查更新以重试。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="123"/>
         <source>Updates available for %1 core(s).</source>
-        <translation>有 %1 个内核可更新。</translation>
+        <translation>有 %1 个 Core 可更新。</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="147"/>
@@ -5095,17 +5095,17 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSFeedbackContent.qml" line="118"/>
         <source>Scan the QR code with your phone to share your thoughts and ideas.</source>
-        <translation>用手机扫描二维码，分享您的想法和建议。</translation>
+        <translation>用手机扫描二维码，分享你的想法和建议。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSFeedbackContent.qml" line="19"/>
         <source>Share your feedback</source>
-        <translation>分享您的反馈</translation>
+        <translation>分享你的反馈</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSFeedbackContent.qml" line="100"/>
         <source>Thank you for trying the alpha version!</source>
-        <translation>感谢您试用 Alpha 版本！</translation>
+        <translation>感谢你试用 Alpha 版本！</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/common/PlaybackOSFeedbackContent.qml" line="109"/>
@@ -5253,7 +5253,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="286"/>
         <source>The core could not complete the state operation.</source>
-        <translation>内核无法完成即时存档操作。</translation>
+        <translation>Core 无法完成即时存档操作。</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="149"/>
@@ -5263,7 +5263,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="280"/>
         <source>This core does not support save states.</source>
-        <translation>此内核不支持即时存档。</translation>
+        <translation>此 Core 不支持即时存档。</translation>
     </message>
 </context>
 <context>
@@ -5308,7 +5308,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="140"/>
         <source>Loading a state also reverts your game save. Your latest save is kept in the Vault.</source>
-        <translation>加载即时存档也会还原游戏存档。您最新的存档将保留在 Vault 中。</translation>
+        <translation>加载即时存档也会还原游戏存档。你最新的存档将保留在 Vault 中。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="86"/>
@@ -5347,12 +5347,12 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="128"/>
         <source>Browse your saved moments. Start the game to load or manage save states from the pause menu.</source>
-        <translation>浏览您保存的游戏瞬间。启动游戏后，可从暂停菜单加载或管理即时存档。</translation>
+        <translation>浏览你保存的游戏瞬间。启动游戏后，可从暂停菜单加载或管理即时存档。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="249"/>
         <source>Start playing to create your first save state.</source>
-        <translation>开始游玩以创建您的第一个即时存档。</translation>
+        <translation>开始游玩以创建你的第一个即时存档。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="278"/>
@@ -5420,7 +5420,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSShaderPicker.qml" line="87"/>
         <source>The shader list is limited because Vulkan rendering is unavailable. Please check your GPU&apos;s Vulkan support.</source>
-        <translation>由于 Vulkan 渲染不可用，着色器列表受到限制。请检查您的 GPU 是否支持 Vulkan。</translation>
+        <translation>由于 Vulkan 渲染不可用，着色器列表受到限制。请检查你的 GPU 是否支持 Vulkan。</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShaderNavigation.qml" line="25"/>
@@ -5451,7 +5451,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="16"/>
         <source>Resetting</source>
-        <translation>正在重置</translation>
+        <translation>正在重置游戏</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="20"/>
@@ -5476,7 +5476,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
         <source>You can still play and save to your cartridge. Play time and cheats will use local data on this device, separate from your Steam data, and won&apos;t sync to other devices.
 
 We recommend restarting Playback OS from your Steam Library to use Steam Cloud.</source>
-        <translation>您仍然可以游玩并保存到卡带。游戏时长和作弊码将使用此设备上的本地数据，与您的 Steam 数据分开，且不会同步到其他设备。
+        <translation>你仍然可以游玩并保存到卡带。游戏时长和作弊码将使用此设备上的本地数据，与你的 Steam 数据分开，且不会同步到其他设备。
 
 建议从 Steam 游戏库重新启动 Playback OS，以使用 Steam Cloud。</translation>
     </message>
@@ -5492,7 +5492,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/steam/PlaybackOSSteamSession.cpp" line="96"/>
         <location filename="../src/steam/PlaybackOSSteamSession.cpp" line="101"/>
         <source>Playback OS couldn&apos;t identify your Steam account.</source>
-        <translation>Playback OS 无法识别您的 Steam 账户。</translation>
+        <translation>Playback OS 无法识别你的 Steam 账户。</translation>
     </message>
     <message>
         <location filename="../src/steam/PlaybackOSSteamSession.cpp" line="56"/>
@@ -5525,7 +5525,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="55"/>
         <source>Update Steam and SteamOS (or your Linux system), restart, then reconnect your Operator.</source>
-        <translation>请更新 Steam 和 SteamOS（或您的 Linux 系统），重新启动后再重新连接 Operator。</translation>
+        <translation>请更新 Steam 和 SteamOS（或你的 Linux 系统），重新启动后再重新连接 Operator。</translation>
     </message>
 </context>
 <context>
@@ -5568,7 +5568,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="72"/>
         <source>Enter your &lt;b&gt;Linux password&lt;/b&gt; if asked. After setup completes, &lt;b&gt;please restart your device&lt;/b&gt;.</source>
-        <translation>如有提示，请输入您的 &lt;b&gt;Linux 密码&lt;/b&gt;。设置完成后，&lt;b&gt;请重新启动设备&lt;/b&gt;。</translation>
+        <translation>如有提示，请输入你的 &lt;b&gt;Linux 密码&lt;/b&gt;。设置完成后，&lt;b&gt;请重新启动设备&lt;/b&gt;。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="10"/>
@@ -5609,7 +5609,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="60"/>
         <source>This one time setup allows Playback to access Epilogue Operators on this device.&lt;br&gt;&lt;br&gt;1. Press &lt;b&gt;A&lt;/b&gt; and follow the system authentication prompt. If the prompt is unavailable, enter your Linux password with the controller.&lt;br&gt;2. &lt;b&gt;Reconnect your Operator&lt;/b&gt; if it is still blocked.</source>
-        <translation>此一次性设置可让 Playback 访问此设备上的 Epilogue Operator。&lt;br&gt;&lt;br&gt;1. 按下 &lt;b&gt;A&lt;/b&gt; 并按照系统身份验证提示操作。如果提示不可用，请使用控制器输入您的 Linux 密码。&lt;br&gt;2. 如果仍被阻止访问，请&lt;b&gt;重新连接 Operator&lt;/b&gt;。</translation>
+        <translation>此一次性设置可让 Playback 访问此设备上的 Epilogue Operator。&lt;br&gt;&lt;br&gt;1. 按下 &lt;b&gt;A&lt;/b&gt; 并按照系统身份验证提示操作。如果提示不可用，请使用手柄输入你的 Linux 密码。&lt;br&gt;2. 如果仍被阻止访问，请&lt;b&gt;重新连接 Operator&lt;/b&gt;。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="49"/>
@@ -5681,7 +5681,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="221"/>
         <source>Enter your Linux password.</source>
-        <translation>请输入您的 Linux 密码。</translation>
+        <translation>请输入你的 Linux 密码。</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="238"/>
@@ -5848,7 +5848,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="153"/>
         <source>Not you?</source>
-        <translation>不是您的账户？</translation>
+        <translation>不是你的账户？</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="190"/>
@@ -5858,12 +5858,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="136"/>
         <source>Your latest achievement</source>
-        <translation>您最近的成就</translation>
+        <translation>你最近的成就</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="145"/>
         <source>Your rarest achievement</source>
-        <translation>您最稀有的成就</translation>
+        <translation>你最稀有的成就</translation>
     </message>
 </context>
 <context>
@@ -5896,12 +5896,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsLogin.qml" line="58"/>
         <source>Signing in...</source>
-        <translation>正在登录...</translation>
+        <translation>正在登录…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="167"/>
         <source>Signing out...</source>
-        <translation>正在退出登录...</translation>
+        <translation>正在退出登录…</translation>
     </message>
 </context>
 <context>
@@ -5922,7 +5922,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/RetroCore.cpp" line="629"/>
         <source>link cable checkpoint failed</source>
-        <translation>联机线检查点失败</translation>
+        <translation>Link Cable 检查点同步失败</translation>
     </message>
 </context>
 <context>
@@ -5940,7 +5940,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="54"/>
         <source>No controller settings are available for this Operator.</source>
-        <translation>此 Operator 没有可用的控制器设置。</translation>
+        <translation>此 Operator 没有可用的手柄设置。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="52"/>
@@ -5950,12 +5950,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="56"/>
         <source>No emulation cores are available for this Operator.</source>
-        <translation>此 Operator 没有可用的模拟内核。</translation>
+        <translation>此 Operator 没有可用的 Core。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="50"/>
         <source>No emulator settings are available for the selected core.</source>
-        <translation>所选内核没有可用的模拟器设置。</translation>
+        <translation>所选 Core 没有可用的模拟器设置。</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="109"/>
@@ -5973,12 +5973,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="114"/>
         <source>%1 active</source>
-        <translation>%1 运行中</translation>
+        <translation>已启用 %1 项</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="113"/>
         <source>%1 selected</source>
-        <translation>已选择 %1</translation>
+        <translation>已选择 %1 项</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="17"/>
@@ -6024,7 +6024,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/settings/controls/ControllerAssignmentNavigation.qml" line="10"/>
         <source>Change controller</source>
-        <translation>更换控制器</translation>
+        <translation>更换手柄</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/controls/ControllerRebindingNavigation.qml" line="11"/>
@@ -6045,7 +6045,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/qml/controllers/settings/controls/ControllerDeadzoneNavigation.qml" line="16"/>
         <location filename="../src/qml/controllers/settings/controls/ControllerTestNavigation.qml" line="18"/>
         <source>Hold to stop testing controller</source>
-        <translation>长按停止测试控制器</translation>
+        <translation>长按停止测试手柄</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/controls/ControlsSettingsNavigation.qml" line="28"/>
@@ -6084,7 +6084,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/settings/controls/ControllerPreviewNavigation.qml" line="11"/>
         <source>Test controller</source>
-        <translation>测试控制器</translation>
+        <translation>测试手柄</translation>
     </message>
 </context>
 <context>
@@ -6193,7 +6193,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="303"/>
         <source>Completed — all achievements earned · %1 points.</source>
-        <translation>已完成 — 获得全部成就 · %1 积分。</translation>
+        <translation>已完成，获得全部成就 · %1 积分。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="426"/>
@@ -6203,7 +6203,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="312"/>
         <source>Game beaten — %1/%2 achievements earned.</source>
-        <translation>游戏已通关 — 获得 %1/%2 项成就。</translation>
+        <translation>游戏已通关，获得 %1/%2 项成就。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="224"/>
@@ -6213,7 +6213,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="365"/>
         <source>Host has left the game</source>
-        <translation>主机已退出游戏</translation>
+        <translation>房主已退出游戏</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="418"/>
@@ -6223,7 +6223,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="299"/>
         <source>Mastered — all %1 achievements unlocked.</source>
-        <translation>已精通 — 已解锁全部 %1 项成就。</translation>
+        <translation>已精通！全部 %1 项成就均已解锁。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="201"/>
@@ -6298,7 +6298,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="365"/>
         <source>You&apos;ve returned to single-player.</source>
-        <translation>您已返回单人游戏。</translation>
+        <translation>你已返回单人游戏。</translation>
     </message>
 </context>
 <context>
@@ -6306,17 +6306,17 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1692"/>
         <source>Connected to host</source>
-        <translation>已连接主机</translation>
+        <translation>已连接到房主</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2062"/>
         <source>Connecting to host...</source>
-        <translation>正在连接主机...</translation>
+        <translation>正在连接到房主…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2094"/>
         <source>Connection lost — recovering...</source>
-        <translation>连接已断开 — 正在恢复...</translation>
+        <translation>连接已断开，正在恢复…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -6326,23 +6326,23 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2103"/>
         <source>Host disconnected — waiting for reconnection...</source>
-        <translation>主机已断开 — 正在等待重新连接...</translation>
+        <translation>房主已断开连接，正在等待重连…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2079"/>
         <source>Joining session...</source>
-        <translation>正在加入会话...</translation>
+        <translation>正在加入会话…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2077"/>
         <source>Joining session... %1%</source>
-        <translation>正在加入会话... %1%</translation>
+        <translation>正在加入会话… %1%</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1273"/>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1281"/>
         <source>Link Trade requires exactly two players</source>
-        <translation>联机交换需要恰好两位玩家</translation>
+        <translation>通过 Link Cable 交换时必须恰好有两名玩家</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -6377,7 +6377,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2056"/>
         <source>Please check your internet connection and firewall settings as well.</source>
-        <translation>也请检查您的网络连接和防火墙设置。</translation>
+        <translation>也请检查你的网络连接和防火墙设置。</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="782"/>
@@ -6387,17 +6387,17 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2092"/>
         <source>Reconnecting to signaling...</source>
-        <translation>正在重新连接信令服务...</translation>
+        <translation>正在重新连接信令服务…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2089"/>
         <source>Reconnecting to signaling... (attempt %1/%2)</source>
-        <translation>正在重新连接信令服务...（第 %1/%2 次尝试）</translation>
+        <translation>正在重新连接信令服务…（第 %1/%2 次尝试）</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2046"/>
         <source>Reconnecting...</source>
-        <translation>正在重新连接...</translation>
+        <translation>正在重新连接…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2054"/>
@@ -6412,17 +6412,17 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2043"/>
         <source>Session ended — returning to your library in %1...</source>
-        <translation>会话已结束 — 将在 %1 后返回游戏库...</translation>
+        <translation>会话已结束，%1 秒后返回游戏库…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2014"/>
         <source>Tip: Player %1 has the best connection to everyone — they&apos;d make the smoothest host next time</source>
-        <translation>提示：玩家 %1 与所有人的连接最佳，下次由其担任主机可获得最流畅的体验</translation>
+        <translation>提示：玩家 %1 与其他玩家的连接质量最好。下次由该玩家担任房主，游戏会更流畅</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2064"/>
         <source>Waiting for host to start the game</source>
-        <translation>正在等待主机开始游戏</translation>
+        <translation>正在等待房主开始游戏</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1425"/>
@@ -6432,7 +6432,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1691"/>
         <source>You&apos;re Player %1</source>
-        <translation>您是玩家 %1</translation>
+        <translation>你是玩家 %1</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="377"/>
@@ -6442,17 +6442,17 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="792"/>
         <source>core name mismatch: host=%1 local=%2</source>
-        <translation>内核名称不匹配：host=%1 local=%2</translation>
+        <translation>Core 名称不一致：房主=%1，本地=%2</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1657"/>
         <source>core rejected peer state during late-join/resync</source>
-        <translation>内核在中途加入或重新同步时拒绝了对方的状态</translation>
+        <translation>Core 在中途加入或重新同步时拒绝了对方的状态</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="827"/>
         <source>core version mismatch: host=%1 local=%2</source>
-        <translation>内核版本不匹配：host=%1 local=%2</translation>
+        <translation>Core 版本不一致：房主=%1，本地=%2</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="746"/>
@@ -6493,27 +6493,27 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1295"/>
         <source>the loaded core does not support Link Trade</source>
-        <translation>已加载的内核不支持联机交换</translation>
+        <translation>当前 Core 不支持通过 Link Cable 交换</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1294"/>
         <source>the loaded core does not support Wireless Adapter trading</source>
-        <translation>已加载的内核不支持通过 Wireless Adapter 进行交换</translation>
+        <translation>已加载的 Core 不支持通过 Wireless Adapter 进行交换</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="56"/>
         <source>waited too long for host to start the game</source>
-        <translation>等待主机开始游戏的时间过长</translation>
+        <translation>等待房主开始游戏超时</translation>
     </message>
     <message>
         <location filename="../src/core/NetplayClient.cpp" line="1100"/>
         <source>Shared core options exceed the 8 KiB limit.</source>
-        <translation>共享的内核选项超过了 8 KiB 上限。</translation>
+        <translation>共享的 Core 选项超过了 8 KiB 上限。</translation>
     </message>
     <message>
         <location filename="../src/core/NetplayClient.cpp" line="1696"/>
         <source>Core option or state mismatch</source>
-        <translation>内核选项或状态不一致</translation>
+        <translation>Core 选项或状态不一致</translation>
     </message>
     <message>
         <location filename="../src/core/NetplayClient.cpp" line="2369"/>
@@ -6668,7 +6668,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="281"/>
         <source>Bring your progress</source>
-        <translation>载入您的进度</translation>
+        <translation>载入你的进度</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="281"/>
@@ -7131,7 +7131,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="19"/>
         <source>FPS counter</source>
-        <translation>帧率计数器</translation>
+        <translation>显示帧率</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="19"/>
@@ -8304,7 +8304,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="168"/>
         <source>Creating room...</source>
-        <translation>正在创建房间...</translation>
+        <translation>正在创建房间…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
@@ -8325,13 +8325,13 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/platform/desktop/NetplayController.cpp" line="222"/>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="339"/>
         <source>Launching game...</source>
-        <translation>正在启动游戏...</translation>
+        <translation>正在启动游戏…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="264"/>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="345"/>
         <source>Joining...</source>
-        <translation>正在加入...</translation>
+        <translation>正在加入…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="310"/>
@@ -8406,7 +8406,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="446"/>
         <source>Start hosting</source>
-        <translation>开始游戏</translation>
+        <translation>创建房间</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="447"/>
@@ -8421,12 +8421,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="450"/>
         <source>Creating room...</source>
-        <translation>正在创建房间...</translation>
+        <translation>正在创建房间…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
         <source>Joining...</source>
-        <translation>正在加入...</translation>
+        <translation>正在加入…</translation>
     </message>
 </context>
 <context>
@@ -8521,7 +8521,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="38"/>
         <source>Install GLSLP shaders...</source>
-        <translation>安装 GLSLP 着色器...</translation>
+        <translation>安装 GLSLP 着色器…</translation>
     </message>
 </context>
 </TS>

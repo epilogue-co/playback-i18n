@@ -188,12 +188,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
         <source>You have the option to use default or custom cheats to transform the way you experience the game. But cheats modify the game&apos;s RAM, so they can sometimes cause crashes or other forms of instability. Our cheats database draws information from multiple sources, but it is not completed with every existing cheat code. If anything is missing, please use the custom cheat code option. Disable Autosave so that the save on your cartridge is not corrupted while cheats are running.</source>
-        <translation>Έχετε τη δυνατότητα να χρησιμοποιήσετε προκαθορισμένους ή δικούς σας κωδικούς για να αλλάξετε τον τρόπο που παίζετε το παιχνίδι. Όμως οι κωδικοί αλλάζουν τη RAM του παιχνιδιού, οπότε μπορούν μερικές φορές να προκαλέσουν καταρρεύσεις ή άλλες μορφές αστάθειας. Η βάση δεδομένων κωδικών μας συγκεντρώνει πληροφορίες από πολλές πηγές, αλλά δεν περιλαμβάνει όλους τους υπάρχοντες κωδικούς. Αν λείπει κάτι, χρησιμοποιήστε την επιλογή για δικό σας κωδικό. Απενεργοποιήστε το autosave ώστε το save της κασέτας σας να μη χαλάσει κατά τη χρήση κωδικών.</translation>
+        <translation>Έχετε τη δυνατότητα να χρησιμοποιήσετε προκαθορισμένους ή δικούς σας κωδικούς για να αλλάξετε τον τρόπο που παίζετε το παιχνίδι. Όμως οι κωδικοί αλλάζουν τη RAM του παιχνιδιού, οπότε μπορούν μερικές φορές να προκαλέσουν καταρρεύσεις ή άλλες μορφές αστάθειας. Η βάση δεδομένων κωδικών μας συγκεντρώνει πληροφορίες από πολλές πηγές, αλλά δεν περιλαμβάνει όλους τους υπάρχοντες κωδικούς. Αν λείπει κάτι, χρησιμοποιήστε την επιλογή για δικό σας κωδικό. Απενεργοποιήστε την αυτόματη αποθήκευση ώστε το save της κασέτας σας να μη χαλάσει κατά τη χρήση κωδικών.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
         <source>Before you enable cheats...</source>
-        <translation>Πριν ενεργοποιήσετε τους κωδικούς...</translation>
+        <translation>Πριν ενεργοποιήσετε τους κωδικούς…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="158"/>
@@ -544,12 +544,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="182"/>
         <source>Custom Cheats</source>
-        <translation>Προσαρμοσμένοι κωδικοί</translation>
+        <translation>Προσωπικοί κωδικοί</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>Προσθέστε τους δικούς σας κωδικούς...</translation>
+        <translation>Προσθέστε τους δικούς σας κωδικούς…</translation>
     </message>
 </context>
 <context>
@@ -557,12 +557,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="282"/>
         <source>Description...</source>
-        <translation>Περιγραφή...</translation>
+        <translation>Περιγραφή…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="283"/>
         <source>Code...</source>
-        <translation>Κωδικός...</translation>
+        <translation>Κωδικός…</translation>
     </message>
 </context>
 <context>
@@ -583,7 +583,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DatabaseCheatCodesWidget.cpp" line="120"/>
         <source>Search...</source>
-        <translation>Αναζήτηση...</translation>
+        <translation>Αναζήτηση…</translation>
     </message>
 </context>
 <context>
@@ -640,12 +640,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="150"/>
         <source>Static</source>
-        <translation>Στατικό</translation>
+        <translation>Σταθερό</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="152"/>
         <source>Dark</source>
-        <translation>Σκοτεινό</translation>
+        <translation>Ανενεργό</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="154"/>
@@ -655,7 +655,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="156"/>
         <source>Strobe</source>
-        <translation>Strobe</translation>
+        <translation>Αναβόσβημα</translation>
     </message>
 </context>
 <context>
@@ -739,12 +739,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Write save failed</source>
-        <translation>Η εγγραφή του save απέτυχε</translation>
+        <translation>Αποτυχία εγγραφής του save</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Failed to send write save command to device.</source>
-        <translation>Δεν ήταν δυνατή η αποστολή της εντολής εγγραφής save στη συσκευή.</translation>
+        <translation>Δεν ήταν δυνατή η αποστολή της εντολής εγγραφής του save στη συσκευή.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="416"/>
@@ -820,12 +820,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Write save failed</source>
-        <translation>Η εγγραφή του save απέτυχε</translation>
+        <translation>Αποτυχία εγγραφής του save</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Failed to send write save command to device.</source>
-        <translation>Δεν ήταν δυνατή η αποστολή της εντολής εγγραφής save στη συσκευή.</translation>
+        <translation>Δεν ήταν δυνατή η αποστολή της εντολής εγγραφής του save στη συσκευή.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="409"/>
@@ -848,12 +848,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="78"/>
         <source>Choose one of the options below to set the status of your device’s LED light. Select ‘Static’ to keep the light on or ‘Dark’ to shut it off. Pulse and Strobe coming soon.</source>
-        <translation>Επιλέξτε μία από τις παρακάτω επιλογές για να ρυθμίσετε την κατάσταση του LED της συσκευής σας. Επιλέξτε «Static» για να παραμένει το φως αναμμένο ή «Dark» για να απενεργοποιηθεί. Τα «Pulse» και «Strobe» θα είναι σύντομα διαθέσιμα.</translation>
+        <translation>Επιλέξτε εφέ για τη λυχνία LED της συσκευής. Με το «Σταθερό» μένει αναμμένη και με το «Ανενεργό» σβήνει. Οι επιλογές «Παλμός» και «Αναβόσβημα» θα προστεθούν σύντομα.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="18"/>
         <source>Dark</source>
-        <translation>Σκοτεινό</translation>
+        <translation>Ανενεργό</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="20"/>
@@ -863,12 +863,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="16"/>
         <source>Static</source>
-        <translation>Στατικό</translation>
+        <translation>Σταθερό</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="22"/>
         <source>Strobe</source>
-        <translation>Στροβοσκοπικό</translation>
+        <translation>Αναβόσβημα</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="4"/>
@@ -1098,7 +1098,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="136"/>
         <source>This Operator&apos;s firmware cannot report its lights, so changes here are shown on the device but not kept. Update the firmware to change them, or restore the defaults.</source>
-        <translation>Το υλικολογισμικό αυτού του Operator δεν παρέχει τις ρυθμίσεις φωτισμού. Οι αλλαγές εμφανίζονται στη συσκευή αλλά δεν αποθηκεύονται. Ενημερώστε το υλικολογισμικό για να τις αλλάξετε ή επαναφέρετε τις προεπιλογές.</translation>
+        <translation>Το firmware αυτού του Operator δεν παρέχει τις ρυθμίσεις φωτισμού. Οι αλλαγές εμφανίζονται στη συσκευή αλλά δεν αποθηκεύονται. Ενημερώστε το firmware για να τις αποθηκεύσετε ή επαναφέρετε τις προεπιλογές.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="141"/>
@@ -1189,12 +1189,12 @@ Renderer: %3
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="227"/>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="235"/>
         <source>Slot %1: %2</source>
-        <translation>Slot %1: %2</translation>
+        <translation>Θέση %1: %2</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="227"/>
         <source>Load Failed</source>
-        <translation>Η φόρτωση απέτυχε</translation>
+        <translation>Αποτυχία φόρτωσης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="235"/>
@@ -1211,7 +1211,7 @@ Renderer: %3
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="387"/>
         <source>Slot %1</source>
-        <translation>Slot %1</translation>
+        <translation>Θέση %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
@@ -1266,7 +1266,7 @@ Renderer: %3
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="171"/>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="194"/>
         <source>  Install shaders...</source>
-        <translation>  Εγκατάσταση shaders...</translation>
+        <translation>  Εγκατάσταση shaders…</translation>
     </message>
 </context>
 <context>
@@ -1329,22 +1329,22 @@ Renderer: %3
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="273"/>
         <source>RTC Battery State Emulation</source>
-        <translation>Εξομοίωση κατάστασης μπαταρίας RTC</translation>
+        <translation>Προσομοίωση της μπαταρίας ρολογιού της κασέτας</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="274"/>
         <source>Gamepad rumble</source>
-        <translation>Gamepad rumble</translation>
+        <translation>Δόνηση χειριστηρίου</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="275"/>
         <source>In-game save verifications</source>
-        <translation>Έλεγχοι in-game save</translation>
+        <translation>Έλεγχος αποθηκεύσεων μέσα στο παιχνίδι</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="281"/>
         <source>A fast-forward speed higher than 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature. You will need to disable and enable it by clicking the fast-forward button.</source>
-        <translation>Ταχύτητα fast-forward μεγαλύτερη από 2x μπορεί να προκαλέσει απρόβλεπτα σφάλματα σε συνδυασμό με τη λειτουργία «Autosave στην κασέτα». Θα χρειαστεί να την απενεργοποιήσετε και να την ενεργοποιήσετε ξανά πατώντας το κουμπί fast-forward.</translation>
+        <translation>Πάνω από 2× ενδέχεται να παρουσιαστούν προβλήματα με την επιλογή «Αυτόματη αποθήκευση στην κασέτα». Απενεργοποιήστε και ενεργοποιήστε ξανά τη γρήγορη προώθηση πατώντας το αντίστοιχο κουμπί.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="286"/>
@@ -1369,17 +1369,17 @@ Renderer: %3
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="298"/>
         <source>With this setting Enabled, the in-app emulator will match the state of your cartridge’s battery (dry/not dry). Leave the option Disabled if your cartridge battery is dry, but you still want the emulated game to offer in-game time-based events.</source>
-        <translation>Με αυτή τη ρύθμιση ενεργοποιημένη, ο emulator μέσα στην εφαρμογή συγχρονίζεται με την κατάσταση της μπαταρίας της κασέτας σας (dry / not dry). Αφήστε την επιλογή απενεργοποιημένη αν η μπαταρία της κασέτας είναι dry, αλλά θέλετε το παιχνίδι να υποστηρίζει in-game time-based events.</translation>
+        <translation>Το ρολόι του παιχνιδιού συμπεριφέρεται όπως της κασέτας και σταματά αν εξαντληθεί η μπαταρία του ρολογιού πραγματικού χρόνου (RTC). Αφήστε την επιλογή ανενεργή για να συνεχιστούν η εναλλαγή ημέρας και νύχτας και τα χρονικά συμβάντα ακόμη και με άδεια μπαταρία.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="303"/>
         <source>Enable rumble support for games that support it, for more compatibility make sure you also enable Game Boy Player Rumble.</source>
-        <translation>Ενεργοποιήστε την υποστήριξη rumble για παιχνίδια που τη διαθέτουν. Για μεγαλύτερη συμβατότητα, βεβαιωθείτε ότι έχετε ενεργοποιήσει και το Game Boy Player Rumble.</translation>
+        <translation>Ενεργοποιεί τη δόνηση του χειριστηρίου στα συμβατά παιχνίδια. Ενεργοποιήστε και τη δόνηση του Game Boy Player για περισσότερα παιχνίδια.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="306"/>
         <source>Enable in-game integrity checks for save data. This feature is still in beta and may not work with all games.</source>
-        <translation>Ενεργοποιήστε in-game ελέγχους ακεραιότητας για τα δεδομένα save. Η λειτουργία αυτή βρίσκεται ακόμη σε beta και ενδέχεται να μη λειτουργεί με όλα τα παιχνίδια.</translation>
+        <translation>Ελέγχει την ακεραιότητα των δεδομένων που αποθηκεύετε μέσα στο παιχνίδι. Η λειτουργία βρίσκεται σε δοκιμαστική έκδοση και δεν υποστηρίζει όλα τα παιχνίδια.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="313"/>
@@ -1409,7 +1409,7 @@ Renderer: %3
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="31"/>
         <source>Controls fast-forward and rewind speed. Speeds above 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature; toggle fast-forward off and on after changing it.</source>
-        <translation>Ρυθμίζει την ταχύτητα γρήγορης προώθησης και επαναφοράς προς τα πίσω. Ταχύτητες άνω του 2x μπορεί να προκαλέσουν απρόβλεπτα σφάλματα σε συνδυασμό με τη λειτουργία «Autosave στην κασέτα». Μετά την αλλαγή, απενεργοποιήστε και ενεργοποιήστε ξανά τη γρήγορη προώθηση.</translation>
+        <translation>Η ταχύτητα του παιχνιδιού κατά τη γρήγορη προώθηση ή την επαναφορά χρόνου. Πάνω από 2× μπορεί να προκύψουν προβλήματα με την επιλογή «Αυτόματη αποθήκευση στην κασέτα». Μετά την αλλαγή, απενεργοποιήστε και ενεργοποιήστε ξανά τη γρήγορη προώθηση.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="22"/>
@@ -1530,7 +1530,7 @@ Renderer: %3
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="68"/>
         <source>Updating...</source>
-        <translation>Αναβάθμιση σε εξέλιξη...</translation>
+        <translation>Αναβάθμιση σε εξέλιξη…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="69"/>
@@ -1552,7 +1552,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="88"/>
         <source>Configuring...</source>
-        <translation>Διαμόρφωση...</translation>
+        <translation>Διαμόρφωση…</translation>
     </message>
 </context>
 <context>
@@ -1565,7 +1565,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="47"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation>…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="57"/>
@@ -2029,44 +2029,44 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="234"/>
         <source>Loading game...</source>
-        <translation>Φόρτωση παιχνιδιού...</translation>
+        <translation>Φόρτωση παιχνιδιού…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="236"/>
         <source>Writing game...</source>
-        <translation>Εγγραφή παιχνιδιού...</translation>
+        <translation>Εγγραφή παιχνιδιού…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="238"/>
         <source>Loading save...</source>
-        <translation>Φόρτωση save...</translation>
+        <translation>Φόρτωση save…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="240"/>
         <source>Writing save...</source>
-        <translation>Εγγραφή save...</translation>
+        <translation>Εγγραφή αποθήκευσης…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="242"/>
         <location filename="../src/platform/desktop/Navbar.cpp" line="246"/>
         <location filename="../src/platform/desktop/Navbar.cpp" line="248"/>
         <source>Preparing cartridge...</source>
-        <translation>Προετοιμασία κασέτας...</translation>
+        <translation>Προετοιμασία κασέτας…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="244"/>
         <source>Preparing...</source>
-        <translation>Προετοιμασία...</translation>
+        <translation>Προετοιμασία…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="250"/>
         <source>Preparing cartridge... (this may take a moment)</source>
-        <translation>Προετοιμασία κασέτας... (μπορεί να πάρει λίγο χρόνο)</translation>
+        <translation>Προετοιμασία κασέτας… (μπορεί να πάρει λίγο χρόνο)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="252"/>
         <source>Finishing up...</source>
-        <translation>Ολοκλήρωση...</translation>
+        <translation>Ολοκλήρωση…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="275"/>
@@ -2249,7 +2249,7 @@ You can try cleaning then re-inserting the cartridge into the device.
         <source>Transfer your pics from your Game Boy Camera to your PC in just two clicks. The images are stored as PNGs of 128x112 pixels. You can scale this using the scaling function.
 
 If you&apos;d like to easily remove all the pictures from your camera, without having to manually delete them one by one in the camera software, you can use the delete button below.</source>
-        <translation>Μεταφέρετε τις φωτογραφίες σας από το Game Boy Camera στον υπολογιστή σας με μόλις δύο κλικ. Οι εικόνες αποθηκεύονται ως PNG 128x112 pixels. Μπορείτε να αλλάξετε το μέγεθός τους χρησιμοποιώντας τη λειτουργία scaling.
+        <translation>Μεταφέρετε τις φωτογραφίες σας από το Game Boy Camera στον υπολογιστή σας με μόλις δύο κλικ. Οι εικόνες αποθηκεύονται ως PNG 128 × 112 pixels. Μπορείτε να αλλάξετε το μέγεθός τους χρησιμοποιώντας τη λειτουργία scaling.
 
 Αν θέλετε να αφαιρέσετε εύκολα όλες τις φωτογραφίες από την κάμερα, χωρίς να τις διαγράψετε μία-μία στο λογισμικό της κάμερας, μπορείτε να χρησιμοποιήσετε το κουμπί διαγραφής παρακάτω.</translation>
     </message>
@@ -2364,7 +2364,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackApp.cpp" line="195"/>
         <source>Firmware Updated</source>
-        <translation>Το Firmware αναβαθμίστηκε</translation>
+        <translation>Το firmware ενημερώθηκε</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackApp.cpp" line="196"/>
@@ -2395,22 +2395,22 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="93"/>
         <source>Customize general settings to offer a personalized experience.</source>
-        <translation>Προσαρμόστε τις γενικές ρυθμίσεις για μια πιο προσωπική εμπειρία.</translation>
+        <translation>Προσαρμόστε την εφαρμογή στις προτιμήσεις σας.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="95"/>
         <source>Configure how transfers are handled in the Data section of Playback.</source>
-        <translation>Ρυθμίστε τον τρόπο διαχείρισης των μεταφορών στην ενότητα Δεδομένα του Playback.</translation>
+        <translation>Επιλέξτε πώς θα γίνονται οι μεταφορές στην ενότητα «Δεδομένα» του Playback.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="100"/>
         <source>Preferred Language</source>
-        <translation>Προτιμώμενη γλώσσα</translation>
+        <translation>Γλώσσα</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="101"/>
         <source>Replay App Tour</source>
-        <translation>Επανάληψη περιήγησης</translation>
+        <translation>Επανάληψη ξενάγησης στην εφαρμογή</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="102"/>
@@ -2430,32 +2430,32 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="105"/>
         <source>Pixel Perfect Mode</source>
-        <translation>Λειτουργία Pixel Perfect</translation>
+        <translation>Ακέραια κλιμάκωση</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="106"/>
         <source>RTC data in save file</source>
-        <translation>RTC δεδομένα στο save</translation>
+        <translation>Δεδομένα ρολογιού στα αρχεία αποθήκευσης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="108"/>
         <source>Verify Save After Writing Process</source>
-        <translation>Επαλήθευση save μετά την εγγραφή</translation>
+        <translation>Έλεγχος αποθήκευσης μετά την εγγραφή</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="109"/>
         <source>Verify Save is Read Properly</source>
-        <translation>Επαλήθευση σωστής ανάγνωσης save</translation>
+        <translation>Έλεγχος αποθήκευσης κατά την ανάγνωση</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="111"/>
         <source>Verify Homebrew File Integrity</source>
-        <translation>Επαλήθευση ακεραιότητας αρχείου Homebrew</translation>
+        <translation>Έλεγχος μεταφοράς homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="113"/>
         <source>Enable verbose debug logs (requires restart)</source>
-        <translation>Ενεργοποίηση verbose debug logs (Απαιτείται επανεκκίνηση)</translation>
+        <translation>Λεπτομερή αρχεία καταγραφής (απαιτείται επανεκκίνηση)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="114"/>
@@ -2465,7 +2465,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="115"/>
         <source>Enable Fast Forward</source>
-        <translation>Ενεργοποίηση Fast Forward</translation>
+        <translation>Ενεργοποίηση γρήγορης προώθησης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="116"/>
@@ -2485,12 +2485,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="119"/>
         <source>Emulator Controls Visibility</source>
-        <translation>Ορατότητα ελέγχων emulator</translation>
+        <translation>Γραμμή ελέγχου</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="120"/>
         <source>Hide Navigation Bar in Emulation</source>
-        <translation>Απόκρυψη μπάρας πλοήγησης κατά το emulation</translation>
+        <translation>Απόκρυψη γραμμής πλοήγησης κατά το παιχνίδι</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="183"/>
@@ -2524,17 +2524,17 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="133"/>
         <source>When enabled, the app tour will be shown the next time you start the application. After the tour completes, this setting will be automatically disabled.</source>
-        <translation>Όταν είναι ενεργοποιημένη, η περιήγηση θα εμφανιστεί την επόμενη φορά που θα ξεκινήσετε την εφαρμογή. Μετά την ολοκλήρωση, αυτή η ρύθμιση θα απενεργοποιηθεί αυτόματα.</translation>
+        <translation>Την επόμενη φορά που θα ανοίξετε την εφαρμογή, θα δείτε ξανά την ξενάγηση. Στη συνέχεια η επιλογή απενεργοποιείται αυτόματα.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="136"/>
         <source>Once you save in-game, or the game modifies the save internally, your Operator device will automatically write the save to the cartridge. This feature is still in development.</source>
-        <translation>Μόλις κάνετε save μέσα στο παιχνίδι ή το παιχνίδι τροποποιήσει το save εσωτερικά, η συσκευή Operator θα γράψει αυτόματα το save στην κασέτα. Η λειτουργία αυτή βρίσκεται ακόμη σε ανάπτυξη.</translation>
+        <translation>Όταν αποθηκεύετε την πρόοδό σας ή το παιχνίδι ενημερώνει την αποθήκευση, το Operator γράφει αυτόματα τα δεδομένα στην κασέτα. Η λειτουργία αυτή βρίσκεται ακόμη σε ανάπτυξη.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="140"/>
         <source>Displays the current frames per second (FPS) of the game being played.</source>
-        <translation>Εμφανίζει τα τρέχοντα frames per second (FPS) του παιχνιδιού.</translation>
+        <translation>Δείχνει πόσα καρέ ανά δευτερόλεπτο εμφανίζει το παιχνίδι.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="142"/>
@@ -2544,32 +2544,32 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="146"/>
         <source>When enabled, games are displayed with integer scaling to ensure pixels are displayed at exact multiples of their original size. This eliminates graphical artifacts and preserves the authentic look of retro games at the expense of some screen space.</source>
-        <translation>Όταν είναι ενεργοποιημένη, τα παιχνίδια εμφανίζονται με integer scaling, ώστε τα pixels να προβάλλονται σε ακριβή πολλαπλάσια του αρχικού τους μεγέθους. Αυτό εξαλείφει τα γραφικά artifacts και διατηρεί την αυθεντική εμφάνιση των retro παιχνιδιών, με κόστος ένα μέρος της διαθέσιμης οθόνης.</translation>
+        <translation>Μεγεθύνει την εικόνα μόνο κατά ακέραια πολλαπλάσια. Έτσι όλα τα pixel έχουν το ίδιο μέγεθος και η εικόνα παραμένει καθαρή, αλλά μέρος της οθόνης μένει κενό.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="151"/>
         <source>When enabled and supported by the game, Playback adds real-time clock (RTC) data to the save file. This ensures accurate preservation of time-based events. Note that this will increase the file size and might make it incompatible with other software.</source>
-        <translation>Όταν είναι ενεργοποιημένη και υποστηρίζεται από το παιχνίδι, το Playback προσθέτει δεδομένα real-time clock (RTC) στο save file. Αυτό διασφαλίζει τη σωστή διατήρηση των time-based events. Λάβετε υπόψη ότι αυτό θα αυξήσει το μέγεθος του αρχείου και ενδέχεται να το καταστήσει ασύμβατο με άλλο λογισμικό.</translation>
+        <translation>Αν το παιχνίδι το υποστηρίζει, το Playback προσθέτει τα δεδομένα του ρολογιού πραγματικού χρόνου (RTC) στο αρχείο αποθήκευσης. Έτσι διατηρούνται τα συμβάντα που εξαρτώνται από την ώρα. Το αρχείο μεγαλώνει και ίσως να μην ανοίγει σε άλλα προγράμματα.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="155"/>
         <source>Activating this setting prompts Playback to check that the save file remains uncorrupted after being written to the cartridge. It ensures your game progress has been safely stored.</source>
-        <translation>Η ενεργοποίηση αυτής της ρύθμισης κάνει το Playback να ελέγχει ότι το save file παραμένει άθικτο μετά την εγγραφή του στην κασέτα. Διασφαλίζει ότι η πρόοδός σας στο παιχνίδι έχει αποθηκευτεί με ασφάλεια.</translation>
+        <translation>Το Playback ελέγχει αν η αποθήκευση παραμένει ανέπαφη μετά την εγγραφή της στην κασέτα.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="158"/>
         <source>When this setting is enabled, Playback reads the save file from the cartridge multiple times and reviews any discrepancies to prevent data corruption.</source>
-        <translation>Όταν αυτή η ρύθμιση είναι ενεργοποιημένη, το Playback διαβάζει το save file από την κασέτα πολλές φορές και ελέγχει για διαφορές, ώστε να αποτρέψει προβλήματα στα δεδομένα.</translation>
+        <translation>Το Playback διαβάζει την αποθήκευση από την κασέτα πολλές φορές και συγκρίνει τα αποτελέσματα για να εντοπίσει τυχόν σφάλματα ανάγνωσης.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="161"/>
         <source>This setting enables Playback to confirm the integrity of a homebrew game after transferring it to the cartridge, making sure there are no issues affecting your work.</source>
-        <translation>Αυτή η ρύθμιση επιτρέπει στο Playback να ελέγχει την ακεραιότητα ενός homebrew παιχνιδιού μετά τη μεταφορά του στην κασέτα, ώστε να βεβαιωθεί ότι δεν υπάρχουν προβλήματα που επηρεάζουν τη δουλειά σας.</translation>
+        <translation>Το Playback ελέγχει αν το παιχνίδι homebrew μεταφέρθηκε στην κασέτα χωρίς σφάλματα.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="164"/>
         <source>When enabled, the Playback software will output more detailed logs to help diagnose issues. This setting is useful for troubleshooting and should be disabled when not needed.</source>
-        <translation>Όταν είναι ενεργοποιημένη, το Playback καταγράφει πιο αναλυτικά logs για να βοηθήσει στον εντοπισμό προβλημάτων. Η ρύθμιση αυτή είναι χρήσιμη για troubleshooting και πρέπει να απενεργοποιείται όταν δεν χρειάζεται.</translation>
+        <translation>Το Playback καταγράφει περισσότερες λεπτομέρειες για τον εντοπισμό προβλημάτων. Απενεργοποιήστε την επιλογή όταν τελειώσετε.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="167"/>
@@ -2608,12 +2608,12 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="194"/>
         <source>Scales GB Camera saved photos to the specified size.</source>
-        <translation>Κλιμακώνει τις αποθηκευμένες φωτογραφίες του GB Camera στο καθορισμένο μέγεθος.</translation>
+        <translation>Αλλάζει το μέγεθος των φωτογραφιών της GB Camera σύμφωνα με την επιλογή σας.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
         <source>Allows you to change the language in which the Playback software is presented.</source>
-        <translation>Σας επιτρέπει να αλλάξετε τη γλώσσα εμφάνισης του Playback.</translation>
+        <translation>Η γλώσσα εμφάνισης του Playback.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="104"/>
@@ -2633,7 +2633,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="39"/>
         <source>Confirm Before Exiting Emulation</source>
-        <translation>Επιβεβαίωση πριν την έξοδο από την εξομοίωση</translation>
+        <translation>Επιβεβαίωση πριν από την έξοδο από παιχνίδι</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="101"/>
@@ -2648,22 +2648,22 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="113"/>
         <source>Open Log Directory</source>
-        <translation>Άνοιγμα φακέλου logs</translation>
+        <translation>Άνοιγμα φακέλου καταγραφών</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="41"/>
         <source>Start Emulator in Fullscreen</source>
-        <translation>Εκκίνηση εξομοιωτή σε πλήρη οθόνη</translation>
+        <translation>Έναρξη παιχνιδιών σε πλήρη οθόνη</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="88"/>
         <source>When enabled, leaving a game asks for confirmation first. A game with unsaved changes always asks, regardless of this setting.</source>
-        <translation>Όταν είναι ενεργοποιημένο, ζητείται επιβεβαίωση πριν την έξοδο από ένα παιχνίδι. Αν υπάρχουν μη αποθηκευμένες αλλαγές, ζητείται πάντα επιβεβαίωση, ανεξάρτητα από αυτή τη ρύθμιση.</translation>
+        <translation>Ζητά επιβεβαίωση πριν από την έξοδο από παιχνίδι. Αν υπάρχουν μη αποθηκευμένες αλλαγές, ζητά πάντα επιβεβαίωση.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="91"/>
         <source>When enabled, starting a game puts the window into fullscreen automatically. Exiting emulation restores the previous window size.</source>
-        <translation>Όταν είναι ενεργοποιημένο, η εκκίνηση παιχνιδιού μεταφέρει αυτόματα το παράθυρο σε πλήρη οθόνη. Η έξοδος από την εξομοίωση επαναφέρει το προηγούμενο μέγεθος παραθύρου.</translation>
+        <translation>Μεταβαίνει σε πλήρη οθόνη όταν ξεκινά ένα παιχνίδι και επαναφέρει το παράθυρο κατά την έξοδο.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="6"/>
@@ -2847,7 +2847,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="252"/>
         <source>Open Log Directory</source>
-        <translation>Άνοιγμα φακέλου logs</translation>
+        <translation>Άνοιγμα φακέλου καταγραφών</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="258"/>
@@ -2903,22 +2903,22 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="6"/>
         <source>Static</source>
-        <translation>Static</translation>
+        <translation>Σταθερό</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="7"/>
         <source>Dark</source>
-        <translation>Dark</translation>
+        <translation>Ανενεργό</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="8"/>
         <source>Pulse</source>
-        <translation>Pulse</translation>
+        <translation>Παλμός</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="9"/>
         <source>Strobe</source>
-        <translation>Strobe</translation>
+        <translation>Αναβόσβημα</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="118"/>
@@ -3034,7 +3034,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="94"/>
         <source>You&apos;re using a different emulator core than the host. Open Settings &gt; Core and make sure you both selected the same core and have the same core version.</source>
-        <translation>Χρησιμοποιείτε διαφορετικό core εξομοίωσης από τον οικοδεσπότη. Ανοίξτε Ρυθμίσεις &gt; Core και βεβαιωθείτε ότι έχετε επιλέξει το ίδιο core και την ίδια έκδοσή του.</translation>
+        <translation>Χρησιμοποιείτε διαφορετικό core από τον οικοδεσπότη. Στο μενού Ρυθμίσεις &gt; Επιλογή core, βεβαιωθείτε ότι έχετε επιλέξει το ίδιο core και την ίδια έκδοση με τον οικοδεσπότη.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="91"/>
@@ -3044,7 +3044,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="110"/>
         <source>Your cartridge and your peer&apos;s cartridge appear to be different versions of the same game (different revision, region, or translation patch), so they set up the link cable differently. Try using cartridges from matching game revisions.</source>
-        <translation>Η κασέτα σας και του συμπαίκτη φαίνεται να είναι διαφορετικές εκδόσεις του ίδιου παιχνιδιού (διαφορετική αναθεώρηση, περιοχή ή ενημέρωση μετάφρασης), οπότε ρυθμίζουν διαφορετικά το καλώδιο διασύνδεσης. Δοκιμάστε κασέτες με την ίδια αναθεώρηση παιχνιδιού.</translation>
+        <translation>Οι δύο κασέτες φαίνεται να περιέχουν διαφορετικές εκδόσεις του ίδιου παιχνιδιού. Αν διαφέρουν η αναθεώρηση, η περιοχή ή η μετάφραση, το παιχνίδι μπορεί να ρυθμίζει διαφορετικά το Link Cable. Δοκιμάστε κασέτες της ίδιας αναθεώρησης.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
@@ -3172,7 +3172,7 @@ Hardcore mode is active - cheats, rewind, save states and slow motion are disabl
     <message>
         <location filename="../src/core/RAController.cpp" line="373"/>
         <source>You have mastered %1 achievements and earned %2 points.</source>
-        <translation>Έχετε κατακτήσει %1 achievements και έχετε κερδίσει %2 πόντους.</translation>
+        <translation>Κατακτήσατε όλα τα επιτεύγματα (%1) και κερδίσατε %2 πόντους.</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="400"/>
@@ -3233,24 +3233,24 @@ Would you like to proceed?
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="135"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="293"/>
         <source>Save State</source>
-        <translation>Αποθήκευση State</translation>
+        <translation>Αποθήκευση κατάστασης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="147"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="294"/>
         <source>Load State</source>
-        <translation>Φόρτωση State</translation>
+        <translation>Φόρτωση κατάστασης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="160"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="295"/>
         <source>Delete State</source>
-        <translation>Διαγραφή State</translation>
+        <translation>Διαγραφή κατάστασης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="265"/>
         <source>Slot %1</source>
-        <translation>Slot %1</translation>
+        <translation>Θέση %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="278"/>
@@ -3369,7 +3369,7 @@ Would you like to proceed?
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="69"/>
         <source>Searching...</source>
-        <translation>Αναζήτηση...</translation>
+        <translation>Αναζήτηση…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="70"/>
@@ -3421,7 +3421,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="422"/>
         <source>Core Selector</source>
-        <translation>Επιλογέας core</translation>
+        <translation>Επιλογή core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="423"/>
@@ -3489,7 +3489,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="133"/>
         <source>Rebind keys</source>
-        <translation>Επαναρύθμιση keys</translation>
+        <translation>Αλλαγή πλήκτρων</translation>
     </message>
 </context>
 <context>
@@ -3524,17 +3524,17 @@ Please make sure it&apos;s connected.</source>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="23"/>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="62"/>
         <source>Multiplayer — host or join a game</source>
-        <translation>Πολλοί παίκτες — φιλοξενία ή συμμετοχή σε παιχνίδι</translation>
+        <translation>Πολλοί παίκτες – φιλοξενία ή συμμετοχή σε παιχνίδι</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="58"/>
         <source>Link Cable — trade over the internet</source>
-        <translation>Link Cable — ανταλλαγές μέσω διαδικτύου</translation>
+        <translation>Link Cable – ανταλλαγές μέσω διαδικτύου</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="60"/>
         <source>Wireless Adapter — connect over the internet</source>
-        <translation>Wireless Adapter — σύνδεση μέσω διαδικτύου</translation>
+        <translation>Wireless Adapter – σύνδεση μέσω διαδικτύου</translation>
     </message>
 </context>
 <context>
@@ -3849,7 +3849,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="106"/>
         <source>Loading...</source>
-        <translation>Φόρτωση...</translation>
+        <translation>Φόρτωση…</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="96"/>
@@ -4682,7 +4682,7 @@ Please check core settings.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="119"/>
         <source>%1 update(s) available. Could not check %2 core(s).</source>
-        <translation>Διατίθενται %1 ενημερώσεις. Δεν ήταν δυνατός ο έλεγχος %2 core.</translation>
+        <translation>Διαθέσιμες ενημερώσεις: %1. Core που δεν ελέγχθηκαν: %2.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="27"/>
@@ -4712,17 +4712,17 @@ Please check core settings.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="189"/>
         <source>Updated %1 core(s).</source>
-        <translation>Ενημερώθηκαν %1 core.</translation>
+        <translation>Ενημερωμένα core: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="190"/>
         <source>Updated %1 core(s); %2 failed. Check for updates to retry.</source>
-        <translation>Ενημερώθηκαν %1 core· %2 απέτυχαν. Ελέγξτε για ενημερώσεις για να δοκιμάσετε ξανά.</translation>
+        <translation>Ενημερωμένα core: %1. Αποτυχημένες ενημερώσεις: %2. Ελέγξτε ξανά για ενημερώσεις για να επαναλάβετε την προσπάθεια.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="123"/>
         <source>Updates available for %1 core(s).</source>
-        <translation>Υπάρχουν ενημερώσεις για %1 core.</translation>
+        <translation>Core με διαθέσιμες ενημερώσεις: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="147"/>
@@ -5130,7 +5130,7 @@ Check the pins are clean and it&apos;s seated securely.</source>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="16"/>
         <source>Resetting</source>
-        <translation>Επαναφορά</translation>
+        <translation>Γίνεται επανεκκίνηση του παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="20"/>
@@ -5522,7 +5522,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="229"/>
         <source>Mastered</source>
-        <translation>Πλήρως κατακτημένα</translation>
+        <translation>Πλήρης κατάκτηση</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="153"/>
@@ -5559,7 +5559,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/qml/controllers/settings/cheats/CustomCheatEntryNavigation.qml" line="23"/>
         <location filename="../src/qml/controllers/settings/integrations/RetroAchievementsNavigation.qml" line="20"/>
         <source>Edit</source>
-        <translation>Επεξεργασία</translation>
+        <translation>Αλλαγή</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/settings/integrations/RetroAchievementsNavigation.qml" line="17"/>
@@ -5575,12 +5575,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsLogin.qml" line="58"/>
         <source>Signing in...</source>
-        <translation>Σύνδεση...</translation>
+        <translation>Σύνδεση…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="167"/>
         <source>Signing out...</source>
-        <translation>Αποσύνδεση...</translation>
+        <translation>Αποσύνδεση…</translation>
     </message>
 </context>
 <context>
@@ -5601,7 +5601,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/RetroCore.cpp" line="629"/>
         <source>link cable checkpoint failed</source>
-        <translation>Αποτυχία σημείου ελέγχου καλωδίου διασύνδεσης</translation>
+        <translation>Απέτυχε ο συγχρονισμός στο σημείο ελέγχου του Link Cable</translation>
     </message>
 </context>
 <context>
@@ -5652,12 +5652,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="114"/>
         <source>%1 active</source>
-        <translation>%1 ενεργό</translation>
+        <translation>Ενεργοί: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="113"/>
         <source>%1 selected</source>
-        <translation>%1 επιλεγμένο</translation>
+        <translation>Επιλεγμένοι: %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/settings/SettingsGameTabs.qml" line="17"/>
@@ -5902,7 +5902,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="299"/>
         <source>Mastered — all %1 achievements unlocked.</source>
-        <translation>Hardcore — Ξεκλειδώσατε και τα %1 επιτεύγματα.</translation>
+        <translation>Πλήρης κατάκτηση! Κερδίσατε και τα %1 επιτεύγματα.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="201"/>
@@ -5985,17 +5985,17 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1692"/>
         <source>Connected to host</source>
-        <translation>Σύνδεση με τον οικοδεσπότη</translation>
+        <translation>Συνδεθήκατε με τον οικοδεσπότη</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2062"/>
         <source>Connecting to host...</source>
-        <translation>Σύνδεση με τον οικοδεσπότη...</translation>
+        <translation>Σύνδεση με τον οικοδεσπότη…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2094"/>
         <source>Connection lost — recovering...</source>
-        <translation>Η σύνδεση χάθηκε — γίνεται ανάκτηση...</translation>
+        <translation>Η σύνδεση χάθηκε – γίνεται ανάκτηση…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -6005,23 +6005,23 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2103"/>
         <source>Host disconnected — waiting for reconnection...</source>
-        <translation>Ο οικοδεσπότης αποσυνδέθηκε — αναμονή επανασύνδεσης...</translation>
+        <translation>Ο οικοδεσπότης αποσυνδέθηκε – αναμονή επανασύνδεσης…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2079"/>
         <source>Joining session...</source>
-        <translation>Συμμετοχή στη συνεδρία...</translation>
+        <translation>Συμμετοχή στη συνεδρία…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2077"/>
         <source>Joining session... %1%</source>
-        <translation>Συμμετοχή στη συνεδρία... %1%</translation>
+        <translation>Συμμετοχή στη συνεδρία… %1%</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1273"/>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1281"/>
         <source>Link Trade requires exactly two players</source>
-        <translation>Η ανταλλαγή μέσω καλωδίου απαιτεί ακριβώς δύο παίκτες</translation>
+        <translation>Για ανταλλαγή μέσω Link Cable χρειάζονται ακριβώς δύο παίκτες</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -6066,17 +6066,17 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2092"/>
         <source>Reconnecting to signaling...</source>
-        <translation>Επανασύνδεση στη σηματοδοσία...</translation>
+        <translation>Επανασύνδεση στη σηματοδοσία…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2089"/>
         <source>Reconnecting to signaling... (attempt %1/%2)</source>
-        <translation>Επανασύνδεση στη σηματοδοσία... (προσπάθεια %1/%2)</translation>
+        <translation>Επανασύνδεση στη σηματοδοσία… (προσπάθεια %1/%2)</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2046"/>
         <source>Reconnecting...</source>
-        <translation>Επανασύνδεση...</translation>
+        <translation>Επανασύνδεση…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2054"/>
@@ -6091,12 +6091,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2043"/>
         <source>Session ended — returning to your library in %1...</source>
-        <translation>Η συνεδρία τερματίστηκε — επιστροφή στη βιβλιοθήκη σας σε %1...</translation>
+        <translation>Η συνεδρία έληξε. Επιστροφή στη βιβλιοθήκη σε %1 δευτ…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2014"/>
         <source>Tip: Player %1 has the best connection to everyone — they&apos;d make the smoothest host next time</source>
-        <translation>Συμβουλή: Ο παίκτης %1 έχει την καλύτερη σύνδεση με όλους — θα ήταν ο ιδανικός οικοδεσπότης την επόμενη φορά</translation>
+        <translation>Συμβουλή: Ο παίκτης %1 έχει την καλύτερη σύνδεση με όλους – θα ήταν ο ιδανικός οικοδεσπότης την επόμενη φορά</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2064"/>
@@ -6172,7 +6172,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1295"/>
         <source>the loaded core does not support Link Trade</source>
-        <translation>Το φορτωμένο core δεν υποστηρίζει ανταλλαγή μέσω καλωδίου</translation>
+        <translation>Το φορτωμένο core δεν υποστηρίζει ανταλλαγές μέσω Link Cable</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1294"/>
@@ -6246,7 +6246,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSExitDrawer.qml" line="35"/>
         <source>Are you sure you want to exit?</source>
-        <translation>Είστε σίγουροι ότι θέλετε να βγείτε από το emulation;</translation>
+        <translation>Θέλετε σίγουρα να κλείσετε το Playback OS;</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSExitDrawer.qml" line="63"/>
@@ -6482,17 +6482,17 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="134"/>
         <source>No save state yet</source>
-        <translation>Δεν υπάρχει ακόμη αποθηκευμένη κατάσταση</translation>
+        <translation>Καμία αποθηκευμένη κατάσταση</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="134"/>
         <source>None detected yet</source>
-        <translation>Δεν εντοπίστηκε ακόμη αποθήκευση</translation>
+        <translation>Δεν βρέθηκε αποθήκευση</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="142"/>
         <source>Slot %1</source>
-        <translation>Slot %1</translation>
+        <translation>Θέση %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="143"/>
@@ -6540,12 +6540,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseGame.qml" line="83"/>
         <source>%1h %2m</source>
-        <translation>%1 ώ. %2 λ.</translation>
+        <translation>%1 ώ %2 λ</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseGame.qml" line="84"/>
         <source>%1m</source>
-        <translation>%1 λ.</translation>
+        <translation>%1 λ</translation>
     </message>
 </context>
 <context>
@@ -6609,7 +6609,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="103"/>
         <source>No save state yet</source>
-        <translation>Δεν υπάρχει ακόμη αποθηκευμένη κατάσταση</translation>
+        <translation>Καμία αποθηκευμένη κατάσταση</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="104"/>
@@ -6619,7 +6619,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="105"/>
         <source>None detected yet</source>
-        <translation>Δεν εντοπίστηκε ακόμη αποθήκευση</translation>
+        <translation>Δεν βρέθηκε αποθήκευση</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="197"/>
@@ -6672,7 +6672,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="26"/>
         <source>%1 / %2 · %3 pts</source>
-        <translation>%1 / %2 · %3 πόντ.</translation>
+        <translation>%1 / %2 · %3 πόντοι</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="28"/>
@@ -7601,7 +7601,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="399"/>
         <source>Emulates cartridge chips such as the DSP-1 by imitating them instead of running their firmware, so no firmware files are needed.</source>
-        <translation>Μιμείται τη λειτουργία τσιπ όπως το DSP-1 στην κασέτα χωρίς να εκτελεί το υλικολογισμικό τους. Δεν χρειάζονται αρχεία υλικολογισμικού.</translation>
+        <translation>Εξομοιώνει τσιπ της κασέτας, όπως το DSP-1, χωρίς να εκτελεί το firmware τους. Δεν χρειάζονται αρχεία firmware.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="407"/>
@@ -7807,7 +7807,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="82"/>
         <source>This resets the entire Game Boy Camera save, including all photos and settings. You can’t undo this.</source>
-        <translation>Θα γίνει επαναφορά όλων των αποθηκευμένων δεδομένων της Game Boy Camera, μαζί με τις φωτογραφίες και τις ρυθμίσεις. Η ενέργεια δεν αναιρείται.</translation>
+        <translation>Θα διαγραφούν όλα τα αποθηκευμένα δεδομένα της Game Boy Camera, μαζί με όλες τις φωτογραφίες και τις ρυθμίσεις. Η ενέργεια αυτή δεν μπορεί να αναιρεθεί.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="85"/>
@@ -7898,7 +7898,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
         <source>Loading game</source>
-        <translation>Φόρτωση ROM</translation>
+        <translation>Φόρτωση παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="118"/>
@@ -7918,12 +7918,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
         <source>Backing up save</source>
-        <translation>Αντιγραφή save</translation>
+        <translation>Αντιγραφή προόδου</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
         <source>Loading save</source>
-        <translation>Φόρτωση save</translation>
+        <translation>Φόρτωση προόδου</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="128"/>
@@ -7933,12 +7933,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
         <source>Uploading save</source>
-        <translation>Επαναφορά save</translation>
+        <translation>Μεταφορά προόδου</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
         <source>Writing save</source>
-        <translation>Εγγραφή save</translation>
+        <translation>Εγγραφή προόδου</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="133"/>
@@ -7985,7 +7985,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="168"/>
         <source>Creating room...</source>
-        <translation>Δημιουργία δωματίου...</translation>
+        <translation>Δημιουργία δωματίου…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
@@ -8006,13 +8006,13 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/platform/desktop/NetplayController.cpp" line="222"/>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="339"/>
         <source>Launching game...</source>
-        <translation>Εκκίνηση παιχνιδιού...</translation>
+        <translation>Εκκίνηση παιχνιδιού…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="264"/>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="345"/>
         <source>Joining...</source>
-        <translation>Σύνδεση...</translation>
+        <translation>Σύνδεση…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayController.cpp" line="310"/>
@@ -8102,12 +8102,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="450"/>
         <source>Creating room...</source>
-        <translation>Δημιουργία δωματίου...</translation>
+        <translation>Δημιουργία δωματίου…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
         <source>Joining...</source>
-        <translation>Σύνδεση...</translation>
+        <translation>Σύνδεση…</translation>
     </message>
 </context>
 <context>
@@ -8202,7 +8202,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="38"/>
         <source>Install GLSLP shaders...</source>
-        <translation>Εγκατάσταση shader GLSLP...</translation>
+        <translation>Εγκατάσταση shader GLSLP…</translation>
     </message>
 </context>
 </TS>
