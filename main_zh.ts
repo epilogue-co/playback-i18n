@@ -4463,6 +4463,84 @@ Please ensure your graphics drivers are up to date.</source>
     </message>
 </context>
 <context>
+    <name>ControlsSettings</name>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Keyboard</source>
+        <translation>键盘</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Mouse</source>
+        <translation>鼠标</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Lightgun</source>
+        <translation>光枪</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Up</source>
+        <translation>方向键上</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Left</source>
+        <translation>方向键左</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Down</source>
+        <translation>方向键下</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>Dpad-Right</source>
+        <translation>方向键右</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Up</source>
+        <translation>C键上</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Left</source>
+        <translation>C键左</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Down</source>
+        <translation>C键下</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Right</source>
+        <translation>C键右</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>Analog-Up</source>
+        <translation>摇杆上</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Left</source>
+        <translation>摇杆左</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Down</source>
+        <translation>摇杆下</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Right</source>
+        <translation>摇杆右</translation>
+    </message>
+</context>
+<context>
     <name>ControlsSettingsRow</name>
     <message>
         <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="16"/>

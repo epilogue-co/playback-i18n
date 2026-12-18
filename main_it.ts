@@ -4469,6 +4469,84 @@ Assicurati che i driver grafici siano aggiornati.</translation>
     </message>
 </context>
 <context>
+    <name>ControlsSettings</name>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Keyboard</source>
+        <translation>Tastiera</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Mouse</source>
+        <translation>Mouse</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Lightgun</source>
+        <translation>Pistola ottica</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Up</source>
+        <translation>Croce su</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Left</source>
+        <translation>Croce sinistra</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Down</source>
+        <translation>Croce giù</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>Dpad-Right</source>
+        <translation>Croce destra</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Up</source>
+        <translation>C su</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Left</source>
+        <translation>C sinistra</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Down</source>
+        <translation>C giù</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Right</source>
+        <translation>C destra</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>Analog-Up</source>
+        <translation>Levetta su</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Left</source>
+        <translation>Levetta sinistra</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Down</source>
+        <translation>Levetta giù</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Right</source>
+        <translation>Levetta destra</translation>
+    </message>
+</context>
+<context>
     <name>ControlsSettingsRow</name>
     <message>
         <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="16"/>

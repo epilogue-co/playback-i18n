@@ -4463,6 +4463,84 @@ Please ensure your graphics drivers are up to date.</source>
     </message>
 </context>
 <context>
+    <name>ControlsSettings</name>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Keyboard</source>
+        <translation>キーボード</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Mouse</source>
+        <translation>マウス</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Lightgun</source>
+        <translation>ライトガン</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Up</source>
+        <translation>十字キー 上</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Left</source>
+        <translation>十字キー 左</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Down</source>
+        <translation>十字キー 下</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>Dpad-Right</source>
+        <translation>十字キー 右</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Up</source>
+        <translation>Cボタン 上</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Left</source>
+        <translation>Cボタン 左</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Down</source>
+        <translation>Cボタン 下</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Right</source>
+        <translation>Cボタン 右</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>Analog-Up</source>
+        <translation>スティック 上</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Left</source>
+        <translation>スティック 左</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Down</source>
+        <translation>スティック 下</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Right</source>
+        <translation>スティック 右</translation>
+    </message>
+</context>
+<context>
     <name>ControlsSettingsRow</name>
     <message>
         <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="16"/>

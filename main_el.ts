@@ -4145,6 +4145,84 @@ Please ensure your graphics drivers are up to date.</source>
     </message>
 </context>
 <context>
+    <name>ControlsSettings</name>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Keyboard</source>
+        <translation>Πληκτρολόγιο</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Mouse</source>
+        <translation>Ποντίκι</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Lightgun</source>
+        <translation>Πιστόλι (light gun)</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Up</source>
+        <translation>Σταυρός πάνω</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Left</source>
+        <translation>Σταυρός αριστερά</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Down</source>
+        <translation>Σταυρός κάτω</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>Dpad-Right</source>
+        <translation>Σταυρός δεξιά</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Up</source>
+        <translation>C πάνω</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Left</source>
+        <translation>C αριστερά</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Down</source>
+        <translation>C κάτω</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Right</source>
+        <translation>C δεξιά</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>Analog-Up</source>
+        <translation>Μοχλός πάνω</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Left</source>
+        <translation>Μοχλός αριστερά</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Down</source>
+        <translation>Μοχλός κάτω</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Right</source>
+        <translation>Μοχλός δεξιά</translation>
+    </message>
+</context>
+<context>
     <name>ControlsSettingsRow</name>
     <message>
         <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="16"/>
