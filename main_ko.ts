@@ -234,7 +234,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="207"/>
         <source>Load Custom Core</source>
-        <translation>사용자 정의 코어 로드</translation>
+        <translation>사용자 정의 코어 불러오기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
@@ -374,7 +374,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
         <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Operator 기기의 에뮬레이션 코어를 변경할 수 있습니다. 코어를 온라인으로 다운로드하거나 직접 제공할 수 있지만, 주의하세요: 일부 코어만 Epilogue에서 완전히 지원되어 완전한 기능 호환성을 보장합니다.</translation>
+        <translation>Operator에서 사용할 에뮬레이션 코어를 바꿀 수 있습니다. 코어를 내려받거나 가지고 있는 코어를 사용하세요. Epilogue는 일부 코어에서만 모든 기능을 지원합니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -590,17 +590,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
         <source>Empty File Was Provided!</source>
-        <translation>빈 파일이 제공되었습니다!</translation>
+        <translation>파일이 비어 있습니다!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="160"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> 업로드하려는 Homebrew 게임의 바이트가 0바이트인 것으로 Playback에서 감지된 것 같습니다. 업로드하려는 데이터가 정확한지 확인해 주세요.</translation>
+        <translation> Playback에서 확인한 홈브루 게임 파일의 크기가 0바이트입니다. 올바른 파일을 선택했는지, 파일에 데이터가 들어 있는지 확인하세요.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="170"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Homebrew 명령 업로드에 실패했습니다!</translation>
+        <translation>홈브루 쓰기를 시작하지 못했습니다!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="171"/>
@@ -697,17 +697,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
         <source>Empty File Was Provided!</source>
-        <translation>빈 파일이 제공되었습니다!</translation>
+        <translation>파일이 비어 있습니다!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="161"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> 업로드하려는 Homebrew 게임의 바이트가 0바이트인 것으로 Playback에서 감지된 것 같습니다. 업로드하려는 데이터가 정확한지 확인해 주세요.</translation>
+        <translation> Playback에서 확인한 홈브루 게임 파일의 크기가 0바이트입니다. 올바른 파일을 선택했는지, 파일에 데이터가 들어 있는지 확인하세요.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="171"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Homebrew 명령 업로드에 실패했습니다!</translation>
+        <translation>홈브루 쓰기를 시작하지 못했습니다!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="172"/>
@@ -1211,7 +1211,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="256"/>
         <source>Rebind keys</source>
-        <translation>키 리바인드</translation>
+        <translation>키 재지정</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="262"/>
@@ -1221,7 +1221,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="263"/>
         <source>Controls</source>
-        <translation>컨트롤</translation>
+        <translation>조작</translation>
     </message>
     <message>
         <source>Controls Settings</source>
@@ -1235,7 +1235,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="257"/>
         <source>Cancel rebind</source>
-        <translation>리바인드 취소</translation>
+        <translation>취소</translation>
     </message>
 </context>
 <context>
@@ -1329,7 +1329,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="268"/>
         <source>Disables cheats, rewind, save states and slow-motion. Achievements earned in hardcore mode are uniquely marked so that you can show others what you&apos;ve achieved without emulator assistance features.</source>
-        <translation>치트, 되감기, 상태 저장, 슬로우 모션을 비활성화합니다. 하드코어 모드에서 달성한 업적은 고유하게 표시되어 에뮬레이터 보조 기능 없이 달성한 업적을 다른 사람들에게 보여줄 수 있습니다.</translation>
+        <translation>치트, 되감기, 상태 저장, 슬로 모션을 사용할 수 없게 됩니다. 하드코어 모드에서 달성한 업적에는 특별한 표시가 붙어 에뮬레이터의 도움 없이 달성했다는 것을 다른 사람에게 보여 줄 수 있습니다.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="271"/>
@@ -1509,17 +1509,17 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
         <source>Save Backup Complete</source>
-        <translation>세이브 백업 완료</translation>
+        <translation>저장 데이터 백업 완료</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="199"/>
         <source>Save Restored</source>
-        <translation>세이브 복원됨</translation>
+        <translation>저장 데이터 복원 완료</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="200"/>
         <source>Save was written: %1</source>
-        <translation>세이브가 기록되었습니다: %1</translation>
+        <translation>저장 데이터를 기록했습니다: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="210"/>
@@ -1549,7 +1549,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
         <source>Save Backup Failed</source>
-        <translation>세이브 백업 실패</translation>
+        <translation>저장 데이터 백업 실패</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="249"/>
@@ -1559,7 +1559,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="252"/>
         <source>Save Restore Failed</source>
-        <translation>세이브 복원 실패</translation>
+        <translation>저장 데이터 복원 실패</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="253"/>
@@ -1578,12 +1578,12 @@ You can try cleaning then re-inserting the cartridge into the device.
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="47"/>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="108"/>
         <source>STOP</source>
-        <translation>STOP</translation>
+        <translation>중지</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="377"/>
         <source>The file you have selected is %0, while the memory on the device is reported as %1. Would you like to proceed?</source>
-        <translation>선택한 파일은 %0이지만, 장치의 메모리는 %1로 보고됩니다. 계속하시겠습니까?</translation>
+        <translation>선택한 파일의 크기는 %0이고 기기에서 보고한 용량은 %1입니다. 계속하시겠습니까?</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="140"/>
@@ -1780,22 +1780,22 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>백업 게임</translation>
+        <translation>게임 백업</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
         <source>Upload Homebrew</source>
-        <translation>Homebrew 업로드</translation>
+        <translation>홈브루 쓰기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="468"/>
         <source>Backup Save</source>
-        <translation>백업 저장</translation>
+        <translation>저장 데이터 백업</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="469"/>
         <source>Upload Save</source>
-        <translation>업로드 저장</translation>
+        <translation>저장 데이터 복원</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="470"/>
@@ -2255,17 +2255,17 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/core/ErrorMessages.h" line="26"/>
         <source>Follow this</source>
-        <translation>다음을 따르세요</translation>
+        <translation>카트리지 접점을 청소하려면</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>tutorial</source>
-        <translation>튜토리얼</translation>
+        <translation>안내서</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>for cleaning your cartridge pins.</source>
-        <translation>카트리지 핀을 청소할 수 있습니다.</translation>
+        <translation>내용을 따라 주세요.</translation>
     </message>
     <message>
         <source>Enabled</source>
@@ -2477,7 +2477,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="150"/>
         <source>You have earned %1 of %2 achievements and %3 of %4 points.</source>
-        <translation>%2개 업적 중 %1개를 달성하여 %4포인트 중 %3포인트를 획득했습니다.</translation>
+        <translation>업적 %2개 중 %1개를 달성하고 총 %4포인트 중 %3포인트를 획득했습니다.</translation>
     </message>
 </context>
 <context>
@@ -2485,7 +2485,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/core/RAController.cpp" line="326"/>
         <source>You have earned %1 of %2 achievements and %3 of %4 points.</source>
-        <translation>%2개 업적 중 %1개를 달성하여 %4포인트 중 %3포인트를 획득했습니다.</translation>
+        <translation>업적 %2개 중 %1개를 달성하고 총 %4포인트 중 %3포인트를 획득했습니다.</translation>
     </message>
     <message>
         <source>
@@ -2906,7 +2906,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="425"/>
         <source>Controls</source>
-        <translation>컨트롤</translation>
+        <translation>조작</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="426"/>
@@ -3049,7 +3049,7 @@ Tip: Our app runs a Data Integrity Test to make sure that you are getting an acc
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>백업 게임</translation>
+        <translation>게임 백업</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
@@ -3063,7 +3063,7 @@ Tip: Transfer your homebrew game to a cartridge and play it on original hardware
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
         <source>Upload Homebrew</source>
-        <translation>Homebrew 업로드</translation>
+        <translation>홈브루 쓰기</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="151"/>
@@ -3077,7 +3077,7 @@ Tip: Transfer your save to the computer, replace the battery and transfer it bac
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="156"/>
         <source>Backup Save</source>
-        <translation>백업 저장</translation>
+        <translation>저장 데이터 백업</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="160"/>
@@ -3091,7 +3091,7 @@ Tip: Use external programs to trigger in-game events or customize gameplay.</sou
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="163"/>
         <source>Upload Save</source>
-        <translation>업로드 저장</translation>
+        <translation>저장 데이터 복원</translation>
     </message>
 </context>
 <context>
@@ -3241,7 +3241,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
         <source>Backup Save</source>
-        <translation>백업 저장</translation>
+        <translation>저장 데이터 백업</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="722"/>

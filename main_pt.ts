@@ -173,7 +173,7 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="131"/>
         <source>Cheat Codes</source>
-        <translation>Códigos de Trapaça</translation>
+        <translation>Trapaças</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
@@ -234,12 +234,12 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="207"/>
         <source>Load Custom Core</source>
-        <translation>Carregar Core Personalizado</translation>
+        <translation>Carregar núcleo personalizado</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
         <source>Cores (*%1)</source>
-        <translation>Cores (*%1)</translation>
+        <translation>Núcleos (*%1)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="287"/>
@@ -272,7 +272,7 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="321"/>
         <source>Failed to download core</source>
-        <translation>Falha ao baixar o core</translation>
+        <translation>Falha ao baixar o núcleo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="328"/>
@@ -364,27 +364,27 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="74"/>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="264"/>
         <source>Alternative Core</source>
-        <translation>Core Alternativo</translation>
+        <translation>Núcleo alternativo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="253"/>
         <source>Select Core</source>
-        <translation>Selecionar Core</translation>
+        <translation>Selecionar núcleo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
         <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Você pode alterar o core de emulação do seu dispositivo Operator. Baixe um core online ou forneça o seu próprio, mas lembre-se: apenas alguns cores são totalmente suportados pela Epilogue para garantir compatibilidade completa de recursos.</translation>
+        <translation>Você pode trocar o núcleo de emulação do seu Operator. Baixe um núcleo ou use o seu. A Epilogue oferece suporte a todos os recursos apenas em alguns núcleos.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
         <source>Custom Core</source>
-        <translation>Core Personalizado</translation>
+        <translation>Núcleo personalizado</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="260"/>
         <source>Your own core</source>
-        <translation>Seu próprio core</translation>
+        <translation>Seu próprio núcleo</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsDescriptions.qml" line="6"/>
@@ -590,22 +590,22 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
         <source>Empty File Was Provided!</source>
-        <translation>Arquivo Vazio Foi Fornecido!</translation>
+        <translation>O arquivo está vazio!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="160"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> Parece que o jogo homebrew que você está tentando enviar foi detectado pelo Playback como tendo 0 bytes. Por favor, verifique se os dados que você está tentando enviar estão corretos.</translation>
+        <translation> O Playback detectou que o arquivo do jogo homebrew tem 0 bytes. Confira se você selecionou o arquivo certo e se ele está completo.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="170"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Falha no Comando de Upload do Homebrew!</translation>
+        <translation>Não foi possível iniciar a gravação do jogo homebrew!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="171"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Ocorreu um erro ao tentar iniciar o comando de upload do homebrew. Por favor, reinicie o aplicativo e reconecte o dispositivo Operator. Se o problema persistir, entre em contato com nossa equipe de Suporte.</translation>
+        <translation>Não foi possível iniciar a gravação do jogo homebrew. Reinicie o aplicativo e reconecte o Operator. Se o problema persistir, entre em contato com a equipe de suporte.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="199"/>
@@ -697,22 +697,22 @@ Não remova o cartucho enquanto qualquer operação estiver em execução.</tran
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
         <source>Empty File Was Provided!</source>
-        <translation>Arquivo Vazio Foi Fornecido!</translation>
+        <translation>O arquivo está vazio!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="161"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> Parece que o jogo homebrew que você está tentando enviar foi detectado pelo Playback como tendo 0 bytes. Por favor, verifique se os dados que você está tentando enviar estão corretos.</translation>
+        <translation> O Playback detectou que o arquivo do jogo homebrew tem 0 bytes. Confira se você selecionou o arquivo certo e se ele está completo.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="171"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Falha no Comando de Upload do Homebrew!</translation>
+        <translation>Não foi possível iniciar a gravação do jogo homebrew!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="172"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Ocorreu um erro ao tentar iniciar o comando de upload do homebrew. Por favor, reinicie o aplicativo e reconecte o dispositivo Operator. Se o problema persistir, entre em contato com nossa equipe de Suporte.</translation>
+        <translation>Não foi possível iniciar a gravação do jogo homebrew. Reinicie o aplicativo e reconecte o Operator. Se o problema persistir, entre em contato com a equipe de suporte.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="189"/>
@@ -861,7 +861,7 @@ Por favor, certifique-se de que seus drivers gráficos estão atualizados.</tran
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>Falha ao carregar os dados de salvamento! O core não conseguiu carregar os dados de salvamento.</translation>
+        <translation>Falha ao carregar os dados salvos! O núcleo não conseguiu carregar os dados salvos.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
@@ -957,7 +957,7 @@ Fabricante: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="255"/>
         <source>Core</source>
-        <translation>Core</translation>
+        <translation>Núcleo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="260"/>
@@ -972,7 +972,7 @@ Fabricante: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="262"/>
         <source>Core settings</source>
-        <translation>Configurações do core</translation>
+        <translation>Configurações do núcleo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="268"/>
@@ -1175,7 +1175,7 @@ por favor, não desconecte o dispositivo.</translation>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="63"/>
         <source>Fast Forward</source>
-        <translation>Avanço Rápido</translation>
+        <translation>Avanço rápido</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="65"/>
@@ -1185,7 +1185,7 @@ por favor, não desconecte o dispositivo.</translation>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="67"/>
         <source>Fullscreen</source>
-        <translation>Tela Cheia</translation>
+        <translation>Tela cheia</translation>
     </message>
 </context>
 <context>
@@ -1201,27 +1201,27 @@ por favor, não desconecte o dispositivo.</translation>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="238"/>
         <source>Mouse input uses pre-configured bindings. Move the mouse and use left/right click to test inputs. If inputs don&apos;t respond, make sure the game supports mouse controls.</source>
-        <translation>A entrada do mouse usa bindings pré-configurados. Mova o mouse e use clique esquerdo/direito para testar os inputs. Se os inputs não responderem, verifique se o jogo suporta controles de mouse.</translation>
+        <translation>Os comandos do mouse já estão configurados. Mova o mouse e clique com os botões esquerdo e direito para testar. Se o jogo não responder, verifique se ele aceita comandos do mouse.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="243"/>
         <source>Lightgun input uses pre-configured mouse bindings. Aim: move mouse. Trigger: left click. Cursor: right click. Pause: middle click. Turbo: left + right click. If inputs don&apos;t respond, make sure the game supports lightgun controls.</source>
-        <translation>A entrada de lightgun usa bindings de mouse pré-configurados. Mira: mover o mouse. Gatilho: clique esquerdo. Cursor: clique direito. Pausa: clique do meio. Turbo: esquerdo + direito. Se os inputs não responderem, verifique se o jogo suporta controles de lightgun.</translation>
+        <translation>O mouse já está configurado para simular uma pistola de luz. Mova o mouse para mirar. O botão esquerdo dispara, o direito controla o cursor e o do meio pausa o jogo. Pressione os botões esquerdo e direito juntos para ativar o turbo. Se o jogo não responder, verifique se ele é compatível com a pistola de luz.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="248"/>
         <source>The Playback software comes with pre-configured bindings for most gamepads. Try pressing buttons on your controller or keyboard to test them.</source>
-        <translation>O software Playback vem com configurações pré-definidas para a maioria dos controles. Tente pressionar botões no seu controle ou teclado para testá-los.</translation>
+        <translation>O Playback já vem configurado para a maioria dos controles. Pressione os botões do controle ou as teclas do teclado para testar os comandos.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="256"/>
         <source>Rebind keys</source>
-        <translation>Redefinir teclas</translation>
+        <translation>Remapear teclas</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="257"/>
         <source>Cancel rebind</source>
-        <translation>Cancelar redefinição</translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="262"/>
@@ -1479,7 +1479,7 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>Backup Concluído</translation>
+        <translation>Backup do jogo concluído</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -1500,12 +1500,12 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
         <source>Save Backup Complete</source>
-        <translation>Backup do Save Concluído</translation>
+        <translation>Backup do save concluído</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="199"/>
         <source>Save Restored</source>
-        <translation>Save Restaurado</translation>
+        <translation>Save restaurado</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="200"/>
@@ -1520,7 +1520,7 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>Falha no Backup</translation>
+        <translation>Falha no backup do jogo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -1540,7 +1540,7 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
         <source>Save Backup Failed</source>
-        <translation>Falha no Backup do Save</translation>
+        <translation>Falha no backup do save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="249"/>
@@ -1550,7 +1550,7 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="252"/>
         <source>Save Restore Failed</source>
-        <translation>Falha na Restauração do Save</translation>
+        <translation>Falha ao restaurar o save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="253"/>
@@ -1578,7 +1578,7 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="377"/>
         <source>The file you have selected is %0, while the memory on the device is reported as %1. Would you like to proceed?</source>
-        <translation>O arquivo selecionado é %0, enquanto a memória no dispositivo é relatada como %1. Deseja continuar?</translation>
+        <translation>O arquivo selecionado ocupa %0. A capacidade informada pelo dispositivo é de %1. Quer continuar?</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="140"/>
@@ -1780,27 +1780,27 @@ Você pode tentar limpar e reinseri-lo no dispositivo.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>Backup do Jogo</translation>
+        <translation>Backup do jogo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
         <source>Upload Homebrew</source>
-        <translation>Enviar Homebrew</translation>
+        <translation>Gravar homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="468"/>
         <source>Backup Save</source>
-        <translation>Backup do Salvamento</translation>
+        <translation>Backup do save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="469"/>
         <source>Upload Save</source>
-        <translation>Enviar Salvamento</translation>
+        <translation>Restaurar save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="470"/>
         <source>Photo Gallery</source>
-        <translation>Galeria de Fotos</translation>
+        <translation>Galeria de fotos</translation>
     </message>
 </context>
 <context>
@@ -1875,7 +1875,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="362"/>
         <source>Photo Gallery</source>
-        <translation>Galeria de Fotos</translation>
+        <translation>Galeria de fotos</translation>
     </message>
     <message>
         <source>Scaling factor:</source>
@@ -2265,7 +2265,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>for cleaning your cartridge pins.</source>
-        <translation>para limpar os pinos do seu cartucho.</translation>
+        <translation>para limpar os contatos do cartucho.</translation>
     </message>
     <message>
         <source>Enabled</source>
@@ -2339,7 +2339,7 @@ Se você quiser remover facilmente todas as fotos da sua câmera, sem precisar e
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="64"/>
         <source>Netplay error</source>
-        <translation>Erro no jogo em rede</translation>
+        <translation>Erro no jogo online</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="126"/>
@@ -2675,9 +2675,9 @@ Backups of the original save on the cartridge is made to the vault, however proc
 
 Would you like to proceed?
 </source>
-        <translation>O core do emulador está informando um tamanho de salvamento diferente do que detectamos no cartucho.
+        <translation>O tamanho do save informado pelo núcleo do emulador é diferente do detectado no cartucho.
 
-Backups do salvamento original no cartucho são feitos no Vault; porém, continuar pode criar salvamentos inutilizáveis.
+O Vault mantém backups do save original do cartucho. Se você continuar, os próximos saves poderão ficar inutilizáveis.
 
 Deseja continuar?
 </translation>
@@ -2747,7 +2747,7 @@ Deseja continuar?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="81"/>
         <source>Failed to create savestates directory</source>
-        <translation>Falha ao criar diretório de save states</translation>
+        <translation>Não foi possível criar a pasta de estados salvos</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="94"/>
@@ -2758,7 +2758,7 @@ Deseja continuar?
         <location filename="../src/core/SavestateManager.cpp" line="117"/>
         <location filename="../src/core/SavestateManager.cpp" line="145"/>
         <source>No savestate in slot %1</source>
-        <translation>Nenhum save state no slot %1</translation>
+        <translation>Não há estado salvo no slot %1</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="127"/>
@@ -2871,12 +2871,12 @@ Certifique-se de que ele está conectado.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="389"/>
         <source>Core Load Failed</source>
-        <translation>Falha ao Carregar Core</translation>
+        <translation>Falha ao carregar o núcleo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="389"/>
         <source>Failed to load core. Please load a valid core.</source>
-        <translation>Falha ao carregar core. Por favor, carregue um core válido.</translation>
+        <translation>Não foi possível carregar o núcleo. Escolha um núcleo válido.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="420"/>
@@ -2915,7 +2915,7 @@ Certifique-se de que ele está conectado.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="422"/>
         <source>Core Selector</source>
-        <translation>Seletor de Core</translation>
+        <translation>Seletor de núcleo</translation>
     </message>
     <message>
         <source>Emulator Settings</source>
@@ -2936,7 +2936,7 @@ Certifique-se de que ele está conectado.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="427"/>
         <source>Cheat Codes</source>
-        <translation>Códigos de Trapaça</translation>
+        <translation>Trapaças</translation>
     </message>
 </context>
 <context>
@@ -3049,7 +3049,7 @@ Dica: Nosso aplicativo executa um Teste de Integridade de Dados para garantir qu
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>Backup do Jogo</translation>
+        <translation>Backup do jogo</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
@@ -3063,7 +3063,7 @@ Dica: Transfira seu jogo homebrew para um cartucho e jogue-o no hardware origina
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
         <source>Upload Homebrew</source>
-        <translation>Enviar Homebrew</translation>
+        <translation>Gravar homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="151"/>
@@ -3077,7 +3077,7 @@ Dica: Transfira seu salvamento para o computador, substitua a bateria e transfir
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="156"/>
         <source>Backup Save</source>
-        <translation>Backup do Salvamento</translation>
+        <translation>Backup do save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="160"/>
@@ -3091,7 +3091,7 @@ Dica: Use programas externos para acionar eventos no jogo ou personalizar a joga
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="163"/>
         <source>Upload Save</source>
-        <translation>Enviar Salvamento</translation>
+        <translation>Restaurar save</translation>
     </message>
 </context>
 <context>
@@ -3241,7 +3241,7 @@ Certifique-se de que os drivers gráficos estão atualizados.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
         <source>Backup Save</source>
-        <translation>Backup do Salvamento</translation>
+        <translation>Backup do save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="722"/>
@@ -5348,7 +5348,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="303"/>
         <source>Completed — all achievements earned · %1 points.</source>
-        <translation>Concluído — todas as conquistas obtidas · %1 pontos.</translation>
+        <translation>Concluído com todas as conquistas · %1 pontos.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="426"/>
@@ -5378,7 +5378,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="299"/>
         <source>Mastered — all %1 achievements unlocked.</source>
-        <translation>Dominado — todas as %1 conquistas desbloqueadas.</translation>
+        <translation>Hardcore — Todas as %1 conquistas desbloqueadas.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="201"/>

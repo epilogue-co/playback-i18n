@@ -73,7 +73,7 @@ P.S. If you choose to skip the tour now, you won’t be prompted to take it agai
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
         <source>Skip Tour</source>
-        <translation>Παράλειψη Περιήγησης</translation>
+        <translation>Παράλειψη</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
@@ -83,7 +83,7 @@ P.S. If you choose to skip the tour now, you won’t be prompted to take it agai
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
         <source>End Tour</source>
-        <translation>Τέλος περιήγησης</translation>
+        <translation>Τέλος</translation>
     </message>
 </context>
 <context>
@@ -188,12 +188,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="158"/>
         <source>Disable the Autosave setting so that your save data is not accidentally overwritten.&lt;br&gt;&lt;br&gt;Backup your data before applying cheats because they write directly to the game&apos;s RAM and can cause an emulator crash or other system instability issues during this process.&lt;br&gt;&lt;br&gt;Check our database of default cheat codes. For anything else that is not already listed, use the custom cheat code option. Behaviours may differ across regions or versions of the same game, and some cheats may not be available. Double-check that your custom code is from a reputable source.&lt;br&gt;&lt;br&gt;If a cheat encounters issues, disable it and reload the game.</source>
-        <translation>Απενεργοποιήστε τη ρύθμιση autosave ώστε τα δεδομένα του save σας να μην αντικατασταθούν κατά λάθος.&lt;br&gt;&lt;br&gt;Δημιουργήστε αντίγραφο ασφαλείας των δεδομένων σας πριν εφαρμόσετε κωδικούς, καθώς γράφουν απευθείας στη RAM του παιχνιδιού και μπορούν να προκαλέσουν κατάρρευση του emulator ή άλλα προβλήματα αστάθειας του συστήματος κατά τη διάρκεια αυτής της διαδικασίας.&lt;br&gt;&lt;br&gt;Δείτε τη βάση δεδομένων μας με τους προκαθορισμένους κωδικούς. Για οτιδήποτε δεν περιλαμβάνεται ήδη, χρησιμοποιήστε την επιλογή για δικό σας κωδικό. Η συμπεριφορά μπορεί να διαφέρει ανάλογα με την περιοχή ή την έκδοση του ίδιου παιχνιδιού, και ορισμένοι κωδικοί ενδέχεται να μην είναι διαθέσιμοι. Βεβαιωθείτε ότι ο δικός σας κωδικός προέρχεται από αξιόπιστη πηγή.&lt;br&gt;&lt;br&gt;Αν ένας κωδικός παρουσιάσει προβλήματα, απενεργοποιήστε τον και επαναφορτώστε το παιχνίδι.</translation>
+        <translation>Απενεργοποιήστε την επιλογή «Αυτόματη αποθήκευση στην κασέτα» για να μη διαγραφεί κατά λάθος το υπάρχον save.&lt;br&gt;&lt;br&gt;Πριν ενεργοποιήσετε κωδικούς, κρατήστε ένα αντίγραφο ασφαλείας. Οι κωδικοί γράφουν απευθείας στη μνήμη RAM του παιχνιδιού και μπορεί να προκαλέσουν διακοπή λειτουργίας του εξομοιωτή ή αστάθεια του συστήματος.&lt;br&gt;&lt;br&gt;Αναζητήστε πρώτα τον κωδικό στη βάση δεδομένων μας. Αν δεν υπάρχει, μπορείτε να τον προσθέσετε με την επιλογή για δικούς σας κωδικούς. Ανάλογα με την περιοχή και την έκδοση του παιχνιδιού, κάποιοι κωδικοί μπορεί να λειτουργούν διαφορετικά ή να μην είναι διαθέσιμοι. Χρησιμοποιείτε κωδικούς μόνο από αξιόπιστες πηγές.&lt;br&gt;&lt;br&gt;Αν ένας κωδικός προκαλεί προβλήματα, απενεργοποιήστε τον και φορτώστε ξανά το παιχνίδι.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="169"/>
         <source>I Understand</source>
-        <translation>Το κατάλαβα</translation>
+        <translation>Κατάλαβα</translation>
     </message>
     <message>
         <source>Enable predefined cheats or use cheats from the internet to transform how you play, from abilities and mechanics to audio effects. Make sure you have autosave disabled so that your cartridge&apos;s save isn&apos;t overwritten while you&apos;re running cheats.</source>
@@ -226,7 +226,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="207"/>
         <source>Load Custom Core</source>
-        <translation>Φόρτωση Προσαρμοσμένου Core</translation>
+        <translation>Φόρτωση δικού σας core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
@@ -256,7 +256,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="291"/>
         <source>Learn More</source>
-        <translation>Μάθετε περισσότερα</translation>
+        <translation>Περισσότερα</translation>
     </message>
 </context>
 <context>
@@ -292,12 +292,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="138"/>
         <source>Cartridge Autosave</source>
-        <translation>Autosave κασέτας</translation>
+        <translation>Αυτόματη αποθήκευση στην κασέτα</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="139"/>
         <source>Emulator Settings</source>
-        <translation>Ρυθμίσεις Emulator</translation>
+        <translation>Ρυθμίσεις εξομοιωτή</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="140"/>
@@ -307,7 +307,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="141"/>
         <source>Achievements Support</source>
-        <translation>Υποστήριξη Achievements</translation>
+        <translation>Υποστήριξη επιτευγμάτων</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="142"/>
@@ -317,7 +317,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="143"/>
         <source>Rumble</source>
-        <translation>Rumble</translation>
+        <translation>Δόνηση</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="114"/>
@@ -332,12 +332,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
         <source>Online Multiplayer</source>
-        <translation>Διαδικτυακό παιχνίδι πολλών παικτών</translation>
+        <translation>Δικτυακό παιχνίδι</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="108"/>
         <source>Rewind</source>
-        <translation>Επαναφορά προς τα πίσω</translation>
+        <translation>Επαναφορά χρόνου</translation>
     </message>
 </context>
 <context>
@@ -362,7 +362,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
         <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Μπορείτε να αλλάξετε το emulation core της συσκευής Operator. Κατεβάστε ένα core από το διαδίκτυο ή χρησιμοποιήστε το δικό σας, αλλά να θυμάστε: μόνο ορισμένα core υποστηρίζονται επίσημα από την Epilogue και προσφέρουν πλήρη συμβατότητα.</translation>
+        <translation>Μπορείτε να αλλάξετε το core του εξομοιωτή για τη συσκευή Operator. Κατεβάστε ένα core ή χρησιμοποιήστε το δικό σας. Η Epilogue υποστηρίζει όλες τις λειτουργίες μόνο σε ορισμένα core.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -445,7 +445,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DataFlowWidget.cpp" line="87"/>
         <source>Data Flow:</source>
-        <translation>Data Flow:</translation>
+        <translation>Ροή δεδομένων:</translation>
     </message>
 </context>
 <context>
@@ -466,7 +466,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DeadzoneWidget.cpp" line="26"/>
         <source>Joystick Deadzone</source>
-        <translation>Joystick Deadzone</translation>
+        <translation>Νεκρή ζώνη μοχλού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeadzoneWidget.cpp" line="65"/>
@@ -476,17 +476,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/DeadzoneWidget.cpp" line="75"/>
         <source>Linear</source>
-        <translation>Linear</translation>
+        <translation>Γραμμική</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeadzoneWidget.cpp" line="76"/>
         <source>Radial</source>
-        <translation>Radial</translation>
+        <translation>Ακτινική</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeadzoneWidget.cpp" line="77"/>
         <source>Scaled</source>
-        <translation>Scaled</translation>
+        <translation>Με κλιμάκωση</translation>
     </message>
 </context>
 <context>
@@ -544,12 +544,12 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="70"/>
         <source>Cartridge Connection Unstable!</source>
-        <translation>Ασταθής σύνδεση κασέτας!</translation>
+        <translation>Ασταθής σύνδεση με την κασέτα!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="71"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Το Playback εντόπισε πρόβλημα επαφής. Καθαρίστε τις επαφές της κασέτας, τοποθετήστε την ξανά σωστά και δοκιμάστε ξανά.</translation>
+        <translation>Το Playback εντόπισε πρόβλημα επαφής. Καθαρίστε τις επαφές της κασέτας, τοποθετήστε την ξανά σωστά και δοκιμάστε πάλι.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="126"/>
@@ -564,22 +564,22 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
         <source>Empty File Was Provided!</source>
-        <translation>Δόθηκε κενό αρχείο!</translation>
+        <translation>Το αρχείο είναι κενό!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="160"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> Φαίνεται ότι το homebrew παιχνίδι που προσπαθείτε να ανεβάσετε εντοπίστηκε από το Playback ως 0 bytes. Ελέγξτε ότι τα δεδομένα που ανεβάζετε είναι σωστά.</translation>
+        <translation> Το Playback εντόπισε ότι το αρχείο του παιχνιδιού homebrew έχει μέγεθος 0 byte. Ελέγξτε αν έχετε επιλέξει το σωστό αρχείο και αν είναι πλήρες.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="170"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Η αποστολή της εντολής upload homebrew απέτυχε!</translation>
+        <translation>Αποτυχία έναρξης εγγραφής homebrew!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="171"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Παρουσιάστηκε σφάλμα κατά την εκκίνηση της εντολής upload homebrew. Παρακαλούμε επανεκκινήστε την εφαρμογή και επανασυνδέστε τη συσκευή Operator. Αν το πρόβλημα επιμείνει, επικοινωνήστε με την ομάδα Support.</translation>
+        <translation>Δεν ήταν δυνατή η έναρξη εγγραφής του παιχνιδιού homebrew. Επανεκκινήστε την εφαρμογή και συνδέστε ξανά τη συσκευή Operator. Αν το πρόβλημα παραμένει, επικοινωνήστε με την ομάδα υποστήριξης.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="199"/>
@@ -644,13 +644,13 @@ Do not remove the cartridge while any operation is running.</source>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="78"/>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="282"/>
         <source>Cartridge Connection Unstable!</source>
-        <translation>Πρόβλημα σύνδεσης κασέτας!</translation>
+        <translation>Ασταθής σύνδεση με την κασέτα!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="79"/>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="283"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Το Playback εντόπισε πρόβλημα στις επαφές. Καθαρίστε τις επαφές της κασέτας, τοποθετήστε την ξανά σωστά και δοκιμάστε πάλι για μεγαλύτερη ακρίβεια.</translation>
+        <translation>Το Playback εντόπισε πρόβλημα επαφής. Καθαρίστε τις επαφές της κασέτας, τοποθετήστε την ξανά σωστά και δοκιμάστε πάλι.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="134"/>
@@ -665,22 +665,22 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
         <source>Empty File Was Provided!</source>
-        <translation>Δόθηκε κενό αρχείο!</translation>
+        <translation>Το αρχείο είναι κενό!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="161"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> Φαίνεται ότι το homebrew παιχνίδι που προσπαθείτε να ανεβάσετε εντοπίστηκε από το Playback ως 0 bytes. Ελέγξτε ότι τα δεδομένα που ανεβάζετε είναι σωστά.</translation>
+        <translation> Το Playback εντόπισε ότι το αρχείο του παιχνιδιού homebrew έχει μέγεθος 0 byte. Ελέγξτε αν έχετε επιλέξει το σωστό αρχείο και αν είναι πλήρες.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="171"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Η εκτέλεση της εντολής upload homebrew απέτυχε!</translation>
+        <translation>Αποτυχία έναρξης εγγραφής homebrew!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="172"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Παρουσιάστηκε σφάλμα κατά την εκκίνηση της εντολής upload homebrew. Παρακαλούμε επανεκκινήστε την εφαρμογή και επανασυνδέστε τη συσκευή Operator. Αν το πρόβλημα επιμείνει, επικοινωνήστε με την ομάδα Support.</translation>
+        <translation>Δεν ήταν δυνατή η έναρξη εγγραφής του παιχνιδιού homebrew. Επανεκκινήστε την εφαρμογή και συνδέστε ξανά τη συσκευή Operator. Αν το πρόβλημα παραμένει, επικοινωνήστε με την ομάδα υποστήριξης.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="189"/>
@@ -777,7 +777,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>Αποτυχία φόρτωσης δεδομένων save! Το core απέτυχε να φορτώσει τα δεδομένα save.</translation>
+        <translation>Το core δεν μπόρεσε να φορτώσει το save.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
@@ -883,7 +883,7 @@ Renderer: %3
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="261"/>
         <source>Configure controller and controller rumble settings.</source>
-        <translation>Ρυθμίστε το controller και το rumble.</translation>
+        <translation>Ρυθμίστε το χειριστήριο και τη δόνησή του.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="262"/>
@@ -1003,7 +1003,7 @@ Renderer: %3
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="22"/>
         <source>Fast-forward and rewind speed</source>
-        <translation>Ταχύτητα γρήγορης προώθησης και επαναφοράς προς τα πίσω</translation>
+        <translation>Ταχύτητα γρήγορης προώθησης και επαναφοράς χρόνου</translation>
     </message>
 </context>
 <context>
@@ -1064,7 +1064,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="57"/>
         <source>Play</source>
-        <translation>Παίξτε</translation>
+        <translation>Έναρξη παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="59"/>
@@ -1083,12 +1083,12 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="63"/>
         <source>Fast Forward</source>
-        <translation>Fast Forward</translation>
+        <translation>Γρήγορη προώθηση</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="65"/>
         <source>Rewind</source>
-        <translation>Rewind</translation>
+        <translation>Επαναφορά χρόνου</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="67"/>
@@ -1109,27 +1109,27 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="238"/>
         <source>Mouse input uses pre-configured bindings. Move the mouse and use left/right click to test inputs. If inputs don&apos;t respond, make sure the game supports mouse controls.</source>
-        <translation>Η είσοδος μέσω mouse χρησιμοποιεί προκαθορισμένα bindings. Μετακινήστε το mouse και χρησιμοποιήστε αριστερό/δεξί κλικ για να δοκιμάσετε τις εισόδους. Αν δεν λειτουργεί, βεβαιωθείτε ότι το παιχνίδι υποστηρίζει χειρισμό με mouse.</translation>
+        <translation>Οι λειτουργίες του ποντικιού είναι προκαθορισμένες. Μετακινήστε το ποντίκι και δοκιμάστε το αριστερό και το δεξί κλικ. Αν το παιχνίδι δεν ανταποκρίνεται, ελέγξτε αν υποστηρίζει ποντίκι.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="243"/>
         <source>Lightgun input uses pre-configured mouse bindings. Aim: move mouse. Trigger: left click. Cursor: right click. Pause: middle click. Turbo: left + right click. If inputs don&apos;t respond, make sure the game supports lightgun controls.</source>
-        <translation>Η είσοδος Lightgun χρησιμοποιεί προκαθορισμένα mouse bindings. Aim: μετακινήστε το mouse. Trigger: αριστερό κλικ. Cursor: δεξί κλικ. Pause: μεσαίο κλικ. Turbo: αριστερό + δεξί κλικ. Αν δεν λειτουργεί, βεβαιωθείτε ότι το παιχνίδι υποστηρίζει χειρισμό Lightgun.</translation>
+        <translation>Το ποντίκι έχει ρυθμιστεί ώστε να λειτουργεί ως πιστόλι (light gun). Μετακινήστε το για να στοχεύσετε. Με το αριστερό κλικ πυροβολείτε, με το δεξί ελέγχετε τον δείκτη και με το μεσαίο κάνετε παύση. Για turbo πατήστε μαζί το αριστερό και το δεξί κουμπί. Αν το παιχνίδι δεν ανταποκρίνεται, ελέγξτε αν υποστηρίζει χειρισμό με πιστόλι.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="248"/>
         <source>The Playback software comes with pre-configured bindings for most gamepads. Try pressing buttons on your controller or keyboard to test them.</source>
-        <translation>Το Playback διαθέτει προκαθορισμένα bindings για τα περισσότερα gamepads. Δοκιμάστε να πατήσετε κουμπιά στο controller ή στο keyboard για να τα ελέγξετε.</translation>
+        <translation>Το Playback διαθέτει προκαθορισμένες αντιστοιχίσεις για τα περισσότερα χειριστήρια. Για δοκιμή, πατήστε τα κουμπιά του χειριστηρίου ή τα πλήκτρα του πληκτρολογίου.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="256"/>
         <source>Rebind keys</source>
-        <translation>Επαναρύθμιση keys</translation>
+        <translation>Αλλαγή πλήκτρων</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="257"/>
         <source>Cancel rebind</source>
-        <translation>Ακύρωση rebind</translation>
+        <translation>Ακύρωση</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="262"/>
@@ -1139,7 +1139,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="263"/>
         <source>Controls</source>
-        <translation>Controls</translation>
+        <translation>Χειρισμός</translation>
     </message>
 </context>
 <context>
@@ -1199,22 +1199,22 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="257"/>
         <source>Hardcore Mode (needs emulator restart)</source>
-        <translation>Hardcore Mode (Απαιτείται επανεκκίνηση emulator)</translation>
+        <translation>Λειτουργία Hardcore (απαιτεί επανεκκίνηση του εξομοιωτή)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="258"/>
         <source>Encore Mode (needs emulator restart)</source>
-        <translation>Encore Mode (Απαιτείται επανεκκίνηση emulator)</translation>
+        <translation>Λειτουργία Encore (απαιτεί επανεκκίνηση του εξομοιωτή)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="259"/>
         <source>Show Leaderboards Notifications</source>
-        <translation>Εμφάνιση ειδοποιήσεων Leaderboards</translation>
+        <translation>Ειδοποιήσεις για τους πίνακες κατάταξης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="260"/>
         <source>Show Leaderboards Tracker</source>
-        <translation>Εμφάνιση Leaderboards Tracker</translation>
+        <translation>Παρακολούθηση κατάταξης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="261"/>
@@ -1224,37 +1224,37 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="262"/>
         <source>Show Challenge Indicators</source>
-        <translation>Εμφάνιση ενδείξεων Challenge</translation>
+        <translation>Εμφάνιση ενδείξεων προκλήσεων</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="268"/>
         <source>Disables cheats, rewind, save states and slow-motion. Achievements earned in hardcore mode are uniquely marked so that you can show others what you&apos;ve achieved without emulator assistance features.</source>
-        <translation>Απενεργοποιεί cheats, rewind, save states και slow-motion. Τα achievements που αποκτώνται σε Hardcore Mode επισημαίνονται ξεχωριστά, ώστε να μπορείτε να δείχνετε τι έχετε πετύχει χωρίς λειτουργίες υποβοήθησης του emulator.</translation>
+        <translation>Απενεργοποιεί τους κωδικούς, την επαναφορά χρόνου, την αποθήκευση κατάστασης και την αργή κίνηση. Τα επιτεύγματα της λειτουργίας hardcore έχουν ειδική σήμανση που δείχνει ότι τα κερδίσατε χωρίς τα βοηθήματα του εξομοιωτή.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="271"/>
         <source>Re-activate previously earned achievements to experience them again. Note: Points are not re-awarded.</source>
-        <translation>Επανενεργοποιήστε achievements που έχετε ήδη αποκτήσει, ώστε να τα ζήσετε ξανά. Σημείωση: Οι πόντοι δεν απονέμονται ξανά.</translation>
+        <translation>Ξεκλειδώστε ξανά επιτεύγματα που έχετε ήδη κερδίσει. Δεν θα λάβετε δεύτερη φορά τους ίδιους πόντους.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="273"/>
         <source>Show leaderboards related notifications in the notification area.</source>
-        <translation>Εμφάνιση ειδοποιήσεων Leaderboards στην περιοχή ειδοποιήσεων.</translation>
+        <translation>Εμφάνιση ενημερώσεων για τους πίνακες κατάταξης στην περιοχή ειδοποιήσεων.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="275"/>
         <source>Show leaderboards tracker in the notification area.</source>
-        <translation>Εμφάνιση Leaderboards Tracker στην περιοχή ειδοποιήσεων.</translation>
+        <translation>Εμφάνιση της πορείας σας στους πίνακες κατάταξης στην περιοχή ειδοποιήσεων.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="277"/>
         <source>Show progress indicator in the notification area when an achievement is being tracked.</source>
-        <translation>Εμφάνιση ένδειξης προόδου στην περιοχή ειδοποιήσεων όταν παρακολουθείται achievement.</translation>
+        <translation>Εμφάνιση της προόδου στην περιοχή ειδοποιήσεων όταν παρακολουθείτε ένα επίτευγμα.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="279"/>
         <source>Show challenge indicators in the notification area when achievements are being attempted.</source>
-        <translation>Εμφάνιση ενδείξεων Challenge στην περιοχή ειδοποιήσεων όταν γίνεται προσπάθεια για achievements.</translation>
+        <translation>Εμφάνιση ένδειξης στην περιοχή ειδοποιήσεων όταν προσπαθείτε να ξεκλειδώσετε ένα επίτευγμα.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="284"/>
@@ -1279,7 +1279,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="296"/>
         <source>Link Playback to your RA account, and start earning achievements in your favorite classic games.</source>
-        <translation>Συνδέστε το Playback με τον λογαριασμό σας στο RA και ξεκινήστε να κερδίζετε achievements στα αγαπημένα σας κλασικά παιχνίδια.</translation>
+        <translation>Συνδέστε το Playback με τον λογαριασμό σας στο RA και ξεκλειδώστε επιτεύγματα στα αγαπημένα σας κλασικά παιχνίδια.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
@@ -1362,7 +1362,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="127"/>
         <source>[no checksum available]</source>
-        <translation>[δεν υπάρχει checksum]</translation>
+        <translation>[χωρίς άθροισμα ελέγχου]</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="129"/>
@@ -1374,12 +1374,12 @@ You can try cleaning then re-inserting the cartridge into the device.
         <location filename="../src/platform/desktop/ManagePage.cpp" line="130"/>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="286"/>
         <source>Game Data Checksum</source>
-        <translation>Checksum δεδομένων παιχνιδιού</translation>
+        <translation>Άθροισμα ελέγχου παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>Το backup ολοκληρώθηκε</translation>
+        <translation>Η αντιγραφή της ROM ολοκληρώθηκε</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -1400,7 +1400,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
         <source>Save Backup Complete</source>
-        <translation>Το backup του save ολοκληρώθηκε</translation>
+        <translation>Η αντιγραφή του save ολοκληρώθηκε</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="199"/>
@@ -1420,7 +1420,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>Το backup απέτυχε</translation>
+        <translation>Αποτυχία αντιγραφής της ROM</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -1440,7 +1440,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
         <source>Save Backup Failed</source>
-        <translation>Το backup του save απέτυχε</translation>
+        <translation>Αποτυχία αντιγραφής του save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="249"/>
@@ -1491,7 +1491,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="377"/>
         <source>The file you have selected is %0, while the memory on the device is reported as %1. Would you like to proceed?</source>
-        <translation>Το αρχείο που επιλέξατε έχει μέγεθος %0, ενώ η μνήμη της συσκευής αναφέρεται ως %1. Θέλετε να συνεχίσετε;</translation>
+        <translation>Το αρχείο που επιλέξατε έχει μέγεθος %0. Η χωρητικότητα που αναφέρει η συσκευή είναι %1. Θέλετε να συνεχίσετε;</translation>
     </message>
 </context>
 <context>
@@ -1672,27 +1672,27 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>Backup παιχνιδιού</translation>
+        <translation>Αντιγραφή ROM</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
         <source>Upload Homebrew</source>
-        <translation>Upload homebrew</translation>
+        <translation>Εγγραφή homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="468"/>
         <source>Backup Save</source>
-        <translation>Backup save</translation>
+        <translation>Αντιγραφή save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="469"/>
         <source>Upload Save</source>
-        <translation>Upload Save</translation>
+        <translation>Επαναφορά save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="470"/>
         <source>Photo Gallery</source>
-        <translation>Γκαλερί φωτογραφιών</translation>
+        <translation>Φωτογραφίες</translation>
     </message>
 </context>
 <context>
@@ -1755,7 +1755,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="362"/>
         <source>Photo Gallery</source>
-        <translation>Γκαλερί φωτογραφιών</translation>
+        <translation>Φωτογραφίες</translation>
     </message>
 </context>
 <context>
@@ -1814,7 +1814,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="102"/>
         <source>Autosave to cartridge</source>
-        <translation>Autosave στην κασέτα</translation>
+        <translation>Αυτόματη αποθήκευση στην κασέτα</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="103"/>
@@ -2111,17 +2111,17 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/core/ErrorMessages.h" line="26"/>
         <source>Follow this</source>
-        <translation>Ακολουθήστε αυτό</translation>
+        <translation>Ακολουθήστε αυτόν τον</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>tutorial</source>
-        <translation>το tutorial</translation>
+        <translation>οδηγό</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>for cleaning your cartridge pins.</source>
-        <translation>για τον καθαρισμό επαφών της κασέτας σας.</translation>
+        <translation>για να καθαρίσετε τις επαφές της κασέτας.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="6"/>
@@ -2207,7 +2207,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="64"/>
         <source>Netplay error</source>
-        <translation>Σφάλμα διαδικτυακού παιχνιδιού</translation>
+        <translation>Σφάλμα δικτυακού παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="126"/>
@@ -2293,7 +2293,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="470"/>
         <source>%1% of players have this achievement</source>
-        <translation>Το %1% των παικτών έχει αποκτήσει αυτό το achievement</translation>
+        <translation>Το %1% των παικτών έχει ξεκλειδώσει αυτό το επίτευγμα</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="474"/>
@@ -2328,7 +2328,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="101"/>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="159"/>
         <source>Active Challenges</source>
-        <translation>Ενεργά challenges</translation>
+        <translation>Ενεργές προκλήσεις</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="102"/>
@@ -2345,7 +2345,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="150"/>
         <source>You have earned %1 of %2 achievements and %3 of %4 points.</source>
-        <translation>Έχετε αποκτήσει %1 από %2 achievements και %3 από %4 πόντους.</translation>
+        <translation>Ξεκλειδώσατε %1 από %2 επιτεύγματα και συγκεντρώσατε %3 από %4 πόντους.</translation>
     </message>
 </context>
 <context>
@@ -2353,14 +2353,14 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/core/RAController.cpp" line="326"/>
         <source>You have earned %1 of %2 achievements and %3 of %4 points.</source>
-        <translation>Έχετε αποκτήσει %1 από %2 achievements και %3 από %4 πόντους.</translation>
+        <translation>Ξεκλειδώσατε %1 από %2 επιτεύγματα και συγκεντρώσατε %3 από %4 πόντους.</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="332"/>
         <source>
 Hardcore mode is active - cheats, rewind, save states and slow motion are disabled.</source>
         <translation>
-Το Hardcore Mode είναι ενεργό — cheats, rewind, save states και slow motion είναι απενεργοποιημένα.</translation>
+Η λειτουργία Hardcore είναι ενεργή. Οι κωδικοί, η επαναφορά χρόνου, η αποθήκευση κατάστασης και η αργή κίνηση είναι απενεργοποιημένα.</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="373"/>
@@ -2412,9 +2412,9 @@ Backups of the original save on the cartridge is made to the vault, however proc
 
 Would you like to proceed?
 </source>
-        <translation>Το emulator core αναφέρει μέγεθος save διαφορετικό από αυτό που εντοπίστηκε στην κασέτα.
+        <translation>Το core του εξομοιωτή αναφέρει διαφορετικό μέγεθος για το save από αυτό που εντοπίστηκε στην κασέτα.
 
-Έχει δημιουργηθεί backup του αρχικού save από την κασέτα στο Vault, όμως αν συνεχίσετε ενδέχεται να δημιουργηθούν μη λειτουργικά saves.
+Στο Vault διατηρούνται αντίγραφα ασφαλείας του αρχικού save της κασέτας. Αν συνεχίσετε, τα νέα save μπορεί να μη λειτουργούν.
 
 Θέλετε να συνεχίσετε;
 </translation>
@@ -2458,7 +2458,7 @@ Would you like to proceed?
         <location filename="../src/core/SavestateManager.cpp" line="106"/>
         <location filename="../src/core/SavestateManager.cpp" line="134"/>
         <source>Invalid slot number</source>
-        <translation>Μη έγκυρος αριθμός slot</translation>
+        <translation>Μη έγκυρος αριθμός θέσης</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="76"/>
@@ -2470,28 +2470,28 @@ Would you like to proceed?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="81"/>
         <source>Failed to create savestates directory</source>
-        <translation>Αποτυχία δημιουργίας φακέλου savestates</translation>
+        <translation>Αποτυχία δημιουργίας φακέλου αποθηκευμένων καταστάσεων</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="94"/>
         <source>Failed to serialize state</source>
-        <translation>Αποτυχία σειριοποίησης state</translation>
+        <translation>Αποτυχία σειριοποίησης της κατάστασης</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="117"/>
         <location filename="../src/core/SavestateManager.cpp" line="145"/>
         <source>No savestate in slot %1</source>
-        <translation>Δεν υπάρχει savestate στο slot %1</translation>
+        <translation>Δεν υπάρχει αποθηκευμένη κατάσταση στη θέση %1</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="127"/>
         <source>Failed to load state</source>
-        <translation>Αποτυχία φόρτωσης state</translation>
+        <translation>Αποτυχία φόρτωσης αποθηκευμένης κατάστασης</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="160"/>
         <source>Failed to delete state</source>
-        <translation>Αποτυχία διαγραφής state</translation>
+        <translation>Αποτυχία διαγραφής αποθηκευμένης κατάστασης</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="289"/>
@@ -2539,7 +2539,7 @@ Would you like to proceed?
     <message>
         <location filename="../src/platform/desktop/CartDetailsWidget.cpp" line="767"/>
         <source>Best enjoyed in a full playthrough.</source>
-        <translation>Απολαύστε το σε ένα πλήρες playthrough.</translation>
+        <translation>Αξίζει να το παίξετε από την αρχή ως το τέλος.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CartDetailsWidget.cpp" line="769"/>
@@ -2619,7 +2619,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="423"/>
         <source>Emulator</source>
-        <translation>Emulator</translation>
+        <translation>Εξομοιωτής</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="424"/>
@@ -2629,7 +2629,7 @@ Please make sure it&apos;s connected.</source>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="425"/>
         <source>Controls</source>
-        <translation>Controls</translation>
+        <translation>Χειρισμός</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindow.cpp" line="426"/>
@@ -2734,56 +2734,56 @@ Please make sure it&apos;s connected.</source>
         <source>Archive your game data securely on your computer, making a digital equivalent of your game collection. Game files are compatible with your chosen emulator.
 
 Tip: Our app runs a Data Integrity Test to make sure that you are getting an accurate reproduction of the cartridge’s content.</source>
-        <translation>Αρχειοθετήστε τα δεδομένα του παιχνιδιού σας με ασφάλεια στον υπολογιστή σας, δημιουργώντας ένα ψηφιακό αντίγραφο της συλλογής σας. Τα αρχεία παιχνιδιών είναι συμβατά με τον emulator της επιλογής σας.
+        <translation>Αντιγράψτε με ασφάλεια τα παιχνίδια στον υπολογιστή σας για να δημιουργήσετε μια ψηφιακή συλλογή. Μπορείτε να ανοίξετε τα αρχεία με τον εξομοιωτή της επιλογής σας.
 
-Tip: Η εφαρμογή μας εκτελεί Data Integrity Test για να διασφαλίσει ότι λαμβάνετε ακριβές αντίγραφο του περιεχομένου της κασέτας.</translation>
+Συμβουλή: Η εφαρμογή ελέγχει την ακεραιότητα των δεδομένων για να διασφαλίσει ότι το αντίγραφο είναι πιστό στο περιεχόμενο της κασέτας.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>Backup παιχνιδιού</translation>
+        <translation>Αντιγραφή ROM</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
         <source>Overwrite the game data on your cartridge with a different file. Make sure the game file you’re writing is valid by testing it in an external emulator first.
 
 Tip: Transfer your homebrew game to a cartridge and play it on original hardware.</source>
-        <translation>Αντικαταστήστε τα δεδομένα παιχνιδιού στην κασέτα με διαφορετικό αρχείο. Βεβαιωθείτε ότι το αρχείο παιχνιδιού που γράφετε είναι έγκυρο, δοκιμάζοντάς το πρώτα σε εξωτερικό emulator.
+        <translation>Αντικαταστήστε το παιχνίδι στην κασέτα με ένα άλλο αρχείο. Πριν το γράψετε στην κασέτα, δοκιμάστε το σε εξωτερικό εξομοιωτή για να βεβαιωθείτε ότι λειτουργεί.
 
-Tip: Μεταφέρετε το homebrew παιχνίδι σας σε κασέτα και παίξτε το σε αυθεντικό hardware.</translation>
+Συμβουλή: Γράψτε το παιχνίδι homebrew σε μια κασέτα για να το παίξετε στην αρχική κονσόλα.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
         <source>Upload Homebrew</source>
-        <translation>Upload homebrew</translation>
+        <translation>Εγγραφή homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="151"/>
         <source>Transfer a duplicate of your save data from the cartridge to your computer. You can then back up your save file or edit it with an external program.
 
 Tip: Transfer your save to the computer, replace the battery and transfer it back to the cartridge safely.</source>
-        <translation>Μεταφέρετε backup των δεδομένων save από την κασέτα στον υπολογιστή σας. Στη συνέχεια μπορείτε να δημιουργήσετε backup του save file ή να το επεξεργαστείτε με εξωτερικό πρόγραμμα.
+        <translation>Αντιγράψτε το save από την κασέτα στον υπολογιστή σας. Μπορείτε να κρατήσετε ένα αντίγραφο ασφαλείας ή να επεξεργαστείτε το αρχείο με άλλο πρόγραμμα.
 
-Tip: Μεταφέρετε το save στον υπολογιστή, αντικαταστήστε την μπαταρία και έπειτα μεταφέρετέ το ξανά στην κασέτα με ασφάλεια.</translation>
+Συμβουλή: Αντιγράψτε το save στον υπολογιστή, αλλάξτε την μπαταρία και επαναφέρετε το save στην κασέτα με ασφάλεια.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="156"/>
         <source>Backup Save</source>
-        <translation>Backup save</translation>
+        <translation>Αντιγραφή save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="160"/>
         <source>Transfer a duplicate of your save data from your computer to the cartridge and pick the game up right where you left off.
 
 Tip: Use external programs to trigger in-game events or customize gameplay.</source>
-        <translation>Μεταφέρετε backup των δεδομένων save από τον υπολογιστή σας στην κασέτα και συνεχίστε το παιχνίδι από εκεί που το αφήσατε.
+        <translation>Αντιγράψτε το save από τον υπολογιστή στην κασέτα και συνεχίστε το παιχνίδι από εκεί που σταματήσατε.
 
-Tip: Χρησιμοποιήστε εξωτερικά προγράμματα για να ενεργοποιήσετε in-game events ή να προσαρμόσετε το gameplay.</translation>
+Συμβουλή: Με εξωτερικά προγράμματα μπορείτε να ενεργοποιήσετε συμβάντα στο παιχνίδι ή να αλλάξετε τον τρόπο παιχνιδιού.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="163"/>
         <source>Upload Save</source>
-        <translation>Upload Save</translation>
+        <translation>Επαναφορά save</translation>
     </message>
 </context>
 <context>
@@ -2852,7 +2852,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="664"/>
         <source>Learn more about your game, or have a play session on the in-app emulator.</source>
-        <translation>Μάθετε περισσότερα για το παιχνίδι σας ή παίξτε στον emulator μέσα στην εφαρμογή.</translation>
+        <translation>Μάθετε περισσότερα για το παιχνίδι σας ή παίξτε το στον ενσωματωμένο εξομοιωτή.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="671"/>
@@ -2862,7 +2862,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="672"/>
         <source>Launch the in-app emulator for an authentic, accurate experience.</source>
-        <translation>Εκκινήστε τον in-app emulator για μια αυθεντική και ακριβή εμπειρία.</translation>
+        <translation>Ανοίξτε τον ενσωματωμένο εξομοιωτή για να παίξετε όπως στην αρχική κονσόλα.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="679"/>
@@ -2912,12 +2912,12 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
         <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>Δημιουργήστε backup, μεταφέρετε και διαχειριστείτε δεδομένα παιχνιδιών και saves, είτε official είτε homebrew.</translation>
+        <translation>Αντιγράψτε, μεταφέρετε και διαχειριστείτε παιχνίδια και save από επίσημες κασέτες και κασέτες homebrew.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
         <source>Backup Save</source>
-        <translation>Backup save</translation>
+        <translation>Αντιγραφή save</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="722"/>
@@ -2927,7 +2927,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="729"/>
         <source>Start Backup Session</source>
-        <translation>Έναρξη backup</translation>
+        <translation>Έναρξη αντιγραφής</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="730"/>
@@ -5024,7 +5024,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="303"/>
         <source>Completed — all achievements earned · %1 points.</source>
-        <translation>Ολοκλήρωση — αποκτήθηκαν όλα τα επιτεύγματα · %1 πόντοι.</translation>
+        <translation>Κερδίσατε όλα τα επιτεύγματα · %1 πόντοι.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="426"/>
@@ -5034,7 +5034,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="312"/>
         <source>Game beaten — %1/%2 achievements earned.</source>
-        <translation>Το παιχνίδι ολοκληρώθηκε — αποκτήθηκαν %1/%2 επιτεύγματα.</translation>
+        <translation>Τερματίσατε το παιχνίδι · %1/%2 επιτεύγματα.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="224"/>
@@ -5054,7 +5054,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="299"/>
         <source>Mastered — all %1 achievements unlocked.</source>
-        <translation>Πλήρης κατάκτηση — ξεκλειδώθηκαν και τα %1 επιτεύγματα.</translation>
+        <translation>Hardcore — Ξεκλειδώσατε και τα %1 επιτεύγματα.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="201"/>
@@ -5065,7 +5065,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="225"/>
         <source>No cheats, rewind, resume points or slow motion.</source>
-        <translation>Χωρίς κωδικούς, επαναφορά προς τα πίσω, σημεία συνέχισης ή αργή κίνηση.</translation>
+        <translation>Χωρίς κωδικούς, επαναφορά χρόνου, σημεία συνέχισης ή αργή κίνηση.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="361"/>
@@ -5096,19 +5096,19 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="397"/>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="404"/>
         <source>Slot %1</source>
-        <translation>Slot %1</translation>
+        <translation>Θέση %1</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="390"/>
         <source>Slot %1 · %2</source>
-        <translation>Slot %1 · %2</translation>
+        <translation>Θέση %1 · %2</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="411"/>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="419"/>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="427"/>
         <source>Slot %1: %2</source>
-        <translation>Slot %1: %2</translation>
+        <translation>Θέση %1: %2</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="254"/>

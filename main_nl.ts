@@ -73,7 +73,7 @@ P.S. Als je de tour nu overslaat, wordt deze niet opnieuw aangeboden.</translati
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
         <source>Skip Tour</source>
-        <translation>Tour overslaan</translation>
+        <translation>Overslaan</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
@@ -83,7 +83,7 @@ P.S. Als je de tour nu overslaat, wordt deze niet opnieuw aangeboden.</translati
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
         <source>End Tour</source>
-        <translation>Tour beëindigen</translation>
+        <translation>Afronden</translation>
     </message>
 </context>
 <context>
@@ -234,7 +234,7 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="207"/>
         <source>Load Custom Core</source>
-        <translation>Aangepaste core laden</translation>
+        <translation>Eigen core laden</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
@@ -300,7 +300,7 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="138"/>
         <source>Cartridge Autosave</source>
-        <translation>Automatisch opslaan cartridge</translation>
+        <translation>Automatisch opslaan op de cartridge</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="139"/>
@@ -374,12 +374,12 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
         <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Je kunt de emulatie-core voor je Operator-apparaat wijzigen. Download een core online of gebruik je eigen core, maar onthoud: slechts enkele cores worden volledig ondersteund door Epilogue om volledige functiecompatibiliteit te garanderen.</translation>
+        <translation>Je kunt de emulatiecore voor je Operator wijzigen. Download een core of gebruik je eigen core. Epilogue ondersteunt alleen bij bepaalde cores alle functies.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
         <source>Custom Core</source>
-        <translation>Aangepaste core</translation>
+        <translation>Eigen core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="260"/>
@@ -590,22 +590,22 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
         <source>Empty File Was Provided!</source>
-        <translation>Leeg bestand werd geleverd!</translation>
+        <translation>Het bestand is leeg!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="160"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> Het lijkt erop dat de homebrew game die je probeert te uploaden door Playback is gedetecteerd als 0 bytes. Controleer of de gegevens die je probeert te uploaden correct zijn.</translation>
+        <translation> Volgens Playback is het bestand van het homebrewspel 0 bytes groot. Controleer of je het juiste bestand hebt gekozen en of het volledig is.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="170"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Upload homebrew commando mislukt!</translation>
+        <translation>Kan het schrijven van het homebrewspel niet starten!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="171"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Er is een fout opgetreden tijdens de poging om het homebrew uploadcommando te starten. Start de toepassing opnieuw en sluit het Operator-apparaat opnieuw aan. Als het probleem zich blijft voordoen, neem dan contact op met ons ondersteuningsteam.</translation>
+        <translation>Het schrijven van het homebrewspel kon niet worden gestart. Start de app opnieuw en sluit je Operator opnieuw aan. Neem contact op met ons supportteam als het probleem aanhoudt.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="199"/>
@@ -697,22 +697,22 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
         <source>Empty File Was Provided!</source>
-        <translation>Leeg bestand werd geleverd!</translation>
+        <translation>Het bestand is leeg!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="161"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> Het lijkt erop dat de homebrew game die je probeert te uploaden door Playback is gedetecteerd als 0 bytes. Controleer of de gegevens die je probeert te uploaden correct zijn.</translation>
+        <translation> Volgens Playback is het bestand van het homebrewspel 0 bytes groot. Controleer of je het juiste bestand hebt gekozen en of het volledig is.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="171"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Upload homebrew commando mislukt!</translation>
+        <translation>Kan het schrijven van het homebrewspel niet starten!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="172"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Er is een fout opgetreden tijdens de poging om het homebrew uploadcommando te starten. Start de toepassing opnieuw en sluit het Operator-apparaat opnieuw aan. Als het probleem zich blijft voordoen, neem dan contact op met ons ondersteuningsteam.</translation>
+        <translation>Het schrijven van het homebrewspel kon niet worden gestart. Start de app opnieuw en sluit je Operator opnieuw aan. Neem contact op met ons supportteam als het probleem aanhoudt.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="189"/>
@@ -1211,7 +1211,7 @@ Koppel het apparaat niet los.</translation>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="256"/>
         <source>Rebind keys</source>
-        <translation>Sleutels opnieuw binden</translation>
+        <translation>Toetsen wijzigen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="262"/>
@@ -1235,7 +1235,7 @@ Koppel het apparaat niet los.</translation>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="257"/>
         <source>Cancel rebind</source>
-        <translation>Annuleren opnieuw binden</translation>
+        <translation>Annuleren</translation>
     </message>
 </context>
 <context>
@@ -1483,12 +1483,12 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
         <location filename="../src/platform/desktop/ManagePage.cpp" line="130"/>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="286"/>
         <source>Game Data Checksum</source>
-        <translation>Checksum spelgegevens</translation>
+        <translation>Controlesom van de spelgegevens</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>Back-up voltooid</translation>
+        <translation>Spel gekopieerd</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -1509,17 +1509,17 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
         <source>Save Backup Complete</source>
-        <translation>Back-up opslag voltooid</translation>
+        <translation>Save gekopieerd</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="199"/>
         <source>Save Restored</source>
-        <translation>Opslag hersteld</translation>
+        <translation>Save teruggezet</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="200"/>
         <source>Save was written: %1</source>
-        <translation>Opslag geschreven: %1</translation>
+        <translation>Savebestand geschreven: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="210"/>
@@ -1529,7 +1529,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>Back-up mislukt</translation>
+        <translation>Spel kopiëren mislukt</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -1549,22 +1549,22 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
         <source>Save Backup Failed</source>
-        <translation>Back-up opslag mislukt</translation>
+        <translation>Save kopiëren mislukt</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="249"/>
         <source>Failed to read save data from the cartridge.</source>
-        <translation>Lezen van opslaggegevens van de cartridge mislukt.</translation>
+        <translation>Het savebestand kon niet van de cartridge worden gelezen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="252"/>
         <source>Save Restore Failed</source>
-        <translation>Herstellen opslag mislukt</translation>
+        <translation>Save terugzetten mislukt</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="253"/>
         <source>Failed to write save data to the cartridge.</source>
-        <translation>Schrijven van opslaggegevens naar de cartridge mislukt.</translation>
+        <translation>Het savebestand kon niet naar de cartridge worden geschreven.</translation>
     </message>
 </context>
 <context>
@@ -1583,7 +1583,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="377"/>
         <source>The file you have selected is %0, while the memory on the device is reported as %1. Would you like to proceed?</source>
-        <translation>Het bestand dat u hebt geselecteerd is %0, terwijl het geheugen op het apparaat wordt gerapporteerd als %1. Wilt u doorgaan?</translation>
+        <translation>Het gekozen bestand is %0 groot. Het apparaat meldt een opslagcapaciteit van %1. Wil je doorgaan?</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="140"/>
@@ -1678,7 +1678,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="282"/>
         <source>DATA</source>
-        <translation>GEGEVENS</translation>
+        <translation>DATA</translation>
     </message>
 </context>
 <context>
@@ -1686,7 +1686,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/NavbarComponents.cpp" line="132"/>
         <source>Nightly</source>
-        <translation>Nachtelijk</translation>
+        <translation>Nightly</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarComponents.cpp" line="130"/>
@@ -1709,7 +1709,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/NavbarLogoDropdown.cpp" line="173"/>
         <source>Support</source>
-        <translation>Ondersteuning</translation>
+        <translation>Hulp</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarLogoDropdown.cpp" line="174"/>
@@ -1780,22 +1780,22 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>Back-up spel</translation>
+        <translation>Spel kopiëren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
         <source>Upload Homebrew</source>
-        <translation>Homebrew uploaden</translation>
+        <translation>Homebrew schrijven</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="468"/>
         <source>Backup Save</source>
-        <translation>Back-up opslaan</translation>
+        <translation>Save kopiëren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="469"/>
         <source>Upload Save</source>
-        <translation>Opslag uploaden</translation>
+        <translation>Save terugzetten</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="470"/>
@@ -1928,7 +1928,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="102"/>
         <source>Autosave to cartridge</source>
-        <translation>Automatisch opslaan naar cartridge</translation>
+        <translation>Automatisch opslaan op de cartridge</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="101"/>
@@ -2255,7 +2255,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/core/ErrorMessages.h" line="26"/>
         <source>Follow this</source>
-        <translation>Volg dit</translation>
+        <translation>Volg deze</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
@@ -2265,7 +2265,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>for cleaning your cartridge pins.</source>
-        <translation>voor het reinigen van de patroonpennen.</translation>
+        <translation>om de contacten van de cartridge schoon te maken.</translation>
     </message>
     <message>
         <source>Enabled</source>
@@ -2752,7 +2752,7 @@ Wilt u doorgaan?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="94"/>
         <source>Failed to serialize state</source>
-        <translation>Serialiseren van state mislukt</translation>
+        <translation>Savestate serialiseren mislukt</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="117"/>
@@ -2763,37 +2763,37 @@ Wilt u doorgaan?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="127"/>
         <source>Failed to load state</source>
-        <translation>State laden mislukt</translation>
+        <translation>Savestate laden mislukt</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="160"/>
         <source>Failed to delete state</source>
-        <translation>State verwijderen mislukt</translation>
+        <translation>Savestate verwijderen mislukt</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="289"/>
         <source>Core does not support savestates</source>
-        <translation>Core ondersteunt geen opslagstatussen</translation>
+        <translation>Deze core ondersteunt geen savestates</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="304"/>
         <source>Core rejected the savestate (it may be from a different core version)</source>
-        <translation>Core heeft de opslagstatus geweigerd (deze kan uit een andere coreversie komen)</translation>
+        <translation>De core heeft de savestate geweigerd (mogelijk gemaakt met een andere versie van de core)</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="273"/>
         <source>Could not read savestate file</source>
-        <translation>Opslagstatusbestand kon niet worden gelezen</translation>
+        <translation>Het savestate-bestand kon niet worden gelezen</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="282"/>
         <source>Savestate file is empty</source>
-        <translation>Opslagstatusbestand is leeg</translation>
+        <translation>Het savestate-bestand is leeg</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="303"/>
         <source>Savestate was created by a different core version and can&apos;t be loaded</source>
-        <translation>De opslagstatus is gemaakt met een andere coreversie en kan niet worden geladen</translation>
+        <translation>De savestate is gemaakt met een andere versie van de core en kan niet worden geladen</translation>
     </message>
 </context>
 <context>
@@ -2845,8 +2845,8 @@ Wilt u doorgaan?
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="70"/>
         <source>Looking for your Operator device.
 Please make sure it&apos;s connected.</source>
-        <translation>Op zoek naar uw Operator-apparaat.
-Controleer of het is aangesloten.</translation>
+        <translation>Je Operator wordt gezocht.
+Controleer of hij is aangesloten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="72"/>
@@ -3049,7 +3049,7 @@ Tip: Onze app voert een Data Integrity Test uit om er zeker van te zijn dat je e
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>Back-up spel</translation>
+        <translation>Spel kopiëren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
@@ -3063,7 +3063,7 @@ Tip: Zet je homebrew spel over op een cartridge en speel het op originele hardwa
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
         <source>Upload Homebrew</source>
-        <translation>Homebrew uploaden</translation>
+        <translation>Homebrew schrijven</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="151"/>
@@ -3077,7 +3077,7 @@ Tip: Breng je opslag over naar de computer, vervang de batterij en breng het vei
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="156"/>
         <source>Backup Save</source>
-        <translation>Back-up opslaan</translation>
+        <translation>Save kopiëren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="160"/>
@@ -3091,7 +3091,7 @@ Tip: Gebruik externe programma&apos;s om gebeurtenissen in het spel te activeren
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="163"/>
         <source>Upload Save</source>
-        <translation>Opslag uploaden</translation>
+        <translation>Save terugzetten</translation>
     </message>
 </context>
 <context>
@@ -3241,7 +3241,7 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
         <source>Backup Save</source>
-        <translation>Back-up opslaan</translation>
+        <translation>Save kopiëren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="722"/>
@@ -5378,7 +5378,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="299"/>
         <source>Mastered — all %1 achievements unlocked.</source>
-        <translation>Volledig beheerst — alle %1 prestaties ontgrendeld.</translation>
+        <translation>Hardcore — alle %1 prestaties behaald.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="201"/>

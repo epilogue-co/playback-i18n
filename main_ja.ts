@@ -234,7 +234,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="207"/>
         <source>Load Custom Core</source>
-        <translation>カスタムコアをロード</translation>
+        <translation>カスタムコアを読み込む</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
@@ -315,7 +315,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="141"/>
         <source>Achievements Support</source>
-        <translation>アチーブメントサポート</translation>
+        <translation>実績に対応</translation>
     </message>
     <message>
         <source>Controller Support</source>
@@ -344,7 +344,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
         <source>Online Multiplayer</source>
-        <translation>オンラインマルチプレイヤー</translation>
+        <translation>オンラインマルチプレイ</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="108"/>
@@ -374,7 +374,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
         <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Operatorデバイス用のエミュレーションコアを変更できます。オンラインでコアをダウンロードするか独自のコアを使用できますが、完全な機能互換性を確保するためには、Epilogueが完全にサポートしているコアのみ使用してください。</translation>
+        <translation>Operator で使うエミュレーターコアは変更できます。インターネットからダウンロードしたコアも、お手持ちのコアも使えます。Epilogue がすべての機能をサポートしているのは一部のコアのみです。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -590,22 +590,22 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
         <source>Empty File Was Provided!</source>
-        <translation>空のファイルが指定されました！</translation>
+        <translation>ファイルが空です！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="160"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> アップロードしようとしているHomebrewゲームは、Playbackによって0バイトと検出されたようです。アップロードしようとしているデータが正確かどうか確認してください。</translation>
+        <translation> Playback で確認したところ、自作ソフトのファイルサイズは 0 バイトでした。選択したファイルに間違いがなく、データがすべて揃っているか確認してください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="170"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Homebrewのアップロードコマンドに失敗しました！</translation>
+        <translation>自作ソフトの書き込みを開始できませんでした！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="171"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>homebrewアップロードコマンドを開始しようとしてエラーが発生しました。アプリケーションを再起動し、Operatorデバイスを再接続してください。問題が解決しない場合は、サポートチームに連絡してください。</translation>
+        <translation>自作ソフトの書き込みを開始できませんでした。アプリを再起動し、Operator を接続し直してください。問題が解決しない場合は、サポートにお問い合わせください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="199"/>
@@ -697,22 +697,22 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
         <source>Empty File Was Provided!</source>
-        <translation>空のファイルが指定されました！</translation>
+        <translation>ファイルが空です！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="161"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> アップロードしようとしているHomebrewゲームは、Playbackによって0バイトと検出されたようです。アップロードしようとしているデータが正確かどうか確認してください。</translation>
+        <translation> Playback で確認したところ、自作ソフトのファイルサイズは 0 バイトでした。選択したファイルに間違いがなく、データがすべて揃っているか確認してください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="171"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Homebrewのアップロードコマンドに失敗しました！</translation>
+        <translation>自作ソフトの書き込みを開始できませんでした！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="172"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>homebrewアップロードコマンドを開始しようとしてエラーが発生しました。アプリケーションを再起動し、Operatorデバイスを再接続してください。問題が解決しない場合は、サポートチームに連絡してください。</translation>
+        <translation>自作ソフトの書き込みを開始できませんでした。アプリを再起動し、Operator を接続し直してください。問題が解決しない場合は、サポートにお問い合わせください。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="189"/>
@@ -1185,7 +1185,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="67"/>
         <source>Fullscreen</source>
-        <translation>フルスクリーン</translation>
+        <translation>全画面表示</translation>
     </message>
 </context>
 <context>
@@ -1235,7 +1235,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="257"/>
         <source>Cancel rebind</source>
-        <translation>リバインドのキャンセル</translation>
+        <translation>キャンセル</translation>
     </message>
 </context>
 <context>
@@ -1329,12 +1329,12 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="268"/>
         <source>Disables cheats, rewind, save states and slow-motion. Achievements earned in hardcore mode are uniquely marked so that you can show others what you&apos;ve achieved without emulator assistance features.</source>
-        <translation>チート、巻き戻し、ステートセーブ、スローモーションを無効化します。ハードコアモードで獲得したアチーブメントは特別にマークされ、エミュレーター支援機能なしで達成したことを他の人に示すことができます。</translation>
+        <translation>チート、巻き戻し、ステートセーブ、スローモーションを無効にします。ハードコアモードで解除した実績には特別なマークが付き、エミュレーターの補助機能を使わずに達成したことがわかります。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="271"/>
         <source>Re-activate previously earned achievements to experience them again. Note: Points are not re-awarded.</source>
-        <translation>以前に獲得したアチーブメントを再有効化し、再び体験することができます。注意：ポイントの再付与はありません。</translation>
+        <translation>解除済みの実績にもう一度挑戦できます。ポイントは再度獲得できません。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="273"/>
@@ -1349,12 +1349,12 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="277"/>
         <source>Show progress indicator in the notification area when an achievement is being tracked.</source>
-        <translation>アチーブメントが追跡されているときに、通知エリアに進行状況インジケーターを表示します。</translation>
+        <translation>実績の進捗を追跡しているときに、通知エリアに進捗状況を表示します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="279"/>
         <source>Show challenge indicators in the notification area when achievements are being attempted.</source>
-        <translation>アチーブメントに挑戦している間、通知エリアにチャレンジ指標を表示します。</translation>
+        <translation>実績に挑戦している間、通知エリアにチャレンジのアイコンを表示します。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="284"/>
@@ -1379,7 +1379,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="296"/>
         <source>Link Playback to your RA account, and start earning achievements in your favorite classic games.</source>
-        <translation>PlaybackをRAアカウントに連携して、お気に入りのクラシックゲームで実績を獲得しましょう。</translation>
+        <translation>Playback を RA アカウントと連携して、お気に入りのレトロゲームで実績を解除しましょう。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
@@ -1488,7 +1488,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>バックアップ完了</translation>
+        <translation>ゲームのコピー完了</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -1509,17 +1509,17 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
         <source>Save Backup Complete</source>
-        <translation>セーブバックアップ完了</translation>
+        <translation>セーブデータのコピー完了</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="199"/>
         <source>Save Restored</source>
-        <translation>セーブを復元しました</translation>
+        <translation>セーブデータを復元しました</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="200"/>
         <source>Save was written: %1</source>
-        <translation>セーブを書き込みました: %1</translation>
+        <translation>セーブデータを書き込みました: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="210"/>
@@ -1529,7 +1529,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>バックアップ失敗</translation>
+        <translation>ゲームのコピー失敗</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -1549,7 +1549,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
         <source>Save Backup Failed</source>
-        <translation>セーブバックアップ失敗</translation>
+        <translation>セーブデータのコピー失敗</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="249"/>
@@ -1559,7 +1559,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="252"/>
         <source>Save Restore Failed</source>
-        <translation>セーブ復元失敗</translation>
+        <translation>セーブデータの復元失敗</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="253"/>
@@ -1583,7 +1583,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="377"/>
         <source>The file you have selected is %0, while the memory on the device is reported as %1. Would you like to proceed?</source>
-        <translation>選択したファイルは%0ですが、デバイスのメモリは%1と報告されています。続行しますか？</translation>
+        <translation>選択したファイルのサイズは %0 です。デバイスから報告された容量は %1 です。続行しますか？</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="140"/>
@@ -1673,7 +1673,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="281"/>
         <source>PLAY</source>
-        <translation>プレー</translation>
+        <translation>プレイ</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="282"/>
@@ -1686,12 +1686,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/NavbarComponents.cpp" line="132"/>
         <source>Nightly</source>
-        <translation>ナイトリービルド</translation>
+        <translation>Nightly</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarComponents.cpp" line="130"/>
         <source>Debug</source>
-        <translation>デバッグ</translation>
+        <translation>Debug</translation>
     </message>
 </context>
 <context>
@@ -1780,22 +1780,22 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>バックアップゲーム</translation>
+        <translation>ゲームをコピー</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
         <source>Upload Homebrew</source>
-        <translation>Homebrewのアップロード</translation>
+        <translation>自作ソフトを書き込む</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="468"/>
         <source>Backup Save</source>
-        <translation>セーブバックアップ</translation>
+        <translation>セーブをコピー</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="469"/>
         <source>Upload Save</source>
-        <translation>セーブアップロード</translation>
+        <translation>セーブを復元</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="470"/>
@@ -2255,17 +2255,17 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/core/ErrorMessages.h" line="26"/>
         <source>Follow this</source>
-        <translation>これに続く</translation>
+        <translation>カートリッジの端子の清掃方法は、こちらの</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>tutorial</source>
-        <translation>操作ガイド</translation>
+        <translation>ガイド</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>for cleaning your cartridge pins.</source>
-        <translation>カートリッジピンのクリーニング。</translation>
+        <translation>をご覧ください。</translation>
     </message>
     <message>
         <source>Enabled</source>
@@ -2425,7 +2425,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="470"/>
         <source>%1% of players have this achievement</source>
-        <translation>プレイヤーの%1%がこのアチーブメントを取得</translation>
+        <translation>プレイヤーの %1% がこの実績を解除</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="474"/>
@@ -2477,7 +2477,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="150"/>
         <source>You have earned %1 of %2 achievements and %3 of %4 points.</source>
-        <translation>%2中%1のアチーブメントを取得し、%4ポイント中%3ポイントを獲得しました。</translation>
+        <translation>実績を %2 個中 %1 個解除し、合計 %4 ポイントのうち %3 ポイントを獲得しました。</translation>
     </message>
 </context>
 <context>
@@ -2485,7 +2485,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/core/RAController.cpp" line="326"/>
         <source>You have earned %1 of %2 achievements and %3 of %4 points.</source>
-        <translation>%2中%1のアチーブメントを取得し、%4ポイント中%3ポイントを獲得しました。</translation>
+        <translation>実績を %2 個中 %1 個解除し、合計 %4 ポイントのうち %3 ポイントを獲得しました。</translation>
     </message>
     <message>
         <source>
@@ -2981,7 +2981,7 @@ Please make sure it&apos;s connected.</source>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="156"/>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="162"/>
         <source>START</source>
-        <translation>スタート</translation>
+        <translation>開始</translation>
     </message>
 </context>
 <context>
@@ -3049,7 +3049,7 @@ Tip: Our app runs a Data Integrity Test to make sure that you are getting an acc
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>バックアップゲーム</translation>
+        <translation>ゲームをコピー</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
@@ -3063,7 +3063,7 @@ Tip: Transfer your homebrew game to a cartridge and play it on original hardware
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
         <source>Upload Homebrew</source>
-        <translation>Homebrewのアップロード</translation>
+        <translation>自作ソフトを書き込む</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="151"/>
@@ -3077,7 +3077,7 @@ Tip: Transfer your save to the computer, replace the battery and transfer it bac
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="156"/>
         <source>Backup Save</source>
-        <translation>セーブバックアップ</translation>
+        <translation>セーブをコピー</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="160"/>
@@ -3091,7 +3091,7 @@ Tip: Use external programs to trigger in-game events or customize gameplay.</sou
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="163"/>
         <source>Upload Save</source>
-        <translation>セーブアップロード</translation>
+        <translation>セーブを復元</translation>
     </message>
 </context>
 <context>
@@ -3241,7 +3241,7 @@ Please ensure your graphics drivers are up to date.</source>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
         <source>Backup Save</source>
-        <translation>セーブバックアップ</translation>
+        <translation>セーブをコピー</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="722"/>
@@ -5332,7 +5332,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="211"/>
         <source>%1/%2 achievements · %3/%4 points</source>
-        <translation>アチーブメント %1/%2 · ポイント %3/%4</translation>
+        <translation>実績 %1/%2 · ポイント %3/%4</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="244"/>
@@ -5347,7 +5347,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="303"/>
         <source>Completed — all achievements earned · %1 points.</source>
-        <translation>コンプリート — すべてのアチーブメントを獲得 · %1ポイント。</translation>
+        <translation>コンプリート — すべての実績を解除 · %1 ポイント。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="426"/>
@@ -5357,7 +5357,7 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="312"/>
         <source>Game beaten — %1/%2 achievements earned.</source>
-        <translation>ゲームクリア — アチーブメント %1/%2を獲得。</translation>
+        <translation>ゲームクリア — 実績を %1/%2 個解除しました。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="224"/>
@@ -5377,13 +5377,13 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="299"/>
         <source>Mastered — all %1 achievements unlocked.</source>
-        <translation>マスター — 全%1個のアチーブメントをアンロック。</translation>
+        <translation>マスター — 全 %1 個の実績を解除しました。</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="201"/>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="324"/>
         <source>No achievements available</source>
-        <translation>アチーブメントはありません</translation>
+        <translation>実績はありません</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="225"/>

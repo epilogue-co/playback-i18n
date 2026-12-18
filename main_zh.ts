@@ -193,7 +193,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="169"/>
         <source>I Understand</source>
-        <translation>我已知悉</translation>
+        <translation>我已了解</translation>
     </message>
     <message>
         <source>Enable predefined cheats or use cheats from the internet to transform how you play, from abilities and mechanics to audio effects. Make sure you have autosave disabled so that your cartridge&apos;s save isn&apos;t overwritten while you&apos;re running cheats.</source>
@@ -374,7 +374,7 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
         <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>你可以更改Operator设备的模拟内核。从网上下载内核或提供自己的内核，但请记住：只有部分内核是完全由Epilogue支持的，从而确保完整的功能兼容性。</translation>
+        <translation>你可以更换 Operator 使用的模拟器内核，既可以从网上下载，也可以使用已有的内核。Epilogue 仅在部分内核上支持全部功能。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -590,17 +590,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
         <source>Empty File Was Provided!</source>
-        <translation>提供的文件是空的！</translation>
+        <translation>文件为空！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="160"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> 似乎你尝试上传的自制软件被Playback检测到大小为0字节。请核实你上传的数据是否正确。</translation>
+        <translation> Playback 检测到自制游戏文件的大小为 0 字节。请确认所选文件正确且内容完整。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="170"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>上传自制软件命令失败！</translation>
+        <translation>无法开始写入自制软件！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="171"/>
@@ -697,17 +697,17 @@ Do not remove the cartridge while any operation is running.</source>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
         <source>Empty File Was Provided!</source>
-        <translation>提供的文件是空的！</translation>
+        <translation>文件为空！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="161"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> 似乎你尝试上传的自制软件被Playback检测到大小为0字节。请核实你上传的数据是否正确。</translation>
+        <translation> Playback 检测到自制游戏文件的大小为 0 字节。请确认所选文件正确且内容完整。</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="171"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>上传自制软件命令失败！</translation>
+        <translation>无法开始写入自制软件！</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="172"/>
@@ -861,7 +861,7 @@ OpenGL 详情:
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>存档数据加载失败！核心无法加载存档数据。</translation>
+        <translation>存档加载失败！内核无法加载存档数据。</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
@@ -1211,7 +1211,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="256"/>
         <source>Rebind keys</source>
-        <translation>重新绑定按键</translation>
+        <translation>重设按键</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="262"/>
@@ -1235,7 +1235,7 @@ please do not disconnect the device.</source>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="257"/>
         <source>Cancel rebind</source>
-        <translation>取消重新绑定</translation>
+        <translation>取消</translation>
     </message>
 </context>
 <context>
@@ -1583,7 +1583,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="377"/>
         <source>The file you have selected is %0, while the memory on the device is reported as %1. Would you like to proceed?</source>
-        <translation>你选择的文件大小为 %0，而设备上报告的内存大小为 %1。是否继续？</translation>
+        <translation>所选文件的大小为 %0，设备报告的存储容量为 %1。要继续吗？</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="140"/>
@@ -1686,12 +1686,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/NavbarComponents.cpp" line="132"/>
         <source>Nightly</source>
-        <translation>每晚</translation>
+        <translation>Nightly</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarComponents.cpp" line="130"/>
         <source>Debug</source>
-        <translation>调试</translation>
+        <translation>Debug</translation>
     </message>
 </context>
 <context>
@@ -1785,7 +1785,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
         <source>Upload Homebrew</source>
-        <translation>上传自制软件</translation>
+        <translation>写入自制软件</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="468"/>
@@ -1795,12 +1795,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="469"/>
         <source>Upload Save</source>
-        <translation>上传存档</translation>
+        <translation>恢复存档</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="470"/>
         <source>Photo Gallery</source>
-        <translation>图库</translation>
+        <translation>相册</translation>
     </message>
 </context>
 <context>
@@ -1862,7 +1862,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="362"/>
         <source>Photo Gallery</source>
-        <translation>图库</translation>
+        <translation>相册</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="356"/>
@@ -2255,7 +2255,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/core/ErrorMessages.h" line="26"/>
         <source>Follow this</source>
-        <translation>请遵循此</translation>
+        <translation>请按照</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
@@ -2265,7 +2265,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>for cleaning your cartridge pins.</source>
-        <translation>来清洁你的卡带触点。</translation>
+        <translation>中的步骤清洁卡带触点。</translation>
     </message>
     <message>
         <source>Enabled</source>
@@ -2339,7 +2339,7 @@ If you&apos;d like to easily remove all the pictures from your camera, without h
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="64"/>
         <source>Netplay error</source>
-        <translation>网络联机错误</translation>
+        <translation>联机错误</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="126"/>
@@ -2675,11 +2675,11 @@ Backups of the original save on the cartridge is made to the vault, however proc
 
 Would you like to proceed?
 </source>
-        <translation>模拟器核心报告的存档大小与我们在卡带上检测到的大小不同。
+        <translation>模拟器内核报告的存档大小与在卡带上检测到的大小不同。
 
-卡带上的原始存档会备份到 Vault，但继续可能会生成无法使用的存档。
+卡带上的原始存档会备份到 Vault，但继续操作可能会导致新存档无法使用。
 
-要继续吗？
+是否继续？
 </translation>
     </message>
     <message>
@@ -2763,12 +2763,12 @@ Would you like to proceed?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="127"/>
         <source>Failed to load state</source>
-        <translation>无法加载状态</translation>
+        <translation>无法加载即时存档</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="160"/>
         <source>Failed to delete state</source>
-        <translation>无法删除状态</translation>
+        <translation>无法删除即时存档</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="289"/>
@@ -3063,7 +3063,7 @@ Tip: Transfer your homebrew game to a cartridge and play it on original hardware
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
         <source>Upload Homebrew</source>
-        <translation>上传自制软件</translation>
+        <translation>写入自制软件</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="151"/>
@@ -3091,7 +3091,7 @@ Tip: Use external programs to trigger in-game events or customize gameplay.</sou
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="163"/>
         <source>Upload Save</source>
-        <translation>上传存档</translation>
+        <translation>恢复存档</translation>
     </message>
 </context>
 <context>

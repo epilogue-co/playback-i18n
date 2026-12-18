@@ -222,7 +222,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="207"/>
         <source>Load Custom Core</source>
-        <translation>Ladda anpassad kärna</translation>
+        <translation>Läs in egen kärna</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
@@ -247,7 +247,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="290"/>
         <source>Remove</source>
-        <translation>Ta Bort</translation>
+        <translation>Ta bort</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="291"/>
@@ -313,7 +313,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="143"/>
         <source>Rumble</source>
-        <translation>Vibration</translation>
+        <translation>Vibrationer</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="114"/>
@@ -358,7 +358,7 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
         <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Du kan byta emuleringskärna för din Operator-enhet. Ladda ner en kärna online eller använd en egen, men kom ihåg: bara vissa kärnor har fullt stöd från Epilogue och garanterar fullständig funktionskompatibilitet.</translation>
+        <translation>Du kan byta emuleringskärna för din Operator. Ladda ner en kärna eller använd en egen. Epilogue stöder alla funktioner för ett urval av kärnor.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
@@ -560,22 +560,22 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
         <source>Empty File Was Provided!</source>
-        <translation>En tom fil angavs!</translation>
+        <translation>Filen är tom!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="160"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation>Det verkar som att homebrew-spelet du försöker ladda upp har upptäckts av Playback som 0 byte stort. Kontrollera att data du försöker ladda upp är korrekta.</translation>
+        <translation> Enligt Playback är filen med homebrew-spelet 0 byte stor. Kontrollera att du har valt rätt fil och att den är fullständig.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="170"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Kommandot för att ladda upp homebrew misslyckades!</translation>
+        <translation>Det gick inte att börja skriva homebrew-spelet!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="171"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Ett fel uppstod när kommandot för homebrew-uppladdning skulle startas. Starta om programmet och anslut Operator-enheten igen. Om problemet kvarstår, kontakta vårt supportteam.</translation>
+        <translation>Det gick inte att börja skriva homebrew-spelet. Starta om appen och anslut din Operator igen. Kontakta supporten om problemet kvarstår.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="199"/>
@@ -661,22 +661,22 @@ Ta inte ut kassetten medan en åtgärd pågår.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
         <source>Empty File Was Provided!</source>
-        <translation>En tom fil angavs!</translation>
+        <translation>Filen är tom!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="161"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation>Det verkar som att homebrew-spelet du försöker ladda upp har upptäckts av Playback som 0 byte stort. Kontrollera att data du försöker ladda upp är korrekta.</translation>
+        <translation> Enligt Playback är filen med homebrew-spelet 0 byte stor. Kontrollera att du har valt rätt fil och att den är fullständig.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="171"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Kommandot för att ladda upp homebrew misslyckades!</translation>
+        <translation>Det gick inte att börja skriva homebrew-spelet!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="172"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Ett fel uppstod när kommandot för homebrew-uppladdning skulle startas. Starta om programmet och anslut Operator-enheten igen. Om problemet kvarstår, kontakta vårt supportteam.</translation>
+        <translation>Det gick inte att börja skriva homebrew-spelet. Starta om appen och anslut din Operator igen. Kontakta supporten om problemet kvarstår.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="189"/>
@@ -1060,7 +1060,7 @@ koppla inte från enheten.</translation>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="57"/>
         <source>Play</source>
-        <translation>Spela</translation>
+        <translation>Starta spelet</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="59"/>
@@ -1075,7 +1075,7 @@ koppla inte från enheten.</translation>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="63"/>
         <source>Fast Forward</source>
-        <translation>Snabbspolning framåt</translation>
+        <translation>Snabbspola framåt</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="65"/>
@@ -1116,12 +1116,12 @@ koppla inte från enheten.</translation>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="256"/>
         <source>Rebind keys</source>
-        <translation>Ändra tangentbindningar</translation>
+        <translation>Ändra tangenter</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="257"/>
         <source>Cancel rebind</source>
-        <translation>Avbryt ombindning</translation>
+        <translation>Avbryt</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="262"/>
@@ -1167,8 +1167,7 @@ koppla inte från enheten.</translation>
     <message>
         <location filename="../src/platform/desktop/IntegrationsLoginWindow.cpp" line="92"/>
         <source>Don&apos;t have a %1 account?&lt;br&gt;&lt;a style=&apos;color: #158EFF&apos; href=&quot;%2&quot;&gt;Sign up&lt;/a&gt;</source>
-        <translation>Har du inget %1-konto?&lt;br&gt;&lt;a style=&apos;color: 
-#158EFF&apos; href=&quot;%2&quot;&gt;Registrera dig&lt;/a&gt;</translation>
+        <translation>Har du inget %1-konto?&lt;br&gt;&lt;a style=&apos;color: #158EFF&apos; href=&quot;%2&quot;&gt;Registrera dig&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -1372,7 +1371,7 @@ Du kan prova att rengöra kassetten och sätta i den i enheten igen.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>Säkerhetskopiering slutförd</translation>
+        <translation>Spelet har kopierats</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -1393,7 +1392,7 @@ Du kan prova att rengöra kassetten och sätta i den i enheten igen.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
         <source>Save Backup Complete</source>
-        <translation>Säkerhetskopiering av sparfil slutförd</translation>
+        <translation>Sparfilen har kopierats</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="199"/>
@@ -1413,7 +1412,7 @@ Du kan prova att rengöra kassetten och sätta i den i enheten igen.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>Säkerhetskopieringen misslyckades</translation>
+        <translation>Kunde inte kopiera spelet</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -1433,7 +1432,7 @@ Du kan prova att rengöra kassetten och sätta i den i enheten igen.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
         <source>Save Backup Failed</source>
-        <translation>Säkerhetskopiering av sparfil misslyckades</translation>
+        <translation>Kunde inte kopiera sparfilen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="249"/>
@@ -1484,7 +1483,7 @@ Du kan prova att rengöra kassetten och sätta i den i enheten igen.
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="377"/>
         <source>The file you have selected is %0, while the memory on the device is reported as %1. Would you like to proceed?</source>
-        <translation>Filen du har valt är %0, medan enhetens minne uppges vara %1. Vill du fortsätta?</translation>
+        <translation>Den valda filen är %0 stor. Enheten anger att lagringskapaciteten är %1. Vill du fortsätta?</translation>
     </message>
 </context>
 <context>
@@ -1571,7 +1570,7 @@ Du kan prova att rengöra kassetten och sätta i den i enheten igen.
     <message>
         <location filename="../src/platform/desktop/NavbarComponents.cpp" line="130"/>
         <source>Debug</source>
-        <translation>Felsökning</translation>
+        <translation>Debug</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarComponents.cpp" line="132"/>
@@ -1665,22 +1664,22 @@ Du kan prova att rengöra kassetten och sätta i den i enheten igen.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>Säkerhetskopiera spel</translation>
+        <translation>Kopiera spel</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
         <source>Upload Homebrew</source>
-        <translation>Ladda upp homebrew</translation>
+        <translation>Skriv homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="468"/>
         <source>Backup Save</source>
-        <translation>Säkerhetskopiera sparfil</translation>
+        <translation>Kopiera sparfil</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="469"/>
         <source>Upload Save</source>
-        <translation>Ladda upp sparfil</translation>
+        <translation>Återställ sparfil</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="470"/>
@@ -2098,7 +2097,7 @@ Om du enkelt vill ta bort alla bilder från kameran, utan att behöva radera dem
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>for cleaning your cartridge pins.</source>
-        <translation>för att rengöra kassettens kontaktstift.</translation>
+        <translation>för att rengöra kassettens kontakter.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="6"/>
@@ -2463,12 +2462,12 @@ Vill du fortsätta?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="127"/>
         <source>Failed to load state</source>
-        <translation>Kunde inte läsa in tillståndet</translation>
+        <translation>Kunde inte läsa in snabbsparningen</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="160"/>
         <source>Failed to delete state</source>
-        <translation>Kunde inte ta bort tillståndet</translation>
+        <translation>Kunde inte ta bort snabbsparningen</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="289"/>
@@ -2718,7 +2717,7 @@ Tips: Vår app kör ett dataintegritetstest för att säkerställa att du får e
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>Säkerhetskopiera spel</translation>
+        <translation>Kopiera spel</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
@@ -2732,7 +2731,7 @@ Tips: Överför ditt homebrew-spel till en kassett och spela det på originalhå
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
         <source>Upload Homebrew</source>
-        <translation>Ladda upp homebrew</translation>
+        <translation>Skriv homebrew</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="151"/>
@@ -2746,7 +2745,7 @@ Tips: Överför sparfilen till datorn, byt batteri och för sedan tillbaka den t
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="156"/>
         <source>Backup Save</source>
-        <translation>Säkerhetskopiera sparfil</translation>
+        <translation>Kopiera sparfil</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="160"/>
@@ -2760,7 +2759,7 @@ Tips: Använd externa program för att utlösa händelser i spelet eller anpassa
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="163"/>
         <source>Upload Save</source>
-        <translation>Ladda upp sparfil</translation>
+        <translation>Återställ sparfil</translation>
     </message>
 </context>
 <context>
@@ -2894,7 +2893,7 @@ Kontrollera att dina grafikdrivrutiner är uppdaterade.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
         <source>Backup Save</source>
-        <translation>Säkerhetskopiera sparfil</translation>
+        <translation>Kopiera sparfil</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="722"/>
