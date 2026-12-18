@@ -1895,7 +1895,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>Η αντιγραφή της ROM ολοκληρώθηκε</translation>
+        <translation>Η αντιγραφή του παιχνιδιού ολοκληρώθηκε</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -1936,7 +1936,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>Αποτυχία αντιγραφής της ROM</translation>
+        <translation>Αποτυχία αντιγραφής του παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -2044,12 +2044,12 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="238"/>
         <source>Loading save...</source>
-        <translation>Φόρτωση δεδομένων…</translation>
+        <translation>Φόρτωση αποθήκευσης…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="240"/>
         <source>Writing save...</source>
-        <translation>Εγγραφή δεδομένων…</translation>
+        <translation>Εγγραφή αποθήκευσης…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="242"/>
@@ -2212,7 +2212,7 @@ You can try cleaning then re-inserting the cartridge into the device.
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>Αντιγραφή ROM</translation>
+        <translation>Αντιγραφή παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
@@ -3618,7 +3618,7 @@ Tip: Our app runs a Data Integrity Test to make sure that you are getting an acc
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>Αντιγραφή ROM</translation>
+        <translation>Αντιγραφή παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
@@ -8363,7 +8363,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
         <source>Backing up game</source>
-        <translation>Αντιγραφή ROM</translation>
+        <translation>Αντιγραφή παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
@@ -8378,7 +8378,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="118"/>
         <source>Writing game</source>
-        <translation>Εγγραφή ROM</translation>
+        <translation>Εγγραφή παιχνιδιού</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="122"/>
@@ -8388,12 +8388,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
         <source>Backing up save</source>
-        <translation>Αντίγραφο ασφαλείας</translation>
+        <translation>Αντίγραφο αποθήκευσης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
         <source>Loading save</source>
-        <translation>Φόρτωση δεδομένων</translation>
+        <translation>Φόρτωση αποθήκευσης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="128"/>
@@ -8403,12 +8403,12 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
         <source>Uploading save</source>
-        <translation>Επαναφορά</translation>
+        <translation>Επαναφορά αποθήκευσης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
         <source>Writing save</source>
-        <translation>Εγγραφή δεδομένων</translation>
+        <translation>Εγγραφή αποθήκευσης</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="133"/>
