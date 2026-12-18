@@ -1370,7 +1370,7 @@ Vendor: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="268"/>
         <source>Fast-forward speed multiplier (Re-enable)</source>
-        <translation>Multiplicator de viteză de avansare rapidă (Reactivare)</translation>
+        <translation>Multiplicator de viteză de derulare înainte (Reactivare)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="281"/>
@@ -3180,7 +3180,7 @@ Cu butonul de ștergere de mai jos poți șterge toate fotografiile de pe camer�
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="85"/>
         <source>Room not found. The code may have expired or been mistyped.</source>
-        <translation>Nu am găsit camera. E posibil să fi introdus greșit codul sau să fi expirat.</translation>
+        <translation>Nu am găsit camera. Codul poate să fi expirat sau să fi fost introdus greșit.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="97"/>
@@ -3929,7 +3929,7 @@ Verifică dacă este conectat.</translation>
         <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. You can use the file with other emulators, software or hardware.
 
 Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
-        <translation>Fă o copie de arhivă a unei casete care îți aparține și păstreaz-o pe calculator, ca jocul să nu se piardă dacă se strică caseta. Poți folosi fișierul cu alte emulatoare, software sau hardware.
+        <translation>Fă o copie de arhivă a unei casete care îți aparține și păstrează-o pe calculator, ca jocul să nu se piardă dacă se strică caseta. Poți folosi fișierul cu alte emulatoare, software sau hardware.
 
 Sfat: Playback verifică integritatea datelor ca să confirme că această copie corespunde conținutului de pe casetă.</translation>
     </message>
@@ -8380,7 +8380,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="627"/>
         <source>Leave this on for faster emulation. Turn it off to try the slower compatibility mode if a game has problems.</source>
-        <translation>Lasă opțiunea activată pentru o emulare mai rapidă. Dacă un joc are probleme, dezactiveaz-o pentru a încerca modul de compatibilitate, care e mai lent.</translation>
+        <translation>Lasă opțiunea activată pentru o emulare mai rapidă. Dacă un joc are probleme, dezactivează-o pentru a încerca modul de compatibilitate, care e mai lent.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="633"/>
@@ -8741,7 +8741,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
         <source>Uploading save</source>
-        <translation>Se transferă salvarea</translation>
+        <translation>Se scrie salvarea</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
