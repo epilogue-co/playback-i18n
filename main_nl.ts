@@ -48,22 +48,32 @@
         <source>Software License Agreement</source>
         <translation>Softwarelicentieovereenkomst</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/AboutWindow.cpp" line="224"/>
+        <source>Calibration</source>
+        <translation>Kalibratie</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/AboutWindow.cpp" line="225"/>
+        <source>View</source>
+        <translation>Bekijken</translation>
+    </message>
 </context>
 <context>
     <name>AppTour</name>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="63"/>
         <source>Welcome to the Playback Tour!</source>
-        <translation>Welkom bij de Playback Tour!</translation>
+        <translation>Welkom bij Playback!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="64"/>
         <source>Let’s check out some of the app’s main features.
 
 P.S. If you choose to skip the tour now, you won’t be prompted to take it again.</source>
-        <translation>Laten we enkele hoofdfuncties van de app bekijken.
+        <translation>Maak kennis met de belangrijkste functies van de app.
 
-P.S. Als je de tour nu overslaat, wordt deze niet opnieuw aangeboden.</translation>
+Als je de rondleiding nu overslaat, krijg je die niet opnieuw aangeboden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
@@ -73,7 +83,7 @@ P.S. Als je de tour nu overslaat, wordt deze niet opnieuw aangeboden.</translati
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="67"/>
         <source>Skip Tour</source>
-        <translation>Tour overslaan</translation>
+        <translation>Overslaan</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
@@ -83,7 +93,7 @@ P.S. Als je de tour nu overslaat, wordt deze niet opnieuw aangeboden.</translati
     <message>
         <location filename="../src/platform/desktop/AppTour.cpp" line="74"/>
         <source>End Tour</source>
-        <translation>Tour beëindigen</translation>
+        <translation>Afronden</translation>
     </message>
 </context>
 <context>
@@ -105,7 +115,7 @@ P.S. Als je de tour nu overslaat, wordt deze niet opnieuw aangeboden.</translati
     <message>
         <location filename="../src/platform/desktop/CartDetailsWidget.cpp" line="478"/>
         <source>The description of this cartridge can’t be displayed since it’s not in our database. You can use the link below to open a ticket and we’ll add the game info to the database. Please feel free to contact us even if it’s a homebrew game you made if you’d like to have your artwork displayed here.</source>
-        <translation>De beschrijving van deze cartridge kan niet worden weergegeven omdat het niet in onze database zit. Je kunt de onderstaande link gebruiken om een ticket te openen, dan voegen we de spelinformatie toe aan de database. Voel je vrij om contact met ons op te nemen, zelfs als het een zelfgemaakt spel is, als je wilt dat je artwork hier wordt weergegeven.</translation>
+        <translation>De beschrijving van deze cartridge kan niet worden weergegeven omdat deze niet in onze database staat. Je kunt de onderstaande link gebruiken om een ticket te openen, dan voegen we de spelinformatie toe aan de database. Voel je vrij om contact met ons op te nemen, zelfs als het een zelfgemaakt spel is, als je wilt dat je artwork hier wordt weergegeven.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CartDetailsWidget.cpp" line="483"/>
@@ -150,7 +160,7 @@ P.S. Als je de tour nu overslaat, wordt deze niet opnieuw aangeboden.</translati
     <message>
         <location filename="../src/platform/desktop/CartDetailsWidget.cpp" line="677"/>
         <source>Tip: Learn how to use your GB Camera as a webcam &lt;a href=&apos;https://support.epilogue.co/hc/en-us/articles/19387756265244&apos; style=&apos;color:white;&apos;&gt;with this tutorial&lt;/a&gt;.</source>
-        <translation>Tip: Ontdek hoe je je GB Camera als webcam kunt gebruiken &lt;a href=&apos;https://support.epilogue.co/hc/en-us/articles/19387756265244&apos; style=&apos;color:white;&apos;&gt;met deze handleiding&lt;/a&gt;.</translation>
+        <translation>Tip: ontdek hoe je je GB Camera als webcam kunt gebruiken &lt;a href=&apos;https://support.epilogue.co/hc/en-us/articles/19387756265244&apos; style=&apos;color:white;&apos;&gt;met deze handleiding&lt;/a&gt;.</translation>
     </message>
 </context>
 <context>
@@ -164,8 +174,8 @@ P.S. Als je de tour nu overslaat, wordt deze niet opnieuw aangeboden.</translati
         <location filename="../src/platform/desktop/CartSearchPage.cpp" line="52"/>
         <source>Make sure your cartridge is properly inserted and its pins are clean.
 Do not remove the cartridge while any operation is running.</source>
-        <translation>Zorg ervoor dat de cartridge goed is geplaatst en dat de pennen schoon zijn.
-Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
+        <translation>Controleer of de cartridge goed is geplaatst en de contactpunten schoon zijn.
+Haal de cartridge er niet uit zolang er een bewerking bezig is.</translation>
     </message>
 </context>
 <context>
@@ -178,17 +188,17 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="133"/>
         <source>You have the option to use default or custom cheats to transform the way you experience the game. But cheats modify the game&apos;s RAM, so they can sometimes cause crashes or other forms of instability. Our cheats database draws information from multiple sources, but it is not completed with every existing cheat code. If anything is missing, please use the custom cheat code option. Disable Autosave so that the save on your cartridge is not corrupted while cheats are running.</source>
-        <translation>Je hebt de mogelijkheid om standaard of aangepaste cheats te gebruiken om de manier waarop je het spel ervaart te veranderen. Cheats wijzigen echter het RAM van het spel, waardoor ze soms crashes of andere vormen van instabiliteit kunnen veroorzaken. Onze cheats-database verzamelt informatie uit meerdere bronnen, maar bevat niet elke bestaande cheatcode. Gebruik de optie voor aangepaste cheatcodes als er iets ontbreekt. Schakel Autosave uit zodat de opgeslagen gegevens op je cartridge niet beschadigd raken terwijl cheats actief zijn.</translation>
+        <translation>Met standaardcheats en eigen cheats kun je een spel aanpassen. Cheats veranderen het RAM van het spel en kunnen het soms laten vastlopen. Onze database bevat cheats uit verschillende bronnen. Ontbreekt er een code? Voeg die dan zelf toe. Schakel automatisch opslaan uit om het savebestand op je cartridge te beschermen zolang je cheats gebruikt.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="157"/>
         <source>Before you enable cheats...</source>
-        <translation>Voordat je cheats inschakelt...</translation>
+        <translation>Voordat je cheats inschakelt…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="158"/>
         <source>Disable the Autosave setting so that your save data is not accidentally overwritten.&lt;br&gt;&lt;br&gt;Backup your data before applying cheats because they write directly to the game&apos;s RAM and can cause an emulator crash or other system instability issues during this process.&lt;br&gt;&lt;br&gt;Check our database of default cheat codes. For anything else that is not already listed, use the custom cheat code option. Behaviours may differ across regions or versions of the same game, and some cheats may not be available. Double-check that your custom code is from a reputable source.&lt;br&gt;&lt;br&gt;If a cheat encounters issues, disable it and reload the game.</source>
-        <translation>Schakel de Autosave-instelling uit zodat je opgeslagen gegevens niet per ongeluk worden overschreven.&lt;br&gt;&lt;br&gt;Maak een back-up van je gegevens voordat je cheats toepast, want ze schrijven rechtstreeks naar het RAM van het spel en kunnen tijdens dit proces een emulatorcrash of andere problemen met systeemstabiliteit veroorzaken.&lt;br&gt;&lt;br&gt;Bekijk onze database met standaard cheatcodes. Gebruik voor alles wat nog niet in de lijst staat de optie voor aangepaste cheatcodes. Het gedrag kan verschillen per regio of versie van hetzelfde spel, en sommige cheats zijn mogelijk niet beschikbaar. Controleer of je aangepaste code afkomstig is uit een betrouwbare bron.&lt;br&gt;&lt;br&gt;Als een cheat problemen veroorzaakt, schakel deze dan uit en laad het spel opnieuw.</translation>
+        <translation>Schakel automatisch opslaan uit zodat je savebestand niet per ongeluk wordt overschreven.&lt;br&gt;&lt;br&gt;Maak een back-up van je gegevens voordat je cheats toepast, want ze schrijven rechtstreeks naar het RAM van het spel en kunnen tijdens dit proces een emulatorcrash of andere problemen met systeemstabiliteit veroorzaken.&lt;br&gt;&lt;br&gt;Bekijk onze database met standaard cheatcodes. Gebruik voor alles wat nog niet in de lijst staat de optie voor aangepaste cheatcodes. Het gedrag kan verschillen per regio of versie van hetzelfde spel, en sommige cheats zijn mogelijk niet beschikbaar. Controleer of je aangepaste code afkomstig is uit een betrouwbare bron.&lt;br&gt;&lt;br&gt;Als een cheat problemen veroorzaakt, schakel deze dan uit en laad het spel opnieuw.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CheatCodesScreen.cpp" line="169"/>
@@ -198,6 +208,121 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <source>Enable predefined cheats or use cheats from the internet to transform how you play, from abilities and mechanics to audio effects. Make sure you have autosave disabled so that your cartridge&apos;s save isn&apos;t overwritten while you&apos;re running cheats.</source>
         <translation type="vanished">Schakel vooraf gedefinieerde cheats in of gebruik cheats van het internet om je spel te veranderen, van vaardigheden en mechanica tot geluidseffecten. Zorg ervoor dat autosave is uitgeschakeld, zodat de opslag van je cartridge niet wordt overschreven terwijl je cheats uitvoert.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="8"/>
+        <source>Cheats write to the game&apos;s memory and can crash it. Turn off Autosave before using them, so your cartridge&apos;s save stays safe. Turning off a database cheat stops future writes. Earlier changes may last until you reload.</source>
+        <translation>Cheats schrijven naar het geheugen van het spel en kunnen het laten vastlopen. Schakel automatisch opslaan eerst uit om het savebestand op je cartridge te beschermen. Als je een cheat uit de database uitzet, schrijft die niets meer naar het geheugen. Eerdere wijzigingen kunnen actief blijven tot je het spel opnieuw laadt.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="14"/>
+        <source>Cheat Database</source>
+        <translation>Cheatdatabase</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="18"/>
+        <source>Codes for %1. Not every cheat is here.</source>
+        <translation>Codes voor %1. De lijst bevat niet alle cheats.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="22"/>
+        <source>Search cheats</source>
+        <translation>Cheats zoeken</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="26"/>
+        <source>No cheats match “%1”.</source>
+        <translation>Geen cheats gevonden voor ‘%1’.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="30"/>
+        <source>Previous</source>
+        <translation>Vorige</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="34"/>
+        <source>Next</source>
+        <translation>Volgende</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="38"/>
+        <source>%1–%2 of %3</source>
+        <translation>%1–%2 van %3</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="42"/>
+        <source>Cheats matching “%1”</source>
+        <translation>Cheats voor ‘%1’</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="46"/>
+        <source>Compatible</source>
+        <translation>Compatibel</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="50"/>
+        <source>Untested</source>
+        <translation>Niet getest</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="54"/>
+        <source>Not yet tested with this version of the game. Some may not work.</source>
+        <translation>Deze cheats zijn nog niet getest met deze versie van het spel. Sommige werken mogelijk niet.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="58"/>
+        <source>Untested cheats (%1)</source>
+        <translation>Ongeteste cheats (%1)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="62"/>
+        <source>Custom Cheats</source>
+        <translation>Eigen cheats</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="66"/>
+        <source>Codes you add yourself, kept for this game. Only use codes from a source you trust.</source>
+        <translation>Codes die je zelf toevoegt, worden voor dit spel bewaard. Gebruik alleen codes uit een betrouwbare bron.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="70"/>
+        <source>+  Add cheat</source>
+        <translation>+  Nieuwe cheat</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="74"/>
+        <source>Name</source>
+        <translation>Naam</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="78"/>
+        <source>Code</source>
+        <translation>Code</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="82"/>
+        <source>Save</source>
+        <translation>Opslaan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="86"/>
+        <source>Cancel</source>
+        <translation>Annuleren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="90"/>
+        <source>Edit</source>
+        <translation>Bewerken</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="94"/>
+        <source>Remove</source>
+        <translation>Verwijderen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/CheatCodesText.cpp" line="98"/>
+        <source>On until the game is reloaded</source>
+        <translation>Aan tot het spel opnieuw wordt geladen</translation>
     </message>
 </context>
 <context>
@@ -234,7 +359,7 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="207"/>
         <source>Load Custom Core</source>
-        <translation>Aangepaste core laden</translation>
+        <translation>Eigen core laden</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCardWidget.cpp" line="208"/>
@@ -300,7 +425,7 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="138"/>
         <source>Cartridge Autosave</source>
-        <translation>Automatisch opslaan cartridge</translation>
+        <translation>Automatisch opslaan op de cartridge</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreCapabilitiesWidget.cpp" line="139"/>
@@ -339,7 +464,7 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="112"/>
         <source>Link Cable</source>
-        <translation>Link-kabel</translation>
+        <translation>Link Cable</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCorePresentation.cpp" line="110"/>
@@ -373,13 +498,13 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="255"/>
-        <source>You can change the emulation core for your Operator device. Download a core online or provide your own, but remember: only some cores are fully supported by Epilogue ensure complete feature compatibility.</source>
-        <translation>Je kunt de emulatie-core voor je Operator-apparaat wijzigen. Download een core online of gebruik je eigen core, maar onthoud: slechts enkele cores worden volledig ondersteund door Epilogue om volledige functiecompatibiliteit te garanderen.</translation>
+        <source>Choose an emulation core for your Operator. Download one in Playback or use your own. Some features may be unavailable with cores that Epilogue doesn&apos;t fully support.</source>
+        <translation>Kies een core voor je Operator. Download er een via Playback of gebruik je eigen core. Als Epilogue de core niet volledig ondersteunt, zijn sommige functies mogelijk niet beschikbaar.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="259"/>
         <source>Custom Core</source>
-        <translation>Aangepaste core</translation>
+        <translation>Eigen core</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CoreSelectorScreen.cpp" line="260"/>
@@ -389,7 +514,7 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsDescriptions.qml" line="6"/>
         <source>You can change the emulation core for your Operator device.</source>
-        <translation>Je kunt de emulatiecore voor je Operator wijzigen.</translation>
+        <translation>Je kunt een andere core voor je Operator kiezen.</translation>
     </message>
 </context>
 <context>
@@ -431,12 +556,12 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="182"/>
         <source>Custom Cheats</source>
-        <translation>Aangepaste cheats</translation>
+        <translation>Eigen cheats</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="183"/>
         <source>Add your own custom cheats...</source>
-        <translation>Voeg je eigen cheats toe...</translation>
+        <translation>Voeg je eigen cheats toe…</translation>
     </message>
     <message>
         <source>Description</source>
@@ -456,12 +581,12 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="282"/>
         <source>Description...</source>
-        <translation>Beschrijving...</translation>
+        <translation>Beschrijving…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/CustomCheatCodesWidget.cpp" line="283"/>
         <source>Code...</source>
-        <translation>Code...</translation>
+        <translation>Code…</translation>
     </message>
 </context>
 <context>
@@ -490,7 +615,7 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/platform/desktop/DatabaseCheatCodesWidget.cpp" line="120"/>
         <source>Search...</source>
-        <translation>Zoeken...</translation>
+        <translation>Zoeken…</translation>
     </message>
 </context>
 <context>
@@ -498,7 +623,7 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/platform/desktop/DeadzoneWidget.cpp" line="26"/>
         <source>Joystick Deadzone</source>
-        <translation>Joystick-deadzone</translation>
+        <translation>Dode zone van de joystick</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeadzoneWidget.cpp" line="65"/>
@@ -534,12 +659,12 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="298"/>
         <source>Save data integrity check failed!</source>
-        <translation>Integriteitscontrole opslaan mislukt!</translation>
+        <translation>Integriteitscontrole van het savebestand mislukt!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceBase.cpp" line="299"/>
         <source>The save data appears to be inconsistent between read cycles. Please clean the cartridge pins and try again.</source>
-        <translation>De opslaggegevens lijken inconsistent tussen de leescycli. Reinig de pennen van de cartridge en probeer het opnieuw.</translation>
+        <translation>Het savebestand verschilt per leespoging. Maak de contactpunten van de cartridge schoon en probeer het opnieuw.</translation>
     </message>
 </context>
 <context>
@@ -547,22 +672,22 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="150"/>
         <source>Static</source>
-        <translation>Statisch</translation>
+        <translation>Continu</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="152"/>
         <source>Dark</source>
-        <translation>Donker</translation>
+        <translation>Uit</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="154"/>
         <source>Pulse</source>
-        <translation>Puls</translation>
+        <translation>Pulseren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="156"/>
         <source>Strobe</source>
-        <translation>Stroboscoop</translation>
+        <translation>Knipperen</translation>
     </message>
 </context>
 <context>
@@ -575,7 +700,7 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="71"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playback heeft een probleem met de contactverbinding gedetecteerd. Reinig de pennen van de cartridge, plaats de cartridge correct terug en probeer het opnieuw voor een betere nauwkeurigheid.</translation>
+        <translation>Playback heeft een slecht contact vastgesteld. Maak de contactpunten van de cartridge schoon, plaats de cartridge opnieuw en probeer het nog eens.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="126"/>
@@ -585,47 +710,52 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="127"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback heeft een discrepantie gedetecteerd tussen de verwachte spelgegevens en de back-upgegevens. Maak de pinnen van de cartridge schoon en probeer het opnieuw om de nauwkeurigheid te garanderen.</translation>
+        <translation>Playback heeft een verschil gevonden tussen de verwachte spelgegevens en de back-up. Maak de contactpunten van de cartridge schoon en probeer het opnieuw.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="159"/>
         <source>Empty File Was Provided!</source>
-        <translation>Leeg bestand werd geleverd!</translation>
+        <translation>Het bestand is leeg!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="160"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> Het lijkt erop dat de homebrew game die je probeert te uploaden door Playback is gedetecteerd als 0 bytes. Controleer of de gegevens die je probeert te uploaden correct zijn.</translation>
+        <translation> Volgens Playback is het bestand van het homebrewspel 0 bytes groot. Controleer of je het juiste bestand hebt gekozen en of het volledig is.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="170"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Upload homebrew commando mislukt!</translation>
+        <translation>Kan het schrijven van het homebrewspel niet starten!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="171"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Er is een fout opgetreden tijdens de poging om het homebrew uploadcommando te starten. Start de toepassing opnieuw en sluit het Operator-apparaat opnieuw aan. Als het probleem zich blijft voordoen, neem dan contact op met ons ondersteuningsteam.</translation>
+        <translation>Het schrijven van het homebrewspel kon niet worden gestart. Start de app opnieuw en sluit je Operator opnieuw aan. Neem contact op met ons supportteam als het probleem aanhoudt.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="199"/>
         <source>Homebrew Cartridge Erase Failed!</source>
-        <translation>Wissen van homebrew-cartridge mislukt!</translation>
+        <translation>Wissen van homebrewcartridge mislukt!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="200"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>Playback kon de inhoud van de homebrew-cartridge niet verwijderen. Maak de pinnen van de cartridge schoon en probeer het opnieuw. Als het probleem zich blijft voordoen, neem dan contact op met ons ondersteuningsteam.</translation>
+        <translation>Playback kon de inhoud van de homebrewcartridge niet wissen. Maak de contactpunten van de cartridge schoon en probeer het opnieuw. Neem contact op met ons supportteam als het probleem aanhoudt.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="219"/>
         <source>Homebrew Cartridge Data Integrity Check Failed!</source>
-        <translation>Gegevensintegriteitscontrole homebrew cartridge mislukt!</translation>
+        <translation>Integriteitscontrole van homebrewcartridge mislukt!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="220"/>
         <source>The cartridge was erased successfully, but the data written does not match the data read back. This issue might occur with some homebrew cartridges. Make sure the game is playable, either by testing on an original console or in the Playback app.</source>
-        <translation>De cartridge is succesvol gewist, maar de geschreven gegevens komen niet overeen met de teruggelezen gegevens. Dit probleem kan zich voordoen bij sommige homebrew-cartridges. Controleer of het spel speelbaar is, door het te testen op een originele console of in de Playback-app.</translation>
+        <translation>De cartridge is succesvol gewist, maar de geschreven gegevens komen niet overeen met de teruggelezen gegevens. Dit probleem kan zich voordoen bij sommige homebrewcartridges. Controleer of het spel speelbaar is, door het te testen op een originele console of in de Playback-app.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
+        <source>Homebrew integrity check failed</source>
+        <translation>Integriteitscontrole van homebrew mislukt</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="256"/>
@@ -640,22 +770,22 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Write save failed</source>
-        <translation>Opslaan mislukt</translation>
+        <translation>Schrijven van savebestand mislukt</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="378"/>
         <source>Failed to send write save command to device.</source>
-        <translation>Mislukt bij het verzenden van de opdracht Write Save naar het apparaat.</translation>
+        <translation>De opdracht om het savebestand te schrijven kon niet naar het apparaat worden gestuurd.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="416"/>
         <source>Save Data Integrity Check Failed!</source>
-        <translation>Controle gegevensintegriteit opslaan mislukt!</translation>
+        <translation>Integriteitscontrole van het savebestand mislukt!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareOperations.cpp" line="417"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>De gegevens die naar de cartridge worden geschreven komen niet overeen met de gegevens die worden teruggelezen. Reinig de pennen van de cartridge en probeer het opnieuw om consistentie te garanderen.</translation>
+        <translation>Het teruggelezen savebestand komt niet overeen met wat er op de cartridge is geschreven. Maak de contactpunten van de cartridge schoon en probeer het opnieuw.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardware.cpp" line="198"/>
@@ -682,7 +812,7 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="79"/>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="283"/>
         <source>Playback detected a contact connection issue. Please clean the cartridge pins, reinsert the cartridge properly, and try again for improved accuracy.</source>
-        <translation>Playback heeft een probleem met de contactverbinding gedetecteerd. Reinig de pennen van de cartridge, plaats de cartridge correct terug en probeer het opnieuw voor een betere nauwkeurigheid.</translation>
+        <translation>Playback heeft een slecht contact vastgesteld. Maak de contactpunten van de cartridge schoon, plaats de cartridge opnieuw en probeer het nog eens.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="134"/>
@@ -692,57 +822,57 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="135"/>
         <source>Playback detected a discrepancy between the expected game data and the backed up data. Please clean the cartridge pins and try again to ensure accuracy.</source>
-        <translation>Playback heeft een discrepantie gedetecteerd tussen de verwachte spelgegevens en de back-upgegevens. Maak de pinnen van de cartridge schoon en probeer het opnieuw om de nauwkeurigheid te garanderen.</translation>
+        <translation>Playback heeft een verschil gevonden tussen de verwachte spelgegevens en de back-up. Maak de contactpunten van de cartridge schoon en probeer het opnieuw.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="160"/>
         <source>Empty File Was Provided!</source>
-        <translation>Leeg bestand werd geleverd!</translation>
+        <translation>Het bestand is leeg!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="161"/>
         <source> It looks like the homebrew game you&apos;re trying to upload has been detected by Playback as having 0 bytes. Please verify that the data you&apos;re attempting to upload is accurate.</source>
-        <translation> Het lijkt erop dat de homebrew game die je probeert te uploaden door Playback is gedetecteerd als 0 bytes. Controleer of de gegevens die je probeert te uploaden correct zijn.</translation>
+        <translation> Volgens Playback is het bestand van het homebrewspel 0 bytes groot. Controleer of je het juiste bestand hebt gekozen en of het volledig is.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="171"/>
         <source>Upload Homebrew Command Failed!</source>
-        <translation>Upload homebrew commando mislukt!</translation>
+        <translation>Kan het schrijven van het homebrewspel niet starten!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="172"/>
         <source>An error occurred while attempting to start the homebrew upload command. Please restart the application and reconnect the Operator device. If the problem continues, contact our Support team.</source>
-        <translation>Er is een fout opgetreden tijdens de poging om het homebrew uploadcommando te starten. Start de toepassing opnieuw en sluit het Operator-apparaat opnieuw aan. Als het probleem zich blijft voordoen, neem dan contact op met ons ondersteuningsteam.</translation>
+        <translation>Het schrijven van het homebrewspel kon niet worden gestart. Start de app opnieuw en sluit je Operator opnieuw aan. Neem contact op met ons supportteam als het probleem aanhoudt.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="189"/>
         <source>Homebrew Cartridge Erase Failed!</source>
-        <translation>Wissen van homebrew-cartridge mislukt!</translation>
+        <translation>Wissen van homebrewcartridge mislukt!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="190"/>
         <source>Playback couldn&apos;t delete the contents of the homebrew cartridge. Please clean the cartridge pins and try again. If the issue persists, contact our Support team.</source>
-        <translation>Playback kon de inhoud van de homebrew-cartridge niet verwijderen. Maak de pinnen van de cartridge schoon en probeer het opnieuw. Als het probleem zich blijft voordoen, neem dan contact op met ons ondersteuningsteam.</translation>
+        <translation>Playback kon de inhoud van de homebrewcartridge niet wissen. Maak de contactpunten van de cartridge schoon en probeer het opnieuw. Neem contact op met ons supportteam als het probleem aanhoudt.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Write save failed</source>
-        <translation>Opslaan mislukt</translation>
+        <translation>Schrijven van savebestand mislukt</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="354"/>
         <source>Failed to send write save command to device.</source>
-        <translation>Mislukt bij het verzenden van de opdracht Write Save naar het apparaat.</translation>
+        <translation>De opdracht om het savebestand te schrijven kon niet naar het apparaat worden gestuurd.</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="409"/>
         <source>Save Data Integrity Check Failed!</source>
-        <translation>Controle gegevensintegriteit opslaan mislukt!</translation>
+        <translation>Integriteitscontrole van het savebestand mislukt!</translation>
     </message>
     <message>
         <location filename="../src/core/DeviceHardwareStreamingOperations.cpp" line="410"/>
         <source>The save data written to the cartridge does not match the data read back. Please clean the cartridge pins and try again to ensure consistency.</source>
-        <translation>De gegevens die naar de cartridge worden geschreven komen niet overeen met de gegevens die worden teruggelezen. Reinig de pennen van de cartridge en probeer het opnieuw om consistentie te garanderen.</translation>
+        <translation>Het teruggelezen savebestand komt niet overeen met wat er op de cartridge is geschreven. Maak de contactpunten van de cartridge schoon en probeer het opnieuw.</translation>
     </message>
 </context>
 <context>
@@ -750,32 +880,282 @@ Verwijder de cartridge niet terwijl er een bewerking bezig is.</translation>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="77"/>
         <source>LED Effects</source>
-        <translation>LED-effecten</translation>
+        <translation>Ledeffecten</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="78"/>
         <source>Choose one of the options below to set the status of your device’s LED light. Select ‘Static’ to keep the light on or ‘Dark’ to shut it off. Pulse and Strobe coming soon.</source>
-        <translation>Kies een van de onderstaande opties om de status van het LED-lampje van je apparaat in te stellen. Selecteer &apos;Statisch&apos; om het licht aan te laten of &apos;Donker&apos; om het uit te schakelen. Puls en Stroboscoop binnenkort beschikbaar.</translation>
+        <translation>Kies een effect voor het ledlampje van je apparaat. Met ‘Continu’ blijft het branden en met ‘Uit’ gaat het uit. ‘Pulseren’ en ‘Knipperen’ komen binnenkort beschikbaar.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="18"/>
         <source>Dark</source>
-        <translation>Donker</translation>
+        <translation>Uit</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="20"/>
         <source>Pulse</source>
-        <translation>Puls</translation>
+        <translation>Pulseren</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="16"/>
         <source>Static</source>
-        <translation>Statisch</translation>
+        <translation>Continu</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/DeviceSettingsText.cpp" line="22"/>
         <source>Strobe</source>
-        <translation>Stroboscoop</translation>
+        <translation>Knipperen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="4"/>
+        <source>Status light</source>
+        <translation>Statuslampje</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="8"/>
+        <source>Pick what the Operator is doing, then how its light looks while it does. Your Operator shows it as you go.</source>
+        <translation>Kies wat de Operator doet en bepaal hoe het lampje er dan uitziet. Je ziet het resultaat meteen op je Operator.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="15"/>
+        <source>Idle</source>
+        <translation>In rust</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="17"/>
+        <source>Reading a game</source>
+        <translation>Spel lezen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="19"/>
+        <source>Uploading homebrew</source>
+        <translation>Homebrew schrijven</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="21"/>
+        <source>Reading a save</source>
+        <translation>Savebestand lezen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="23"/>
+        <source>Writing a save</source>
+        <translation>Savebestand schrijven</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="31"/>
+        <source>While the Operator is connected and waiting.</source>
+        <translation>Als de Operator is aangesloten en wacht.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="33"/>
+        <source>While a game is read from the cartridge.</source>
+        <translation>Terwijl een spel van de cartridge wordt gelezen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="35"/>
+        <source>While homebrew is uploaded to the cartridge.</source>
+        <translation>Terwijl homebrew naar de cartridge wordt geschreven.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="37"/>
+        <source>While a save is read from the cartridge.</source>
+        <translation>Terwijl een savebestand van de cartridge wordt gelezen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="39"/>
+        <source>While a save is written to the cartridge.</source>
+        <translation>Terwijl een savebestand naar de cartridge wordt geschreven.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="47"/>
+        <source>Off</source>
+        <translation>Uit</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="49"/>
+        <source>Solid</source>
+        <translation>Continu</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="51"/>
+        <source>Breathing</source>
+        <translation>Pulseren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="53"/>
+        <source>Blink</source>
+        <translation>Knipperen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="55"/>
+        <source>Shift</source>
+        <translation>Overvloeien</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="57"/>
+        <source>Swap</source>
+        <translation>Wisselen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="65"/>
+        <source>No light.</source>
+        <translation>Het lampje is uit.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="67"/>
+        <source>One steady color.</source>
+        <translation>Eén vaste kleur.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="69"/>
+        <source>Fades gently in and out.</source>
+        <translation>Het licht wordt geleidelijk sterker en zwakker.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="71"/>
+        <source>On and off in equal measure.</source>
+        <translation>Het lampje is even lang aan als uit.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="73"/>
+        <source>Glides between two colors.</source>
+        <translation>Twee kleuren vloeien in elkaar over.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="75"/>
+        <source>Jumps between two colors.</source>
+        <translation>Het lampje wisselt direct tussen twee kleuren.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="81"/>
+        <source>Effect</source>
+        <translation>Effect</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="85"/>
+        <source>Color</source>
+        <translation>Kleur</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="89"/>
+        <source>Second color</source>
+        <translation>Tweede kleur</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="93"/>
+        <source>Speed</source>
+        <translation>Snelheid</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="97"/>
+        <source>Orange</source>
+        <translation>Oranje</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="98"/>
+        <source>Amber</source>
+        <translation>Amber</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="99"/>
+        <source>Yellow</source>
+        <translation>Geel</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="100"/>
+        <source>Lime</source>
+        <translation>Limoengroen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="101"/>
+        <source>Green</source>
+        <translation>Groen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="102"/>
+        <source>Teal</source>
+        <translation>Blauwgroen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="103"/>
+        <source>Cyan</source>
+        <translation>Cyaan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="104"/>
+        <source>Blue</source>
+        <translation>Blauw</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="105"/>
+        <source>Lilac</source>
+        <translation>Lila</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="106"/>
+        <source>Pink</source>
+        <translation>Roze</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="107"/>
+        <source>White</source>
+        <translation>Wit</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="114"/>
+        <source>Low</source>
+        <translation>Laag</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="116"/>
+        <source>Medium</source>
+        <translation>Gemiddeld</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="118"/>
+        <source>High</source>
+        <translation>Hoog</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="124"/>
+        <source>Brightness</source>
+        <translation>Helderheid</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="128"/>
+        <source>Slow</source>
+        <translation>Langzaam</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="132"/>
+        <source>Fast</source>
+        <translation>Snel</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="136"/>
+        <source>This Operator&apos;s firmware cannot report its lights, so changes here are shown on the device but not kept. Update the firmware to change them, or restore the defaults.</source>
+        <translation>De firmware van deze Operator kan de lichtinstellingen niet doorgeven. Wijzigingen zijn zichtbaar op het apparaat, maar worden niet bewaard. Werk de firmware bij om ze te wijzigen of herstel de standaardinstellingen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="141"/>
+        <source>Playback could not read this Operator&apos;s lights. Changes are shown on the device but not kept; open this tab again to retry.</source>
+        <translation>Playback kon de lichtinstellingen van deze Operator niet lezen. Wijzigingen zijn zichtbaar op het apparaat, maar worden niet bewaard. Open dit tabblad opnieuw om het nog eens te proberen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="146"/>
+        <source>Playback could not save these lights to the Operator. Reopen this tab to retry.</source>
+        <translation>Playback kon de lichtinstellingen niet op de Operator opslaan. Open dit tabblad opnieuw om het nog eens te proberen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="150"/>
+        <source>Turn all lights off</source>
+        <translation>Alle lampjes uitzetten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="150"/>
+        <source>Turn the lights back on</source>
+        <translation>Lampjes weer aanzetten</translation>
     </message>
 </context>
 <context>
@@ -788,8 +1168,8 @@ Te koop op epilogue.co</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSwitcherDropdown.cpp" line="96"/>
-        <source>Expand your collection on epilogue.co</source>
-        <translation>Breid je collectie uit op epilogue.co</translation>
+        <source>Explore hardware at epilogue.co</source>
+        <translation>Bekijk de apparaten op epilogue.co</translation>
     </message>
 </context>
 <context>
@@ -846,27 +1226,27 @@ Zorg ervoor dat uw grafische stuurprogramma&apos;s up-to-date zijn.</translation
     </message>
     <message>
         <source>The core failed to load the save data.</source>
-        <translation type="vanished">De kern heeft de opgeslagen gegevens niet geladen.</translation>
+        <translation type="vanished">De core kon het savebestand niet laden.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="607"/>
-        <source>ROM integrity check failed. Do you want to continue loading?</source>
-        <translation>ROM-integriteitscontrole mislukt. Wil je toch doorgaan met laden?</translation>
+        <source>Game data integrity check failed. Do you want to continue loading?</source>
+        <translation>De integriteitscontrole van de spelgegevens is mislukt. Wil je doorgaan met laden?</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="622"/>
         <source>Failed to load game! Unable to launch the game, please make sure that the cartridge is clean.</source>
-        <translation>Spel laden mislukt! Kan het spel niet starten; zorg dat de cartridge schoon is.</translation>
+        <translation>Het spel kon niet starten. Controleer of de contacten van de cartridge schoon zijn.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="627"/>
         <source>Failed to load save data! The core failed to load the save data.</source>
-        <translation>Opslaggegevens laden mislukt! De core kon de opslaggegevens niet laden.</translation>
+        <translation>De core kon het savebestand niet laden.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="633"/>
         <source>Save size mismatch detected. Do you want to continue loading?</source>
-        <translation>Verschil in savegrootte gedetecteerd. Wil je toch doorgaan met laden?</translation>
+        <translation>De grootte van het savebestand wijkt af. Wil je doorgaan met laden?</translation>
     </message>
     <message>
         <location filename="../src/platform/common/Emulator.cpp" line="853"/>
@@ -877,13 +1257,18 @@ OpenGL Details:
 Version: %2
 Renderer: %3
 Vendor: %4</source>
-        <translation>Uw grafische hardware voldoet niet aan de minimale vereisten:
+        <translation>Je grafische hardware voldoet niet aan de minimale vereisten.
 
 %1
-OpenGL details:
+OpenGL-gegevens
 Versie: %2
 Renderer: %3
-Leverancier: %4</translation>
+Fabrikant: %4</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="762"/>
+        <source>Game data integrity check failed</source>
+        <translation>Integriteitscontrole van de spelgegevens mislukt</translation>
     </message>
 </context>
 <context>
@@ -913,7 +1298,7 @@ Leverancier: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
         <source>State Saved</source>
-        <translation>State opgeslagen</translation>
+        <translation>Savestate gemaakt</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="378"/>
@@ -925,12 +1310,48 @@ Leverancier: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="383"/>
         <source>State Loaded</source>
-        <translation>State geladen</translation>
+        <translation>Savestate geladen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="387"/>
         <source>State Deleted</source>
-        <translation>State verwijderd</translation>
+        <translation>Savestate verwijderd</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
+        <source>End the session?</source>
+        <translation>Sessie beëindigen?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="435"/>
+        <source>Leave the session?</source>
+        <translation>Sessie verlaten?</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="438"/>
+        <source>The other %n player(s) will be disconnected. Your game keeps running.</source>
+        <translation>
+            <numerusform>De verbinding met %n andere speler wordt verbroken. Je spel gaat door.</numerusform>
+            <numerusform>De verbinding met de %n andere spelers wordt verbroken. Je spel gaat door.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="439"/>
+        <source>You&apos;ll return to your own game. The host keeps playing.</source>
+        <translation>Je keert terug naar je eigen spel. De host speelt verder.</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="441"/>
+        <source>The match will end for the other %n player(s), and your game will close.</source>
+        <translation>
+            <numerusform>De partij eindigt voor %n andere speler en je spel wordt afgesloten.</numerusform>
+            <numerusform>De partij eindigt voor de %n andere spelers en je spel wordt afgesloten.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorContainer.cpp" line="442"/>
+        <source>The match will end, and your game will close.</source>
+        <translation>De partij eindigt en je spel wordt afgesloten.</translation>
     </message>
 </context>
 <context>
@@ -939,7 +1360,7 @@ Leverancier: %4</translation>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="171"/>
         <location filename="../src/platform/desktop/EmulatorControlsDropdownWidget.cpp" line="194"/>
         <source>  Install shaders...</source>
-        <translation>  Shaders installeren...</translation>
+        <translation>  Shaders installeren…</translation>
     </message>
 </context>
 <context>
@@ -960,7 +1381,7 @@ Leverancier: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="281"/>
         <source>A fast-forward speed higher than 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature. You will need to disable and enable it by clicking the fast-forward button.</source>
-        <translation>Een fast-forward snelheid hoger dan 2x kan onverwachte bugs veroorzaken in combinatie met de &apos;Automatisch opslaan naar cartridge&apos; functie. Je moet deze functie uitschakelen en inschakelen door op de vooruitspoelknop te klikken.</translation>
+        <translation>Bij sneller vooruitspoelen dan 2× kunnen er problemen optreden met ‘Automatisch opslaan op de cartridge’. Zet het vooruitspoelen met de knop uit en weer aan.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="272"/>
@@ -990,7 +1411,7 @@ Leverancier: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="261"/>
         <source>Configure controller and controller rumble settings.</source>
-        <translation>Configureer de instellingen voor controller en controller rumble.</translation>
+        <translation>Stel de controller en de trilfunctie in.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="262"/>
@@ -1015,7 +1436,7 @@ Leverancier: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="273"/>
         <source>RTC Battery State Emulation</source>
-        <translation>RTC-batterijstaat emulatie</translation>
+        <translation>Batterij van de cartridgeklok volgen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="286"/>
@@ -1025,7 +1446,7 @@ Leverancier: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="289"/>
         <source>Saves a state every N frames. Higher values use less memory but result in a less precise rewind.</source>
-        <translation>Slaat elke N frames een state op. Hogere waarden gebruiken minder geheugen, maar maken terugspoelen minder precies.</translation>
+        <translation>Slaat elke N frames een savestate op. Hogere waarden gebruiken minder geheugen, maar maken terugspoelen minder precies.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="291"/>
@@ -1035,7 +1456,7 @@ Leverancier: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="293"/>
         <source>Enables high-fidelity mode, making audio and video run at rates close to what you would encounter on the original hardware. This will increase CPU usage, disable it if you notice low framerates.</source>
-        <translation>Schakelt de high-fidelity modus in, waardoor audio en video worden uitgevoerd met snelheden die dicht in de buurt komen van wat je zou tegenkomen op de originele hardware. Dit verhoogt het CPU-gebruik, schakel het uit als je lage framerates ziet.</translation>
+        <translation>Schakelt de getrouwe modus in, waardoor audio en video worden uitgevoerd met snelheden die dicht in de buurt komen van wat je zou tegenkomen op de originele hardware. Dit verhoogt het CPU-gebruik. Schakel het uit als de framerate laag wordt.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="313"/>
@@ -1065,37 +1486,132 @@ Leverancier: %4</translation>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="274"/>
         <source>Gamepad rumble</source>
-        <translation>Gamepad-trillen</translation>
+        <translation>Controller laten trillen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="298"/>
         <source>With this setting Enabled, the in-app emulator will match the state of your cartridge’s battery (dry/not dry). Leave the option Disabled if your cartridge battery is dry, but you still want the emulated game to offer in-game time-based events.</source>
-        <translation>Als deze instelling is ingeschakeld, komt de in-app emulator overeen met de staat van de batterij van je cartridge (leeg/niet leeg). Laat de optie uitgeschakeld als de cartridgebatterij leeg is, maar je nog steeds wilt dat het geëmuleerde spel tijdgebonden in-game evenementen aanbiedt.</translation>
+        <translation>De klok in het spel werkt net als die van je cartridge en stopt als de batterij van de realtimeklok (RTC) leeg is. Laat dit uit om dag en nacht en andere tijdgebonden gebeurtenissen ook met een lege batterij te laten werken.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="303"/>
         <source>Enable rumble support for games that support it, for more compatibility make sure you also enable Game Boy Player Rumble.</source>
-        <translation>Schakel rumble-ondersteuning in voor spellen die dit ondersteunen. Voor meer compatibiliteit moet je Game Boy Player Rumble ook inschakelen.</translation>
+        <translation>Laat je controller trillen in spellen die dit ondersteunen. Zet ook trillen voor Game Boy Player aan voor meer spellen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="275"/>
         <source>In-game save verifications</source>
-        <translation>In-game opslagverificaties</translation>
+        <translation>Savebestanden controleren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="306"/>
         <source>Enable in-game integrity checks for save data. This feature is still in beta and may not work with all games.</source>
-        <translation>In-game integriteitscontroles voor opslaggegevens inschakelen. Deze functie is nog in bèta en werkt mogelijk niet bij alle games.</translation>
+        <translation>Controleert of het savebestand na het opslaan in het spel nog intact is. Deze functie is nog in bèta en werkt niet bij alle spellen.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="31"/>
         <source>Controls fast-forward and rewind speed. Speeds above 2x can cause unexpected bugs in combination with the &apos;Autosave to cartridge&apos; feature; toggle fast-forward off and on after changing it.</source>
-        <translation>Bepaalt de snelheid van vooruit- en terugspoelen. Snelheden boven 2x kunnen onverwachte fouten veroorzaken in combinatie met &apos;Automatisch opslaan naar cartridge&apos;; schakel vooruitspoelen na een wijziging uit en weer in.</translation>
+        <translation>Spelsnelheid bij vooruit- en terugspoelen. Boven 2× kunnen er problemen optreden met ‘Automatisch opslaan op de cartridge’. Zet na een wijziging het vooruitspoelen uit en weer aan.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/EmulatorSettingsText.cpp" line="22"/>
         <source>Fast-forward and rewind speed</source>
         <translation>Snelheid voor vooruit- en terugspoelen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="11"/>
+        <source>Performance</source>
+        <translation>Prestaties</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="12"/>
+        <source>Other</source>
+        <translation>Overig</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="20"/>
+        <source>Trade accuracy for speed. The defaults suit almost every game.</source>
+        <translation>Meer snelheid ten koste van nauwkeurigheid. De standaardinstellingen zijn geschikt voor bijna elk spel.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="21"/>
+        <source>Options this core offers that are not grouped yet.</source>
+        <translation>Opties van deze core die nog niet zijn ingedeeld.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="27"/>
+        <source>Match cartridge clock battery</source>
+        <translation>Batterij van de cartridgeklok volgen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="28"/>
+        <source>Controller rumble</source>
+        <translation>Controller laten trillen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="29"/>
+        <source>Verify in-game saves</source>
+        <translation>Savebestanden controleren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="35"/>
+        <source>How fast the game runs while you fast-forward or rewind. Above 2x can cause problems with &apos;Autosave to cartridge&apos;. Turn fast-forward off and on again after changing this.</source>
+        <translation>Spelsnelheid bij vooruit- en terugspoelen. Boven 2× kunnen er problemen optreden met ‘Automatisch opslaan op de cartridge’. Zet na een wijziging het vooruitspoelen uit en weer aan.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="38"/>
+        <source>When on, the in-game clock behaves like your cartridge&apos;s: it stops if the cartridge&apos;s clock (RTC) battery is dead. Leave it off to keep day and night and other timed events working with a dead battery.</source>
+        <translation>De klok in het spel werkt net als die van je cartridge en stopt als de batterij van de realtimeklok (RTC) leeg is. Laat dit uit om dag en nacht en andere tijdgebonden gebeurtenissen ook met een lege batterij te laten werken.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="42"/>
+        <source>Vibrates your controller in games that support rumble. Turn on Game Boy Player rumble as well to cover more games.</source>
+        <translation>Laat je controller trillen in spellen die dit ondersteunen. Zet ook trillen voor Game Boy Player aan voor meer spellen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="45"/>
+        <source>Checks that a save you make in the game is intact. Still in beta, and it does not work with every game.</source>
+        <translation>Controleert of het savebestand na het opslaan in het spel nog intact is. Deze functie is nog in bèta en werkt niet bij alle spellen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="51"/>
+        <source>Preset</source>
+        <translation>Voorinstelling</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="55"/>
+        <source>Your own choice of the advanced options. Kept while you try a preset.</source>
+        <translation>Je eigen keuze van geavanceerde opties blijft bewaard terwijl je een voorinstelling probeert.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="59"/>
+        <source>Custom</source>
+        <translation>Aangepast</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="63"/>
+        <source>Advanced options (%1)</source>
+        <translation>Geavanceerde opties (%1)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="67"/>
+        <source>Reset</source>
+        <translation>Terugzetten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorSettingsText.cpp" line="71"/>
+        <source>Restart the game to apply.</source>
+        <translation>Start het spel opnieuw om de wijziging toe te passen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="45"/>
+        <source>Set by the host</source>
+        <translation>Bepaald door de host</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/EmulatorSettingsScreen.cpp" line="46"/>
+        <source>Unavailable during netplay</source>
+        <translation>Niet beschikbaar tijdens het online spelen</translation>
     </message>
 </context>
 <context>
@@ -1108,7 +1624,7 @@ Leverancier: %4</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="181"/>
         <source>Please DO NOT disconnect or turn off your device during the update process. The LED will turn off during the update. Interruption will lead to your device becoming unusable and void warranty. By agreeing to this message box you confirm your understanding of these instructions.</source>
-        <translation>Koppel je apparaat NIET los en schakel het NIET uit tijdens het updateproces. De LED gaat uit tijdens de update. Onderbreking zal ertoe leiden dat je apparaat onbruikbaar wordt en dat de garantie vervalt. Door akkoord te gaan met dit berichtvenster bevestig je dat je deze instructies begrijpt.</translation>
+        <translation>Koppel je apparaat NIET los en schakel het NIET uit tijdens het updateproces. Het ledlampje gaat uit tijdens de update. Onderbreking zal ertoe leiden dat je apparaat onbruikbaar wordt en dat de garantie vervalt. Door akkoord te gaan met dit berichtvenster bevestig je dat je deze instructies begrijpt.</translation>
     </message>
 </context>
 <context>
@@ -1116,13 +1632,13 @@ Leverancier: %4</translation>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="68"/>
         <source>Updating...</source>
-        <translation>Bijwerken...</translation>
+        <translation>Bijwerken…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="69"/>
         <source>This may take up to a minute,
 please do not disconnect the device.</source>
-        <translation>Dit kan tot een minuut duren,
+        <translation>Dit kan tot een minuut duren.
 Koppel het apparaat niet los.</translation>
     </message>
     <message>
@@ -1138,7 +1654,7 @@ Koppel het apparaat niet los.</translation>
     <message>
         <location filename="../src/platform/desktop/FirmwareUpdateWindow.cpp" line="88"/>
         <source>Configuring...</source>
-        <translation>Configureren...</translation>
+        <translation>Configureren…</translation>
     </message>
 </context>
 <context>
@@ -1151,7 +1667,7 @@ Koppel het apparaat niet los.</translation>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="47"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation>…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="57"/>
@@ -1161,12 +1677,12 @@ Koppel het apparaat niet los.</translation>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="59"/>
         <source>Pause/Resume</source>
-        <translation>Pauze/Hervatten</translation>
+        <translation>Pauzeren/hervatten</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/HotkeyBindingRow.cpp" line="61"/>
         <source>Soft Reset</source>
-        <translation>Soft Reset</translation>
+        <translation>Soft reset</translation>
     </message>
     <message>
         <source>Restart</source>
@@ -1195,23 +1711,28 @@ Koppel het apparaat niet los.</translation>
         <source>None</source>
         <translation>Geen</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/HotkeyBindingWidget.cpp" line="19"/>
+        <source>Hotkeys</source>
+        <translation>Sneltoetsen</translation>
+    </message>
 </context>
 <context>
     <name>InputBindingsScreen</name>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="238"/>
         <source>Mouse input uses pre-configured bindings. Move the mouse and use left/right click to test inputs. If inputs don&apos;t respond, make sure the game supports mouse controls.</source>
-        <translation>Muisinvoer gebruikt vooraf ingestelde toewijzingen. Beweeg de muis en gebruik links-/rechtsklik om de invoer te testen. Als de invoer niet reageert, zorg dat het spel muisbesturing ondersteunt.</translation>
+        <translation>De muisknoppen zijn al ingesteld. Beweeg de muis en klik met de linker- en rechtermuisknop om de besturing te testen. Reageert het spel niet? Controleer dan of het muisbesturing ondersteunt.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="243"/>
         <source>Lightgun input uses pre-configured mouse bindings. Aim: move mouse. Trigger: left click. Cursor: right click. Pause: middle click. Turbo: left + right click. If inputs don&apos;t respond, make sure the game supports lightgun controls.</source>
-        <translation>Lightgun-invoer gebruikt vooraf ingestelde muistoewijzingen. Richten: muis bewegen. Trekker: linksklik. Cursor: rechtsklik. Pauze: middelklik. Turbo: links + rechtsklik. Als de invoer niet reageert, zorg dat het spel lightgun-besturing ondersteunt.</translation>
+        <translation>Je gebruikt de muis als lichtpistool. Beweeg de muis om te richten, klik links om te schieten, rechts voor de cursor en met de middelste knop om te pauzeren. Klik tegelijk links en rechts voor turbo. Reageert het spel niet? Controleer dan of het een lichtpistool ondersteunt.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="256"/>
         <source>Rebind keys</source>
-        <translation>Sleutels opnieuw binden</translation>
+        <translation>Toetsen wijzigen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="262"/>
@@ -1235,7 +1756,7 @@ Koppel het apparaat niet los.</translation>
     <message>
         <location filename="../src/platform/desktop/InputBindingsScreen.cpp" line="257"/>
         <source>Cancel rebind</source>
-        <translation>Annuleren opnieuw binden</translation>
+        <translation>Annuleren</translation>
     </message>
 </context>
 <context>
@@ -1295,12 +1816,12 @@ Koppel het apparaat niet los.</translation>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="257"/>
         <source>Hardcore Mode (needs emulator restart)</source>
-        <translation>Hardcore-modus (emulator herstart vereist)</translation>
+        <translation>Hardcore-modus (herstart van de emulator vereist)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="258"/>
         <source>Encore Mode (needs emulator restart)</source>
-        <translation>Encore-modus (emulator herstart vereist)</translation>
+        <translation>Encore-modus (herstart van de emulator vereist)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="259"/>
@@ -1329,7 +1850,7 @@ Koppel het apparaat niet los.</translation>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="268"/>
         <source>Disables cheats, rewind, save states and slow-motion. Achievements earned in hardcore mode are uniquely marked so that you can show others what you&apos;ve achieved without emulator assistance features.</source>
-        <translation>Schakelt cheats, terugspoelen, save states en slow-motion uit. Prestaties behaald in hardcore-modus zijn uniek gemarkeerd zodat je anderen kunt laten zien wat je hebt bereikt zonder hulpfuncties van de emulator.</translation>
+        <translation>Schakelt cheats, terugspoelen, savestates en slow motion uit. Prestaties behaald in de Hardcore-modus zijn uniek gemarkeerd zodat je anderen kunt laten zien wat je hebt bereikt zonder hulpfuncties van de emulator.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="271"/>
@@ -1383,8 +1904,8 @@ Koppel het apparaat niet los.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/IntegrationsSettingsScreen.cpp" line="298"/>
-        <source>Link Playback to your Discord account, and share the exact game you’re playing with your friends!</source>
-        <translation>Koppel Playback aan je Discord-account en deel precies welk spel je speelt met je vrienden!</translation>
+        <source>Link Playback to your Discord account and show your friends which game you’re playing!</source>
+        <translation>Koppel Playback aan je Discord-account en laat je vrienden zien welk spel je speelt!</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/IntegrationsSettingsText.cpp" line="28"/>
@@ -1405,9 +1926,9 @@ Koppel het apparaat niet los.</translation>
 
 You can try cleaning then re-inserting the cartridge into the device.
 </source>
-        <translation>We konden de integriteit van deze cartridge niet bevestigen. Wil je toch doorgaan? Het spel wordt mogelijk niet goed afgespeeld of opgeslagen.
+        <translation>We konden niet controleren of de gegevens op de cartridge intact zijn. Wil je toch doorgaan? Het spel werkt mogelijk niet goed of kan je voortgang niet opslaan.
 
-Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het apparaat te plaatsen.
+Maak de contactpunten van de cartridge schoon en plaats de cartridge opnieuw in het apparaat.
 </translation>
     </message>
 </context>
@@ -1416,17 +1937,17 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="162"/>
         <source>Permission denied. Unable to open device.</source>
-        <translation>Toestemming geweigerd. Kan apparaat niet openen.</translation>
+        <translation>Toegang geweigerd. Kan het apparaat niet openen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="164"/>
         <source>Please make sure you configure your Linux system to allow unprivileged access to serial ports.</source>
-        <translation>Zorg ervoor dat je Linux systeem geconfigureerd is om ongeprivilegieerde toegang tot seriële poorten toe te laten.</translation>
+        <translation>Stel Linux zo in dat je ook zonder beheerdersrechten toegang hebt tot de seriële poorten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="165"/>
         <source>Follow this</source>
-        <translation>Volg dit</translation>
+        <translation>Volg deze</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
@@ -1436,7 +1957,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="166"/>
         <source>to configure your Operator device.</source>
-        <translation>om je Operator-apparaat te configureren.</translation>
+        <translation>om je Operator in te stellen.</translation>
     </message>
 </context>
 <context>
@@ -1449,7 +1970,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="133"/>
         <source>Your Operator device did not manage to read your cartridge properly. Please make sure that the cartridge is clean and try again.</source>
-        <translation>Het operator-apparaat is er niet in geslaagd de cartridge goed te lezen. Controleer of de cartridge schoon is en probeer het opnieuw.</translation>
+        <translation>Je Operator kon de cartridge niet goed lezen. Controleer of de cartridge schoon is en probeer het opnieuw.</translation>
     </message>
 </context>
 <context>
@@ -1483,12 +2004,12 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
         <location filename="../src/platform/desktop/ManagePage.cpp" line="130"/>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="286"/>
         <source>Game Data Checksum</source>
-        <translation>Checksum spelgegevens</translation>
+        <translation>Controlesom van de spelgegevens</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="187"/>
         <source>Backup Complete</source>
-        <translation>Back-up voltooid</translation>
+        <translation>Spel gearchiveerd</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="188"/>
@@ -1503,23 +2024,23 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="192"/>
-        <source>Game was written: %1</source>
-        <translation>Spel geschreven: %1</translation>
+        <source>Homebrew uploaded: %1</source>
+        <translation>Homebrew geschreven: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="195"/>
         <source>Save Backup Complete</source>
-        <translation>Back-up opslag voltooid</translation>
+        <translation>Save gekopieerd</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="199"/>
         <source>Save Restored</source>
-        <translation>Opslag hersteld</translation>
+        <translation>Save teruggezet</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="200"/>
         <source>Save was written: %1</source>
-        <translation>Opslag geschreven: %1</translation>
+        <translation>Savebestand geschreven: %1</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="210"/>
@@ -1529,7 +2050,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="240"/>
         <source>Backup Failed</source>
-        <translation>Back-up mislukt</translation>
+        <translation>Spel archiveren mislukt</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="241"/>
@@ -1543,28 +2064,28 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="245"/>
-        <source>Failed to write game data to the cartridge.</source>
-        <translation>Schrijven van spelgegevens naar de cartridge mislukt.</translation>
+        <source>Failed to upload homebrew to the cartridge.</source>
+        <translation>Schrijven van homebrew naar de cartridge mislukt.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="248"/>
         <source>Save Backup Failed</source>
-        <translation>Back-up opslag mislukt</translation>
+        <translation>Save kopiëren mislukt</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="249"/>
         <source>Failed to read save data from the cartridge.</source>
-        <translation>Lezen van opslaggegevens van de cartridge mislukt.</translation>
+        <translation>Het savebestand kon niet van de cartridge worden gelezen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="252"/>
         <source>Save Restore Failed</source>
-        <translation>Herstellen opslag mislukt</translation>
+        <translation>Save terugzetten mislukt</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePage.cpp" line="253"/>
         <source>Failed to write save data to the cartridge.</source>
-        <translation>Schrijven van opslaggegevens naar de cartridge mislukt.</translation>
+        <translation>Het savebestand kon niet naar de cartridge worden geschreven.</translation>
     </message>
 </context>
 <context>
@@ -1583,7 +2104,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="377"/>
         <source>The file you have selected is %0, while the memory on the device is reported as %1. Would you like to proceed?</source>
-        <translation>Het bestand dat u hebt geselecteerd is %0, terwijl het geheugen op het apparaat wordt gerapporteerd als %1. Wilt u doorgaan?</translation>
+        <translation>Het gekozen bestand is %0 groot. Het apparaat meldt een opslagcapaciteit van %1. Wil je doorgaan?</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ManagePageOperation.cpp" line="140"/>
@@ -1603,12 +2124,12 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="147"/>
         <source>Multiple instances detected!</source>
-        <translation>Meerdere instanties gedetecteerd!</translation>
+        <translation>De app is al geopend!</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="149"/>
         <source>It looks like there is another instance of the software running on this computer. Closing this instance.</source>
-        <translation>Het lijkt erop dat er een andere instantie van de software op deze computer draait. Deze instantie wordt gesloten.</translation>
+        <translation>De app is al geopend op deze computer. Dit venster wordt automatisch gesloten.</translation>
     </message>
 </context>
 <context>
@@ -1624,47 +2145,47 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
         <location filename="../src/platform/desktop/Navbar.cpp" line="246"/>
         <location filename="../src/platform/desktop/Navbar.cpp" line="248"/>
         <source>Preparing cartridge...</source>
-        <translation>Cartridge voorbereiden...</translation>
+        <translation>Cartridge voorbereiden…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="244"/>
         <source>Preparing...</source>
-        <translation>Voorbereiden...</translation>
+        <translation>Voorbereiden…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="250"/>
         <source>Preparing cartridge... (this may take a moment)</source>
-        <translation>Cartridge voorbereiden... (dit kan even duren)</translation>
+        <translation>Cartridge voorbereiden… (dit kan even duren)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="252"/>
         <source>Finishing up...</source>
-        <translation>Afronden...</translation>
+        <translation>Afronden…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="275"/>
         <source>Press TAB to exit mouse capture mode</source>
-        <translation>Druk op TAB om de muisopvangmodus te verlaten</translation>
+        <translation>Druk op TAB om de muis vrij te geven</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="234"/>
         <source>Loading game...</source>
-        <translation>Spel wordt geladen...</translation>
+        <translation>Spel laden…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="236"/>
         <source>Writing game...</source>
-        <translation>Spel schrijven...</translation>
+        <translation>Spel schrijven…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="238"/>
         <source>Loading save...</source>
-        <translation>Opslaan laden...</translation>
+        <translation>Savebestand laden…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="240"/>
         <source>Writing save...</source>
-        <translation>Opslaan schrijven...</translation>
+        <translation>Savebestand schrijven…</translation>
     </message>
     <message>
         <source>Erasing data...</source>
@@ -1678,7 +2199,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="282"/>
         <source>DATA</source>
-        <translation>GEGEVENS</translation>
+        <translation>DATA</translation>
     </message>
 </context>
 <context>
@@ -1686,7 +2207,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/NavbarComponents.cpp" line="132"/>
         <source>Nightly</source>
-        <translation>Nachtelijk</translation>
+        <translation>Nightly</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarComponents.cpp" line="130"/>
@@ -1709,7 +2230,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/NavbarLogoDropdown.cpp" line="173"/>
         <source>Support</source>
-        <translation>Ondersteuning</translation>
+        <translation>Hulp</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarLogoDropdown.cpp" line="174"/>
@@ -1762,17 +2283,41 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="167"/>
         <source>%1m ago</source>
-        <translation>%1m geleden</translation>
+        <translation>%1 min geleden</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="168"/>
         <source>%1h ago</source>
-        <translation>%1u geleden</translation>
+        <translation>%1 uur geleden</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="169"/>
         <source>%1d ago</source>
-        <translation>%1d geleden</translation>
+        <translation>%1 d geleden</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="180"/>
+        <source>%n min ago</source>
+        <translation>
+            <numerusform>%n min geleden</numerusform>
+            <numerusform>%n min geleden</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="181"/>
+        <source>%n h ago</source>
+        <translation>
+            <numerusform>%n uur geleden</numerusform>
+            <numerusform>%n uur geleden</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/NavbarNotificationDropdown.cpp" line="182"/>
+        <source>%n d ago</source>
+        <translation>
+            <numerusform>%n dag geleden</numerusform>
+            <numerusform>%n dagen geleden</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -1780,22 +2325,22 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="466"/>
         <source>Backup Game</source>
-        <translation>Back-up spel</translation>
+        <translation>Spel archiveren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="467"/>
         <source>Upload Homebrew</source>
-        <translation>Homebrew uploaden</translation>
+        <translation>Homebrew schrijven</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="468"/>
         <source>Backup Save</source>
-        <translation>Back-up opslaan</translation>
+        <translation>Save kopiëren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="469"/>
         <source>Upload Save</source>
-        <translation>Opslag uploaden</translation>
+        <translation>Save terugzetten</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Navbar.cpp" line="470"/>
@@ -1816,7 +2361,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="167"/>
         <source>Select Directory to Save Photos</source>
-        <translation>Selecteer map om foto&apos;s op te slaan</translation>
+        <translation>Selecteer map om foto’s op te slaan</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="170"/>
@@ -1831,12 +2376,12 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="198"/>
         <source>This will permanently delete all the pictures on your Game Boy Camera. Are you sure?</source>
-        <translation>Hierdoor worden alle foto&apos;s op je Game Boy Camera permanent verwijderd. Weet je het zeker?</translation>
+        <translation>Hierdoor worden alle foto’s op je Game Boy Camera permanent verwijderd. Weet je het zeker?</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="327"/>
         <source>Found %1 photos on your Game Boy Camera.</source>
-        <translation>%1 foto&apos;s gevonden op je Game Boy Camera.</translation>
+        <translation>%1 foto’s gevonden op je Game Boy Camera.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="330"/>
@@ -1847,7 +2392,7 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="334"/>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="363"/>
         <source>Found no photos on your Game Boy Camera.</source>
-        <translation>Geen foto&apos;s gevonden op je Game Boy Camera.</translation>
+        <translation>Geen foto’s gevonden op je Game Boy Camera.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PhotosPage.cpp" line="360"/>
@@ -1869,9 +2414,9 @@ Je kunt proberen de cartridge schoon te maken en vervolgens opnieuw in het appar
         <source>Transfer your pics from your Game Boy Camera to your PC in just two clicks. The images are stored as PNGs of 128x112 pixels. You can scale this using the scaling function.
 
 If you&apos;d like to easily remove all the pictures from your camera, without having to manually delete them one by one in the camera software, you can use the delete button below.</source>
-        <translation>Zet je foto&apos;s van je Game Boy Camera over naar je PC in slechts twee klikken. De afbeeldingen worden opgeslagen als PNG&apos;s van 128x112 pixels. Je kunt deze schalen met de schaalfunctie.
+        <translation>Zet je foto’s van je Game Boy Camera over naar je pc met slechts twee klikken. De afbeeldingen worden opgeslagen als PNG’s van 128 × 112 pixels. Je kunt deze schalen met de schaalfunctie.
 
-Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze één voor één handmatig te hoeven verwijderen in de camerasoftware, kun je de onderstaande verwijderknop gebruiken.</translation>
+Als je gemakkelijk alle foto’s van je camera wilt verwijderen, zonder ze één voor één handmatig te hoeven verwijderen in de camerasoftware, kun je de onderstaande verwijderknop gebruiken.</translation>
     </message>
     <message>
         <source>SAVE ALL</source>
@@ -1880,6 +2425,96 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <source>DELETE ALL</source>
         <translation type="vanished">ALLES WISSEN</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="66"/>
+        <source>Couldn’t export photo</source>
+        <translation>Kan foto niet exporteren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="66"/>
+        <source>Couldn’t create a temporary PNG file.</source>
+        <translation>Kan geen tijdelijk PNG-bestand maken.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="126"/>
+        <source>EXPORT ALL</source>
+        <translation>ALLES EXPORTEREN</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="126"/>
+        <source>EXPORT</source>
+        <translation>EXPORTEREN</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="132"/>
+        <source>Loading photos…</source>
+        <translation>Foto’s laden…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="136"/>
+        <source>Deleting photos…</source>
+        <translation>Foto’s verwijderen…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="139"/>
+        <source>Couldn’t load photos</source>
+        <translation>Kan foto’s niet laden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="142"/>
+        <source>Couldn’t verify deletion</source>
+        <translation>Kan verwijdering niet bevestigen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="146"/>
+        <source>%1 selected</source>
+        <translation>%1 geselecteerd</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="148"/>
+        <source>1 photo</source>
+        <translation>1 foto</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="148"/>
+        <source>%1 photos</source>
+        <translation>%1 foto’s</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="151"/>
+        <source>No photos on this camera</source>
+        <translation>Geen foto’s op deze camera</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="163"/>
+        <source>Choose a folder for exported photos</source>
+        <translation>Kies een map voor de geëxporteerde foto’s</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="167"/>
+        <source>Export</source>
+        <translation>Exporteren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="176"/>
+        <source>Couldn’t export photos</source>
+        <translation>Kan foto’s niet exporteren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="177"/>
+        <source>Check the destination folder and try again. Existing files won’t be overwritten.</source>
+        <translation>Controleer de doelmap en probeer het opnieuw. Bestaande bestanden worden niet overschreven.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="185"/>
+        <source>Delete all photos…</source>
+        <translation>Alle foto’s verwijderen…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/PhotosPage.cpp" line="187"/>
+        <source>Retry loading photos</source>
+        <translation>Foto’s opnieuw laden</translation>
     </message>
 </context>
 <context>
@@ -1908,12 +2543,12 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="129"/>
         <source>Allows you to change the language in which the Playback software is presented. It requires an application restart in order to update the language accross the entire application.</source>
-        <translation>Hiermee kunt u de taal wijzigen waarin de Playback-software wordt weergegeven. De toepassing moet opnieuw worden opgestart om de taal in de hele toepassing bij te werken.</translation>
+        <translation>Kies de taal van Playback. Start de app opnieuw om de nieuwe taal overal te gebruiken.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="136"/>
         <source>Once you save in-game, or the game modifies the save internally, your Operator device will automatically write the save to the cartridge. This feature is still in development.</source>
-        <translation>Zodra je in het spel opslaat of het spel de opslag intern wijzigt, schrijft je Operator-apparaat de opslag automatisch naar de cartridge. Deze functie is nog in ontwikkeling.</translation>
+        <translation>Zodra je in het spel opslaat of het spel je savebestand wijzigt, schrijft je Operator het bestand automatisch naar de cartridge. Deze functie is nog in ontwikkeling.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="103"/>
@@ -1923,32 +2558,32 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="140"/>
         <source>Displays the current frames per second (FPS) of the game being played.</source>
-        <translation>Geeft de huidige frames per seconde (FPS) weer van het spel dat wordt gespeeld.</translation>
+        <translation>Toont het aantal beelden per seconde van het spel.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="102"/>
         <source>Autosave to cartridge</source>
-        <translation>Automatisch opslaan naar cartridge</translation>
+        <translation>Automatisch opslaan op de cartridge</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="101"/>
         <source>Replay App Tour</source>
-        <translation>App Tour opnieuw afspelen</translation>
+        <translation>Rondleiding opnieuw bekijken</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="104"/>
         <source>Soft Reset Counter</source>
-        <translation>Soft Reset-teller</translation>
+        <translation>Teller voor soft resets</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="105"/>
         <source>Pixel Perfect Mode</source>
-        <translation>Pixel Perfect-modus</translation>
+        <translation>Schalen met gehele getallen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="106"/>
         <source>RTC data in save file</source>
-        <translation>RTC-gegevens in bestand opslaan</translation>
+        <translation>Klokgegevens in savebestanden</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="114"/>
@@ -1958,7 +2593,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="115"/>
         <source>Enable Fast Forward</source>
-        <translation>Fast forward inschakelen</translation>
+        <translation>Vooruitspoelen inschakelen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="116"/>
@@ -1973,7 +2608,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="118"/>
         <source>Enable Save States</source>
-        <translation>Save States inschakelen</translation>
+        <translation>Savestates inschakelen</translation>
     </message>
     <message>
         <source>Always Show Controls</source>
@@ -1992,7 +2627,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="133"/>
         <source>When enabled, the app tour will be shown the next time you start the application. After the tour completes, this setting will be automatically disabled.</source>
-        <translation>Wanneer ingeschakeld, wordt de app tour getoond wanneer je de applicatie opnieuw start. Na voltooiing wordt deze instelling automatisch uitgeschakeld.</translation>
+        <translation>De volgende keer dat je de app start, zie je de rondleiding opnieuw. Daarna gaat deze optie vanzelf uit.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="142"/>
@@ -2002,12 +2637,12 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="146"/>
         <source>When enabled, games are displayed with integer scaling to ensure pixels are displayed at exact multiples of their original size. This eliminates graphical artifacts and preserves the authentic look of retro games at the expense of some screen space.</source>
-        <translation>Wanneer ingeschakeld, worden spellen weergegeven met gehele getallen als schaalfactor om ervoor te zorgen dat pixels worden weergegeven op exacte veelvouden van hun oorspronkelijke grootte. Dit elimineert grafische artefacten en behoudt de authentieke look van retrospellen ten koste van wat schermruimte.</translation>
+        <translation>Vergroot het beeld alleen met een gehele factor. Alle pixels blijven zo even groot en het beeld blijft scherp, al blijft een deel van het scherm leeg.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="151"/>
         <source>When enabled and supported by the game, Playback adds real-time clock (RTC) data to the save file. This ensures accurate preservation of time-based events. Note that this will increase the file size and might make it incompatible with other software.</source>
-        <translation>Wanneer ingeschakeld en ondersteund door het spel, voegt Playback real-time klokgegevens (RTC) toe aan het opslagbestand. Dit zorgt ervoor dat gebeurtenissen op basis van tijd nauwkeurig worden bewaard. Merk op dat het bestand hierdoor groter wordt en mogelijk niet compatibel is met andere software.</translation>
+        <translation>Als het spel dit ondersteunt, neemt Playback de gegevens van de realtimeklok (RTC) op in het savebestand. Zo blijven tijdgebonden gebeurtenissen behouden. Het bestand wordt groter en andere programma’s kunnen het mogelijk niet openen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="167"/>
@@ -2017,7 +2652,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="170"/>
         <source>When enabled, this feature allows you to speed up the game playback, making it easier to skip through slower sections or quickly navigate through menus.</source>
-        <translation>Wanneer ingeschakeld kun je het spel versnellen. Handig om langzame stukken te skippen of snel door menu&apos;s te gaan.</translation>
+        <translation>Wanneer ingeschakeld kun je het spel versnellen. Handig om langzame stukken over te slaan of snel door menu’s te gaan.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="173"/>
@@ -2032,12 +2667,12 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="180"/>
         <source>Enables save states, allowing you to save and load your game progress at any point. This is useful for preserving your progress or quickly retrying difficult sections.</source>
-        <translation>Schakelt save states in, zodat je je spelvoortgang op elk moment kunt opslaan en laden. Handig om je voortgang te bewaren of snel moeilijke secties opnieuw te proberen.</translation>
+        <translation>Schakelt savestates in, zodat je je spelvoortgang op elk moment kunt opslaan en laden. Handig om je voortgang te bewaren of snel moeilijke secties opnieuw te proberen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="183"/>
         <source>Controls how the emulation control bar behaves during gameplay. &quot;Always On&quot; keeps it visible at all times, &quot;Auto-Hide&quot; lets it fade out after a few seconds of inactivity, and &quot;Always Off&quot; keeps it hidden regardless of activity.</source>
-        <translation>Bepaalt hoe de emulatiebedieningsbalk zich tijdens het spelen gedraagt. &quot;Altijd aan&quot; houdt deze altijd zichtbaar, &quot;Automatisch verbergen&quot; laat deze na enkele seconden inactiviteit vervagen en &quot;Altijd uit&quot; houdt deze verborgen, ongeacht de activiteit.</translation>
+        <translation>Bepaalt hoe de emulatiebedieningsbalk zich tijdens het spelen gedraagt. ‘Altijd aan’ houdt deze altijd zichtbaar, ‘Automatisch verbergen’ laat deze na enkele seconden inactiviteit vervagen en ‘Altijd uit’ houdt deze verborgen, ongeacht de activiteit.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="187"/>
@@ -2056,62 +2691,62 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="194"/>
         <source>Scales GB Camera saved photos to the specified size.</source>
-        <translation>Schaalt opgeslagen GB Camera-foto&apos;s naar het opgegeven formaat.</translation>
+        <translation>Schaalt opgeslagen GB Camera-foto’s naar het opgegeven formaat.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="108"/>
         <source>Verify Save After Writing Process</source>
-        <translation>Opslaan na schrijfproces controleren</translation>
+        <translation>Savebestand na het schrijven controleren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="100"/>
         <source>Preferred Language</source>
-        <translation>Voorkeurstaal</translation>
+        <translation>Taal</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="119"/>
         <source>Emulator Controls Visibility</source>
-        <translation>Zichtbaarheid emulatorbediening</translation>
+        <translation>Bedieningsbalk</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="120"/>
         <source>Hide Navigation Bar in Emulation</source>
-        <translation>Navigatiebalk verbergen tijdens emulatie</translation>
+        <translation>Navigatiebalk tijdens het spelen verbergen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="155"/>
         <source>Activating this setting prompts Playback to check that the save file remains uncorrupted after being written to the cartridge. It ensures your game progress has been safely stored.</source>
-        <translation>Als je deze instelling activeert, controleert Playback of het opslagbestand niet is beschadigd nadat het naar de cartridge is geschreven. Zo weet je zeker dat je spelvoortgang veilig is opgeslagen.</translation>
+        <translation>Playback controleert of het savebestand na het schrijven naar de cartridge nog intact is.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="109"/>
         <source>Verify Save is Read Properly</source>
-        <translation>Controleer of opslaan correct wordt gelezen</translation>
+        <translation>Savebestand bij het lezen controleren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="158"/>
         <source>When this setting is enabled, Playback reads the save file from the cartridge multiple times and reviews any discrepancies to prevent data corruption.</source>
-        <translation>Als deze instelling is ingeschakeld, leest Playback het opslagbestand van de cartridge meerdere keren en controleert het eventuele afwijkingen om gegevenscorruptie te voorkomen.</translation>
+        <translation>Playback leest het savebestand op de cartridge meerdere keren en vergelijkt de resultaten om leesfouten op te sporen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="111"/>
         <source>Verify Homebrew File Integrity</source>
-        <translation>Controleer de integriteit van homebrew-bestanden</translation>
+        <translation>Geschreven homebrew controleren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="161"/>
         <source>This setting enables Playback to confirm the integrity of a homebrew game after transferring it to the cartridge, making sure there are no issues affecting your work.</source>
-        <translation>Met deze instelling kan Playback de integriteit van een zelfgemaakt spel bevestigen nadat het is overgezet naar de cartridge, zodat je zeker weet dat er geen problemen zijn die je werk beïnvloeden.</translation>
+        <translation>Playback controleert of het homebrewspel zonder fouten naar de cartridge is overgezet.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="113"/>
         <source>Enable verbose debug logs (requires restart)</source>
-        <translation>Uitgebreide debug-logboeken inschakelen (herstart vereist)</translation>
+        <translation>Uitgebreide logboeken (herstart vereist)</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="164"/>
         <source>When enabled, the Playback software will output more detailed logs to help diagnose issues. This setting is useful for troubleshooting and should be disabled when not needed.</source>
-        <translation>Als deze optie is ingeschakeld, voert de Playback-software gedetailleerdere logbestanden uit om te helpen bij het diagnosticeren van problemen. Deze instelling is nuttig voor het oplossen van problemen en moet worden uitgeschakeld als het niet nodig is.</translation>
+        <translation>Playback legt meer details vast om je te helpen problemen op te sporen. Zet deze optie uit als je klaar bent.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="87"/>
@@ -2121,22 +2756,22 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="93"/>
         <source>Customize general settings to offer a personalized experience.</source>
-        <translation>Pas algemene instellingen aan voor een persoonlijke ervaring.</translation>
+        <translation>Pas de app aan je voorkeuren aan.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="88"/>
         <source>Data</source>
-        <translation>Gegevens</translation>
+        <translation>Data</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="95"/>
         <source>Configure how transfers are handled in the Data section of Playback.</source>
-        <translation>Configureer hoe overdrachten worden afgehandeld in het gedeelte Data van Playback.</translation>
+        <translation>Kies hoe Playback gegevens overdraagt op het tabblad ‘Data’.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
         <source>Allows you to change the language in which the Playback software is presented.</source>
-        <translation>Hiermee wijzig je de taal waarin de Playback-software wordt weergegeven.</translation>
+        <translation>De taal waarin Playback wordt weergegeven.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="104"/>
@@ -2156,7 +2791,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="39"/>
         <source>Confirm Before Exiting Emulation</source>
-        <translation>Bevestigen vóór beëindigen van emulatie</translation>
+        <translation>Om bevestiging vragen bij afsluiten van een spel</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="101"/>
@@ -2171,22 +2806,198 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="113"/>
         <source>Open Log Directory</source>
-        <translation>Open logboekmap</translation>
+        <translation>Logboekmap openen</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="41"/>
         <source>Start Emulator in Fullscreen</source>
-        <translation>Emulator op volledig scherm starten</translation>
+        <translation>Spellen starten op volledig scherm</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="88"/>
         <source>When enabled, leaving a game asks for confirmation first. A game with unsaved changes always asks, regardless of this setting.</source>
-        <translation>Als dit is ingeschakeld, wordt eerst om bevestiging gevraagd bij het verlaten van een spel. Bij niet-opgeslagen wijzigingen wordt dit altijd gevraagd, ongeacht deze instelling.</translation>
+        <translation>Vraagt om bevestiging voordat je een spel afsluit. Bij niet-opgeslagen wijzigingen gebeurt dit altijd.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/common/settings/PlaybackSettingsText.cpp" line="91"/>
         <source>When enabled, starting a game puts the window into fullscreen automatically. Exiting emulation restores the previous window size.</source>
-        <translation>Als dit is ingeschakeld, schakelt het venster bij het starten van een spel automatisch naar volledig scherm. Na het beëindigen van de emulatie wordt de vorige venstergrootte hersteld.</translation>
+        <translation>Schakelt bij de start van een spel over naar volledig scherm en herstelt het venster bij het afsluiten.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="6"/>
+        <source>Interface</source>
+        <translation>Interface</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="7"/>
+        <source>Playing</source>
+        <translation>Spelen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="8"/>
+        <source>Saves and cartridge</source>
+        <translation>Savebestanden en cartridge</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="9"/>
+        <source>Help and troubleshooting</source>
+        <translation>Hulp en probleemoplossing</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="15"/>
+        <source>Language, and which bars stay on screen during a game.</source>
+        <translation>Taal en de balken die tijdens het spelen in beeld blijven.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="16"/>
+        <source>How a game starts, ends and is shown.</source>
+        <translation>Hoe een spel start, afsluit en wordt weergegeven.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="18"/>
+        <source>See the introduction again, or gather details for a bug report.</source>
+        <translation>Bekijk de introductie opnieuw of verzamel gegevens om een fout te melden.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="20"/>
+        <source>How Playback reads from and writes to your cartridge.</source>
+        <translation>Hoe Playback gegevens van je cartridge leest en ernaar schrijft.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="25"/>
+        <source>Language</source>
+        <translation>Taal</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="26"/>
+        <source>Replay app tour</source>
+        <translation>Rondleiding opnieuw bekijken</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="28"/>
+        <source>FPS counter</source>
+        <translation>FPS-teller</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="29"/>
+        <source>Integer scaling</source>
+        <translation>Schalen met gehele getallen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="30"/>
+        <source>Clock data in save files</source>
+        <translation>Klokgegevens in savebestanden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="31"/>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="32"/>
+        <source>Verify saves</source>
+        <translation>Savebestanden controleren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="34"/>
+        <source>Verify homebrew uploads</source>
+        <translation>Geschreven homebrew controleren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="35"/>
+        <source>Detailed logs</source>
+        <translation>Uitgebreide logboeken</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="36"/>
+        <source>Control bar</source>
+        <translation>Bedieningsbalk</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="38"/>
+        <source>Hide navigation bar while playing</source>
+        <translation>Navigatiebalk tijdens het spelen verbergen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="40"/>
+        <source>Confirm before exiting a game</source>
+        <translation>Om bevestiging vragen bij afsluiten van een spel</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="42"/>
+        <source>Start games in fullscreen</source>
+        <translation>Spellen starten op volledig scherm</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="47"/>
+        <source>The language Playback is shown in.</source>
+        <translation>De taal waarin Playback wordt weergegeven.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="49"/>
+        <source>Shows the app tour the next time Playback starts, then turns itself off.</source>
+        <translation>Toont de rondleiding bij de volgende start van Playback en schakelt zichzelf daarna uit.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="51"/>
+        <source>Writes your save to the cartridge whenever the game saves, so the cartridge is always up to date.</source>
+        <translation>Schrijft je voortgang naar de cartridge telkens als het spel opslaat, zodat de cartridge altijd is bijgewerkt.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="53"/>
+        <source>Shows how many frames per second the game is running at.</source>
+        <translation>Toont het aantal beelden per seconde van het spel.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="55"/>
+        <source>Scales the picture by whole numbers only, so every pixel is the same size. Sharper, at the cost of some screen space.</source>
+        <translation>Vergroot het beeld alleen met gehele factoren, zodat alle pixels even groot blijven. Het beeld is scherper, maar gebruikt minder schermruimte.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="58"/>
+        <source>Adds the cartridge&apos;s real-time clock (RTC) to save files, so time-based events carry over. The file is larger and other software may not open it.</source>
+        <translation>Voegt de realtimeklok (RTC) van de cartridge toe aan savebestanden, zodat tijdgebonden gebeurtenissen behouden blijven. De bestanden worden groter en andere programma’s kunnen ze mogelijk niet openen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="62"/>
+        <source>Reads a save more than once and checks it again after writing, so a bad cartridge connection cannot corrupt it. Transfers take a little longer.</source>
+        <translation>Leest het savebestand meerdere keren en controleert het opnieuw na het schrijven. Zo wordt het bestand beschermd als de cartridge slecht contact maakt. De overdracht duurt iets langer.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="65"/>
+        <source>Checks a homebrew game after writing it to the cartridge.</source>
+        <translation>Controleert een homebrewspel na het schrijven naar de cartridge.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="67"/>
+        <source>Records more detail to help diagnose a problem. Restart Playback to apply, and turn it off when you are done.</source>
+        <translation>Legt meer details vast om problemen op te sporen. Start Playback opnieuw om dit toe te passen en schakel het uit als je klaar bent.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="70"/>
+        <source>The bar of game controls: always shown, hidden after a few seconds without input, or never shown. The mouse pointer hides with it.</source>
+        <translation>De bedieningsbalk kan altijd zichtbaar blijven, na enkele seconden zonder invoer verdwijnen of altijd verborgen blijven. De muisaanwijzer verdwijnt samen met de balk.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="73"/>
+        <source>Keeps the top navigation bar out of the way while a game is running.</source>
+        <translation>Verbergt de bovenste navigatiebalk tijdens het spelen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="75"/>
+        <source>Asks before leaving a game. A game with unsaved changes always asks.</source>
+        <translation>Vraagt om bevestiging voordat je een spel afsluit. Bij niet-opgeslagen wijzigingen gebeurt dit altijd.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="77"/>
+        <source>Goes fullscreen when a game starts and restores the window when you leave it.</source>
+        <translation>Schakelt bij de start van een spel over naar volledig scherm en herstelt het venster bij het afsluiten.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="95"/>
+        <source>Mixed</source>
+        <translation>Gemengd</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/PlaybackSettingsText.cpp" line="99"/>
+        <source>Open log folder</source>
+        <translation>Logboekmap openen</translation>
     </message>
 </context>
 <context>
@@ -2194,7 +3005,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="252"/>
         <source>Open Log Directory</source>
-        <translation>Open logboekmap</translation>
+        <translation>Logboekmap openen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/PlaybackSettingsScreen.cpp" line="258"/>
@@ -2235,27 +3046,27 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="6"/>
         <source>Static</source>
-        <translation>Statisch</translation>
+        <translation>Continu</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="7"/>
         <source>Dark</source>
-        <translation>Donker</translation>
+        <translation>Uit</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="8"/>
         <source>Pulse</source>
-        <translation>Puls</translation>
+        <translation>Pulseren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/DeviceSettingsScreen.cpp" line="9"/>
         <source>Strobe</source>
-        <translation>Stroboscoop</translation>
+        <translation>Knipperen</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="26"/>
         <source>Follow this</source>
-        <translation>Volg dit</translation>
+        <translation>Volg deze</translation>
     </message>
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
@@ -2265,7 +3076,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/core/ErrorMessages.h" line="30"/>
         <source>for cleaning your cartridge pins.</source>
-        <translation>voor het reinigen van de patroonpennen.</translation>
+        <translation>om de contactpunten van je cartridge schoon te maken.</translation>
     </message>
     <message>
         <source>Enabled</source>
@@ -2278,7 +3089,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="118"/>
         <source>Can&apos;t reach netplay</source>
-        <translation>Netplay niet bereikbaar</translation>
+        <translation>Geen verbinding met online multiplayer</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="128"/>
@@ -2288,7 +3099,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="106"/>
         <source>Cartridge was removed. Netplay session ended.</source>
-        <translation>De cartridge is verwijderd. De netplaysessie is beëindigd.</translation>
+        <translation>De cartridge is verwijderd. De online sessie is beëindigd.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="124"/>
@@ -2299,12 +3110,12 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="103"/>
         <source>Couldn&apos;t load the game state from your peer. You may be running different Playback versions — update both sides and try again.</source>
-        <translation>De spelstatus van je medespeler kon niet worden geladen. Mogelijk gebruiken jullie verschillende Playback-versies — werk beide bij en probeer het opnieuw.</translation>
+        <translation>De spelstatus van je medespeler kon niet worden geladen. Mogelijk gebruiken jullie verschillende Playback-versies – werk beide bij en probeer het opnieuw.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="83"/>
         <source>Couldn&apos;t reach the netplay relay. Check your internet connection and try again.</source>
-        <translation>De netplayrelay kon niet worden bereikt. Controleer je internetverbinding en probeer het opnieuw.</translation>
+        <translation>Kan geen verbinding maken met de relayserver voor online multiplayer. Controleer je internetverbinding en probeer het opnieuw.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="127"/>
@@ -2339,7 +3150,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="64"/>
         <source>Netplay error</source>
-        <translation>Netplayfout</translation>
+        <translation>Fout bij online multiplayer</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="126"/>
@@ -2374,12 +3185,12 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="114"/>
         <source>Something went wrong with netplay. Restart Playback and try again.</source>
-        <translation>Er is iets misgegaan met netplay. Start Playback opnieuw en probeer het nogmaals.</translation>
+        <translation>Er is iets misgegaan met online multiplayer. Start Playback opnieuw en probeer het nog eens.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="108"/>
         <source>The netplay relay responded but the message was malformed. Try again in a moment.</source>
-        <translation>De netplayrelay heeft geantwoord, maar het bericht was ongeldig. Probeer het zo opnieuw.</translation>
+        <translation>De relayserver heeft een ongeldig bericht gestuurd. Probeer het zo opnieuw.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="121"/>
@@ -2389,7 +3200,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="94"/>
         <source>You&apos;re using a different emulator core than the host. Open Settings &gt; Core and make sure you both selected the same core and have the same core version.</source>
-        <translation>Je gebruikt een andere emulatorcore dan de host. Open Instellingen &gt; Core en zorg dat jullie dezelfde core en coreversie hebben geselecteerd.</translation>
+        <translation>Je gebruikt een andere core dan de host. Controleer bij Instellingen &gt; Core-kiezer of je dezelfde core en versie hebt gekozen als de host.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="91"/>
@@ -2399,12 +3210,42 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="110"/>
         <source>Your cartridge and your peer&apos;s cartridge appear to be different versions of the same game (different revision, region, or translation patch), so they set up the link cable differently. Try using cartridges from matching game revisions.</source>
-        <translation>Jouw cartridge en die van je medespeler lijken verschillende versies van hetzelfde spel te bevatten (andere revisie, regio of vertaalpatch). Daardoor stellen ze de Link-kabel anders in. Probeer cartridges met dezelfde spelrevisie te gebruiken.</translation>
+        <translation>De cartridges lijken verschillende versies van hetzelfde spel te bevatten. Door een andere revisie, regio of vertaalpatch kan het spel de Link Cable anders instellen. Probeer het met cartridges van dezelfde revisie.</translation>
     </message>
     <message>
         <location filename="../playback/src/core/ErrorMessages.h" line="89"/>
         <source>Your peer is running a different netplay version. Please update Playback on both sides.</source>
-        <translation>Je medespeler gebruikt een andere netplayversie. Werk Playback aan beide kanten bij.</translation>
+        <translation>Jullie gebruiken verschillende versies van online multiplayer. Werk Playback op beide apparaten bij.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="102"/>
+        <source>The emulator couldn&apos;t load your peer&apos;s game state. Check that the core options and state format are compatible on both devices.</source>
+        <translation>De emulator kon de spelstatus van de andere speler niet laden. Controleer of de core-opties en de indeling van de spelstatus op beide apparaten compatibel zijn.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="105"/>
+        <source>Match the host&apos;s core settings and reopen the game before joining.</source>
+        <translation>Neem de core-instellingen van de host over en open het spel opnieuw voordat je meedoet.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="107"/>
+        <source>The shared core options exceed the 8 KiB netplay limit. The room could not start.</source>
+        <translation>De gedeelde core-opties overschrijden de limiet van 8 KiB voor online multiplayer. De kamer kon niet worden gestart.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="130"/>
+        <source>Core option or state mismatch</source>
+        <translation>Core-opties of spelstatus komen niet overeen</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="131"/>
+        <source>Core options too large</source>
+        <translation>Core-opties te groot</translation>
+    </message>
+    <message>
+        <location filename="../src/core/ErrorMessages.h" line="132"/>
+        <source>Different startup options</source>
+        <translation>Verschillende opstartopties</translation>
     </message>
 </context>
 <context>
@@ -2412,7 +3253,7 @@ Als je gemakkelijk alle foto&apos;s van je camera wilt verwijderen, zonder ze é
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="74"/>
         <source>You are about to quit.</source>
-        <translation>Je staat op het punt om te stoppen.</translation>
+        <translation>Je staat op het punt het spel af te sluiten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="75"/>
@@ -2504,12 +3345,12 @@ Hardcoremodus is actief - cheats, terugspoelen en slow motion zijn uitgeschakeld
         <source>
 Hardcore mode is active - cheats, rewind, save states and slow motion are disabled.</source>
         <translation>
-Hardcoremodus is actief - cheats, terugspoelen, save states en slow motion zijn uitgeschakeld.</translation>
+Hardcore-modus is actief - cheats, terugspoelen, savestates en slow motion zijn uitgeschakeld.</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="373"/>
         <source>You have mastered %1 achievements and earned %2 points.</source>
-        <translation>Je hebt %1 prestaties gemeesterd en %2 punten verdiend.</translation>
+        <translation>Je hebt %1 prestaties volledig beheerst en %2 punten verdiend.</translation>
     </message>
     <message>
         <location filename="../src/core/RAController.cpp" line="400"/>
@@ -2657,7 +3498,7 @@ Hardcoremodus is actief - cheats, terugspoelen, save states en slow motion zijn 
         <location filename="../src/platform/desktop/ResetCounterWidget.cpp" line="17"/>
         <location filename="../src/platform/desktop/ResetCounterWidget.cpp" line="32"/>
         <source>Soft Resets: %1</source>
-        <translation>Soft Resets: %1</translation>
+        <translation>Soft resets: %1</translation>
     </message>
 </context>
 <context>
@@ -2665,7 +3506,7 @@ Hardcoremodus is actief - cheats, terugspoelen, save states en slow motion zijn 
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="115"/>
         <source>Mismatched save size</source>
-        <translation>Verkeerde opslaggrootte</translation>
+        <translation>Grootte van savebestand wijkt af</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="116"/>
@@ -2675,9 +3516,9 @@ Backups of the original save on the cartridge is made to the vault, however proc
 
 Would you like to proceed?
 </source>
-        <translation>De emulator core meldt momenteel een savegrootte die afwijkt van wat we op de cartridge hebben gedetecteerd.
+        <translation>De core meldt een andere grootte voor het savebestand dan op de cartridge is gedetecteerd.
 
-Back-ups van de originele save op de cartridge worden in de Vault gezet, maar doorgaan kan onbruikbare saves opleveren.
+De Vault bewaart een back-up van het oorspronkelijke savebestand op de cartridge. Als je doorgaat, kunnen nieuwe savebestanden onbruikbaar zijn.
 
 Wil je doorgaan?
 </translation>
@@ -2689,11 +3530,11 @@ You can read more about this issue here. Backups of the original save on the car
 
 Would you like to proceed?
 </source>
-        <translation type="vanished">De emulator core meldt momenteel een andere opslaggrootte dan we op de cartridge hebben gedetecteerd.
+        <translation type="vanished">De core meldt een andere grootte voor het savebestand dan op de cartridge is gedetecteerd.
 
-Je kunt hier meer lezen over dit probleem. Er worden back-ups van de originele opslag op de cartridge gemaakt in de Vault, maar door het proces kunnen er onbruikbare saves ontstaan.
+Hier lees je meer over dit probleem. De Vault bewaart een back-up van het oorspronkelijke savebestand op de cartridge. Als je doorgaat, kunnen nieuwe savebestanden onbruikbaar zijn.
 
-Wilt u doorgaan?
+Wil je doorgaan?
 </translation>
     </message>
 </context>
@@ -2703,19 +3544,19 @@ Wilt u doorgaan?
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="135"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="293"/>
         <source>Save State</source>
-        <translation>State opslaan</translation>
+        <translation>Savestate maken</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="147"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="294"/>
         <source>Load State</source>
-        <translation>State laden</translation>
+        <translation>Savestate laden</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="160"/>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="295"/>
         <source>Delete State</source>
-        <translation>State verwijderen</translation>
+        <translation>Savestate verwijderen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SavestateDropdownWidget.cpp" line="265"/>
@@ -2747,12 +3588,12 @@ Wilt u doorgaan?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="81"/>
         <source>Failed to create savestates directory</source>
-        <translation>Aanmaken savestates-map mislukt</translation>
+        <translation>Kan de map voor savestates niet maken</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="94"/>
         <source>Failed to serialize state</source>
-        <translation>Serialiseren van state mislukt</translation>
+        <translation>Savestate serialiseren mislukt</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="117"/>
@@ -2763,37 +3604,37 @@ Wilt u doorgaan?
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="127"/>
         <source>Failed to load state</source>
-        <translation>State laden mislukt</translation>
+        <translation>Savestate laden mislukt</translation>
     </message>
     <message>
         <location filename="../src/core/SavestateManager.cpp" line="160"/>
         <source>Failed to delete state</source>
-        <translation>State verwijderen mislukt</translation>
+        <translation>Savestate verwijderen mislukt</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="289"/>
         <source>Core does not support savestates</source>
-        <translation>Core ondersteunt geen opslagstatussen</translation>
+        <translation>Deze core ondersteunt geen savestates</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="304"/>
         <source>Core rejected the savestate (it may be from a different core version)</source>
-        <translation>Core heeft de opslagstatus geweigerd (deze kan uit een andere coreversie komen)</translation>
+        <translation>De core heeft de savestate geweigerd (mogelijk gemaakt met een andere versie van de core)</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="273"/>
         <source>Could not read savestate file</source>
-        <translation>Opslagstatusbestand kon niet worden gelezen</translation>
+        <translation>Kan het savestatebestand niet lezen</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="282"/>
         <source>Savestate file is empty</source>
-        <translation>Opslagstatusbestand is leeg</translation>
+        <translation>Het savestatebestand is leeg</translation>
     </message>
     <message>
         <location filename="../playback/src/core/SavestateManager.cpp" line="303"/>
         <source>Savestate was created by a different core version and can&apos;t be loaded</source>
-        <translation>De opslagstatus is gemaakt met een andere coreversie en kan niet worden geladen</translation>
+        <translation>De savestate is gemaakt met een andere versie van de core en kan niet worden geladen</translation>
     </message>
 </context>
 <context>
@@ -2839,14 +3680,14 @@ Wilt u doorgaan?
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="69"/>
         <source>Searching...</source>
-        <translation>Zoeken...</translation>
+        <translation>Zoeken…</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="70"/>
         <source>Looking for your Operator device.
 Please make sure it&apos;s connected.</source>
-        <translation>Op zoek naar uw Operator-apparaat.
-Controleer of het is aangesloten.</translation>
+        <translation>Je Operator wordt gezocht.
+Controleer of hij is aangesloten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SearchWindow.cpp" line="72"/>
@@ -2938,6 +3779,31 @@ Controleer of het is aangesloten.</translation>
         <source>Playback Settings</source>
         <translation type="vanished">Playback-instellingen</translation>
     </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="38"/>
+        <source>Restore defaults</source>
+        <translation>Standaardwaarden herstellen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="42"/>
+        <source>Rebind keys</source>
+        <translation>Toetsen wijzigen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="46"/>
+        <source>Search</source>
+        <translation>Zoeken</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/SettingsWindowText.cpp" line="50"/>
+        <source>No results</source>
+        <translation>Geen resultaten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/SettingsWindow.cpp" line="533"/>
+        <source>Cheats are suspended during netplay.</source>
+        <translation>Cheats zijn tijdelijk uitgeschakeld tijdens het online spelen.</translation>
+    </message>
 </context>
 <context>
     <name>SettingsWindowButtonGroup</name>
@@ -2949,12 +3815,12 @@ Controleer of het is aangesloten.</translation>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="132"/>
         <source>Restore defaults</source>
-        <translation>Standaardinstellingen herstellen</translation>
+        <translation>Standaardwaarden herstellen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/SettingsWindowUIComponents.cpp" line="133"/>
         <source>Rebind keys</source>
-        <translation>Toetsen opnieuw binden</translation>
+        <translation>Toetsen wijzigen</translation>
     </message>
 </context>
 <context>
@@ -2994,7 +3860,23 @@ Controleer of het is aangesloten.</translation>
     <message>
         <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="61"/>
         <source>Access the Vault for this game. The vault contains auto-saves created while playing the game.</source>
-        <translation>Ga naar de Vault van dit spel. De Vault bevat auto-saves die zijn gemaakt tijdens het spelen van het spel.</translation>
+        <translation>Open de Vault van dit spel. Hier vind je de savebestanden die tijdens het spelen automatisch zijn aangemaakt.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="23"/>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="62"/>
+        <source>Multiplayer — host or join a game</source>
+        <translation>Multiplayer – host een spel of doe mee</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="58"/>
+        <source>Link Cable — trade over the internet</source>
+        <translation>Link Cable – ruil via internet</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/StartControllerWidget.cpp" line="60"/>
+        <source>Wireless Adapter — connect over the internet</source>
+        <translation>Wireless Adapter – maak verbinding via internet</translation>
     </message>
 </context>
 <context>
@@ -3025,13 +3907,13 @@ Controleer of het is aangesloten.</translation>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="87"/>
         <source>You are about to quit.</source>
-        <translation>Je staat op het punt om te stoppen.</translation>
+        <translation>Je staat op het punt het spel af te sluiten.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/UIComponents.cpp" line="88"/>
         <source>Do you want to overwrite the current save to your cartridge?
 </source>
-        <translation>Wil je de huidige opslag overschrijven naar je cartridge?
+        <translation>Wil je het huidige savebestand op je cartridge overschrijven?
 </translation>
     </message>
 </context>
@@ -3039,59 +3921,59 @@ Controleer of het is aangesloten.</translation>
     <name>ViewRouter</name>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="137"/>
-        <source>Archive your game data securely on your computer, making a digital equivalent of your game collection. Game files are compatible with your chosen emulator.
+        <source>Make an archival copy of a cartridge you own and keep it on your computer, so the game is preserved if the cartridge fails. The copy is saved in the standard format that other emulators read.
 
-Tip: Our app runs a Data Integrity Test to make sure that you are getting an accurate reproduction of the cartridge’s content.</source>
-        <translation>Archiveer je spelgegevens veilig op je computer en maak een digitaal equivalent van je spelcollectie. Gamebestanden zijn compatibel met de emulator van je keuze.
+Tip: Playback runs a Data Integrity Test to confirm the copy matches the cartridge’s contents.</source>
+        <translation>Maak een archiefkopie van een cartridge die van jou is en bewaar die op je computer, zodat het spel behouden blijft als de cartridge het begeeft. De kopie wordt opgeslagen in het standaardformaat dat andere emulators lezen.
 
-Tip: Onze app voert een Data Integrity Test uit om er zeker van te zijn dat je een accurate reproductie krijgt van de inhoud van de cartridge.</translation>
+Tip: Playback voert een gegevensintegriteitstest uit om te bevestigen dat de kopie overeenkomt met de inhoud van de cartridge.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="141"/>
         <source>Backup Game</source>
-        <translation>Back-up spel</translation>
+        <translation>Spel archiveren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="145"/>
-        <source>Overwrite the game data on your cartridge with a different file. Make sure the game file you’re writing is valid by testing it in an external emulator first.
+        <source>Write your homebrew game to a rewritable cartridge and play it on original hardware. This replaces the data already on the cartridge.
 
-Tip: Transfer your homebrew game to a cartridge and play it on original hardware.</source>
-        <translation>Overschrijf de spelgegevens op je cartridge met een ander bestand. Zorg ervoor dat het spelbestand dat je schrijft geldig is door het eerst te testen in een externe emulator.
+Tip: Test the file in an emulator first to make sure it works.</source>
+        <translation>Schrijf je homebrewspel naar een herschrijfbare cartridge en speel het op originele hardware. De gegevens die al op de cartridge staan, worden vervangen.
 
-Tip: Zet je homebrew spel over op een cartridge en speel het op originele hardware.</translation>
+Tip: test het bestand eerst in een emulator om zeker te weten dat het werkt.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="148"/>
         <source>Upload Homebrew</source>
-        <translation>Homebrew uploaden</translation>
+        <translation>Homebrew schrijven</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="151"/>
         <source>Transfer a duplicate of your save data from the cartridge to your computer. You can then back up your save file or edit it with an external program.
 
 Tip: Transfer your save to the computer, replace the battery and transfer it back to the cartridge safely.</source>
-        <translation>Breng een kopie van je opslaggegevens over van de cartridge naar je computer. Je kunt dan een back-up maken van je opslagbestand of het bewerken met een extern programma.
+        <translation>Kopieer het savebestand van je cartridge naar je computer. Je kunt er dan een back-up van maken of het met een ander programma bewerken.
 
-Tip: Breng je opslag over naar de computer, vervang de batterij en breng het veilig terug naar de cartridge.</translation>
+Tip: kopieer het savebestand naar je computer, vervang de batterij en zet het bestand daarna veilig terug op de cartridge.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="156"/>
         <source>Backup Save</source>
-        <translation>Back-up opslaan</translation>
+        <translation>Save kopiëren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="160"/>
         <source>Transfer a duplicate of your save data from your computer to the cartridge and pick the game up right where you left off.
 
 Tip: Use external programs to trigger in-game events or customize gameplay.</source>
-        <translation>Zet een kopie van je opslaggegevens over van je computer naar de cartridge en speel verder waar je gebleven was.
+        <translation>Kopieer het savebestand van je computer naar de cartridge en speel verder waar je gebleven was.
 
-Tip: Gebruik externe programma&apos;s om gebeurtenissen in het spel te activeren of de gameplay aan te passen.</translation>
+Tip: met andere programma’s kun je gebeurtenissen in het spel activeren of de spelervaring aanpassen.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/ViewRouter.cpp" line="163"/>
         <source>Upload Save</source>
-        <translation>Opslag uploaden</translation>
+        <translation>Save terugzetten</translation>
     </message>
 </context>
 <context>
@@ -3171,7 +4053,7 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="663"/>
         <source>Play Tab</source>
-        <translation>Speel-tab</translation>
+        <translation>Tabblad Spelen</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="664"/>
@@ -3206,7 +4088,7 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="688"/>
         <source>Access and manage saves created automatically in the &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</source>
-        <translation>Toegang tot en beheer van automatisch gemaakte saves in de &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</translation>
+        <translation>Bekijk en beheer automatisch gemaakte savebestanden in de &lt;a href=&quot;#&quot; style=&apos;color: white&apos;&gt;Save Vault&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="697"/>
@@ -3231,22 +4113,22 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="713"/>
         <source>Data Tab</source>
-        <translation>Data-tab</translation>
+        <translation>Tabblad Data</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="714"/>
-        <source>Backup, transfer and manage official/homebrew game and save data.</source>
-        <translation>Maak back-ups, draag over en beheer officiële/homebrew spel- en opslaggegevens.</translation>
+        <source>Back up your games and saves, upload homebrew, and manage your save data.</source>
+        <translation>Archiveer je spellen, kopieer je saves, schrijf homebrew en beheer je savebestanden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="721"/>
         <source>Backup Save</source>
-        <translation>Back-up opslaan</translation>
+        <translation>Save kopiëren</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="722"/>
         <source>Create digital copies of your save data.</source>
-        <translation>Maak digitale kopieën van je opslaggegevens.</translation>
+        <translation>Maak digitale kopieën van je savebestanden.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="729"/>
@@ -3256,7 +4138,7 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
     <message>
         <location filename="../src/platform/desktop/Window.cpp" line="730"/>
         <source>Begin archiving the save data.</source>
-        <translation>Begin met het archiveren van de opslaggegevens.</translation>
+        <translation>Start de back-up van je savebestand.</translation>
     </message>
 </context>
 <context>
@@ -3325,7 +4207,7 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="106"/>
         <source>Loading...</source>
-        <translation>Laden...</translation>
+        <translation>Laden…</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="96"/>
@@ -3355,7 +4237,7 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="115"/>
         <source>Please choose a compatible emulation core</source>
-        <translation>Kies een compatibele emulatiecore</translation>
+        <translation>Kies een compatibele core</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/AchievementsNavigation.qml" line="76"/>
@@ -3376,6 +4258,15 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
         <location filename="../src/qml/views/components/common/RelativeDateFormatter.qml" line="28"/>
         <source>Yesterday</source>
         <translation>Gisteren</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/platform/desktop/RAAchievementsWindow.cpp" line="488"/>
+        <location filename="../src/qml/views/components/games/AchievementRow.qml" line="27"/>
+        <source>+%n points</source>
+        <translation>
+            <numerusform>+%n punt</numerusform>
+            <numerusform>+%n punten</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -3523,7 +4414,7 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
     <message>
         <location filename="../src/qml/views/settings/sections/CheatCodesSettingsView.qml" line="74"/>
         <source>Selected cheats stay inactive while Hardcore mode is enabled.</source>
-        <translation>Geselecteerde cheats blijven inactief zolang Hardcore-modus is ingeschakeld.</translation>
+        <translation>Geselecteerde cheats blijven inactief zolang de Hardcore-modus is ingeschakeld.</translation>
     </message>
 </context>
 <context>
@@ -3578,6 +4469,84 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
     </message>
 </context>
 <context>
+    <name>ControlsSettings</name>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Keyboard</source>
+        <translation>Toetsenbord</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Mouse</source>
+        <translation>Muis</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="197"/>
+        <source>Lightgun</source>
+        <translation>Lichtpistool</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Up</source>
+        <translation>D-pad omhoog</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Left</source>
+        <translation>D-pad links</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="198"/>
+        <source>Dpad-Down</source>
+        <translation>D-pad omlaag</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>Dpad-Right</source>
+        <translation>D-pad rechts</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Up</source>
+        <translation>C omhoog</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="199"/>
+        <source>C-Left</source>
+        <translation>C links</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Down</source>
+        <translation>C omlaag</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>C-Right</source>
+        <translation>C rechts</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="200"/>
+        <source>Analog-Up</source>
+        <translation>Stick omhoog</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Left</source>
+        <translation>Stick links</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Down</source>
+        <translation>Stick omlaag</translation>
+    </message>
+    <message>
+        <location filename="../playback/src/core/ControlsSettings.cpp" line="201"/>
+        <source>Analog-Right</source>
+        <translation>Stick rechts</translation>
+    </message>
+</context>
+<context>
     <name>ControlsSettingsRow</name>
     <message>
         <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="16"/>
@@ -3613,7 +4582,7 @@ Zorg dat je grafische drivers up-to-date zijn.</translation>
     <message>
         <location filename="../src/qml/views/components/settings/CoreDetails.qml" line="44"/>
         <source>Capabilities are unavailable for custom cores.</source>
-        <translation>Functiegegevens zijn niet beschikbaar voor aangepaste cores.</translation>
+        <translation>Voor een eigen core is er geen informatie over de ondersteunde systemen en functies.</translation>
     </message>
 </context>
 <context>
@@ -3716,13 +4685,18 @@ Controleer de core-instellingen.</translation>
         <source>Screenshot %1</source>
         <translation>Schermafbeelding %1</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/components/games/GameGallery.qml" line="67"/>
+        <source>%1–%2 of %3</source>
+        <translation>%1–%2 van %3</translation>
+    </message>
 </context>
 <context>
     <name>GamesPage</name>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="34"/>
         <source>%1 h %2 m</source>
-        <translation>%1 u %2 m</translation>
+        <translation>%1 u %2 min</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="111"/>
@@ -3756,8 +4730,8 @@ Controleer de core-instellingen.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="16"/>
-        <source>Navigate your whole game collection.</source>
-        <translation>Blader door je volledige spelcollectie.</translation>
+        <source>Browse all your cartridges.</source>
+        <translation>Blader door al je cartridges.</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="84"/>
@@ -3778,6 +4752,11 @@ Controleer de core-instellingen.</translation>
         <location filename="../src/qml/views/pages/GamesPage.qml" line="56"/>
         <source>Insert a cartridge to begin.</source>
         <translation>Plaats een cartridge om te beginnen.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/pages/GamesPageNavigation.qml" line="78"/>
+        <source>Back</source>
+        <translation>Terug</translation>
     </message>
 </context>
 <context>
@@ -3830,7 +4809,7 @@ Controleer de core-instellingen.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="41"/>
         <source>Manage save states</source>
-        <translation>Opslagstatussen beheren</translation>
+        <translation>Savestates beheren</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="43"/>
@@ -3850,7 +4829,7 @@ Controleer de core-instellingen.</translation>
     <message>
         <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="40"/>
         <source>View save states</source>
-        <translation>Opslagstatussen bekijken</translation>
+        <translation>Savestates bekijken</translation>
     </message>
 </context>
 <context>
@@ -3882,8 +4861,8 @@ Controleer de core-instellingen.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
-        <source>No games match this filter. Choose All to see your collection.</source>
-        <translation>Geen spellen komen overeen met dit filter. Kies Alle om je collectie te bekijken.</translation>
+        <source>No games match this filter. Choose All to see all your cartridges.</source>
+        <translation>Geen enkel spel voldoet aan dit filter. Kies ‘Alle’ om al je cartridges te zien.</translation>
     </message>
 </context>
 <context>
@@ -4158,7 +5137,7 @@ Controleer de core-instellingen.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="119"/>
         <source>%1 update(s) available. Could not check %2 core(s).</source>
-        <translation>%1 update(s) beschikbaar. %2 core(s) konden niet worden gecontroleerd.</translation>
+        <translation>Beschikbare updates: %1. Niet gecontroleerde cores: %2.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="27"/>
@@ -4188,17 +5167,17 @@ Controleer de core-instellingen.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="189"/>
         <source>Updated %1 core(s).</source>
-        <translation>%1 core(s) bijgewerkt.</translation>
+        <translation>Bijgewerkte cores: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="190"/>
         <source>Updated %1 core(s); %2 failed. Check for updates to retry.</source>
-        <translation>%1 core(s) bijgewerkt; %2 mislukt. Controleer op updates om het opnieuw te proberen.</translation>
+        <translation>Bijgewerkte cores: %1. Mislukte updates: %2. Controleer opnieuw op updates om het nog eens te proberen.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="123"/>
         <source>Updates available for %1 core(s).</source>
-        <translation>Updates beschikbaar voor %1 core(s).</translation>
+        <translation>Cores met beschikbare updates: %1.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSCoreUpdater.cpp" line="147"/>
@@ -4211,7 +5190,7 @@ Controleer de core-instellingen.</translation>
     <message>
         <location filename="../src/settings/PlaybackOSDeviceSettings.cpp" line="83"/>
         <source>Connect an Operator to customize its LED light.</source>
-        <translation>Sluit een Operator aan om het ledlicht aan te passen.</translation>
+        <translation>Sluit een Operator aan om het ledlampje aan te passen.</translation>
     </message>
     <message>
         <location filename="../src/settings/PlaybackOSDeviceSettings.cpp" line="91"/>
@@ -4241,7 +5220,7 @@ Controleer de core-instellingen.</translation>
         <source>Couldn&apos;t read the cartridge.
 Check the pins are clean and it&apos;s seated securely.</source>
         <translation>De cartridge kon niet worden gelezen.
-Controleer of de contactpunten schoon zijn en de cartridge stevig vastzit.</translation>
+Controleer of de contactpunten schoon zijn en de cartridge goed is geplaatst.</translation>
     </message>
 </context>
 <context>
@@ -4344,12 +5323,12 @@ Controleer of de contactpunten schoon zijn en de cartridge stevig vastzit.</tran
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="67"/>
         <source>Checking cartridge save. Keep the cartridge connected.</source>
-        <translation>Opgeslagen spel op de cartridge controleren. Laat de cartridge aangesloten.</translation>
+        <translation>Het savebestand op de cartridge wordt gecontroleerd. Laat de cartridge aangesloten.</translation>
     </message>
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="92"/>
         <source>Couldn&apos;t check the cartridge save. Keep the cartridge connected and try stopping again.</source>
-        <translation>Het opgeslagen spel op de cartridge kon niet worden gecontroleerd. Laat de cartridge aangesloten en probeer opnieuw te stoppen.</translation>
+        <translation>Het savebestand op de cartridge kon niet worden gecontroleerd. Laat de cartridge aangesloten en probeer het spel opnieuw te stoppen.</translation>
     </message>
     <message>
         <location filename="../src/emulation/PlaybackOSSaveShutdownController.cpp" line="115"/>
@@ -4377,37 +5356,37 @@ Controleer of de contactpunten schoon zijn en de cartridge stevig vastzit.</tran
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="277"/>
         <source>Save states are unavailable during netplay.</source>
-        <translation>Opslagstatussen zijn niet beschikbaar tijdens netplay.</translation>
+        <translation>Savestates zijn niet beschikbaar tijdens het online spelen.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="275"/>
         <source>Save states are unavailable in Hardcore mode.</source>
-        <translation>Opslagstatussen zijn niet beschikbaar in Hardcore-modus.</translation>
+        <translation>Savestates zijn niet beschikbaar in de Hardcore-modus.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="312"/>
         <source>State deleted from slot %1.</source>
-        <translation>Opslagstatus uit slot %1 verwijderd.</translation>
+        <translation>Savestate uit slot %1 verwijderd.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="311"/>
         <source>State loaded from slot %1.</source>
-        <translation>Opslagstatus uit slot %1 geladen.</translation>
+        <translation>Savestate uit slot %1 geladen.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="310"/>
         <source>State saved to slot %1.</source>
-        <translation>Opslagstatus in slot %1 opgeslagen.</translation>
+        <translation>Savestate in slot %1 opgeslagen.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="319"/>
         <source>State saved, but its screenshot could not be saved.</source>
-        <translation>De opslagstatus is opgeslagen, maar de schermafbeelding kon niet worden opgeslagen.</translation>
+        <translation>De savestate is opgeslagen, maar de schermafbeelding kon niet worden opgeslagen.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="286"/>
         <source>The core could not complete the state operation.</source>
-        <translation>De core kon de bewerking van de opslagstatus niet voltooien.</translation>
+        <translation>De core kon de bewerking van de savestate niet voltooien.</translation>
     </message>
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="149"/>
@@ -4417,7 +5396,7 @@ Controleer of de contactpunten schoon zijn en de cartridge stevig vastzit.</tran
     <message>
         <location filename="../src/save/PlaybackOSSaveStates.cpp" line="280"/>
         <source>This core does not support save states.</source>
-        <translation>Deze core ondersteunt geen opslagstatussen.</translation>
+        <translation>Deze core ondersteunt geen savestates.</translation>
     </message>
 </context>
 <context>
@@ -4437,7 +5416,7 @@ Controleer of de contactpunten schoon zijn en de cartridge stevig vastzit.</tran
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="259"/>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="315"/>
         <source>Create save state</source>
-        <translation>Opslagstatus maken</translation>
+        <translation>Savestate maken</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSSaveStatesNavigation.qml" line="37"/>
@@ -4462,13 +5441,13 @@ Controleer of de contactpunten schoon zijn en de cartridge stevig vastzit.</tran
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="140"/>
         <source>Loading a state also reverts your game save. Your latest save is kept in the Vault.</source>
-        <translation>Een opslagstatus laden zet ook je opgeslagen spel terug. Je laatste opgeslagen spel blijft bewaard in de Vault.</translation>
+        <translation>Als je een savestate laadt, wordt ook het savebestand van dat moment teruggezet. Je nieuwste savebestand blijft bewaard in de Vault.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="86"/>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="110"/>
         <source>Manage save states</source>
-        <translation>Opslagstatussen beheren</translation>
+        <translation>Savestates beheren</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="231"/>
@@ -4479,12 +5458,12 @@ Controleer of de contactpunten schoon zijn en de cartridge stevig vastzit.</tran
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="258"/>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="316"/>
         <source>Save state %1</source>
-        <translation>Opslagstatus %1</translation>
+        <translation>Savestate %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="107"/>
         <source>Save states</source>
-        <translation>Opslagstatussen</translation>
+        <translation>Savestates</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="109"/>
@@ -4502,17 +5481,17 @@ Controleer of de contactpunten schoon zijn en de cartridge stevig vastzit.</tran
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="128"/>
         <source>Browse your saved moments. Start the game to load or manage save states from the pause menu.</source>
-        <translation>Blader door je opgeslagen momenten. Start het spel om opslagstatussen te laden of te beheren via het pauzemenu.</translation>
+        <translation>Blader door je opgeslagen momenten. Start het spel om savestates te laden of te beheren via het pauzemenu.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="249"/>
         <source>Start playing to create your first save state.</source>
-        <translation>Begin met spelen om je eerste opslagstatus te maken.</translation>
+        <translation>Begin met spelen om je eerste savestate te maken.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/games/PlaybackOSSaveStatesPanel.qml" line="278"/>
         <source>No save states yet</source>
-        <translation>Nog geen opslagstatussen</translation>
+        <translation>Nog geen savestates</translation>
     </message>
 </context>
 <context>
@@ -4595,6 +5574,11 @@ Controleer of de contactpunten schoon zijn en de cartridge stevig vastzit.</tran
         <source>Hold for feedback</source>
         <translation>Ingedrukt houden voor feedback</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="764"/>
+        <source>Continue</source>
+        <translation>Doorgaan</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSShortcutOverlay</name>
@@ -4606,7 +5590,7 @@ Controleer of de contactpunten schoon zijn en de cartridge stevig vastzit.</tran
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="16"/>
         <source>Resetting</source>
-        <translation>Resetten</translation>
+        <translation>Spel wordt opnieuw gestart</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSShortcutOverlayController.qml" line="20"/>
@@ -4670,7 +5654,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="44"/>
         <source>Operator connection unavailable</source>
-        <translation>Operatorverbinding niet beschikbaar</translation>
+        <translation>Geen verbinding met de Operator</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="44"/>
@@ -4688,7 +5672,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="53"/>
         <source>&lt;b&gt;B. If setup still fails, use a terminal&lt;/b&gt;&lt;br&gt;This runs the same one time setup directly in Linux. It can help if Playback cannot start setup, and shows any errors in the terminal.&lt;br&gt;&lt;br&gt;In Desktop Mode, return to this screen and select &lt;b&gt;Open setup folder&lt;/b&gt;. Right click an empty area, choose &lt;b&gt;Open in Terminal&lt;/b&gt;, then run:</source>
-        <translation>&lt;b&gt;B. Gebruik een terminal als de installatie nog steeds mislukt&lt;/b&gt;&lt;br&gt;Hiermee voer je dezelfde eenmalige installatie rechtstreeks in Linux uit. Dit kan helpen als Playback de installatie niet kan starten en toont eventuele fouten in de terminal.&lt;br&gt;&lt;br&gt;Ga in de desktopmodus terug naar dit scherm en kies &lt;b&gt;Installatiemap openen&lt;/b&gt;. Klik met de rechtermuisknop op een leeg gebied, kies &lt;b&gt;Openen in terminal&lt;/b&gt; en voer vervolgens dit uit:</translation>
+        <translation>&lt;b&gt;B. Gebruik een terminal als de installatie nog steeds mislukt&lt;/b&gt;&lt;br&gt;Hiermee voer je dezelfde eenmalige installatie rechtstreeks in Linux uit. Dit kan helpen als Playback de installatie niet kan starten. Eventuele fouten zie je in de terminal.&lt;br&gt;&lt;br&gt;Ga in de desktopmodus terug naar dit scherm en kies &lt;b&gt;Installatiemap openen&lt;/b&gt;. Klik met de rechtermuisknop op een leeg gebied, kies &lt;b&gt;Openen in terminal&lt;/b&gt; en voer vervolgens dit uit:</translation>
     </message>
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="19"/>
@@ -4759,12 +5743,12 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="82"/>
         <source>The folder could not open. Please contact Epilogue support for help.</source>
-        <translation>De map kon niet worden geopend. Neem contact op met Epilogue-ondersteuning voor hulp.</translation>
+        <translation>De map kon niet worden geopend. Neem contact op met het supportteam van Epilogue voor hulp.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="60"/>
         <source>This one time setup allows Playback to access Epilogue Operators on this device.&lt;br&gt;&lt;br&gt;1. Press &lt;b&gt;A&lt;/b&gt; and follow the system authentication prompt. If the prompt is unavailable, enter your Linux password with the controller.&lt;br&gt;2. &lt;b&gt;Reconnect your Operator&lt;/b&gt; if it is still blocked.</source>
-        <translation>Deze eenmalige installatie geeft Playback toegang tot Epilogue Operators op dit apparaat.&lt;br&gt;&lt;br&gt;1. Druk op &lt;b&gt;A&lt;/b&gt; en volg de systeemverificatie. Als die niet beschikbaar is, voer je Linux-wachtwoord in met de controller.&lt;br&gt;2. &lt;b&gt;Sluit je Operator opnieuw aan&lt;/b&gt; als deze nog geblokkeerd is.</translation>
+        <translation>Deze eenmalige installatie geeft Playback toegang tot Epilogue Operators op dit apparaat.&lt;br&gt;&lt;br&gt;1. Druk op &lt;b&gt;A&lt;/b&gt; en volg de systeemverificatie. Als die niet beschikbaar is, voer je je Linux-wachtwoord in met de controller.&lt;br&gt;2. &lt;b&gt;Sluit je Operator opnieuw aan&lt;/b&gt; als deze nog geblokkeerd is.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="49"/>
@@ -5051,12 +6035,12 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsLogin.qml" line="58"/>
         <source>Signing in...</source>
-        <translation>Inloggen...</translation>
+        <translation>Inloggen…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/integrations/RetroAchievementsAccount.qml" line="167"/>
         <source>Signing out...</source>
-        <translation>Uitloggen...</translation>
+        <translation>Uitloggen…</translation>
     </message>
 </context>
 <context>
@@ -5077,7 +6061,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../playback/src/core/RetroCore.cpp" line="629"/>
         <source>link cable checkpoint failed</source>
-        <translation>Controlepunt van Link-kabel mislukt</translation>
+        <translation>Synchronisatie bij het controlepunt van de Link Cable mislukt</translation>
     </message>
 </context>
 <context>
@@ -5105,7 +6089,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="56"/>
         <source>No emulation cores are available for this Operator.</source>
-        <translation>Er zijn geen emulatiecores beschikbaar voor deze Operator.</translation>
+        <translation>Er zijn geen cores beschikbaar voor deze Operator.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/settings/sections/SettingsEmptyState.qml" line="50"/>
@@ -5241,6 +6225,11 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
         <source>Test controller</source>
         <translation>Controller testen</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="767"/>
+        <source>Cancel</source>
+        <translation>Annuleren</translation>
+    </message>
 </context>
 <context>
     <name>SettingsTabBar</name>
@@ -5348,7 +6337,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="303"/>
         <source>Completed — all achievements earned · %1 points.</source>
-        <translation>Voltooid — alle prestaties behaald · %1 punten.</translation>
+        <translation>Voltooid – alle prestaties behaald · %1 punten.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="426"/>
@@ -5358,7 +6347,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="312"/>
         <source>Game beaten — %1/%2 achievements earned.</source>
-        <translation>Spel uitgespeeld — %1/%2 prestaties behaald.</translation>
+        <translation>Spel uitgespeeld – %1/%2 prestaties behaald.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="224"/>
@@ -5378,7 +6367,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="299"/>
         <source>Mastered — all %1 achievements unlocked.</source>
-        <translation>Volledig beheerst — alle %1 prestaties ontgrendeld.</translation>
+        <translation>Volledig beheerst! Alle %1 prestaties behaald.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="201"/>
@@ -5389,7 +6378,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="225"/>
         <source>No cheats, rewind, resume points or slow motion.</source>
-        <translation>Geen cheats, terugspoelen, hervatpunten of slowmotion.</translation>
+        <translation>Geen cheats, terugspoelen, hervatpunten of slow motion.</translation>
     </message>
     <message>
         <location filename="../playback/src/platform/desktop/overlay/ToastModel.cpp" line="361"/>
@@ -5466,12 +6455,12 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2062"/>
         <source>Connecting to host...</source>
-        <translation>Verbinden met host...</translation>
+        <translation>Verbinden met host…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2094"/>
         <source>Connection lost — recovering...</source>
-        <translation>Verbinding verbroken — herstellen...</translation>
+        <translation>Verbinding verbroken – herstellen…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -5481,23 +6470,23 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2103"/>
         <source>Host disconnected — waiting for reconnection...</source>
-        <translation>Hostverbinding verbroken — wachten op opnieuw verbinden...</translation>
+        <translation>Hostverbinding verbroken – wachten op opnieuw verbinden…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2079"/>
         <source>Joining session...</source>
-        <translation>Deelnemen aan sessie...</translation>
+        <translation>Deelnemen aan sessie…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2077"/>
         <source>Joining session... %1%</source>
-        <translation>Deelnemen aan sessie... %1%</translation>
+        <translation>Deelnemen aan sessie… %1%</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1273"/>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1281"/>
         <source>Link Trade requires exactly two players</source>
-        <translation>Ruilen via de Link-kabel vereist precies twee spelers</translation>
+        <translation>Voor ruilen via de Link Cable zijn precies twee spelers nodig</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="661"/>
@@ -5542,17 +6531,17 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2092"/>
         <source>Reconnecting to signaling...</source>
-        <translation>Opnieuw verbinden met signalering...</translation>
+        <translation>Opnieuw verbinden met signalering…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2089"/>
         <source>Reconnecting to signaling... (attempt %1/%2)</source>
-        <translation>Opnieuw verbinden met signalering... (poging %1/%2)</translation>
+        <translation>Opnieuw verbinden met signalering… (poging %1/%2)</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2046"/>
         <source>Reconnecting...</source>
-        <translation>Opnieuw verbinden...</translation>
+        <translation>Opnieuw verbinden…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2054"/>
@@ -5567,12 +6556,12 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2043"/>
         <source>Session ended — returning to your library in %1...</source>
-        <translation>Sessie beëindigd — terug naar je bibliotheek over %1...</translation>
+        <translation>Sessie beëindigd. Over %1 s ga je terug naar je bibliotheek…</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2014"/>
         <source>Tip: Player %1 has the best connection to everyone — they&apos;d make the smoothest host next time</source>
-        <translation>Tip: speler %1 heeft de beste verbinding met iedereen — die zou de volgende keer de soepelste host zijn</translation>
+        <translation>Tip: speler %1 heeft de beste verbinding met iedereen – die zou de volgende keer de soepelste host zijn</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="2064"/>
@@ -5597,7 +6586,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="792"/>
         <source>core name mismatch: host=%1 local=%2</source>
-        <translation>Corenaam komt niet overeen: host=%1 local=%2</translation>
+        <translation>Namen van de cores verschillen: host=%1 local=%2</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1657"/>
@@ -5607,7 +6596,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="827"/>
         <source>core version mismatch: host=%1 local=%2</source>
-        <translation>Coreversie komt niet overeen: host=%1 local=%2</translation>
+        <translation>Versies van de cores verschillen: host=%1 local=%2</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="746"/>
@@ -5648,17 +6637,32 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1295"/>
         <source>the loaded core does not support Link Trade</source>
-        <translation>De geladen core ondersteunt geen ruilen via de Link-kabel</translation>
+        <translation>De geladen core ondersteunt ruilen via de Link Cable niet</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="1294"/>
         <source>the loaded core does not support Wireless Adapter trading</source>
-        <translation>De geladen core ondersteunt geen ruilen via de Wireless Adapter</translation>
+        <translation>De geladen core ondersteunt ruilen via de Wireless Adapter niet</translation>
     </message>
     <message>
         <location filename="../playback/src/core/NetplayClient.cpp" line="56"/>
         <source>waited too long for host to start the game</source>
         <translation>Te lang gewacht tot de host het spel start</translation>
+    </message>
+    <message>
+        <location filename="../src/core/NetplayClient.cpp" line="1100"/>
+        <source>Shared core options exceed the 8 KiB limit.</source>
+        <translation>De gedeelde core-opties overschrijden de limiet van 8 KiB.</translation>
+    </message>
+    <message>
+        <location filename="../src/core/NetplayClient.cpp" line="1696"/>
+        <source>Core option or state mismatch</source>
+        <translation>Core-opties of spelstatus komen niet overeen</translation>
+    </message>
+    <message>
+        <location filename="../src/core/NetplayClient.cpp" line="2369"/>
+        <source>The host initialized %1 with %2.</source>
+        <translation>De host heeft %1 geïnitialiseerd met %2.</translation>
     </message>
 </context>
 <context>
@@ -5748,7 +6752,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="34"/>
         <source>Reading and verifying save data…</source>
-        <translation>Opgeslagen gegevens lezen en controleren…</translation>
+        <translation>Savebestand lezen en controleren…</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="35"/>
@@ -5773,7 +6777,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="43"/>
         <source>%1 KB save</source>
-        <translation>%1 KB opgeslagen gegevens</translation>
+        <translation>Savebestand van %1 KB</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="255"/>
@@ -5788,7 +6792,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="255"/>
         <source>Save data</source>
-        <translation>Opgeslagen gegevens</translation>
+        <translation>Savebestand</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSGameLaunch.qml" line="255"/>
@@ -5913,27 +6917,27 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="57"/>
         <source>The game will start again. Progress since your last save will be lost.</source>
-        <translation>Het spel wordt opnieuw gestart. Voortgang sinds je laatste opslag gaat verloren.</translation>
+        <translation>Het spel begint opnieuw. Je verliest alle voortgang sinds je voor het laatst hebt opgeslagen.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="58"/>
         <source>Progress since your last in-game save or save state will be lost.</source>
-        <translation>Voortgang sinds je laatste opslag in het spel of opslagstatus gaat verloren.</translation>
+        <translation>Je verliest alle voortgang sinds je voor het laatst in het spel hebt opgeslagen of een savestate hebt gemaakt.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="68"/>
         <source>Cartridge saves will finish before the game closes.</source>
-        <translation>Het opslaan op de cartridge wordt voltooid voordat het spel sluit.</translation>
+        <translation>Het savebestand wordt eerst naar de cartridge geschreven. Daarna wordt het spel afgesloten.</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="123"/>
         <source>Save state</source>
-        <translation>Opslagstatus</translation>
+        <translation>Savestate</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="123"/>
         <source>In-game save</source>
-        <translation>Opslag in het spel</translation>
+        <translation>Savebestand in het spel</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="133"/>
@@ -5943,12 +6947,12 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="134"/>
         <source>No save state yet</source>
-        <translation>Nog geen opslagstatus</translation>
+        <translation>Nog geen savestate</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="134"/>
         <source>None detected yet</source>
-        <translation>Nog geen opslag gedetecteerd</translation>
+        <translation>Geen savebestand gevonden</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="142"/>
@@ -5968,7 +6972,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
         <source>No recorded state</source>
-        <translation>Geen status vastgelegd</translation>
+        <translation>Geen savestate vastgelegd</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="145"/>
@@ -5979,6 +6983,22 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
         <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="172"/>
         <source>Cancel</source>
         <translation>Annuleren</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="41"/>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="182"/>
+        <source>Save and exit</source>
+        <translation>Opslaan en afsluiten</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="68"/>
+        <source>Save and exit writes your in-game save to the cartridge. Exit without saving leaves the cartridge unchanged.</source>
+        <translation>Met ‘Opslaan en afsluiten’ schrijf je het savebestand van je spel naar de cartridge. Met ‘Afsluiten zonder opslaan’ blijft de cartridge ongewijzigd.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSPauseConfirmation.qml" line="182"/>
+        <source>Hold to exit without saving</source>
+        <translation>Ingedrukt houden om zonder opslaan af te sluiten</translation>
     </message>
 </context>
 <context>
@@ -6050,17 +7070,17 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="79"/>
         <source>Game save updated</source>
-        <translation>Spelopslag bijgewerkt</translation>
+        <translation>Savebestand bijgewerkt</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="80"/>
         <source>Save state · Slot %1</source>
-        <translation>Opslagstatus · Slot %1</translation>
+        <translation>Savestate · Slot %1</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="80"/>
         <source>Save state</source>
-        <translation>Opslagstatus</translation>
+        <translation>Savestate</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="101"/>
@@ -6070,7 +7090,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="103"/>
         <source>No save state yet</source>
-        <translation>Nog geen opslagstatus</translation>
+        <translation>Nog geen savestate</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="104"/>
@@ -6080,7 +7100,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="105"/>
         <source>None detected yet</source>
-        <translation>Nog geen opslag gedetecteerd</translation>
+        <translation>Geen savebestand gevonden</translation>
     </message>
     <message>
         <location filename="../src/qml/views/overlays/PlaybackOSPauseJournal.qml" line="197"/>
@@ -6098,7 +7118,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="19"/>
         <source>Save states</source>
-        <translation>Opslagstatussen</translation>
+        <translation>Savestates</translation>
     </message>
     <message>
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="19"/>
@@ -6160,6 +7180,37 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
         <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="61"/>
         <source>Back</source>
         <translation>Terug</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="21"/>
+        <source>Save and exit</source>
+        <translation>Opslaan en afsluiten</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="21"/>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>Take screenshot</source>
+        <translation>Schermafbeelding maken</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="24"/>
+        <source>Saved</source>
+        <translation>Opgeslagen</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>Select</source>
+        <translation>Selecteren</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="57"/>
+        <source>View screenshot</source>
+        <translation>Schermafbeelding bekijken</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSPauseNavigation.qml" line="69"/>
+        <source>Hold to exit without saving</source>
+        <translation>Ingedrukt houden om zonder opslaan af te sluiten</translation>
     </message>
 </context>
 <context>
@@ -6308,6 +7359,1875 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
         <location filename="../src/qml/controllers/PlaybackOSQuickNavigation.qml" line="33"/>
         <source>Back</source>
         <translation>Terug</translation>
+    </message>
+</context>
+<context>
+    <name>AlertDialog</name>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="62"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="62"/>
+        <source>Cancel</source>
+        <translation>Annuleren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="62"/>
+        <source>Yes</source>
+        <translation>Ja</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="63"/>
+        <source>No</source>
+        <translation>Nee</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="63"/>
+        <source>Save</source>
+        <translation>Opslaan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="63"/>
+        <source>Discard</source>
+        <translation>Verwerpen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="64"/>
+        <source>Close</source>
+        <translation>Sluiten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/AlertDialog.cpp" line="64"/>
+        <source>Retry</source>
+        <translation>Opnieuw proberen</translation>
+    </message>
+</context>
+<context>
+    <name>CaptionButton</name>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="66"/>
+        <source>Minimize</source>
+        <translation>Minimaliseren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="68"/>
+        <source>Restore</source>
+        <translation>Herstellen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="69"/>
+        <source>Maximize</source>
+        <translation>Maximaliseren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/native/WindowCaptionButtons.cpp" line="71"/>
+        <source>Close</source>
+        <translation>Sluiten</translation>
+    </message>
+</context>
+<context>
+    <name>ControlBarBridge</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="101"/>
+        <source>Pause is unavailable during netplay</source>
+        <translation>Je kunt niet pauzeren tijdens het online spelen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="102"/>
+        <source>Play</source>
+        <translation>Hervatten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="102"/>
+        <source>Pause</source>
+        <translation>Pauzeren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="106"/>
+        <source>Rewind is unavailable during netplay</source>
+        <translation>Je kunt niet terugspoelen tijdens het online spelen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="107"/>
+        <source>Rewind is disabled in hardcore mode</source>
+        <translation>Terugspoelen is uitgeschakeld in de Hardcore-modus</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="108"/>
+        <source>Rewind</source>
+        <translation>Terugspoelen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="112"/>
+        <source>Fast-forward is unavailable during netplay</source>
+        <translation>Je kunt niet vooruitspoelen tijdens het online spelen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="113"/>
+        <source>Fast-forward</source>
+        <translation>Vooruitspoelen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="117"/>
+        <source>Unmute</source>
+        <translation>Geluid aan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="117"/>
+        <source>Mute</source>
+        <translation>Dempen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="121"/>
+        <source>Options</source>
+        <translation>Opties</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="125"/>
+        <source>Exit fullscreen</source>
+        <translation>Volledig scherm verlaten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="125"/>
+        <source>Fullscreen</source>
+        <translation>Volledig scherm</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="129"/>
+        <source>Capture mouse</source>
+        <translation>Muis vastzetten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="133"/>
+        <source>Dithering patterns</source>
+        <translation>Ditheringpatronen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="157"/>
+        <source>DISPLAY</source>
+        <translation>BEELD</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="158"/>
+        <source>GAME</source>
+        <translation>SPEL</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="159"/>
+        <source>SYSTEM</source>
+        <translation>SYSTEEM</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="160"/>
+        <source>Filters</source>
+        <translation>Filters</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="161"/>
+        <source>Achievements</source>
+        <translation>Prestaties</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="162"/>
+        <source>Resume Points</source>
+        <translation>Hervatpunten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="163"/>
+        <source>Settings</source>
+        <translation>Instellingen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="164"/>
+        <source>Reset Game</source>
+        <translation>Spel opnieuw starten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="168"/>
+        <source>End Multiplayer Session</source>
+        <translation>Multiplayersessie beëindigen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="168"/>
+        <source>Leave Multiplayer Session</source>
+        <translation>Multiplayersessie verlaten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="170"/>
+        <source>Exit Game</source>
+        <translation>Spel afsluiten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="178"/>
+        <source>Link Cable Session</source>
+        <translation>Sessie met Link Cable</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="180"/>
+        <source>GBA Wireless Adapter Session</source>
+        <translation>Sessie met GBA Wireless Adapter</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ControlBarBridge.cpp" line="182"/>
+        <source>Online Multiplayer</source>
+        <translation>Online multiplayer</translation>
+    </message>
+</context>
+<context>
+    <name>CoreOptionProfiles</name>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="9"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="121"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="149"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="178"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="535"/>
+        <source>On</source>
+        <translation>Aan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="10"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="122"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="124"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="153"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="179"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="383"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="536"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="672"/>
+        <source>Off</source>
+        <translation>Uit</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="14"/>
+        <source>System</source>
+        <translation>Systeem</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="15"/>
+        <source>Speed controls and the console hardware to emulate.</source>
+        <translation>Snelheidsinstellingen en de hardware van de na te bootsen console.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="17"/>
+        <source>Controls</source>
+        <translation>Besturing</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="19"/>
+        <source>Rumble and how button presses reach the game.</source>
+        <translation>Trillingen en hoe het spel reageert op ingedrukte knoppen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="27"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="214"/>
+        <source>Video</source>
+        <translation>Beeld</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="28"/>
+        <source>Colors and borders for Game Boy games.</source>
+        <translation>Kleuren en randen voor Game Boy-spellen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="30"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="223"/>
+        <source>Audio</source>
+        <translation>Geluid</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="31"/>
+        <source>How the handheld&apos;s sound is reproduced.</source>
+        <translation>Hoe het geluid van de handheld wordt weergegeven.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="40"/>
+        <source>Game Boy model</source>
+        <translation>Game Boy-model</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="41"/>
+        <source>Which Game Boy to emulate for Game Boy and Game Boy Color games. Autodetect picks the best match for each game.</source>
+        <translation>Kies het Game Boy-model voor Game Boy- en Game Boy Color-spellen. Met ‘Automatisch detecteren’ kiest de emulator per spel het juiste model.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="45"/>
+        <source>Autodetect</source>
+        <translation>Automatisch detecteren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="49"/>
+        <source>Use BIOS file</source>
+        <translation>BIOS-bestand gebruiken</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="50"/>
+        <source>Boot with a BIOS file when one is in Playback&apos;s system folder. Games can also run without it.</source>
+        <translation>Gebruikt bij het opstarten een BIOS-bestand als dat in de systeemmap van Playback staat. Spellen werken ook zonder dit bestand.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="59"/>
+        <source>Skip BIOS intro</source>
+        <translation>BIOS-intro overslaan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="60"/>
+        <source>Go straight to the game instead of playing the console&apos;s startup animation. Only matters when a BIOS file is in use.</source>
+        <translation>Ga direct naar het spel en sla de opstartanimatie van de console over. Werkt alleen als je een BIOS-bestand gebruikt.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="68"/>
+        <source>Needs Use BIOS file.</source>
+        <translation>Vereist ‘BIOS-bestand gebruiken’.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="72"/>
+        <source>Game Boy palette</source>
+        <translation>Game Boy-palet</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="73"/>
+        <source>Colors for original Game Boy games, which were made for a screen with four shades of green.</source>
+        <translation>Kleuren voor de originele Game Boy-spellen, die zijn gemaakt voor een scherm met vier tinten groen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="77"/>
+        <source>Grayscale</source>
+        <translation>Grijstinten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="78"/>
+        <source>DMG Green</source>
+        <translation>DMG-groen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="79"/>
+        <source>GBC Brown ↑</source>
+        <translation>GBC Bruin ↑</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="80"/>
+        <source>GBC Red ↑A</source>
+        <translation>GBC Rood ↑A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="81"/>
+        <source>GBC Dark Brown ↑B</source>
+        <translation>GBC Donkerbruin ↑B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="82"/>
+        <source>GBC Pale Yellow ↓</source>
+        <translation>GBC Lichtgeel ↓</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="83"/>
+        <source>GBC Orange ↓A</source>
+        <translation>GBC Oranje ↓A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="84"/>
+        <source>GBC Yellow ↓B</source>
+        <translation>GBC Geel ↓B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="85"/>
+        <source>GBC Blue ←</source>
+        <translation>GBC Blauw ←</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="86"/>
+        <source>GBC Dark Blue ←A</source>
+        <translation>GBC Donkerblauw ←A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="87"/>
+        <source>GBC Gray ←B</source>
+        <translation>GBC Grijs ←B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="88"/>
+        <source>GBC Green →</source>
+        <translation>GBC Groen →</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="89"/>
+        <source>GBC Dark Green →A</source>
+        <translation>GBC Donkergroen →A</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="90"/>
+        <source>GBC Reverse →B</source>
+        <translation>GBC Omgekeerd →B</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="94"/>
+        <source>Super Game Boy borders</source>
+        <translation>Super Game Boy-randen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="95"/>
+        <source>Show the decorative frame that Super Game Boy enhanced games draw around the picture.</source>
+        <translation>Toont de decoratieve rand die spellen met Super Game Boy-ondersteuning om het beeld tekenen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="103"/>
+        <source>Automatic palettes</source>
+        <translation>Automatische paletten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="104"/>
+        <source>Use the colors a Game Boy Color or Super Game Boy would choose for an original Game Boy game, when it has them.</source>
+        <translation>Gebruikt de kleuren die een Game Boy Color of Super Game Boy voor een origineel Game Boy-spel zou kiezen, als die beschikbaar zijn.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="110"/>
+        <source>Default Game Boy preset</source>
+        <translation>Standaardpalet van de Game Boy</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="111"/>
+        <source>Game Boy Color presets only</source>
+        <translation>Alleen Game Boy Color-paletten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="112"/>
+        <source>Super Game Boy presets only</source>
+        <translation>Alleen Super Game Boy-paletten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="113"/>
+        <source>Any available presets</source>
+        <translation>Alle beschikbare paletten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="117"/>
+        <source>Low-pass filter</source>
+        <translation>Laagdoorlaatfilter</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="118"/>
+        <source>Softens harsh, high-pitched sound, closer to how the handheld&apos;s small speaker sounded. Stronger settings remove more treble.</source>
+        <translation>Verzacht scherpe, hoge tonen, zodat het geluid meer op dat van de kleine luidspreker van de handheld lijkt. Een sterker filter dempt meer hoge tonen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="127"/>
+        <source>Light</source>
+        <translation>Licht</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="131"/>
+        <source>Medium</source>
+        <translation>Gemiddeld</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="135"/>
+        <source>Strong</source>
+        <translation>Sterk</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="142"/>
+        <source>Rumble</source>
+        <translation>Trilfunctie</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="143"/>
+        <source>Vibrates your controller in games that support rumble, including games that only rumble on a Game Boy Player.</source>
+        <translation>Laat je controller trillen in spellen die dit ondersteunen, ook als ze dat alleen op een Game Boy Player doen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="161"/>
+        <source>Solar sensor level</source>
+        <translation>Sterkte van het zonlicht</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="163"/>
+        <source>Simulated sunlight for games with a light sensor in the cartridge, such as Boktai. 0 is darkness, 10 is full sun.</source>
+        <translation>Bootst zonlicht na voor spellen met een lichtsensor in de cartridge, zoals Boktai. 0 is duisternis en 10 is volle zon.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="167"/>
+        <source>Use device sensor if available</source>
+        <translation>Apparaatsensor indien beschikbaar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="171"/>
+        <source>Allow opposing directions</source>
+        <translation>Tegengestelde richtingen toestaan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="173"/>
+        <source>Lets Left and Right, or Up and Down, register at the same time. A real D-pad cannot do this, and some games glitch when it happens.</source>
+        <translation>Laat links en rechts of omhoog en omlaag tegelijk registreren. Dit kan niet met een echte D-pad en kan in sommige spellen problemen geven.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="183"/>
+        <source>Idle loop skipping</source>
+        <translation>Wachtlussen overslaan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="185"/>
+        <source>Skips the moments where a game only waits for the next frame, which lowers CPU and battery use. Remove Known does this only in games where it is known to be safe.</source>
+        <translation>Door wachtlussen tussen beelden over te slaan, gebruikt de emulator minder rekenkracht en stroom. Met ‘Alleen bekende’ gebeurt dit alleen in spellen waarvan bekend is dat het veilig kan.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="191"/>
+        <source>Remove Known</source>
+        <translation>Alleen bekende</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="192"/>
+        <source>Detect and Remove</source>
+        <translation>Automatisch detecteren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="193"/>
+        <source>Don&apos;t Remove</source>
+        <translation>Niet overslaan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="197"/>
+        <source>Frame skip</source>
+        <translation>Beelden overslaan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="199"/>
+        <source>Draws fewer frames so the game keeps full speed on a slow computer. 0 draws every frame; higher values look choppier.</source>
+        <translation>Tekent minder beelden om op een trage computer de normale spelsnelheid te behouden. Bij 0 wordt elk beeld getekend. Hogere waarden maken de beweging minder vloeiend.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="207"/>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="208"/>
+        <source>%1% (Default)</source>
+        <translation>%1% (standaard)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="216"/>
+        <source>Picture shape, television effects and color.</source>
+        <translation>Beeldverhouding, tv-effecten en kleur.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="218"/>
+        <source>HD Mode 7</source>
+        <translation>HD Mode 7</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="219"/>
+        <source>Sharper rotating and scaling backgrounds, as seen in racing and flying games.</source>
+        <translation>Scherpere achtergronden bij draaien en zoomen, zoals in race- en vliegspellen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="224"/>
+        <source>How the console&apos;s sound is reproduced.</source>
+        <translation>Hoe het geluid van de console wordt weergegeven.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="233"/>
+        <source>Aspect ratio</source>
+        <translation>Beeldverhouding</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="235"/>
+        <source>Choose 4:3 for the shape of a traditional TV screen. Choose 1:1 to keep each pixel square.</source>
+        <translation>Kies 4:3 voor de beeldverhouding van een klassieke tv of 1:1 voor vierkante pixels.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="237"/>
+        <source>Auto</source>
+        <translation>Automatisch</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="239"/>
+        <source>1:1 PAR (Pixel Perfect)</source>
+        <translation>1:1 (vierkante pixels)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="243"/>
+        <source>NTSC filter</source>
+        <translation>NTSC-filter</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="244"/>
+        <source>Imitates an old television connection, from sharp RGB to fuzzy RF. None shows clean pixels.</source>
+        <translation>Bootst een oude tv-aansluiting na, van scherp RGB tot onscherp RF. ‘Geen’ toont de pixels zonder filter.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="247"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="458"/>
+        <source>None</source>
+        <translation>Geen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="249"/>
+        <source>NTSC (Composite)</source>
+        <translation>NTSC (composiet)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="253"/>
+        <source>CRT blur</source>
+        <translation>CRT-vervaging</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="254"/>
+        <source>Blends neighboring pixels the way a CRT television did, so the transparency tricks some games rely on look right.</source>
+        <translation>Laat aangrenzende pixels samenvloeien zoals op een beeldbuis, zodat de transparantie-effecten van sommige spellen er goed uitzien.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="261"/>
+        <source>Crop overscan</source>
+        <translation>Overscan bijsnijden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="262"/>
+        <source>Trims the rows at the top and bottom edges of the picture, which old televisions hid.</source>
+        <translation>Snijdt de rijen boven en onder in het beeld weg die op oude televisies verborgen bleven.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="266"/>
+        <source>0 Lines</source>
+        <translation>0 lijnen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="267"/>
+        <source>8 Lines</source>
+        <translation>8 lijnen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="268"/>
+        <source>12 Lines</source>
+        <translation>12 lijnen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="269"/>
+        <source>16 Lines</source>
+        <translation>16 lijnen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="273"/>
+        <source>Brightness</source>
+        <translation>Helderheid</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="274"/>
+        <source>Overall brightness of the picture.</source>
+        <translation>Totale helderheid van het beeld.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="280"/>
+        <source>Saturation</source>
+        <translation>Verzadiging</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="281"/>
+        <source>How vivid the colors are.</source>
+        <translation>Hoe levendig de kleuren zijn.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="287"/>
+        <source>Gamma</source>
+        <translation>Gamma</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="288"/>
+        <source>Brightness of the mid-tones. Adjust it to imitate the darker picture of a CRT television.</source>
+        <translation>Helderheid van de middentonen. Pas dit aan om het donkerdere beeld van een beeldbuis na te bootsen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="296"/>
+        <source>Deinterlace</source>
+        <translation>De-interlacing</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="297"/>
+        <source>Steadies the few games that use the console&apos;s high-resolution interlaced mode, which otherwise flickers.</source>
+        <translation>Vermindert flikkering in de weinige spellen die de geïnterlinieerde hogeresolutiemodus van de console gebruiken.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="304"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="316"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="326"/>
+        <source>Needs Fast video emulation.</source>
+        <translation>Vereist ‘Snelle video-emulatie’.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="308"/>
+        <source>Remove sprite limit</source>
+        <translation>Spritelimiet opheffen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="309"/>
+        <source>Lifts the console&apos;s cap on sprites per line, which removes flicker in busy scenes. A few games rely on the limit.</source>
+        <translation>Heft de limiet voor het aantal sprites per beeldlijn op, zodat ze in drukke scènes niet flikkeren. Enkele spellen zijn afhankelijk van die limiet.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="320"/>
+        <source>Resolution scale</source>
+        <translation>Resolutieschaal</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="321"/>
+        <source>Renders Mode 7 scenes, such as racing tracks and world maps, at a higher resolution. 1x is the original.</source>
+        <translation>Geeft Mode 7-scènes zoals racebanen en wereldkaarten met een hogere resolutie weer. 1× is de oorspronkelijke resolutie.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="330"/>
+        <source>Perspective correction</source>
+        <translation>Perspectiefcorrectie</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="331"/>
+        <source>Corrects the slight distortion Mode 7 scenes show at higher resolutions.</source>
+        <translation>Corrigeert de lichte vervorming van Mode 7-scènes bij hogere resoluties.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="337"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="350"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="363"/>
+        <source>Needs a resolution scale above 1x.</source>
+        <translation>Vereist een resolutieschaal van meer dan 1×.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="341"/>
+        <source>Supersampling</source>
+        <translation>Supersampling</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="343"/>
+        <source>Smooths shimmering in Mode 7 scenes by rendering them larger and scaling down. Demanding on the computer.</source>
+        <translation>Vermindert flikkeringen in Mode 7-scènes door ze groter te tekenen en daarna te verkleinen. Vraagt veel van de computer.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="354"/>
+        <source>Keep mosaic effect</source>
+        <translation>Mozaïekeffect behouden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="356"/>
+        <source>Keeps the pixelated mosaic transitions in HD Mode 7 scenes as the games intended.</source>
+        <translation>Behoudt in HD Mode 7 de blokkerige mozaïekovergangen zoals de makers van het spel ze bedoeld hebben.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="367"/>
+        <source>Sharper audio (cubic interpolation)</source>
+        <translation>Helderder geluid (kubische interpolatie)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="369"/>
+        <source>Brighter, clearer sound than the original hardware produced. Off is authentic.</source>
+        <translation>Geeft een helderder, scherper geluid dan de oorspronkelijke hardware. Zet dit uit voor het originele geluid.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="376"/>
+        <source>Run-ahead</source>
+        <translation>Run-ahead</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="378"/>
+        <source>Reduces input lag by running the game ahead and showing a later frame. Each frame costs more CPU, and too many makes the picture jump.</source>
+        <translation>Vermindert de invoervertraging door het spel vooruit te laten lopen en een later beeld te tonen. Elk extra beeld kost processortijd. Bij te veel beelden verspringt het beeld.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="384"/>
+        <source>1 frame</source>
+        <translation>1 frame</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="385"/>
+        <source>2 frames</source>
+        <translation>2 frames</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="386"/>
+        <source>3 frames</source>
+        <translation>3 frames</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="387"/>
+        <source>4 frames</source>
+        <translation>4 frames</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="391"/>
+        <source>Fast video emulation</source>
+        <translation>Snelle video-emulatie</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="393"/>
+        <source>Draws the picture a line at a time instead of dot by dot. Much faster, and required for HD Mode 7; a handful of games need it off.</source>
+        <translation>Tekent het beeld lijn voor lijn in plaats van punt voor punt. Veel sneller en nodig voor HD Mode 7. Voor enkele spellen moet dit uit staan.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="401"/>
+        <source>Fast audio emulation</source>
+        <translation>Snelle audio-emulatie</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="403"/>
+        <source>Uses a quicker emulation of the sound chip. Inaudible in almost every game.</source>
+        <translation>Gebruikt een snellere emulatie van de geluidschip. In bijna geen enkel spel is het verschil hoorbaar.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="411"/>
+        <source>Fast coprocessor emulation</source>
+        <translation>Snelle emulatie van coprocessors</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="413"/>
+        <source>Synchronizes cartridge chips such as SuperFX less strictly. Faster, and rarely affects a game.</source>
+        <translation>Synchroniseert chips in de cartridge zoals de SuperFX minder strikt. Dat is sneller en heeft zelden invloed op het spel.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="421"/>
+        <source>High-level coprocessor emulation (HLE)</source>
+        <translation>Emulatie van coprocessors op hoog niveau (HLE)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="422"/>
+        <source>Emulates cartridge chips such as the DSP-1 by imitating them instead of running their firmware, so no firmware files are needed.</source>
+        <translation>Bootst chips in de cartridge zoals de DSP-1 na zonder hun firmware uit te voeren. Er zijn dus geen firmwarebestanden nodig.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="430"/>
+        <source>CPU fast math</source>
+        <translation>Snelle CPU-berekeningen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="432"/>
+        <source>Returns multiplication and division results instantly instead of after the real delay. Slightly faster; can break games that depend on the timing.</source>
+        <translation>Geeft het resultaat van vermenigvuldigen en delen direct, zonder de oorspronkelijke vertraging. Iets sneller, maar kan spellen verstoren die op die timing rekenen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="440"/>
+        <source>Compatibility fixes</source>
+        <translation>Compatibiliteitscorrecties</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="441"/>
+        <source>Adjusts emulation to work around known issues in some games, including issues that also occur on the original hardware.</source>
+        <translation>Past de emulatie aan om bekende problemen bij sommige spellen te omzeilen. Een aantal van die problemen doet zich ook voor op de oorspronkelijke hardware.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="449"/>
+        <source>Power-on memory randomization</source>
+        <translation>Willekeurige geheugeninhoud bij opstarten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="451"/>
+        <source>How random memory is when the console powers on. Low matches real hardware; None helps the few games and homebrew that expect clean memory.</source>
+        <translation>Bepaalt hoe willekeurig de inhoud van het geheugen is bij het opstarten. ‘Laag’ komt het dichtst bij de echte console. Met ‘Geen’ krijgt het geheugen steeds dezelfde beginwaarden, zoals sommige spellen en homebrewprogramma’s vereisen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="456"/>
+        <source>Low</source>
+        <translation>Laag</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="457"/>
+        <source>High</source>
+        <translation>Hoog</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="462"/>
+        <source>CPU overclock (%)</source>
+        <translation>CPU overklokken (%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="464"/>
+        <source>Speeds up the console&apos;s processor to remove slowdown in demanding games. 100% is the original speed; higher values can break timing.</source>
+        <translation>Versnelt de processor van de console om vertraging in zware spellen tegen te gaan. 100% is de normale snelheid. Hogere waarden kunnen de timing verstoren.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="472"/>
+        <source>SA-1 overclock (%)</source>
+        <translation>SA-1 overklokken (%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="474"/>
+        <source>Speeds up the SA-1 chip in cartridges that have one, such as Super Mario RPG. 100% is the original speed.</source>
+        <translation>Versnelt de SA-1-chip in cartridges die er een hebben, zoals Super Mario RPG. 100% is de oorspronkelijke snelheid.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="482"/>
+        <source>SuperFX overclock (%)</source>
+        <translation>SuperFX overklokken (%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="484"/>
+        <source>Speeds up the SuperFX chip for smoother 3D in games such as Star Fox. 100% is the original speed.</source>
+        <translation>Versnelt de SuperFX-chip voor vloeiender 3D-beeld in spellen zoals Star Fox. 100% is de oorspronkelijke snelheid.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="492"/>
+        <source>Allow VRAM access during rendering</source>
+        <translation>Toegang tot VRAM tijdens het tekenen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="494"/>
+        <source>Leave this off unless an older homebrew game displays graphics incorrectly. It makes video emulation slower and less accurate.</source>
+        <translation>Schakel dit alleen in als een ouder homebrewspel de beelden niet goed weergeeft. De video-emulatie wordt hierdoor trager en minder nauwkeurig.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="502"/>
+        <source>Separate echo memory</source>
+        <translation>Apart geheugen voor echo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="503"/>
+        <source>Some older homebrew games may need separate memory for audio echo. Leave this off unless the game crashes without it.</source>
+        <translation>Sommige oudere homebrewspellen hebben apart geheugen nodig voor het echo-effect. Schakel dit alleen in als het spel anders vastloopt.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="512"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="721"/>
+        <source>Accuracy</source>
+        <translation>Nauwkeurigheid</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="514"/>
+        <source>Emulates video, audio and cartridge chips cycle by cycle. Uses the most CPU and battery.</source>
+        <translation>Bootst beeld, geluid en cartridgechips per klokcyclus na. Gebruikt de meeste processortijd en stroom.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="523"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="619"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="730"/>
+        <source>Balanced</source>
+        <translation>Gebalanceerd</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="524"/>
+        <source>Uses the fast video, audio and coprocessor emulation. Recommended.</source>
+        <translation>Gebruikt snelle emulatie voor beeld, geluid en coprocessors. Aanbevolen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="543"/>
+        <source>Picture</source>
+        <translation>Beeld</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="544"/>
+        <source>How the game looks</source>
+        <translation>Hoe het spel eruitziet</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="547"/>
+        <source>Console</source>
+        <translation>Console</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="548"/>
+        <source>Hardware and region</source>
+        <translation>Hardware en regio</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="556"/>
+        <source>Resolution</source>
+        <translation>Resolutie</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="558"/>
+        <source>Renders the game at a higher resolution for a sharper picture. Higher resolutions need a faster GPU.</source>
+        <translation>Een hogere resolutie geeft scherper beeld, maar vraagt om een snellere GPU.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="561"/>
+        <source>Original (240p)</source>
+        <translation>Origineel (240p)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="562"/>
+        <source>Sharper (480p)</source>
+        <translation>Scherper (480p)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="564"/>
+        <source>Sharpest (960p)</source>
+        <translation>Scherpst (960p)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="568"/>
+        <source>Pixel Sharpness</source>
+        <translation>Pixelscherpte</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="569"/>
+        <source>Turn this on for crisp pixels. Leave it off for the softer picture of an original N64 on a TV.</source>
+        <translation>Zet deze optie aan voor scherpe pixels. Laat de optie uit voor het zachtere beeld van een originele N64 op een tv.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="573"/>
+        <source>Soft (original)</source>
+        <translation>Zacht (origineel)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="574"/>
+        <source>Sharp</source>
+        <translation>Scherp</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="578"/>
+        <source>Color Smoothing</source>
+        <translation>Kleuren verzachten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="579"/>
+        <source>Blends the speckled colors of the original console into smooth gradients.</source>
+        <translation>Mengt de kleurpuntjes van de oorspronkelijke console tot vloeiende kleurovergangen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="585"/>
+        <source>Graphics Mode</source>
+        <translation>Grafische modus</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="587"/>
+        <source>Steady avoids stutter. Fast runs quicker but can pause briefly the first time a new effect appears.</source>
+        <translation>‘Stabiel’ voorkomt haperingen. Met ‘Snel’ draait het spel sneller, maar kan het even haperen als een effect voor het eerst verschijnt.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="590"/>
+        <source>Steady</source>
+        <translation>Stabiel</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="591"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="631"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="704"/>
+        <source>Fast</source>
+        <translation>Snel</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="595"/>
+        <source>Performance Boost</source>
+        <translation>Prestatieverbetering</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="597"/>
+        <source>Runs games faster at the cost of a little input lag. Leave this off for the most responsive controls.</source>
+        <translation>Het spel draait sneller, maar reageert iets later op je invoer. Laat deze optie uit voor de snelste reactie.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="603"/>
+        <source>Power Saver</source>
+        <translation>Energiebesparing</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="604"/>
+        <source>Saves power by skipping duplicate frames. With color smoothing on, the faint grain stays still while a frame repeats.</source>
+        <translation>Bespaart energie door identieke beelden niet opnieuw te tekenen. Als je kleuren laat verzachten, staat de fijne beeldruis stil zolang hetzelfde beeld wordt herhaald.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="611"/>
+        <source>Emulation Mode</source>
+        <translation>Emulatiemodus</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="612"/>
+        <source>Accurate reproduces the original timing. Balanced trades a little accuracy for speed. Performance is fastest but can change how some games behave. Everyone must use the same mode for online play.</source>
+        <translation>‘Nauwkeurig’ bootst de timing van de console na. ‘Gebalanceerd’ levert wat nauwkeurigheid in voor extra snelheid. ‘Prestaties’ is het snelst, maar sommige spellen kunnen zich anders gedragen. Voor online spelen moet iedereen dezelfde modus gebruiken.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="618"/>
+        <source>Accurate</source>
+        <translation>Nauwkeurig</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="621"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="736"/>
+        <source>Performance</source>
+        <translation>Prestaties</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="625"/>
+        <source>Processor Mode</source>
+        <translation>Processormodus</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="627"/>
+        <source>Leave this on for faster emulation. Turn it off to try the slower compatibility mode if a game has problems.</source>
+        <translation>Laat deze optie aan voor snellere emulatie. Geeft een spel problemen? Zet de optie dan uit om de tragere compatibiliteitsmodus te proberen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="633"/>
+        <source>Compatibility</source>
+        <translation>Compatibiliteit</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="637"/>
+        <source>Idle Skip</source>
+        <translation>Wachtlussen overslaan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="638"/>
+        <source>Skips empty loops while the game waits, without changing the result.</source>
+        <translation>Slaat lege lussen over terwijl het spel wacht. Het resultaat blijft hetzelfde.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="646"/>
+        <source>Region</source>
+        <translation>Regio</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="648"/>
+        <source>Uses the cartridge region automatically. If you choose a different region, some games may not start.</source>
+        <translation>Neemt automatisch de regio van de cartridge over. Kies je een andere regio, dan starten sommige spellen mogelijk niet.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="651"/>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="673"/>
+        <source>Automatic</source>
+        <translation>Automatisch</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="655"/>
+        <source>Expansion Pak</source>
+        <translation>Expansion Pak</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="657"/>
+        <source>Adds the extra memory required by games such as Donkey Kong 64. Leave this on for most games.</source>
+        <translation>Voegt het extra geheugen toe dat spellen als Donkey Kong 64 nodig hebben. Laat deze optie voor de meeste spellen aan.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="664"/>
+        <source>Reduce Slowdown</source>
+        <translation>Vertraging beperken</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="666"/>
+        <source>Reduces slowdown in busy scenes. Automatic adds only as much speed as each scene needs. Some games keep their own pace. Leave this off for online play.</source>
+        <translation>Beperkt vertragingen in drukke scènes. ‘Automatisch’ verhoogt de snelheid alleen voor zover de scène dat nodig heeft. Sommige spellen houden hun eigen tempo aan. Zet deze optie uit als je online speelt.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="674"/>
+        <source>Some (+25%)</source>
+        <translation>Licht (+25%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="675"/>
+        <source>More (+50%)</source>
+        <translation>Gemiddeld (+50%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="676"/>
+        <source>Even More (+100%)</source>
+        <translation>Sterk (+100%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="677"/>
+        <source>Maximum (+300%)</source>
+        <translation>Maximaal (+300%)</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="681"/>
+        <source>Overclock Ceiling</source>
+        <translation>Overkloklimiet</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="682"/>
+        <source>Limits Automatic to the speed this device can sustain. With No Limit, only the game determines how far to overclock.</source>
+        <translation>Beperkt ‘Automatisch’ tot de snelheid die dit apparaat kan volhouden. Met ‘Geen limiet’ bepaalt alleen het spel hoe ver de processor wordt overgeklokt.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="686"/>
+        <source>This Device</source>
+        <translation>Dit apparaat</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="687"/>
+        <source>No Limit</source>
+        <translation>Geen limiet</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="690"/>
+        <source>Needs Reduce Slowdown set to Automatic.</source>
+        <translation>Vereist dat ‘Vertraging beperken’ op ‘Automatisch’ staat.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="695"/>
+        <source>PAL Bus Phase</source>
+        <translation>PAL-busfase</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="697"/>
+        <source>PAL consoles start with one of two timings between the CPU and the RCP. Fast shortens RCP register reads by about one RCP cycle. This has no effect on NTSC games.</source>
+        <translation>Bij het opstarten van een PAL-console kunnen de klokken van de CPU en de RCP op twee manieren op elkaar zijn afgestemd. Met ‘Snel’ kost het lezen van de RCP-registers ongeveer één RCP-cyclus minder. Dit heeft geen invloed op NTSC-spellen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="703"/>
+        <source>Slow</source>
+        <translation>Langzaam</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="707"/>
+        <source>Only applies to PAL games.</source>
+        <translation>Geldt alleen voor PAL-spellen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="711"/>
+        <source>Homebrew Mode</source>
+        <translation>Homebrewmodus</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="712"/>
+        <source>Lets you run homebrew games. Leave this off for retail cartridges.</source>
+        <translation>Maakt het mogelijk homebrewspellen te spelen. Laat deze optie uit voor cartridges uit de winkel.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="723"/>
+        <source>Follows the console&apos;s timing in full, with the most responsive controls. Needs the fastest computer. Recommended.</source>
+        <translation>Volgt de timing van de console volledig en reageert het snelst op invoer. Vereist de snelste computer. Aanbevolen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="732"/>
+        <source>Simplifies some of the console&apos;s timing to run faster.</source>
+        <translation>Vereenvoudigt een deel van de timing van de console om sneller te werken.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/EmulatorOptionPresentation.cpp" line="738"/>
+        <source>The fastest: simplifies the timing much more and adds a little button delay. A few games may act a little differently.</source>
+        <translation>De snelste optie. Vereenvoudigt de timing veel sterker en vertraagt knoppen een klein beetje. Enkele spellen kunnen zich iets anders gedragen.</translation>
+    </message>
+</context>
+<context>
+    <name>DialogCatalog</name>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="10"/>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="84"/>
+        <source>Cancel</source>
+        <translation>Annuleren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="14"/>
+        <source>Exit game?</source>
+        <translation>Spel afsluiten?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="15"/>
+        <source>Any unsaved progress will be lost.</source>
+        <translation>Alle niet-opgeslagen voortgang gaat verloren.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="17"/>
+        <source>Exit game</source>
+        <translation>Spel afsluiten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="22"/>
+        <source>Save before exiting?</source>
+        <translation>Opslaan voor afsluiten?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="23"/>
+        <source>Saving will overwrite the current save on your cartridge. Exiting without saving will discard your changes.</source>
+        <translation>Als je opslaat, wordt het huidige savebestand op de cartridge overschreven. Als je afsluit zonder op te slaan, raak je je wijzigingen kwijt.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="26"/>
+        <source>Exit without saving</source>
+        <translation>Afsluiten zonder opslaan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="30"/>
+        <source>Save and exit</source>
+        <translation>Opslaan en afsluiten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="35"/>
+        <source>Cartridge check failed</source>
+        <translation>Cartridgecontrole mislukt</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="36"/>
+        <source>The game may not run or save correctly. Try cleaning the cartridge contacts and reinserting the cartridge.</source>
+        <translation>Het spel werkt mogelijk niet goed of kan niet goed opslaan. Maak de contactpunten van de cartridge schoon en plaats hem opnieuw.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="39"/>
+        <source>Play anyway</source>
+        <translation>Toch spelen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="55"/>
+        <source>Proceed</source>
+        <translation>Doorgaan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="68"/>
+        <source>I Understand</source>
+        <translation>Ik begrijp het</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="73"/>
+        <source>Restore default settings?</source>
+        <translation>Standaardinstellingen herstellen?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="74"/>
+        <source>This resets only the settings on the %1 tab.</source>
+        <translation>Alleen de instellingen op het tabblad %1 worden teruggezet.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="76"/>
+        <source>Restore defaults</source>
+        <translation>Standaardwaarden herstellen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="81"/>
+        <source>Delete all photos?</source>
+        <translation>Alle foto’s verwijderen?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="82"/>
+        <source>This resets the entire Game Boy Camera save, including all photos and settings. You can’t undo this.</source>
+        <translation>Alle opgeslagen gegevens van de Game Boy Camera worden gewist, inclusief alle foto’s en instellingen. Dit kan niet ongedaan worden gemaakt.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="85"/>
+        <source>Delete all photos</source>
+        <translation>Alle foto’s verwijderen</translation>
+    </message>
+</context>
+<context>
+    <name>DitheringMenuModel</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="24"/>
+        <source>Standard</source>
+        <translation>Standaard</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="25"/>
+        <source>None</source>
+        <translation>Geen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="26"/>
+        <source>Blocks</source>
+        <translation>Blokken</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="27"/>
+        <source>Grid</source>
+        <translation>Raster</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="28"/>
+        <source>Maze</source>
+        <translation>Doolhof</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="29"/>
+        <source>Nest</source>
+        <translation>Nest</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="30"/>
+        <source>Fuzz</source>
+        <translation>Ruis</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="31"/>
+        <source>Vertical</source>
+        <translation>Verticaal</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="32"/>
+        <source>Horizontal</source>
+        <translation>Horizontaal</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/DitheringMenuModel.cpp" line="33"/>
+        <source>Diagonal</source>
+        <translation>Diagonaal</translation>
+    </message>
+</context>
+<context>
+    <name>NavbarStatus</name>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="111"/>
+        <source>Release mouse</source>
+        <translation>Muis vrijgeven</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="111"/>
+        <source>Exit game</source>
+        <translation>Spel afsluiten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="112"/>
+        <source>Tab</source>
+        <translation>Tab</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="112"/>
+        <source>Esc</source>
+        <translation>Esc</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
+        <source>Backing up game</source>
+        <translation>Spel archiveren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="115"/>
+        <source>Loading game</source>
+        <translation>Spel laden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="118"/>
+        <source>Uploading homebrew</source>
+        <translation>Homebrew schrijven</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="118"/>
+        <source>Writing game</source>
+        <translation>Spel schrijven</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="122"/>
+        <source>Loading photos</source>
+        <translation>Foto’s laden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
+        <source>Backing up save</source>
+        <translation>Save kopiëren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="124"/>
+        <source>Loading save</source>
+        <translation>Savebestand laden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="128"/>
+        <source>Deleting photos</source>
+        <translation>Foto’s verwijderen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
+        <source>Uploading save</source>
+        <translation>Save terugzetten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="130"/>
+        <source>Writing save</source>
+        <translation>Savebestand schrijven</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="133"/>
+        <source>Preparing</source>
+        <translation>Voorbereiden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="138"/>
+        <source>Preparing cartridge</source>
+        <translation>Cartridge voorbereiden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="141"/>
+        <source>This may take a moment</source>
+        <translation>Dit kan even duren</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NavbarStatus.cpp" line="144"/>
+        <source>Finishing up</source>
+        <translation>Afronden</translation>
+    </message>
+</context>
+<context>
+    <name>NetplayController</name>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="146"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="152"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="215"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="316"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
+        <source>Netplay unavailable</source>
+        <translation>Online multiplayer niet beschikbaar</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="147"/>
+        <source>No connected cartridge. Insert a cartridge before starting netplay.</source>
+        <translation>Geen cartridge geplaatst. Plaats een cartridge om online te spelen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="152"/>
+        <source>Netplay subsystem unavailable. Restart Playback.</source>
+        <translation>Online multiplayer is niet beschikbaar. Start Playback opnieuw.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="168"/>
+        <source>Creating room...</source>
+        <translation>Kamer aanmaken…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
+        <source>Netplay error</source>
+        <translation>Fout bij online multiplayer</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="202"/>
+        <source>Netplay session was reset. Try again.</source>
+        <translation>De online sessie is opnieuw ingesteld. Probeer het nog eens.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="215"/>
+        <source>Insert a cartridge to start playing.</source>
+        <translation>Plaats een cartridge om te spelen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="222"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="339"/>
+        <source>Launching game...</source>
+        <translation>Spel starten…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="264"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="345"/>
+        <source>Joining...</source>
+        <translation>Verbinden…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="310"/>
+        <source>The game did not start in time. Try again.</source>
+        <translation>Het spel is niet op tijd gestart. Probeer het opnieuw.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="322"/>
+        <source>Invalid room code</source>
+        <translation>Ongeldige kamercode</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="322"/>
+        <source>Room codes are 8 characters.</source>
+        <translation>Kamercodes bestaan uit 8 tekens.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="333"/>
+        <source>Insert a cartridge to join a netplay room.</source>
+        <translation>Plaats een cartridge om mee te doen in een online kamer.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="371"/>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="453"/>
+        <source>Expires in %1</source>
+        <translation>Verloopt over %1</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="395"/>
+        <source>Netplay version mismatch</source>
+        <translation>Verschillende versies van online multiplayer</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="400"/>
+        <source>Netplay desync</source>
+        <translation>De online sessie loopt niet meer synchroon</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayController.cpp" line="449"/>
+        <source>Netplay room expired</source>
+        <translation>De online kamer is verlopen</translation>
+    </message>
+</context>
+<context>
+    <name>NetplayWindow</name>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="441"/>
+        <source>Netplay</source>
+        <translation>Online multiplayer</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="442"/>
+        <source>Host game</source>
+        <translation>Spel hosten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="443"/>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="449"/>
+        <source>Join game</source>
+        <translation>Meedoen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="444"/>
+        <source>Connect with a friend online to play together in real time</source>
+        <translation>Speel samen met een vriend in realtime via internet</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="445"/>
+        <source>Share this code with your friend, then start playing</source>
+        <translation>Deel deze code met je vriend en begin met spelen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="446"/>
+        <source>Start hosting</source>
+        <translation>Spel hosten</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="447"/>
+        <source>Enter the code your friend shared with you to join their game</source>
+        <translation>Voer de code van je vriend in om mee te spelen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="448"/>
+        <source>Enter Code</source>
+        <translation>Voer code in</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="450"/>
+        <source>Creating room...</source>
+        <translation>Kamer aanmaken…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
+        <source>Joining...</source>
+        <translation>Verbinden…</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoGrid</name>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="72"/>
+        <source>Hold %1 to select multiple photos</source>
+        <translation>Houd %1 ingedrukt om meerdere foto’s te selecteren</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="135"/>
+        <source>Photo %1</source>
+        <translation>Foto %1</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoPreview</name>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="247"/>
+        <source>Photo %1</source>
+        <translation>Foto %1</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoGallery.qml" line="254"/>
+        <source>%1 × %2 px</source>
+        <translation>%1 × %2 px</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoScalePicker</name>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="22"/>
+        <source>Export size</source>
+        <translation>Exportgrootte</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="23"/>
+        <source>Applies to exported photos and photos dragged to a folder.</source>
+        <translation>Geldt voor foto’s die je exporteert of naar een map sleept.</translation>
+    </message>
+    <message>
+        <location filename="../res/qml/PhotoScalePicker.qml" line="181"/>
+        <source>%1 × %2 px</source>
+        <translation>%1 × %2 px</translation>
+    </message>
+</context>
+<context>
+    <name>ResumePointsModel</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="38"/>
+        <source>Slot %1 / %2</source>
+        <translation>Slot %1 / %2</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="68"/>
+        <source>MENU</source>
+        <translation>MENU</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="69"/>
+        <source>Overwrite</source>
+        <translation>Overschrijven</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="69"/>
+        <source>Write</source>
+        <translation>Opslaan</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="70"/>
+        <source>Load</source>
+        <translation>Laden</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="71"/>
+        <source>Delete</source>
+        <translation>Verwijderen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ResumePointsModel.cpp" line="72"/>
+        <source>No Data</source>
+        <translation>Geen gegevens</translation>
+    </message>
+</context>
+<context>
+    <name>ShaderMenuModel</name>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="34"/>
+        <source>MENU</source>
+        <translation>MENU</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/overlay/ShaderMenuModel.cpp" line="38"/>
+        <source>Install GLSLP shaders...</source>
+        <translation>GLSLP-shaders installeren…</translation>
+    </message>
+</context>
+<context>
+    <name>LibraryDetailPageNavigation</name>
+    <message>
+        <location filename="../src/qml/controllers/pages/LibraryDetailPageNavigation.qml" line="43"/>
+        <source>View screenshot</source>
+        <translation>Schermafbeelding bekijken</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSDebugKeyboardHelp</name>
+    <message>
+        <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="69"/>
+        <source>Toggle Epilogue intro</source>
+        <translation>Epilogue-intro in- of uitschakelen</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/debug/PlaybackOSDebugKeyboardHelp.qml" line="71"/>
+        <source>Insert or remove demo cartridge</source>
+        <translation>Democartridge plaatsen of verwijderen</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSScreenshotNavigation</name>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="29"/>
+        <source>Change shader</source>
+        <translation>Shader wijzigen</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="35"/>
+        <source>Hold to remove</source>
+        <translation>Ingedrukt houden om te verwijderen</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/controllers/PlaybackOSScreenshotNavigation.qml" line="43"/>
+        <source>Back</source>
+        <translation>Terug</translation>
+    </message>
+</context>
+<context>
+    <name>PlaybackOSScreenshotPreview</name>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="20"/>
+        <source>Less than a minute of play time</source>
+        <translation>Minder dan een minuut speeltijd</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="24"/>
+        <source>%n hours</source>
+        <translation>
+            <numerusform>%n uur</numerusform>
+            <numerusform>%n uur</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="24"/>
+        <source>1 hour</source>
+        <translation>1 uur</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="25"/>
+        <source>%n minutes</source>
+        <translation>
+            <numerusform>%n minuut</numerusform>
+            <numerusform>%n minuten</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="25"/>
+        <source>1 minute</source>
+        <translation>1 minuut</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="26"/>
+        <source>%1 and %2</source>
+        <translation>%1 en %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="27"/>
+        <source>%1 of play time</source>
+        <translation>%1 speeltijd</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="32"/>
+        <source>Date unavailable</source>
+        <translation>Datum niet beschikbaar</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="37"/>
+        <source>Today at %1</source>
+        <translation>Vandaag om %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="38"/>
+        <source>Yesterday at %1</source>
+        <translation>Gisteren om %1</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="39"/>
+        <source>On %1 at %2</source>
+        <translation>Op %1 om %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="89"/>
+        <source>This screenshot is no longer available.</source>
+        <translation>Deze schermafbeelding is niet meer beschikbaar.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="161"/>
+        <source>%1 of %2</source>
+        <translation>%1 van %2</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="161"/>
+        <source>Previewing memory</source>
+        <translation>Schermafbeelding</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="163"/>
+        <source>Captured</source>
+        <translation>Gemaakt op</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="164"/>
+        <source>After</source>
+        <translation>Na</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="165"/>
+        <source>Play time not recorded</source>
+        <translation>Speeltijd niet vastgelegd</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="166"/>
+        <source>Shader</source>
+        <translation>Shader</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="167"/>
+        <source>Saved at</source>
+        <translation>Bestandslocatie</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSScreenshotPreview.qml" line="235"/>
+        <source>Could not save the shader change.</source>
+        <translation>De wijziging van de shader kon niet worden opgeslagen.</translation>
     </message>
 </context>
 </TS>

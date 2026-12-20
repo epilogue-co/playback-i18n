@@ -17,7 +17,8 @@ LANGUAGES = {
     "main_ja.ts": ("🇯🇵", "Japanese", "AI"),
     "main_ko.ts": ("🇰🇷", "Korean", "AI"),
     "main_nl.ts": ("🇳🇱", "Dutch", "AI"),
-    "main_pt.ts": ("🇵🇹", "Portuguese", "AI"),
+    "main_pt.ts": ("🇧🇷", "Portuguese (Brazil)", "AI"),
+    "main_pt_PT.ts": ("🇵🇹", "Portuguese (Portugal)", "AI"),
     "main_ro.ts": ("🇷🇴", "Romanian", "AI"),
 }
 
