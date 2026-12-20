@@ -17,7 +17,7 @@ Translations for Playback and Playback OS, as Qt Linguist `.ts` files.
 | 🇰🇷 Korean                | 65% AI        | ✅           | 0                |
 | 🇧🇷 Portuguese (Brazil)   | 65% AI        | ✅           | 0                |
 | 🇵🇹 Portuguese (Portugal) | 83% AI        | ✅           | 0                |
-| 🇷🇴 Romanian              | Human         | ✅           | 0                |
+| 🇷🇴 Romanian              | 64% AI        | ✅           | 0                |
 | 🇨🇳 Simplified Chinese    | 66% AI        | ✅           | 0                |
 | 🇪🇸 Spanish               | 66% AI        | ✅           | 0                |
 | 🇸🇪 Swedish               | 52% AI        | ✅           | 0                |

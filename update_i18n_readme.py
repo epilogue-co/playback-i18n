@@ -17,7 +17,7 @@ LANGUAGES = {
     "main_ko.ts": ("🇰🇷", "Korean", 65),
     "main_pt.ts": ("🇧🇷", "Portuguese (Brazil)", 65),
     "main_pt_PT.ts": ("🇵🇹", "Portuguese (Portugal)", 83),
-    "main_ro.ts": ("🇷🇴", "Romanian", 0),
+    "main_ro.ts": ("🇷🇴", "Romanian", 64),
     "main_zh.ts": ("🇨🇳", "Simplified Chinese", 66),
     "main_es.ts": ("🇪🇸", "Spanish", 66),
     "main_sv.ts": ("🇸🇪", "Swedish", 52),
@@ -56,7 +56,7 @@ def generate_table():
         try:
             total, unfinished = count_unfinished(ts_file)
             complete = "✅" if unfinished == 0 else "❌"
-            trans_type = f"{ai_share}% AI" if ai_share else "Human"
+            trans_type = f"{ai_share}% AI"
             rows.append(f"| {flag} {name:<21} | {trans_type:<13} | {complete:<11} | {unfinished:<16} |")
         except Exception as e:
             print(f"Error processing {filename}: {e}", file=sys.stderr)
