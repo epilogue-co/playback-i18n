@@ -1029,6 +1029,11 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="81"/>
+        <source>Activity</source>
+        <translation>工作狀態</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="81"/>
         <source>Effect</source>
         <translation>效果</translation>
     </message>

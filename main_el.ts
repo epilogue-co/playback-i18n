@@ -997,6 +997,11 @@ Do not remove the cartridge while any operation is running.</source>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="81"/>
+        <source>Activity</source>
+        <translation>Λειτουργία</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="81"/>
         <source>Effect</source>
         <translation>Εφέ</translation>
     </message>

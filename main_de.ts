@@ -1029,6 +1029,11 @@ Entferne das Modul nicht, solange ein Vorgang läuft.</translation>
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="81"/>
+        <source>Activity</source>
+        <translation>Aktion</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="81"/>
         <source>Effect</source>
         <translation>Effekt</translation>
     </message>

@@ -1029,6 +1029,11 @@ Não retires o cartucho enquanto estiver a decorrer alguma operação.</translat
     </message>
     <message>
         <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="81"/>
+        <source>Activity</source>
+        <translation>Atividade</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/common/settings/DeviceSettingsText.cpp" line="81"/>
         <source>Effect</source>
         <translation>Efeito</translation>
     </message>
