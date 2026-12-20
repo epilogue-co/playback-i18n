@@ -19,6 +19,7 @@
 | 🇨🇳 Simplified Chinese    | AI            | ✅           | 0                |
 | 🇪🇸 Spanish               | AI            | ✅           | 0                |
 | 🇸🇪 Swedish               | AI            | ✅           | 0                |
+| 🇹🇼 Traditional Chinese   | AI            | ✅           | 0                |
 
 ## Translation files (i18n)
 
@@ -37,6 +38,7 @@ Playback and Playback OS use these catalogs. Follow desktop Playback for termino
 - Keep product names such as Playback, Playback OS, GB Operator, SN Operator and Link Cable unchanged.
 - Keep the emulator term `core` in Latin script. Use natural local endings. Romanian uses `core-uri` and calls a cartridge a `casetă`. In Brazilian Portuguese, `cores` can mean colors. Use `Selecionar core` for the picker and `Atualizações de core` for updates.
 - `main_pt.ts` is Brazilian Portuguese and `main_pt_PT.ts` is European Portuguese. Keep each in its own variety: `salvar`, `tela` and `arquivo` in Brazil; `guardar`, `ecrã` and `ficheiro` in Portugal.
+- `main_zh.ts` is Simplified Chinese and `main_zh_TW.ts` is Traditional Chinese for Taiwan. Use Taiwan vocabulary there, such as `設定`, `檔案`, `儲存` and `軟體`. Converting the characters alone is not enough.
 - Distinguish an in-game save from an emulator save state. Keep the achievement milestone Mastered distinct from Hardcore mode.
 - Preserve Qt placeholders, plural forms and intentional whitespace. Check short labels in their controls.
 
