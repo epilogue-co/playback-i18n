@@ -6,21 +6,22 @@ import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+# flag, name, share of current strings first written with AI (percent)
 LANGUAGES = {
-    "main_de.ts": ("🇩🇪", "German", "AI"),
-    "main_el.ts": ("🇬🇷", "Greek", "AI"),
-    "main_zh.ts": ("🇨🇳", "Simplified Chinese", "AI"),
-    "main_zh_TW.ts": ("🇹🇼", "Traditional Chinese", "AI"),
-    "main_sv.ts": ("🇸🇪", "Swedish", "AI"),
-    "main_fr.ts": ("🇫🇷", "French", "AI"),
-    "main_es.ts": ("🇪🇸", "Spanish", "AI"),
-    "main_it.ts": ("🇮🇹", "Italian", "AI"),
-    "main_ja.ts": ("🇯🇵", "Japanese", "AI"),
-    "main_ko.ts": ("🇰🇷", "Korean", "AI"),
-    "main_nl.ts": ("🇳🇱", "Dutch", "AI"),
-    "main_pt.ts": ("🇧🇷", "Portuguese (Brazil)", "AI"),
-    "main_pt_PT.ts": ("🇵🇹", "Portuguese (Portugal)", "AI"),
-    "main_ro.ts": ("🇷🇴", "Romanian", "AI"),
+    "main_nl.ts": ("🇳🇱", "Dutch", 64),
+    "main_fr.ts": ("🇫🇷", "French", 64),
+    "main_de.ts": ("🇩🇪", "German", 67),
+    "main_el.ts": ("🇬🇷", "Greek", 54),
+    "main_it.ts": ("🇮🇹", "Italian", 67),
+    "main_ja.ts": ("🇯🇵", "Japanese", 65),
+    "main_ko.ts": ("🇰🇷", "Korean", 65),
+    "main_pt.ts": ("🇧🇷", "Portuguese (Brazil)", 65),
+    "main_pt_PT.ts": ("🇵🇹", "Portuguese (Portugal)", 83),
+    "main_ro.ts": ("🇷🇴", "Romanian", 0),
+    "main_zh.ts": ("🇨🇳", "Simplified Chinese", 66),
+    "main_es.ts": ("🇪🇸", "Spanish", 66),
+    "main_sv.ts": ("🇸🇪", "Swedish", 52),
+    "main_zh_TW.ts": ("🇹🇼", "Traditional Chinese", 80),
 }
 
 
@@ -46,7 +47,7 @@ def generate_table():
         "| ---------------------- | ------------- | --------    | ---------------  |",
     ]
 
-    for filename, (flag, name, trans_type) in sorted(LANGUAGES.items(), key=lambda x: x[1][1]):
+    for filename, (flag, name, ai_share) in sorted(LANGUAGES.items(), key=lambda x: x[1][1]):
         ts_file = base_dir / filename
         if not ts_file.exists():
             print(f"Warning: {filename} not found", file=sys.stderr)
@@ -55,6 +56,7 @@ def generate_table():
         try:
             total, unfinished = count_unfinished(ts_file)
             complete = "✅" if unfinished == 0 else "❌"
+            trans_type = f"{ai_share}% AI" if ai_share else "Human"
             rows.append(f"| {flag} {name:<21} | {trans_type:<13} | {complete:<11} | {unfinished:<16} |")
         except Exception as e:
             print(f"Error processing {filename}: {e}", file=sys.stderr)
