@@ -10,6 +10,7 @@ LANGUAGES = {
     "main_de.ts": ("🇩🇪", "German", "AI"),
     "main_el.ts": ("🇬🇷", "Greek", "AI"),
     "main_zh.ts": ("🇨🇳", "Simplified Chinese", "AI"),
+    "main_zh_TW.ts": ("🇹🇼", "Traditional Chinese", "AI"),
     "main_sv.ts": ("🇸🇪", "Swedish", "AI"),
     "main_fr.ts": ("🇫🇷", "French", "AI"),
     "main_es.ts": ("🇪🇸", "Spanish", "AI"),
