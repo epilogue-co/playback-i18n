@@ -1275,6 +1275,16 @@ OpenGL 세부 정보:
         <source>Game data integrity check failed</source>
         <translation>게임 데이터 무결성 검사 실패</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="750"/>
+        <source>ROM integrity check failed</source>
+        <translation>ROM 무결성 검사 실패</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="751"/>
+        <source>ROM integrity check failed. Do you want to continue loading?</source>
+        <translation>ROM 무결성 검사에 실패했습니다. 계속 불러올까요?</translation>
+    </message>
 </context>
 <context>
     <name>EmulatorContainer</name>
@@ -4757,6 +4767,11 @@ Core 설정을 확인하세요.</translation>
         <source>Back</source>
         <translation>뒤로</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/pages/GamesPage.qml" line="55"/>
+        <source>Navigate your whole game collection.</source>
+        <translation>전체 게임 컬렉션을 둘러보세요.</translation>
+    </message>
 </context>
 <context>
     <name>JoystickDeadzoneDisplay</name>
@@ -4862,6 +4877,11 @@ Core 설정을 확인하세요.</translation>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
         <source>No games match this filter. Choose All to see all your cartridges.</source>
         <translation>이 필터에 맞는 게임이 없습니다. ‘전체’를 선택하면 모든 카트리지를 볼 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/pages/LibraryPage.qml" line="269"/>
+        <source>No games match this filter. Choose All to see your collection.</source>
+        <translation>이 필터에 맞는 게임이 없습니다. ‘전체’를 선택하면 컬렉션을 볼 수 있습니다.</translation>
     </message>
 </context>
 <context>
@@ -5664,6 +5684,11 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
         <source>Update Steam and SteamOS (or your Linux system), restart, then reconnect your Operator.</source>
         <translation>Steam과 SteamOS(또는 Linux 시스템)를 업데이트하고 다시 시작한 후 Operator를 다시 연결하세요.</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="61"/>
+        <source>Update your Linux system, restart, then reconnect your Operator.</source>
+        <translation>Linux 시스템을 업데이트하고 다시 시작한 후 Operator를 다시 연결하세요.</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSUsbAccessDialog</name>
@@ -5757,6 +5782,26 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="105"/>
         <source>Use the password for installing apps, not your Steam password.</source>
         <translation>Steam 비밀번호가 아닌, 앱을 설치할 때 사용하는 비밀번호를 입력하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="73"/>
+        <source>Set up access from a terminal</source>
+        <translation>터미널에서 접근 설정</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="129"/>
+        <source>Use your Linux system password.</source>
+        <translation>Linux 시스템 비밀번호를 입력하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="10"/>
+        <source>If Playback OS runs in a container, open it directly from your Linux desktop and select &lt;b&gt;Enable access&lt;/b&gt; again.&lt;br&gt;&lt;br&gt;If setup still fails, select &lt;b&gt;Open setup folder&lt;/b&gt;. Right click an empty area, choose &lt;b&gt;Open in Terminal&lt;/b&gt;, then run:</source>
+        <translation>Playback OS가 컨테이너에서 실행 중이라면 Linux 데스크톱에서 직접 열고 &lt;b&gt;접근 허용&lt;/b&gt;을 다시 선택하세요.&lt;br&gt;&lt;br&gt;설정에 계속 실패하면 &lt;b&gt;설정 폴더 열기&lt;/b&gt;를 선택하세요. 빈 공간을 마우스 오른쪽 버튼으로 클릭하고 &lt;b&gt;터미널에서 열기&lt;/b&gt;를 선택한 후 다음 명령을 실행하세요:</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="49"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>보안 비밀번호 입력을 사용할 수 없습니다. 터미널에서 설정을 실행하세요.</translation>
     </message>
 </context>
 <context>
@@ -5883,6 +5928,16 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="346"/>
         <source>The system setup command could not start: %1</source>
         <translation>시스템 설정 명령을 시작하지 못했습니다: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="147"/>
+        <source>The Operator setup installer is missing. Reinstall Playback OS and try again.</source>
+        <translation>Operator 설정 설치 프로그램이 없습니다. Playback OS를 다시 설치한 후 다시 시도하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="158"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>보안 비밀번호 입력을 사용할 수 없습니다. 터미널에서 설정을 실행하세요.</translation>
     </message>
 </context>
 <context>
@@ -8687,6 +8742,61 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
         <source>Delete all photos</source>
         <translation>모든 사진 삭제</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="89"/>
+        <source>Playback closed unexpectedly during emulation</source>
+        <translation>에뮬레이션 중 Playback이 예기치 않게 종료되었습니다</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="90"/>
+        <source>Unsaved progress may be lost. Try playing again.</source>
+        <translation>저장하지 않은 진행 상황이 손실되었을 수 있습니다. 다시 플레이해 보세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="92"/>
+        <source>Report issue</source>
+        <translation>문제 신고</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="93"/>
+        <source>OK</source>
+        <translation>확인</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="99"/>
+        <source>Unsaved progress may be lost. Cheats were enabled during that game. Try playing again without cheats.</source>
+        <translation>저장하지 않은 진행 상황이 손실되었을 수 있습니다. 해당 게임에서 치트가 활성화되어 있었습니다. 치트 없이 다시 플레이해 보세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="102"/>
+        <source>Enable this cheat?</source>
+        <translation>이 치트를 활성화할까요?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="103"/>
+        <source>Changing cheats while a game is running can crash Playback. Save your progress before you continue.</source>
+        <translation>게임 실행 중에 치트를 변경하면 Playback이 비정상 종료될 수 있습니다. 계속하기 전에 진행 상황을 저장하세요.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="107"/>
+        <source>Let me save first</source>
+        <translation>먼저 저장할게요</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="112"/>
+        <source>Disable this cheat?</source>
+        <translation>이 치트를 비활성화할까요?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="115"/>
+        <source>Change active cheats?</source>
+        <translation>활성화된 치트를 변경할까요?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="118"/>
+        <source>Turn off all cheats?</source>
+        <translation>모든 치트를 끌까요?</translation>
+    </message>
 </context>
 <context>
     <name>DitheringMenuModel</name>
@@ -8981,6 +9091,11 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
         <source>Joining...</source>
         <translation>참가 중…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="458"/>
+        <source>Allow up to 4 players</source>
+        <translation>최대 4명까지 허용</translation>
     </message>
 </context>
 <context>

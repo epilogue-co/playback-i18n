@@ -1275,6 +1275,16 @@ Vendor: %4</translation>
         <source>Game data integrity check failed</source>
         <translation>Verificarea integrității datelor jocului a eșuat</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="750"/>
+        <source>ROM integrity check failed</source>
+        <translation>Verificarea integrității ROM-ului a eșuat</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="751"/>
+        <source>ROM integrity check failed. Do you want to continue loading?</source>
+        <translation>Verificarea integrității ROM-ului a eșuat. Vrei să continui încărcarea?</translation>
+    </message>
 </context>
 <context>
     <name>EmulatorContainer</name>
@@ -4769,6 +4779,11 @@ Verifică setările core-ului.</translation>
         <source>Back</source>
         <translation>Înapoi</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/pages/GamesPage.qml" line="55"/>
+        <source>Navigate your whole game collection.</source>
+        <translation>Explorează întreaga ta colecție de jocuri.</translation>
+    </message>
 </context>
 <context>
     <name>JoystickDeadzoneDisplay</name>
@@ -4874,6 +4889,11 @@ Verifică setările core-ului.</translation>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
         <source>No games match this filter. Choose All to see all your cartridges.</source>
         <translation>Niciun joc nu corespunde acestui filtru. Alege „Toate” ca să vezi lista completă a casetelor tale.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/pages/LibraryPage.qml" line="269"/>
+        <source>No games match this filter. Choose All to see your collection.</source>
+        <translation>Niciun joc nu corespunde acestui filtru. Alege „Toate” ca să-ți vezi colecția.</translation>
     </message>
 </context>
 <context>
@@ -5678,6 +5698,11 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <source>Update Steam and SteamOS (or your Linux system), restart, then reconnect your Operator.</source>
         <translation>Actualizează Steam și SteamOS (sau sistemul Linux), repornește sistemul, apoi reconectează dispozitivul Operator.</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="61"/>
+        <source>Update your Linux system, restart, then reconnect your Operator.</source>
+        <translation>Actualizează sistemul Linux, repornește-l, apoi reconectează dispozitivul Operator.</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSUsbAccessDialog</name>
@@ -5771,6 +5796,26 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="105"/>
         <source>Use the password for installing apps, not your Steam password.</source>
         <translation>Folosește parola pentru instalarea aplicațiilor, nu parola Steam.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="73"/>
+        <source>Set up access from a terminal</source>
+        <translation>Configurează accesul dintr-un terminal</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="129"/>
+        <source>Use your Linux system password.</source>
+        <translation>Folosește parola sistemului Linux.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="10"/>
+        <source>If Playback OS runs in a container, open it directly from your Linux desktop and select &lt;b&gt;Enable access&lt;/b&gt; again.&lt;br&gt;&lt;br&gt;If setup still fails, select &lt;b&gt;Open setup folder&lt;/b&gt;. Right click an empty area, choose &lt;b&gt;Open in Terminal&lt;/b&gt;, then run:</source>
+        <translation>Dacă Playback OS rulează într-un container, deschide-l direct de pe desktopul Linux și selectează din nou &lt;b&gt;Activează accesul&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Dacă configurarea tot eșuează, selectează &lt;b&gt;Deschide folderul de configurare&lt;/b&gt;. Fă clic dreapta într-o zonă liberă, alege &lt;b&gt;Deschide în terminal&lt;/b&gt;, apoi execută:</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="49"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>Introducerea securizată a parolei nu este disponibilă. Rulează configurarea dintr-un terminal.</translation>
     </message>
 </context>
 <context>
@@ -5897,6 +5942,16 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="346"/>
         <source>The system setup command could not start: %1</source>
         <translation>Comanda de configurare a sistemului nu a putut porni: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="147"/>
+        <source>The Operator setup installer is missing. Reinstall Playback OS and try again.</source>
+        <translation>Programul de configurare Operator lipsește. Reinstalează Playback OS și încearcă din nou.</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="158"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>Introducerea securizată a parolei nu este disponibilă. Rulează configurarea dintr-un terminal.</translation>
     </message>
 </context>
 <context>
@@ -8705,6 +8760,61 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <source>Delete all photos</source>
         <translation>Șterge toate fotografiile</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="89"/>
+        <source>Playback closed unexpectedly during emulation</source>
+        <translation>Playback s-a închis neașteptat în timpul emulării</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="90"/>
+        <source>Unsaved progress may be lost. Try playing again.</source>
+        <translation>Este posibil ca progresul nesalvat să se fi pierdut. Încearcă să joci din nou.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="92"/>
+        <source>Report issue</source>
+        <translation>Raportează problema</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="93"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="99"/>
+        <source>Unsaved progress may be lost. Cheats were enabled during that game. Try playing again without cheats.</source>
+        <translation>Este posibil ca progresul nesalvat să se fi pierdut. În acel joc erau activate coduri. Încearcă să joci din nou fără coduri.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="102"/>
+        <source>Enable this cheat?</source>
+        <translation>Activezi acest cod?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="103"/>
+        <source>Changing cheats while a game is running can crash Playback. Save your progress before you continue.</source>
+        <translation>Dacă modifici codurile în timp ce rulează un joc, Playback se poate bloca. Salvează-ți progresul înainte să continui.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="107"/>
+        <source>Let me save first</source>
+        <translation>Salvez mai întâi</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="112"/>
+        <source>Disable this cheat?</source>
+        <translation>Dezactivezi acest cod?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="115"/>
+        <source>Change active cheats?</source>
+        <translation>Modifici codurile active?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="118"/>
+        <source>Turn off all cheats?</source>
+        <translation>Dezactivezi toate codurile?</translation>
+    </message>
 </context>
 <context>
     <name>DitheringMenuModel</name>
@@ -8999,6 +9109,11 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
         <source>Joining...</source>
         <translation>Conectare…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="458"/>
+        <source>Allow up to 4 players</source>
+        <translation>Permite până la 4 jucători</translation>
     </message>
 </context>
 <context>

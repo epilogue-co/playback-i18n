@@ -1275,6 +1275,16 @@ Fornitore: %4</translation>
         <source>Game data integrity check failed</source>
         <translation>Verifica dell’integrità dei dati di gioco non riuscita</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="750"/>
+        <source>ROM integrity check failed</source>
+        <translation>Verifica dell’integrità della ROM non riuscita</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="751"/>
+        <source>ROM integrity check failed. Do you want to continue loading?</source>
+        <translation>La verifica dell’integrità della ROM non è riuscita. Vuoi continuare il caricamento?</translation>
+    </message>
 </context>
 <context>
     <name>EmulatorContainer</name>
@@ -4763,6 +4773,11 @@ Controlla le impostazioni del core.</translation>
         <source>Back</source>
         <translation>Indietro</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/pages/GamesPage.qml" line="55"/>
+        <source>Navigate your whole game collection.</source>
+        <translation>Esplora tutta la tua collezione di giochi.</translation>
+    </message>
 </context>
 <context>
     <name>JoystickDeadzoneDisplay</name>
@@ -4868,6 +4883,11 @@ Controlla le impostazioni del core.</translation>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
         <source>No games match this filter. Choose All to see all your cartridges.</source>
         <translation>Nessun gioco corrisponde a questo filtro. Scegli «Tutti» per vedere tutte le tue cartucce.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/pages/LibraryPage.qml" line="269"/>
+        <source>No games match this filter. Choose All to see your collection.</source>
+        <translation>Nessun gioco corrisponde a questo filtro. Scegli «Tutti» per vedere la tua collezione.</translation>
     </message>
 </context>
 <context>
@@ -5671,6 +5691,11 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
         <source>Update Steam and SteamOS (or your Linux system), restart, then reconnect your Operator.</source>
         <translation>Aggiorna Steam e SteamOS (o il tuo sistema Linux), riavvia, quindi ricollega il tuo Operator.</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="61"/>
+        <source>Update your Linux system, restart, then reconnect your Operator.</source>
+        <translation>Aggiorna il tuo sistema Linux, riavvia, quindi ricollega il tuo Operator.</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSUsbAccessDialog</name>
@@ -5764,6 +5789,26 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="105"/>
         <source>Use the password for installing apps, not your Steam password.</source>
         <translation>Usa la password per installare le applicazioni, non quella di Steam.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="73"/>
+        <source>Set up access from a terminal</source>
+        <translation>Configura l’accesso da un terminale</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="129"/>
+        <source>Use your Linux system password.</source>
+        <translation>Usa la password del tuo sistema Linux.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="10"/>
+        <source>If Playback OS runs in a container, open it directly from your Linux desktop and select &lt;b&gt;Enable access&lt;/b&gt; again.&lt;br&gt;&lt;br&gt;If setup still fails, select &lt;b&gt;Open setup folder&lt;/b&gt;. Right click an empty area, choose &lt;b&gt;Open in Terminal&lt;/b&gt;, then run:</source>
+        <translation>Se Playback OS è in esecuzione in un container, aprilo direttamente dal desktop di Linux e seleziona di nuovo &lt;b&gt;Abilita accesso&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Se la configurazione continua a non riuscire, seleziona &lt;b&gt;Apri cartella di configurazione&lt;/b&gt;. Fai clic con il tasto destro in un’area vuota, scegli &lt;b&gt;Apri nel terminale&lt;/b&gt;, quindi esegui:</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="49"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>L’inserimento sicuro della password non è disponibile. Esegui la configurazione da un terminale.</translation>
     </message>
 </context>
 <context>
@@ -5890,6 +5935,16 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="346"/>
         <source>The system setup command could not start: %1</source>
         <translation>Impossibile avviare il comando di configurazione del sistema: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="147"/>
+        <source>The Operator setup installer is missing. Reinstall Playback OS and try again.</source>
+        <translation>Il programma di configurazione dell’Operator non è presente. Reinstalla Playback OS e riprova.</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="158"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>L’inserimento sicuro della password non è disponibile. Esegui la configurazione da un terminale.</translation>
     </message>
 </context>
 <context>
@@ -8696,6 +8751,61 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
         <source>Delete all photos</source>
         <translation>Elimina tutte le foto</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="89"/>
+        <source>Playback closed unexpectedly during emulation</source>
+        <translation>Playback si è chiuso inaspettatamente durante l’emulazione</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="90"/>
+        <source>Unsaved progress may be lost. Try playing again.</source>
+        <translation>I progressi non salvati potrebbero essere andati persi. Prova a giocare di nuovo.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="92"/>
+        <source>Report issue</source>
+        <translation>Segnala il problema</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="93"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="99"/>
+        <source>Unsaved progress may be lost. Cheats were enabled during that game. Try playing again without cheats.</source>
+        <translation>I progressi non salvati potrebbero essere andati persi. Durante quella partita erano attivi dei trucchi. Prova a giocare di nuovo senza trucchi.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="102"/>
+        <source>Enable this cheat?</source>
+        <translation>Attivare questo trucco?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="103"/>
+        <source>Changing cheats while a game is running can crash Playback. Save your progress before you continue.</source>
+        <translation>Modificare i trucchi mentre un gioco è in esecuzione può causare la chiusura improvvisa di Playback. Salva i tuoi progressi prima di continuare.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="107"/>
+        <source>Let me save first</source>
+        <translation>Prima salvo</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="112"/>
+        <source>Disable this cheat?</source>
+        <translation>Disattivare questo trucco?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="115"/>
+        <source>Change active cheats?</source>
+        <translation>Modificare i trucchi attivi?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="118"/>
+        <source>Turn off all cheats?</source>
+        <translation>Disattivare tutti i trucchi?</translation>
+    </message>
 </context>
 <context>
     <name>DitheringMenuModel</name>
@@ -8990,6 +9100,11 @@ Ti consigliamo di riavviare Playback OS dalla libreria di Steam per usare Steam 
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
         <source>Joining...</source>
         <translation>Accesso…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="458"/>
+        <source>Allow up to 4 players</source>
+        <translation>Consenti fino a 4 giocatori</translation>
     </message>
 </context>
 <context>

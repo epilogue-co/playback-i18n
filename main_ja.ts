@@ -1275,6 +1275,16 @@ OpenGL詳細：
         <source>Game data integrity check failed</source>
         <translation>ゲームデータの整合性チェックに失敗しました</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="750"/>
+        <source>ROM integrity check failed</source>
+        <translation>ROMの整合性チェックに失敗</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="751"/>
+        <source>ROM integrity check failed. Do you want to continue loading?</source>
+        <translation>ROMの整合性を確認できませんでした。読み込みを続けますか？</translation>
+    </message>
 </context>
 <context>
     <name>EmulatorContainer</name>
@@ -4757,6 +4767,11 @@ Coreの設定を確認してください。</translation>
         <source>Back</source>
         <translation>戻る</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/pages/GamesPage.qml" line="55"/>
+        <source>Navigate your whole game collection.</source>
+        <translation>ゲームコレクション全体を閲覧できます。</translation>
+    </message>
 </context>
 <context>
     <name>JoystickDeadzoneDisplay</name>
@@ -4862,6 +4877,11 @@ Coreの設定を確認してください。</translation>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
         <source>No games match this filter. Choose All to see all your cartridges.</source>
         <translation>この条件に一致するゲームはありません。「すべて」を選ぶと、すべてのカートリッジが表示されます。</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/pages/LibraryPage.qml" line="269"/>
+        <source>No games match this filter. Choose All to see your collection.</source>
+        <translation>この条件に一致するゲームはありません。「すべて」を選ぶと、コレクション全体が表示されます。</translation>
     </message>
 </context>
 <context>
@@ -5664,6 +5684,11 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
         <source>Update Steam and SteamOS (or your Linux system), restart, then reconnect your Operator.</source>
         <translation>SteamとSteamOS（またはLinuxシステム）を更新して再起動した後、Operatorを接続し直してください。</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="61"/>
+        <source>Update your Linux system, restart, then reconnect your Operator.</source>
+        <translation>Linuxシステムを更新して再起動した後、Operatorを接続し直してください。</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSUsbAccessDialog</name>
@@ -5757,6 +5782,26 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="105"/>
         <source>Use the password for installing apps, not your Steam password.</source>
         <translation>Steamのパスワードではなく、アプリのインストールに使うパスワードを入力してください。</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="73"/>
+        <source>Set up access from a terminal</source>
+        <translation>端末からアクセスを設定</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="129"/>
+        <source>Use your Linux system password.</source>
+        <translation>Linuxシステムのパスワードを入力してください。</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="10"/>
+        <source>If Playback OS runs in a container, open it directly from your Linux desktop and select &lt;b&gt;Enable access&lt;/b&gt; again.&lt;br&gt;&lt;br&gt;If setup still fails, select &lt;b&gt;Open setup folder&lt;/b&gt;. Right click an empty area, choose &lt;b&gt;Open in Terminal&lt;/b&gt;, then run:</source>
+        <translation>Playback OSをコンテナ内で実行している場合は、Linuxデスクトップから直接開き、もう一度&lt;b&gt;アクセスを有効にする&lt;/b&gt;を選択してください。&lt;br&gt;&lt;br&gt;それでも設定できない場合は、&lt;b&gt;設定フォルダーを開く&lt;/b&gt;を選択します。何もない場所を右クリックし、&lt;b&gt;端末で開く&lt;/b&gt;を選択して、次のコマンドを実行してください:</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="49"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>安全なパスワード入力を利用できません。端末から設定を実行してください。</translation>
     </message>
 </context>
 <context>
@@ -5883,6 +5928,16 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="346"/>
         <source>The system setup command could not start: %1</source>
         <translation>システムの設定コマンドを起動できませんでした: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="147"/>
+        <source>The Operator setup installer is missing. Reinstall Playback OS and try again.</source>
+        <translation>Operatorの設定インストーラーが見つかりません。Playback OSを再インストールして、もう一度お試しください。</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="158"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>安全なパスワード入力を利用できません。端末から設定を実行してください。</translation>
     </message>
 </context>
 <context>
@@ -8687,6 +8742,61 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
         <source>Delete all photos</source>
         <translation>すべての写真を削除</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="89"/>
+        <source>Playback closed unexpectedly during emulation</source>
+        <translation>エミュレーション中にPlaybackが予期せず終了しました</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="90"/>
+        <source>Unsaved progress may be lost. Try playing again.</source>
+        <translation>保存していない進行状況は失われた可能性があります。もう一度プレイしてみてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="92"/>
+        <source>Report issue</source>
+        <translation>問題を報告</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="93"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="99"/>
+        <source>Unsaved progress may be lost. Cheats were enabled during that game. Try playing again without cheats.</source>
+        <translation>保存していない進行状況は失われた可能性があります。このゲームではチートが有効になっていました。チートを使わずにもう一度プレイしてみてください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="102"/>
+        <source>Enable this cheat?</source>
+        <translation>このチートを有効にしますか？</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="103"/>
+        <source>Changing cheats while a game is running can crash Playback. Save your progress before you continue.</source>
+        <translation>ゲームの実行中にチートを変更すると、Playbackがクラッシュすることがあります。続ける前に進行状況を保存してください。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="107"/>
+        <source>Let me save first</source>
+        <translation>自分で先に保存する</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="112"/>
+        <source>Disable this cheat?</source>
+        <translation>このチートを無効にしますか？</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="115"/>
+        <source>Change active cheats?</source>
+        <translation>有効なチートを変更しますか？</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="118"/>
+        <source>Turn off all cheats?</source>
+        <translation>すべてのチートをオフにしますか？</translation>
+    </message>
 </context>
 <context>
     <name>DitheringMenuModel</name>
@@ -8981,6 +9091,11 @@ Steam Cloudを利用するには、SteamライブラリからPlayback OSを再�
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
         <source>Joining...</source>
         <translation>参加中…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="458"/>
+        <source>Allow up to 4 players</source>
+        <translation>最大4人まで参加可能にする</translation>
     </message>
 </context>
 <context>
