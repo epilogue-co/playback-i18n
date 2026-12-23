@@ -5801,7 +5801,7 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="49"/>
         <source>Secure password input is unavailable. Run setup from a terminal.</source>
-        <translation>보안 비밀번호 입력을 사용할 수 없습니다. 터미널에서 설정을 실행하세요.</translation>
+        <translation>비밀번호를 안전하게 입력할 수 없습니다. 터미널에서 설정을 실행하세요.</translation>
     </message>
 </context>
 <context>
@@ -5937,7 +5937,7 @@ Steam Cloud를 사용하려면 Steam 라이브러리에서 Playback OS를 다시
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="158"/>
         <source>Secure password input is unavailable. Run setup from a terminal.</source>
-        <translation>보안 비밀번호 입력을 사용할 수 없습니다. 터미널에서 설정을 실행하세요.</translation>
+        <translation>비밀번호를 안전하게 입력할 수 없습니다. 터미널에서 설정을 실행하세요.</translation>
     </message>
 </context>
 <context>

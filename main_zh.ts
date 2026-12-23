@@ -5801,7 +5801,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="49"/>
         <source>Secure password input is unavailable. Run setup from a terminal.</source>
-        <translation>安全密码输入不可用。请从终端运行设置。</translation>
+        <translation>无法安全地输入密码。请在终端运行设置程序。</translation>
     </message>
 </context>
 <context>
@@ -5937,7 +5937,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="158"/>
         <source>Secure password input is unavailable. Run setup from a terminal.</source>
-        <translation>安全密码输入不可用。请从终端运行设置。</translation>
+        <translation>无法安全地输入密码。请在终端运行设置程序。</translation>
     </message>
 </context>
 <context>
@@ -8750,7 +8750,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="90"/>
         <source>Unsaved progress may be lost. Try playing again.</source>
-        <translation>未保存的进度可能已丢失。请尝试重新开始游戏。</translation>
+        <translation>未保存的进度可能已丢失。请再试一次。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="92"/>
@@ -8765,7 +8765,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="99"/>
         <source>Unsaved progress may be lost. Cheats were enabled during that game. Try playing again without cheats.</source>
-        <translation>未保存的进度可能已丢失。该游戏当时启用了作弊码。请尝试在不使用作弊码的情况下重新开始游戏。</translation>
+        <translation>未保存的进度可能已丢失。上次游玩时启用了作弊码。请关闭作弊码后再试一次。</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="102"/>

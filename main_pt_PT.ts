@@ -5808,7 +5808,7 @@ Recomendamos reiniciar o Playback OS a partir da tua biblioteca da Steam para us
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="49"/>
         <source>Secure password input is unavailable. Run setup from a terminal.</source>
-        <translation>A introdução segura da palavra-passe está indisponível. Executa a configuração a partir de um terminal.</translation>
+        <translation>A introdução segura da palavra-passe está indisponível. Executa a configuração num terminal.</translation>
     </message>
 </context>
 <context>
@@ -5944,7 +5944,7 @@ Recomendamos reiniciar o Playback OS a partir da tua biblioteca da Steam para us
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="158"/>
         <source>Secure password input is unavailable. Run setup from a terminal.</source>
-        <translation>A introdução segura da palavra-passe está indisponível. Executa a configuração a partir de um terminal.</translation>
+        <translation>A introdução segura da palavra-passe está indisponível. Executa a configuração num terminal.</translation>
     </message>
 </context>
 <context>
@@ -8784,7 +8784,7 @@ Recomendamos reiniciar o Playback OS a partir da tua biblioteca da Steam para us
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="103"/>
         <source>Changing cheats while a game is running can crash Playback. Save your progress before you continue.</source>
-        <translation>Alterar batotas com um jogo em execução pode bloquear o Playback. Guarda o teu progresso antes de continuares.</translation>
+        <translation>Alterar batotas durante o jogo pode fazer com que o Playback encerre inesperadamente. Guarda o teu progresso antes de continuares.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="107"/>

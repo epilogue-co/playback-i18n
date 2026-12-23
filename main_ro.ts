@@ -5946,7 +5946,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="147"/>
         <source>The Operator setup installer is missing. Reinstall Playback OS and try again.</source>
-        <translation>Programul de configurare Operator lipsește. Reinstalează Playback OS și încearcă din nou.</translation>
+        <translation>Lipsește programul de configurare pentru Operator. Reinstalează Playback OS și încearcă din nou.</translation>
     </message>
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="158"/>
@@ -8793,7 +8793,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="103"/>
         <source>Changing cheats while a game is running can crash Playback. Save your progress before you continue.</source>
-        <translation>Dacă modifici codurile în timp ce rulează un joc, Playback se poate bloca. Salvează-ți progresul înainte să continui.</translation>
+        <translation>Dacă modifici codurile în timp ce rulează un joc, Playback se poate închide neașteptat. Salvează-ți progresul înainte să continui.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="107"/>

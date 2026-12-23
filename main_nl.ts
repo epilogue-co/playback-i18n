@@ -8784,7 +8784,7 @@ We raden aan Playback OS opnieuw te starten vanuit je Steam-bibliotheek om Steam
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="103"/>
         <source>Changing cheats while a game is running can crash Playback. Save your progress before you continue.</source>
-        <translation>Als je cheats wijzigt terwijl een spel actief is, kan Playback vastlopen. Sla je voortgang op voordat je doorgaat.</translation>
+        <translation>Als je cheats wijzigt terwijl een spel actief is, kan Playback crashen. Sla je voortgang op voordat je doorgaat.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="107"/>

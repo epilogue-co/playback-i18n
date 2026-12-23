@@ -8426,7 +8426,7 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="99"/>
         <source>Unsaved progress may be lost. Cheats were enabled during that game. Try playing again without cheats.</source>
-        <translation>Osparade framsteg kan ha gått förlorade. Fusk var aktiverade i det spelet. Försök spela igen utan fusk.</translation>
+        <translation>Osparade framsteg kan ha gått förlorade. Fuskkoder var aktiverade under den spelomgången. Försök spela igen utan fusk.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="102"/>
