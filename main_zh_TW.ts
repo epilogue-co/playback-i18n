@@ -1275,6 +1275,16 @@ OpenGL 詳細資訊：
         <source>Game data integrity check failed</source>
         <translation>遊戲資料完整性檢查失敗</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="750"/>
+        <source>ROM integrity check failed</source>
+        <translation>ROM 完整性檢查失敗</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="751"/>
+        <source>ROM integrity check failed. Do you want to continue loading?</source>
+        <translation>ROM 完整性檢查失敗。要繼續載入嗎？</translation>
+    </message>
 </context>
 <context>
     <name>EmulatorContainer</name>
@@ -4757,6 +4767,11 @@ Please check core settings.</source>
         <source>Back</source>
         <translation>返回</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/pages/GamesPage.qml" line="55"/>
+        <source>Navigate your whole game collection.</source>
+        <translation>瀏覽你的所有遊戲收藏。</translation>
+    </message>
 </context>
 <context>
     <name>JoystickDeadzoneDisplay</name>
@@ -4862,6 +4877,11 @@ Please check core settings.</source>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
         <source>No games match this filter. Choose All to see all your cartridges.</source>
         <translation>沒有符合此篩選條件的遊戲。選擇「全部」即可查看你的所有卡帶。</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/pages/LibraryPage.qml" line="269"/>
+        <source>No games match this filter. Choose All to see your collection.</source>
+        <translation>沒有符合此篩選條件的遊戲。選擇「全部」即可查看你的收藏。</translation>
     </message>
 </context>
 <context>
@@ -5664,6 +5684,11 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <source>Update Steam and SteamOS (or your Linux system), restart, then reconnect your Operator.</source>
         <translation>請更新 Steam 和 SteamOS（或你的 Linux 系統），重新啟動後再重新連接 Operator。</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="61"/>
+        <source>Update your Linux system, restart, then reconnect your Operator.</source>
+        <translation>請更新你的 Linux 系統，重新啟動後再重新連接 Operator。</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSUsbAccessDialog</name>
@@ -5757,6 +5782,26 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="105"/>
         <source>Use the password for installing apps, not your Steam password.</source>
         <translation>請使用安裝應用程式時的密碼，而非 Steam 密碼。</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="73"/>
+        <source>Set up access from a terminal</source>
+        <translation>從終端機設定存取權限</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="129"/>
+        <source>Use your Linux system password.</source>
+        <translation>請使用你的 Linux 系統密碼。</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="10"/>
+        <source>If Playback OS runs in a container, open it directly from your Linux desktop and select &lt;b&gt;Enable access&lt;/b&gt; again.&lt;br&gt;&lt;br&gt;If setup still fails, select &lt;b&gt;Open setup folder&lt;/b&gt;. Right click an empty area, choose &lt;b&gt;Open in Terminal&lt;/b&gt;, then run:</source>
+        <translation>如果 Playback OS 在容器中執行，請直接從 Linux 桌面開啟，然後再次選擇&lt;b&gt;啟用存取權限&lt;/b&gt;。&lt;br&gt;&lt;br&gt;如果設定仍然失敗，請選擇&lt;b&gt;開啟設定資料夾&lt;/b&gt;。在空白處按一下滑鼠右鍵，選擇&lt;b&gt;在終端機中開啟&lt;/b&gt;，然後執行：</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="49"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>無法使用安全密碼輸入。請從終端機執行設定。</translation>
     </message>
 </context>
 <context>
@@ -5883,6 +5928,16 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="346"/>
         <source>The system setup command could not start: %1</source>
         <translation>無法啟動系統設定指令：%1</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="147"/>
+        <source>The Operator setup installer is missing. Reinstall Playback OS and try again.</source>
+        <translation>缺少 Operator 設定安裝程式。請重新安裝 Playback OS 後再試一次。</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="158"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>無法使用安全密碼輸入。請從終端機執行設定。</translation>
     </message>
 </context>
 <context>
@@ -8687,6 +8742,61 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <source>Delete all photos</source>
         <translation>刪除所有照片</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="89"/>
+        <source>Playback closed unexpectedly during emulation</source>
+        <translation>Playback 在模擬過程中意外關閉</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="90"/>
+        <source>Unsaved progress may be lost. Try playing again.</source>
+        <translation>未儲存的進度可能已遺失。請試著重新遊玩。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="92"/>
+        <source>Report issue</source>
+        <translation>回報問題</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="93"/>
+        <source>OK</source>
+        <translation>確定</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="99"/>
+        <source>Unsaved progress may be lost. Cheats were enabled during that game. Try playing again without cheats.</source>
+        <translation>未儲存的進度可能已遺失。該遊戲當時啟用了金手指。請試著在不使用金手指的情況下重新遊玩。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="102"/>
+        <source>Enable this cheat?</source>
+        <translation>要啟用這個金手指嗎？</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="103"/>
+        <source>Changing cheats while a game is running can crash Playback. Save your progress before you continue.</source>
+        <translation>在遊戲執行時變更金手指可能會導致 Playback 當機。繼續之前請先儲存進度。</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="107"/>
+        <source>Let me save first</source>
+        <translation>先去儲存</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="112"/>
+        <source>Disable this cheat?</source>
+        <translation>要停用這個金手指嗎？</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="115"/>
+        <source>Change active cheats?</source>
+        <translation>要變更已啟用的金手指嗎？</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="118"/>
+        <source>Turn off all cheats?</source>
+        <translation>要關閉所有金手指嗎？</translation>
+    </message>
 </context>
 <context>
     <name>DitheringMenuModel</name>
@@ -8981,6 +9091,11 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
         <source>Joining...</source>
         <translation>正在加入…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="458"/>
+        <source>Allow up to 4 players</source>
+        <translation>最多允許 4 位玩家</translation>
     </message>
 </context>
 <context>

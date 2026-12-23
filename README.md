@@ -6,22 +6,24 @@ Translations for Playback and Playback OS, as Qt Linguist `.ts` files.
 
 ## Translation status
 
-| Language               | Type          | Complete    | Missing Strings  |
-| ---------------------- | ------------- | --------    | ---------------  |
-| 🇳🇱 Dutch                 | 64% AI        | ✅           | 0                |
-| 🇫🇷 French                | 64% AI        | ✅           | 0                |
-| 🇩🇪 German                | 67% AI        | ✅           | 0                |
-| 🇬🇷 Greek                 | 54% AI        | ✅           | 0                |
-| 🇮🇹 Italian               | 67% AI        | ✅           | 0                |
-| 🇯🇵 Japanese              | 65% AI        | ✅           | 0                |
-| 🇰🇷 Korean                | 65% AI        | ✅           | 0                |
-| 🇧🇷 Portuguese (Brazil)   | 65% AI        | ✅           | 0                |
-| 🇵🇹 Portuguese (Portugal) | 83% AI        | ✅           | 0                |
-| 🇷🇴 Romanian              | 64% AI        | ✅           | 0                |
-| 🇨🇳 Simplified Chinese    | 66% AI        | ✅           | 0                |
-| 🇪🇸 Spanish               | 66% AI        | ✅           | 0                |
-| 🇸🇪 Swedish               | 52% AI        | ✅           | 0                |
-| 🇹🇼 Traditional Chinese   | 80% AI        | ✅           | 0                |
+| Language               | Type               | Complete    | Missing Strings  |
+| ---------------------- | ------------------ | --------    | ---------------  |
+| 🇳🇱 Dutch                 | 100% AI            | ✅           | 0                |
+| 🇫🇷 French                | 20% human, 80% AI  | ✅           | 0                |
+| 🇩🇪 German                | 10% human, 90% AI  | ✅           | 0                |
+| 🇬🇷 Greek                 | Human              | ✅           | 0                |
+| 🇮🇹 Italian               | 100% AI            | ✅           | 0                |
+| 🇯🇵 Japanese              | Human              | ✅           | 0                |
+| 🇰🇷 Korean                | Human              | ✅           | 0                |
+| 🇧🇷 Portuguese (Brazil)   | 100% AI            | ✅           | 0                |
+| 🇵🇹 Portuguese (Portugal) | 100% AI            | ✅           | 0                |
+| 🇷🇴 Romanian              | Human              | ✅           | 0                |
+| 🇨🇳 Simplified Chinese    | 11% human, 89% AI  | ✅           | 0                |
+| 🇪🇸 Spanish               | Human              | ✅           | 0                |
+| 🇸🇪 Swedish               | 28% human, 72% AI  | ✅           | 0                |
+| 🇹🇼 Traditional Chinese   | 37% human, 63% AI  | ✅           | 0                |
+
+Human includes contributor text that AI copied or lightly changed, and languages our team checks.
 
 ## Contributing
 

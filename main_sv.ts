@@ -1187,6 +1187,16 @@ Tillverkare: %4</translation>
         <source>Game data integrity check failed</source>
         <translation>Integritetskontrollen av speldata misslyckades</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="750"/>
+        <source>ROM integrity check failed</source>
+        <translation>Integritetskontrollen av ROM misslyckades</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="751"/>
+        <source>ROM integrity check failed. Do you want to continue loading?</source>
+        <translation>Integritetskontrollen av ROM misslyckades. Vill du fortsätta att läsa in spelet?</translation>
+    </message>
 </context>
 <context>
     <name>EmulatorContainer</name>
@@ -4415,6 +4425,11 @@ Kontrollera dina core-inställningar.</translation>
         <source>Back</source>
         <translation>Tillbaka</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/pages/GamesPage.qml" line="55"/>
+        <source>Navigate your whole game collection.</source>
+        <translation>Bläddra i hela din spelsamling.</translation>
+    </message>
 </context>
 <context>
     <name>JoystickDeadzoneDisplay</name>
@@ -4520,6 +4535,11 @@ Kontrollera dina core-inställningar.</translation>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
         <source>No games match this filter. Choose All to see all your cartridges.</source>
         <translation>Inga spel matchar filtret. Välj ”Alla” för att se alla dina kassetter.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/pages/LibraryPage.qml" line="269"/>
+        <source>No games match this filter. Choose All to see your collection.</source>
+        <translation>Inga spel matchar filtret. Välj ”Alla” för att se din samling.</translation>
     </message>
 </context>
 <context>
@@ -5323,6 +5343,11 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
         <source>Update Steam and SteamOS (or your Linux system), restart, then reconnect your Operator.</source>
         <translation>Uppdatera Steam och SteamOS (eller ditt Linux-system), starta om och anslut sedan din Operator på nytt.</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="61"/>
+        <source>Update your Linux system, restart, then reconnect your Operator.</source>
+        <translation>Uppdatera ditt Linux-system, starta om och anslut sedan din Operator på nytt.</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSUsbAccessDialog</name>
@@ -5416,6 +5441,26 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="105"/>
         <source>Use the password for installing apps, not your Steam password.</source>
         <translation>Ange det lösenord du brukar använda när du installerar appar, inte ditt Steam-lösenord.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="73"/>
+        <source>Set up access from a terminal</source>
+        <translation>Konfigurera åtkomst från en terminal</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="129"/>
+        <source>Use your Linux system password.</source>
+        <translation>Ange lösenordet till ditt Linux-system.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="10"/>
+        <source>If Playback OS runs in a container, open it directly from your Linux desktop and select &lt;b&gt;Enable access&lt;/b&gt; again.&lt;br&gt;&lt;br&gt;If setup still fails, select &lt;b&gt;Open setup folder&lt;/b&gt;. Right click an empty area, choose &lt;b&gt;Open in Terminal&lt;/b&gt;, then run:</source>
+        <translation>Om Playback OS körs i en container öppnar du det direkt från Linux-skrivbordet och väljer &lt;b&gt;Aktivera åtkomst&lt;/b&gt; igen.&lt;br&gt;&lt;br&gt;Om konfigurationen fortfarande misslyckas väljer du &lt;b&gt;Öppna konfigurationsmappen&lt;/b&gt;. Högerklicka på en tom yta, välj &lt;b&gt;Öppna i terminal&lt;/b&gt; och kör sedan:</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="49"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>Säker lösenordsinmatning är inte tillgänglig. Kör konfigurationen från en terminal.</translation>
     </message>
 </context>
 <context>
@@ -5542,6 +5587,16 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="346"/>
         <source>The system setup command could not start: %1</source>
         <translation>Systemets konfigurationskommando kunde inte startas: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="147"/>
+        <source>The Operator setup installer is missing. Reinstall Playback OS and try again.</source>
+        <translation>Installationsprogrammet för Operator saknas. Installera om Playback OS och försök igen.</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="158"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>Säker lösenordsinmatning är inte tillgänglig. Kör konfigurationen från en terminal.</translation>
     </message>
 </context>
 <context>
@@ -8348,6 +8403,61 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
         <source>Delete all photos</source>
         <translation>Radera alla bilder</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="89"/>
+        <source>Playback closed unexpectedly during emulation</source>
+        <translation>Playback stängdes oväntat under emuleringen</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="90"/>
+        <source>Unsaved progress may be lost. Try playing again.</source>
+        <translation>Osparade framsteg kan ha gått förlorade. Försök spela igen.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="92"/>
+        <source>Report issue</source>
+        <translation>Rapportera problem</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="93"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="99"/>
+        <source>Unsaved progress may be lost. Cheats were enabled during that game. Try playing again without cheats.</source>
+        <translation>Osparade framsteg kan ha gått förlorade. Fusk var aktiverade i det spelet. Försök spela igen utan fusk.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="102"/>
+        <source>Enable this cheat?</source>
+        <translation>Aktivera det här fusket?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="103"/>
+        <source>Changing cheats while a game is running can crash Playback. Save your progress before you continue.</source>
+        <translation>Om du ändrar fusk medan ett spel körs kan Playback krascha. Spara dina framsteg innan du fortsätter.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="107"/>
+        <source>Let me save first</source>
+        <translation>Jag sparar först</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="112"/>
+        <source>Disable this cheat?</source>
+        <translation>Inaktivera det här fusket?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="115"/>
+        <source>Change active cheats?</source>
+        <translation>Ändra aktiva fusk?</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="118"/>
+        <source>Turn off all cheats?</source>
+        <translation>Stänga av alla fusk?</translation>
+    </message>
 </context>
 <context>
     <name>DitheringMenuModel</name>
@@ -8642,6 +8752,11 @@ Vi rekommenderar att du startar om Playback OS från ditt Steam-bibliotek för a
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
         <source>Joining...</source>
         <translation>Ansluter…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="458"/>
+        <source>Allow up to 4 players</source>
+        <translation>Tillåt upp till 4 spelare</translation>
     </message>
 </context>
 <context>

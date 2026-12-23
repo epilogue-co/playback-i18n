@@ -1191,6 +1191,16 @@ Renderer: %3
         <source>Game data integrity check failed</source>
         <translation>Αποτυχία ελέγχου ακεραιότητας των δεδομένων του παιχνιδιού</translation>
     </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="750"/>
+        <source>ROM integrity check failed</source>
+        <translation>Ο έλεγχος ακεραιότητας ROM απέτυχε</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/composition/PlaybackOSShell.qml" line="751"/>
+        <source>ROM integrity check failed. Do you want to continue loading?</source>
+        <translation>Ο έλεγχος ακεραιότητας ROM απέτυχε. Θέλετε να συνεχίσετε τη φόρτωση;</translation>
+    </message>
 </context>
 <context>
     <name>EmulatorContainer</name>
@@ -4439,6 +4449,11 @@ Please check core settings.</source>
         <source>Back</source>
         <translation>Πίσω</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/pages/GamesPage.qml" line="55"/>
+        <source>Navigate your whole game collection.</source>
+        <translation>Περιηγηθείτε σε ολόκληρη τη συλλογή παιχνιδιών σας.</translation>
+    </message>
 </context>
 <context>
     <name>JoystickDeadzoneDisplay</name>
@@ -4544,6 +4559,11 @@ Please check core settings.</source>
         <location filename="../src/qml/views/pages/LibraryPage.qml" line="230"/>
         <source>No games match this filter. Choose All to see all your cartridges.</source>
         <translation>Κανένα παιχνίδι δεν ταιριάζει με αυτό το φίλτρο. Επιλέξτε «Όλα» για να δείτε όλες τις κασέτες σας.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/pages/LibraryPage.qml" line="269"/>
+        <source>No games match this filter. Choose All to see your collection.</source>
+        <translation>Κανένα παιχνίδι δεν ταιριάζει με αυτό το φίλτρο. Επιλέξτε «Όλα» για να δείτε τη συλλογή σας.</translation>
     </message>
 </context>
 <context>
@@ -5347,6 +5367,11 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <source>Update Steam and SteamOS (or your Linux system), restart, then reconnect your Operator.</source>
         <translation>Ενημερώστε το Steam και το SteamOS (ή το σύστημα Linux), επανεκκινήστε και έπειτα επανασυνδέστε το Operator.</translation>
     </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessBanner.qml" line="61"/>
+        <source>Update your Linux system, restart, then reconnect your Operator.</source>
+        <translation>Ενημερώστε το σύστημα Linux, επανεκκινήστε και έπειτα επανασυνδέστε το Operator.</translation>
+    </message>
 </context>
 <context>
     <name>PlaybackOSUsbAccessDialog</name>
@@ -5440,6 +5465,26 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="105"/>
         <source>Use the password for installing apps, not your Steam password.</source>
         <translation>Χρησιμοποιήστε τον κωδικό για εγκατάσταση εφαρμογών, όχι τον κωδικό του Steam.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="73"/>
+        <source>Set up access from a terminal</source>
+        <translation>Ρύθμιση πρόσβασης από τερματικό</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/overlays/PlaybackOSUsbAccessDialog.qml" line="129"/>
+        <source>Use your Linux system password.</source>
+        <translation>Χρησιμοποιήστε τον κωδικό πρόσβασης του συστήματος Linux.</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessHelp.qml" line="10"/>
+        <source>If Playback OS runs in a container, open it directly from your Linux desktop and select &lt;b&gt;Enable access&lt;/b&gt; again.&lt;br&gt;&lt;br&gt;If setup still fails, select &lt;b&gt;Open setup folder&lt;/b&gt;. Right click an empty area, choose &lt;b&gt;Open in Terminal&lt;/b&gt;, then run:</source>
+        <translation>Αν το Playback OS εκτελείται σε κοντέινερ, ανοίξτε το απευθείας από την επιφάνεια εργασίας του Linux και επιλέξτε ξανά &lt;b&gt;Ενεργοποίηση πρόσβασης&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Αν η ρύθμιση εξακολουθεί να αποτυγχάνει, επιλέξτε &lt;b&gt;Άνοιγμα φακέλου ρύθμισης&lt;/b&gt;. Κάντε δεξί κλικ σε κενό σημείο, επιλέξτε &lt;b&gt;Άνοιγμα σε τερματικό&lt;/b&gt; και εκτελέστε:</translation>
+    </message>
+    <message>
+        <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="49"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>Η ασφαλής εισαγωγή κωδικού πρόσβασης δεν είναι διαθέσιμη. Εκτελέστε τη ρύθμιση από τερματικό.</translation>
     </message>
 </context>
 <context>
@@ -5566,6 +5611,16 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="346"/>
         <source>The system setup command could not start: %1</source>
         <translation>Δεν ήταν δυνατή η εκκίνηση της εντολής ρύθμισης του συστήματος: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="147"/>
+        <source>The Operator setup installer is missing. Reinstall Playback OS and try again.</source>
+        <translation>Λείπει το πρόγραμμα εγκατάστασης για τη ρύθμιση του Operator. Επανεγκαταστήστε το Playback OS και δοκιμάστε ξανά.</translation>
+    </message>
+    <message>
+        <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="158"/>
+        <source>Secure password input is unavailable. Run setup from a terminal.</source>
+        <translation>Η ασφαλής εισαγωγή κωδικού πρόσβασης δεν είναι διαθέσιμη. Εκτελέστε τη ρύθμιση από τερματικό.</translation>
     </message>
 </context>
 <context>
@@ -8372,6 +8427,61 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <source>Delete all photos</source>
         <translation>Διαγραφή όλων των φωτογραφιών</translation>
     </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="89"/>
+        <source>Playback closed unexpectedly during emulation</source>
+        <translation>Το Playback έκλεισε απροσδόκητα κατά την εξομοίωση</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="90"/>
+        <source>Unsaved progress may be lost. Try playing again.</source>
+        <translation>Η μη αποθηκευμένη πρόοδος μπορεί να έχει χαθεί. Δοκιμάστε να παίξετε ξανά.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="92"/>
+        <source>Report issue</source>
+        <translation>Αναφορά προβλήματος</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="93"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="99"/>
+        <source>Unsaved progress may be lost. Cheats were enabled during that game. Try playing again without cheats.</source>
+        <translation>Η μη αποθηκευμένη πρόοδος μπορεί να έχει χαθεί. Σε αυτό το παιχνίδι ήταν ενεργοποιημένοι κωδικοί. Δοκιμάστε να παίξετε ξανά χωρίς κωδικούς.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="102"/>
+        <source>Enable this cheat?</source>
+        <translation>Ενεργοποίηση αυτού του κωδικού;</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="103"/>
+        <source>Changing cheats while a game is running can crash Playback. Save your progress before you continue.</source>
+        <translation>Η αλλαγή κωδικών ενώ εκτελείται ένα παιχνίδι μπορεί να προκαλέσει κατάρρευση του Playback. Αποθηκεύστε την πρόοδό σας πριν συνεχίσετε.</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="107"/>
+        <source>Let me save first</source>
+        <translation>Να αποθηκεύσω πρώτα</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="112"/>
+        <source>Disable this cheat?</source>
+        <translation>Απενεργοποίηση αυτού του κωδικού;</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="115"/>
+        <source>Change active cheats?</source>
+        <translation>Αλλαγή ενεργών κωδικών;</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="118"/>
+        <source>Turn off all cheats?</source>
+        <translation>Απενεργοποίηση όλων των κωδικών;</translation>
+    </message>
 </context>
 <context>
     <name>DitheringMenuModel</name>
@@ -8666,6 +8776,11 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
         <location filename="../src/platform/desktop/NetplayWindow.cpp" line="451"/>
         <source>Joining...</source>
         <translation>Σύνδεση…</translation>
+    </message>
+    <message>
+        <location filename="../src/platform/desktop/NetplayWindow.cpp" line="458"/>
+        <source>Allow up to 4 players</source>
+        <translation>Να επιτρέπονται έως 4 παίκτες</translation>
     </message>
 </context>
 <context>

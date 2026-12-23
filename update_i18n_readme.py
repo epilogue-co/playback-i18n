@@ -6,23 +6,25 @@ import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-# flag, name, share of current strings first written with AI (percent)
+# flag, name, label for the Type column
 LANGUAGES = {
-    "main_nl.ts": ("🇳🇱", "Dutch", 64),
-    "main_fr.ts": ("🇫🇷", "French", 64),
-    "main_de.ts": ("🇩🇪", "German", 67),
-    "main_el.ts": ("🇬🇷", "Greek", 54),
-    "main_it.ts": ("🇮🇹", "Italian", 67),
-    "main_ja.ts": ("🇯🇵", "Japanese", 65),
-    "main_ko.ts": ("🇰🇷", "Korean", 65),
-    "main_pt.ts": ("🇧🇷", "Portuguese (Brazil)", 65),
-    "main_pt_PT.ts": ("🇵🇹", "Portuguese (Portugal)", 83),
-    "main_ro.ts": ("🇷🇴", "Romanian", 64),
-    "main_zh.ts": ("🇨🇳", "Simplified Chinese", 66),
-    "main_es.ts": ("🇪🇸", "Spanish", 66),
-    "main_sv.ts": ("🇸🇪", "Swedish", 52),
-    "main_zh_TW.ts": ("🇹🇼", "Traditional Chinese", 80),
+    "main_nl.ts": ("🇳🇱", "Dutch", "100% AI"),
+    "main_fr.ts": ("🇫🇷", "French", "20% human, 80% AI"),
+    "main_de.ts": ("🇩🇪", "German", "10% human, 90% AI"),
+    "main_el.ts": ("🇬🇷", "Greek", "Human"),
+    "main_it.ts": ("🇮🇹", "Italian", "100% AI"),
+    "main_ja.ts": ("🇯🇵", "Japanese", "Human"),
+    "main_ko.ts": ("🇰🇷", "Korean", "Human"),
+    "main_pt.ts": ("🇧🇷", "Portuguese (Brazil)", "100% AI"),
+    "main_pt_PT.ts": ("🇵🇹", "Portuguese (Portugal)", "100% AI"),
+    "main_ro.ts": ("🇷🇴", "Romanian", "Human"),
+    "main_zh.ts": ("🇨🇳", "Simplified Chinese", "11% human, 89% AI"),
+    "main_es.ts": ("🇪🇸", "Spanish", "Human"),
+    "main_sv.ts": ("🇸🇪", "Swedish", "28% human, 72% AI"),
+    "main_zh_TW.ts": ("🇹🇼", "Traditional Chinese", "37% human, 63% AI"),
 }
+
+TYPE_NOTE = "Human includes contributor text that AI copied or lightly changed, and languages our team checks."
 
 
 def count_unfinished(ts_file):
@@ -43,11 +45,11 @@ def generate_table():
     """Generate markdown table with current translation status."""
     base_dir = Path(__file__).parent
     rows = [
-        "| Language               | Type          | Complete    | Missing Strings  |",
-        "| ---------------------- | ------------- | --------    | ---------------  |",
+        "| Language               | Type               | Complete    | Missing Strings  |",
+        "| ---------------------- | ------------------ | --------    | ---------------  |",
     ]
 
-    for filename, (flag, name, ai_share) in sorted(LANGUAGES.items(), key=lambda x: x[1][1]):
+    for filename, (flag, name, trans_type) in sorted(LANGUAGES.items(), key=lambda x: x[1][1]):
         ts_file = base_dir / filename
         if not ts_file.exists():
             print(f"Warning: {filename} not found", file=sys.stderr)
@@ -56,8 +58,7 @@ def generate_table():
         try:
             total, unfinished = count_unfinished(ts_file)
             complete = "✅" if unfinished == 0 else "❌"
-            trans_type = f"{ai_share}% AI"
-            rows.append(f"| {flag} {name:<21} | {trans_type:<13} | {complete:<11} | {unfinished:<16} |")
+            rows.append(f"| {flag} {name:<21} | {trans_type:<18} | {complete:<11} | {unfinished:<16} |")
         except Exception as e:
             print(f"Error processing {filename}: {e}", file=sys.stderr)
 
@@ -71,7 +72,7 @@ def main():
         return 1
 
     content = readme.read_text()
-    new_table = generate_table()
+    new_table = f"{generate_table()}\n\n{TYPE_NOTE}"
 
     pattern = r"(##\s+Translation\s+status\s*\n\s*\n)(.*?)(\n\s*\n##)"
     updated = re.sub(pattern, rf"\1{new_table}\3", content, flags=re.DOTALL)
