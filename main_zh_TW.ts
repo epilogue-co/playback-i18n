@@ -5801,7 +5801,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="49"/>
         <source>Secure password input is unavailable. Run setup from a terminal.</source>
-        <translation>無法使用安全密碼輸入。請從終端機執行設定。</translation>
+        <translation>無法安全地輸入密碼。請在終端機執行設定程式。</translation>
     </message>
 </context>
 <context>
@@ -5937,7 +5937,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="158"/>
         <source>Secure password input is unavailable. Run setup from a terminal.</source>
-        <translation>無法使用安全密碼輸入。請從終端機執行設定。</translation>
+        <translation>無法安全地輸入密碼。請在終端機執行設定程式。</translation>
     </message>
 </context>
 <context>

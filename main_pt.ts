@@ -8784,7 +8784,7 @@ Recomendamos reiniciar o Playback OS pela sua biblioteca do Steam para usar o St
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="103"/>
         <source>Changing cheats while a game is running can crash Playback. Save your progress before you continue.</source>
-        <translation>Alterar trapaças com um jogo em execução pode travar o Playback. Salve seu progresso antes de continuar.</translation>
+        <translation>Alterar trapaças durante o jogo pode fazer o Playback fechar inesperadamente. Salve seu progresso antes de continuar.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="107"/>

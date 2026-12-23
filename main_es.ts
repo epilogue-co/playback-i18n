@@ -5808,7 +5808,7 @@ Recomendamos reiniciar Playback OS desde tu biblioteca de Steam para usar Steam 
     <message>
         <location filename="../src/qml/views/components/usb/PlaybackOSUsbAccessPassword.qml" line="49"/>
         <source>Secure password input is unavailable. Run setup from a terminal.</source>
-        <translation>La introducción segura de contraseñas no está disponible. Ejecuta la configuración desde un terminal.</translation>
+        <translation>No se puede introducir la contraseña de forma segura. Ejecuta la configuración en un terminal.</translation>
     </message>
 </context>
 <context>
@@ -5944,7 +5944,7 @@ Recomendamos reiniciar Playback OS desde tu biblioteca de Steam para usar Steam 
     <message>
         <location filename="../src/runtime/PlaybackOSUsbSetup.cpp" line="158"/>
         <source>Secure password input is unavailable. Run setup from a terminal.</source>
-        <translation>La introducción segura de contraseñas no está disponible. Ejecuta la configuración desde un terminal.</translation>
+        <translation>No se puede introducir la contraseña de forma segura. Ejecuta la configuración en un terminal.</translation>
     </message>
 </context>
 <context>

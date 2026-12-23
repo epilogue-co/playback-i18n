@@ -8460,7 +8460,7 @@ We recommend restarting Playback OS from your Steam Library to use Steam Cloud.<
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="103"/>
         <source>Changing cheats while a game is running can crash Playback. Save your progress before you continue.</source>
-        <translation>Η αλλαγή κωδικών ενώ εκτελείται ένα παιχνίδι μπορεί να προκαλέσει κατάρρευση του Playback. Αποθηκεύστε την πρόοδό σας πριν συνεχίσετε.</translation>
+        <translation>Αν αλλάξετε τους κωδικούς ενώ παίζετε, το Playback μπορεί να κλείσει απροσδόκητα. Αποθηκεύστε την πρόοδό σας πριν συνεχίσετε.</translation>
     </message>
     <message>
         <location filename="../src/platform/desktop/dialogs/DialogCatalog.cpp" line="107"/>
